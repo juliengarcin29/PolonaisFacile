@@ -221,9 +221,11 @@ export function DiscoveryView({ items, onComplete }: DiscoveryViewProps) {
                 </TouchableOpacity>
 
                 {/* Pastille de prononciation */}
-                <View style={dv.phoneticBadge}>
-                  <Text style={dv.phoneticBadgeTxt}>{currentItem.phonetic}</Text>
-                </View>
+                {!!currentItem.phonetic && (
+                  <View style={dv.phoneticBadge}>
+                    <Text style={dv.phoneticBadgeTxt}>{currentItem.phonetic}</Text>
+                  </View>
+                )}
 
                 {/* Repère français */}
                 <Text style={dv.backText}>{currentItem.back}</Text>
@@ -296,7 +298,9 @@ export function DiscoveryView({ items, onComplete }: DiscoveryViewProps) {
               )}
 
               <Text style={dv.wordFrontTextSmall}>{currentItem.front}</Text>
-              <Text style={dv.wordPhoneticTextSmall}>{currentItem.phonetic}</Text>
+              {!!currentItem.phonetic && (
+                <Text style={dv.wordPhoneticTextSmall}>{currentItem.phonetic}</Text>
+              )}
 
               <TouchableOpacity style={dv.wordAudioBtnSmall} onPress={handleReplayAudio}>
                 <Text style={dv.wordAudioBtnTxtSmall}>
@@ -379,7 +383,9 @@ export function DiscoveryView({ items, onComplete }: DiscoveryViewProps) {
             {currentStep === 1 && (
               <View style={dv.stepBox}>
                 <Text style={dv.frontText}>{currentItem.front}</Text>
-                <Text style={dv.phoneticText}>{currentItem.phonetic}</Text>
+                {!!currentItem.phonetic && (
+                  <Text style={dv.phoneticText}>{currentItem.phonetic}</Text>
+                )}
 
                 <TouchableOpacity style={dv.audioBtn} onPress={handleReplayAudio}>
                   <Text style={dv.audioBtnTxt}>

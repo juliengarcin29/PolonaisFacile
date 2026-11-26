@@ -16,7 +16,9 @@ import { DiscoveryView } from '@/components/discovery/DiscoveryView';
 import type { Exercise, ExerciseAnswer, Lesson } from '@/types';
 import { router, useLocalSearchParams } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useMemo } from 'react';
+import { useContentLang } from '@/hooks/useContentLang';
+import { getExerciseText, getVocabText } from '@/utils/contentText';
 import {
   Animated,
   Dimensions,
@@ -45,6 +47,7 @@ type LessonPhase =
 
 export default function LessonScreen() {
   const { t } = useTranslation();
+  const lang = useContentLang();
   const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
   const { user } = useUserStore();
@@ -86,7 +89,14 @@ export default function LessonScreen() {
     }
   }, [id]);
 
-  const exercises = lesson?.exercises ?? [];
+  const localizedData = useMemo(() => {
+    if (!lesson) return { exercises: [], discoveryItems: [] };
+    const exercises = (lesson.exercises ?? []).map(e => getExerciseText(e, lang));
+    const discoveryItems = (lesson.discoveryItems ?? []).map(item => getVocabText(item, lang));
+    return { exercises, discoveryItems };
+  }, [lesson, lang]);
+
+  const { exercises, discoveryItems } = localizedData;
   const current = exercises[currentIndex];
   const progress = exercises.length > 0 ? (currentIndex / exercises.length) * 100 : 0;
 
@@ -193,7 +203,7 @@ export default function LessonScreen() {
   }
 
   // Phase 1 : Découverte contemplative (sans vies ni score)
-  if (phase === 'discovery' && lesson?.discoveryItems) {
+  if (phase === 'discovery' && discoveryItems.length > 0) {
     return (
       <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
         <View style={styles.discoveryHeader}>
@@ -202,7 +212,7 @@ export default function LessonScreen() {
           </TouchableOpacity>
         </View>
         <DiscoveryView
-          items={lesson.discoveryItems}
+          items={discoveryItems}
           onComplete={() => setPhase('discovery_transition')}
         />
       </SafeAreaView>

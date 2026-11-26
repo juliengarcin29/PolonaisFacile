@@ -16,6 +16,8 @@ import { usePremiumGate } from '@/hooks/usePremiumGate';
 import { useProgress } from '@/hooks/useProgress';
 import { useSync } from '@/hooks/useSync';
 import { useFlashcardAudio } from '@/hooks/useAudio';
+import { useContentLang } from '@/hooks/useContentLang';
+import { getLessonText, getVocabText } from '@/utils/contentText';
 import { getAudioUrl } from '@/utils/media';
 import { ALL_LOCAL_LESSONS } from '@/content/lessons';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
@@ -24,6 +26,7 @@ import type { VocabItem } from '@/types';
 
 export default function HomeScreen() {
   const { t } = useTranslation();
+  const lang = useContentLang();
   const { user } = useUserStore();
   const { isPremium } = usePremiumGate();
   const {
@@ -65,8 +68,9 @@ export default function HomeScreen() {
     const dayNumber = Math.floor(Date.UTC(year, month - 1, day) / 86400000);
     const candidateIndex = dayNumber % candidateItems.length;
 
-    return candidateItems[candidateIndex] ?? null;
-  }, [user?.progress?.completedLessons, todayKey]);
+    const rawWord = candidateItems[candidateIndex] ?? null;
+    return rawWord ? getVocabText(rawWord, lang) : null;
+  }, [user?.progress?.completedLessons, todayKey, lang]);
 
   // Rafraîchir les stats quand l'écran gagne le focus
   useFocusEffect(
@@ -84,8 +88,9 @@ export default function HomeScreen() {
   // Déterminer la prochaine leçon
   const nextLesson = useMemo(() => {
     const completed = user?.progress.completedLessons ?? [];
-    return ALL_LOCAL_LESSONS.find(l => !completed.includes(l.id)) || ALL_LOCAL_LESSONS[0];
-  }, [user?.progress.completedLessons]);
+    const rawNext = ALL_LOCAL_LESSONS.find(l => !completed.includes(l.id)) || ALL_LOCAL_LESSONS[0];
+    return getLessonText(rawNext, lang);
+  }, [user?.progress.completedLessons, lang]);
 
   return (
     <SafeAreaView style={s.safe} edges={['top']}>
@@ -171,7 +176,7 @@ export default function HomeScreen() {
                 <View style={{ flex: 1, gap: 2 }}>
                   <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
                     <Text style={s.wordPl}>{wordOfDay.front}</Text>
-                    {wordOfDay.emoji && <Text style={{ fontSize: 18 }}>{wordOfDay.emoji}</Text>}
+                    {!!wordOfDay.emoji && <Text style={{ fontSize: 18 }}>{wordOfDay.emoji}</Text>}
                   </View>
                   <Text style={s.wordFr}>{wordOfDay.back}</Text>
                 </View>
@@ -186,7 +191,7 @@ export default function HomeScreen() {
                   <Text style={{ fontSize: 20 }}>{isPlaying ? '🔊' : '🔈'}</Text>
                 </TouchableOpacity>
               </View>
-              {wordOfDay.phonetic && <Text style={s.wordPhonetic}>{wordOfDay.phonetic}</Text>}
+              {!!wordOfDay.phonetic && <Text style={s.wordPhonetic}>{wordOfDay.phonetic}</Text>}
             </View>
           </>
         )}

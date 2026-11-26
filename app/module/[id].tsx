@@ -3,7 +3,7 @@
 // Vue détaillée d'un module — leçons + progression
 // ============================================================
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import {
   ScrollView, View, Text, StyleSheet, TouchableOpacity,
   ActivityIndicator,
@@ -15,10 +15,13 @@ import { useUserStore } from '@/store/userStore';
 import { contentService } from '@/services/firebase/contentService';
 import { usePremiumGate } from '@/hooks/usePremiumGate';
 import { COLORS, SPACING, BORDER_RADIUS, GAMIFICATION } from '@/constants';
+import { useContentLang } from '@/hooks/useContentLang';
+import { getLessonText } from '@/utils/contentText';
 import type { Module, Lesson } from '@/types';
 
 export default function ModuleScreen() {
   const { t } = useTranslation();
+  const lang = useContentLang();
   const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
   const { user } = useUserStore();
@@ -37,6 +40,10 @@ export default function ModuleScreen() {
       setIsLoading(false);
     });
   }, [id]);
+
+  const localizedLessons = useMemo(() => {
+    return lessons.map(l => getLessonText(l, lang));
+  }, [lessons, lang]);
 
   const completedIds = user?.progress.completedLessons ?? [];
   const completedCount = lessons.filter(l => completedIds.includes(l.id)).length;
@@ -76,7 +83,7 @@ export default function ModuleScreen() {
 
         {/* Liste des leçons */}
         <View style={m.lessonsList}>
-          {lessons.map((lesson, idx) => {
+          {localizedLessons.map((lesson, idx) => {
             const isCompleted = completedIds.includes(lesson.id);
             const isLocked = lesson.isPremium && !isPremium;
             const isNext = !isCompleted && idx === completedCount;
