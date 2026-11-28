@@ -1,0 +1,406 @@
+{
+  "lessons": {
+    "lesson_10_1": {
+      "title": "Au magasin : les prix",
+      "description": "Demander un prix, commenter, dire qu'on regarde seulement."
+    },
+    "lesson_10_2": {
+      "title": "Payer",
+      "description": "Choisir son moyen de paiement. En Pologne, on paie surtout par carte, sans contact, ou avec BLIK (paiement par téléphone)."
+    },
+    "lesson_10_3": {
+      "title": "Au supermarché",
+      "description": "Faire ses achats dans un grand magasin."
+    }
+  },
+  "vocab": {
+    "v_10_1_01": {
+      "back": "ça, ceci",
+      "exampleFr": "Je prends ça, s'il vous plaît.",
+      "_front": "to",
+      "_examplePl": "Poproszę to.",
+      "_itemType": "word"
+    },
+    "v_10_1_02": {
+      "back": "coûter",
+      "exampleFr": "Excusez-moi, combien ça coûte ?",
+      "_front": "kosztować",
+      "_examplePl": "Przepraszam, ile to kosztuje?",
+      "_itemType": "word"
+    },
+    "v_10_1_03": {
+      "back": "cher",
+      "exampleFr": "C'est cher.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\ndrogi → drogi{e}",
+      "_front": "drogi",
+      "_examplePl": "To jest drogie.",
+      "_itemType": "word"
+    },
+    "v_10_1_04": {
+      "back": "bon marché",
+      "exampleFr": "C'est très bon marché.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\ntani → tani{e}",
+      "_front": "tani",
+      "_examplePl": "To jest bardzo tanie.",
+      "_itemType": "word"
+    },
+    "v_10_1_05": {
+      "back": "seulement",
+      "exampleFr": "Je regarde seulement, merci.",
+      "_front": "tylko",
+      "_examplePl": "Tylko patrzę, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_10_1_06": {
+      "back": "au total",
+      "exampleFr": "Combien en tout ?",
+      "_front": "razem",
+      "_examplePl": "Ile razem?",
+      "_itemType": "word"
+    },
+    "v_10_1_07": {
+      "back": "magasin",
+      "exampleFr": "Où est le magasin ?",
+      "_front": "sklep",
+      "_examplePl": "Gdzie jest sklep?",
+      "_itemType": "word"
+    },
+    "v_10_1_08": {
+      "back": "ouvert / fermé",
+      "exampleFr": "Le magasin est-il ouvert ?",
+      "_front": "otwarty / zamknięty",
+      "_examplePl": "Czy sklep jest otwarty?",
+      "_itemType": "word"
+    },
+    "v_10_2_01": {
+      "back": "payer",
+      "exampleFr": "Je paie, merci.",
+      "endingNote": "La terminaison indique la personne\npłacić → płac{ę} (je)",
+      "_front": "płacić",
+      "_examplePl": "Płacę, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_10_2_02": {
+      "back": "carte",
+      "exampleFr": "Peut-on payer par carte ?",
+      "endingNote": "Le moyen de paiement : l'instrumental\nkarta → kart{ą}",
+      "_front": "karta",
+      "_examplePl": "Czy można płacić kartą?",
+      "_itemType": "word"
+    },
+    "v_10_2_03": {
+      "back": "espèces",
+      "exampleFr": "Je paie en espèces.",
+      "endingNote": "Le moyen de paiement : l'instrumental\ngotówka → gotówk{ą}",
+      "_front": "gotówka",
+      "_examplePl": "Płacę gotówką.",
+      "_itemType": "word"
+    },
+    "v_10_2_04": {
+      "back": "Carte ou espèces ?",
+      "_front": "Karta czy gotówka?",
+      "_itemType": "phrase"
+    },
+    "v_10_2_05": {
+      "back": "ticket de caisse",
+      "exampleFr": "Le ticket, s'il vous plaît.",
+      "_front": "paragon",
+      "_examplePl": "Poproszę paragon.",
+      "_itemType": "word"
+    },
+    "v_10_2_06": {
+      "back": "distributeur",
+      "exampleFr": "Où est le distributeur ?",
+      "_front": "bankomat",
+      "_examplePl": "Gdzie jest bankomat?",
+      "_itemType": "word"
+    },
+    "v_10_2_07": {
+      "back": "BLIK (paiement mobile polonais)",
+      "exampleFr": "Je paie avec BLIK.",
+      "_front": "BLIK",
+      "_examplePl": "Płacę BLIK-iem.",
+      "_itemType": "word"
+    },
+    "v_10_2_08": {
+      "back": "sans contact",
+      "exampleFr": "Je paie sans contact.",
+      "_front": "zbliżeniowo",
+      "_examplePl": "Płacę zbliżeniowo.",
+      "_itemType": "word"
+    },
+    "v_10_3_01": {
+      "back": "acheter",
+      "exampleFr": "J'achète du pain.",
+      "_front": "kupować",
+      "_examplePl": "Kupuję chleb.",
+      "_itemType": "word"
+    },
+    "v_10_3_02": {
+      "back": "panier",
+      "exampleFr": "Où est le panier ?",
+      "_front": "koszyk",
+      "_examplePl": "Gdzie jest koszyk?",
+      "_itemType": "word"
+    },
+    "v_10_3_03": {
+      "back": "caisse",
+      "exampleFr": "Où est la caisse ?",
+      "_front": "kasa",
+      "_examplePl": "Gdzie jest kasa?",
+      "_itemType": "word"
+    },
+    "v_10_3_04": {
+      "back": "sac",
+      "exampleFr": "Avez-vous besoin d'un sac ?",
+      "endingNote": "Après « potrzebować » : le génitif\ntorba → torb{y}",
+      "_front": "torba",
+      "_examplePl": "Czy potrzebuje pan torby?",
+      "_itemType": "word"
+    },
+    "v_10_3_05": {
+      "back": "prix",
+      "exampleFr": "Quel est le prix ?",
+      "_front": "cena",
+      "_examplePl": "Jaka jest cena?",
+      "_itemType": "word"
+    },
+    "v_10_3_06": {
+      "back": "promotion",
+      "exampleFr": "C'est en promotion.",
+      "endingNote": "Où l'on est : w + locatif\npromocja → promocj{i}",
+      "_front": "promocja",
+      "_examplePl": "To jest w promocji.",
+      "_itemType": "word"
+    },
+    "v_10_3_07": {
+      "back": "file d'attente",
+      "exampleFr": "Où est la file d'attente ?",
+      "_front": "kolejka",
+      "_examplePl": "Gdzie jest kolejka?",
+      "_itemType": "word"
+    },
+    "v_10_3_08": {
+      "back": "caisse automatique",
+      "exampleFr": "Où est la caisse automatique ?",
+      "_front": "kasa samoobsługowa",
+      "_examplePl": "Gdzie jest kasa samoobsługowa?",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_10_1_01": {
+      "question": "Que veut dire « to » ?",
+      "options": [
+        "bon marché",
+        "ça, ceci",
+        "coûter"
+      ],
+      "explanation": "to = ça, ceci.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ça, ceci"
+    },
+    "ex_10_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : to = ça, ceci ; kosztować = coûter ; drogi = cher ; tani = bon marché.",
+      "pairs": [
+        {
+          "right": "ça, ceci"
+        },
+        {
+          "right": "coûter"
+        },
+        {
+          "right": "cher"
+        },
+        {
+          "right": "bon marché"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "to",
+        "kosztować",
+        "drogi",
+        "tani"
+      ]
+    },
+    "ex_10_1_03": {
+      "question": "Remets dans l'ordre : « C'est cher. »",
+      "explanation": "To jest drogie. = C'est cher.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest drogie."
+    },
+    "ex_10_1_04": {
+      "question": "Complète : Gdzie jest ___. (« Où est le magasin ? »)",
+      "options": [
+        "drogie",
+        "tanie",
+        "sklep"
+      ],
+      "explanation": "sklep = magasin.",
+      "_type": "fill_blank",
+      "_correctAnswer": "sklep"
+    },
+    "ex_10_1_05": {
+      "question": "Comment dit-on « seulement » ?",
+      "options": [
+        "tylko",
+        "sklep",
+        "to"
+      ],
+      "explanation": "tylko = seulement.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "tylko"
+    },
+    "ex_10_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Przepraszam, ile to kosztuje? = Excusez-moi, combien ça coûte ?",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, ile to kosztuje?"
+    },
+    "ex_10_2_01": {
+      "question": "Que veut dire « gotówka » ?",
+      "options": [
+        "Carte ou espèces ?",
+        "espèces",
+        "distributeur"
+      ],
+      "explanation": "gotówka = espèces.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "espèces"
+    },
+    "ex_10_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : płacić = payer ; karta = carte ; gotówka = espèces ; bankomat = distributeur.",
+      "pairs": [
+        {
+          "right": "payer"
+        },
+        {
+          "right": "carte"
+        },
+        {
+          "right": "espèces"
+        },
+        {
+          "right": "distributeur"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "płacić",
+        "karta",
+        "gotówka",
+        "bankomat"
+      ]
+    },
+    "ex_10_2_03": {
+      "question": "Remets dans l'ordre : « Carte ou espèces ? »",
+      "explanation": "Karta czy gotówka? = Carte ou espèces ?",
+      "_type": "word_order",
+      "_correctAnswer": "Karta czy gotówka?"
+    },
+    "ex_10_2_04": {
+      "question": "Complète : ___, dziękuję. (« Je paie, merci. »)",
+      "options": [
+        "kartą",
+        "gotówką",
+        "Płacę"
+      ],
+      "explanation": "płacić = payer. Dans « Płacę, dziękuję. », la forme est « Płacę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Płacę"
+    },
+    "ex_10_2_05": {
+      "question": "Comment dit-on « Carte ou espèces ? » ?",
+      "options": [
+        "Karta czy gotówka?",
+        "bankomat",
+        "zbliżeniowo"
+      ],
+      "explanation": "Karta czy gotówka? = Carte ou espèces ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Karta czy gotówka?"
+    },
+    "ex_10_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy można płacić kartą? = Peut-on payer par carte ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy można płacić kartą?"
+    },
+    "ex_10_3_01": {
+      "question": "Que veut dire « kupować » ?",
+      "options": [
+        "panier",
+        "acheter",
+        "sac"
+      ],
+      "explanation": "kupować = acheter.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "acheter"
+    },
+    "ex_10_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : kupować = acheter ; koszyk = panier ; kasa = caisse ; torba = sac.",
+      "pairs": [
+        {
+          "right": "acheter"
+        },
+        {
+          "right": "panier"
+        },
+        {
+          "right": "caisse"
+        },
+        {
+          "right": "sac"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "kupować",
+        "koszyk",
+        "kasa",
+        "torba"
+      ]
+    },
+    "ex_10_3_03": {
+      "question": "Remets dans l'ordre : « Avez-vous besoin d'un sac ? »",
+      "explanation": "Czy potrzebuje pan torby? = Avez-vous besoin d'un sac ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy potrzebuje pan torby?"
+    },
+    "ex_10_3_04": {
+      "question": "Complète : Jaka jest ___? (« Quel est le prix ? »)",
+      "options": [
+        "koszyk",
+        "kasa",
+        "cena"
+      ],
+      "explanation": "cena = prix.",
+      "_type": "fill_blank",
+      "_correctAnswer": "cena"
+    },
+    "ex_10_3_05": {
+      "question": "Comment dit-on « prix » ?",
+      "options": [
+        "cena",
+        "kolejka",
+        "kupować"
+      ],
+      "explanation": "cena = prix.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "cena"
+    },
+    "ex_10_3_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest kasa? = Où est la caisse ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest kasa?"
+    }
+  }
+}

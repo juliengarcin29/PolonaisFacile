@@ -1,0 +1,592 @@
+{
+  "lessons": {
+    "lesson_19_1": {
+      "title": "La météo",
+      "description": "Parler du temps qu'il fait."
+    },
+    "lesson_19_2": {
+      "title": "Les saisons",
+      "description": "Parler des saisons avec la météo."
+    },
+    "lesson_19_3": {
+      "title": "Vacances et voyage",
+      "description": "Parler de ses vacances."
+    },
+    "lesson_19_4": {
+      "title": "Inviter, accepter, refuser",
+      "description": "Organiser une rencontre simple."
+    }
+  },
+  "vocab": {
+    "v_19_1_01": {
+      "back": "météo, temps",
+      "exampleFr": "Quel temps fait-il aujourd'hui ?",
+      "_front": "pogoda",
+      "_examplePl": "Jaka jest dzisiaj pogoda?",
+      "_itemType": "word"
+    },
+    "v_19_1_02": {
+      "back": "froid",
+      "exampleFr": "Aujourd'hui il fait froid.",
+      "_front": "zimno",
+      "_examplePl": "Dzisiaj jest zimno.",
+      "_itemType": "word"
+    },
+    "v_19_1_03": {
+      "back": "tiède, doux",
+      "exampleFr": "Il fait doux.",
+      "_front": "ciepło",
+      "_examplePl": "Jest ciepło.",
+      "_itemType": "word"
+    },
+    "v_19_1_04": {
+      "back": "chaud",
+      "exampleFr": "Il fait très chaud.",
+      "_front": "gorąco",
+      "_examplePl": "Jest bardzo gorąco.",
+      "_itemType": "word"
+    },
+    "v_19_1_05": {
+      "back": "il pleut",
+      "exampleFr": "Aujourd'hui il pleut.",
+      "_front": "pada deszcz",
+      "_examplePl": "Dzisiaj pada deszcz.",
+      "_itemType": "word"
+    },
+    "v_19_1_06": {
+      "back": "il neige",
+      "exampleFr": "Le matin, il neige.",
+      "_front": "pada śnieg",
+      "_examplePl": "Rano pada śnieg.",
+      "_itemType": "word"
+    },
+    "v_19_1_07": {
+      "back": "il y a du soleil",
+      "exampleFr": "Il y a du soleil.",
+      "_front": "świeci słońce",
+      "_examplePl": "Świeci słońce.",
+      "_itemType": "word"
+    },
+    "v_19_1_08": {
+      "back": "degrés",
+      "exampleFr": "Il fait dix degrés.",
+      "_front": "stopnie",
+      "_examplePl": "Jest dziesięć stopni.",
+      "_itemType": "word"
+    },
+    "v_19_2_01": {
+      "back": "printemps",
+      "exampleFr": "Au printemps, il fait doux.",
+      "endingNote": "Saison : l'instrumental seul\nwiosna → wiosn{ą}",
+      "_front": "wiosna",
+      "_examplePl": "Wiosną jest ciepło.",
+      "_itemType": "word"
+    },
+    "v_19_2_02": {
+      "back": "été",
+      "exampleFr": "En été, il fait chaud.",
+      "endingNote": "Saison : l'instrumental seul\nlato → lat{em}",
+      "_front": "lato",
+      "_examplePl": "Latem jest gorąco.",
+      "_itemType": "word"
+    },
+    "v_19_2_03": {
+      "back": "automne",
+      "exampleFr": "En automne, il pleut.",
+      "endingNote": "Saison : l'instrumental seul\njesień → jesie{nią}",
+      "_front": "jesień",
+      "_examplePl": "Jesienią pada deszcz.",
+      "_itemType": "word"
+    },
+    "v_19_2_04": {
+      "back": "hiver",
+      "exampleFr": "En hiver, il fait froid.",
+      "endingNote": "Saison : l'instrumental seul\nzima → zim{ą} · « il fait froid » : zim{no}",
+      "_front": "zima",
+      "_examplePl": "Zimą jest zimno.",
+      "_itemType": "word"
+    },
+    "v_19_2_05": {
+      "back": "saison",
+      "exampleFr": "Quelle saison est-ce ?",
+      "_front": "pora roku",
+      "_examplePl": "Jaka to pora roku?",
+      "_itemType": "word"
+    },
+    "v_19_2_06": {
+      "back": "Joyeuses fêtes !",
+      "_front": "Wesołych Świąt!",
+      "_itemType": "phrase"
+    },
+    "v_19_2_07": {
+      "back": "Pâques",
+      "exampleFr": "Pâques est au printemps.",
+      "_front": "Wielkanoc",
+      "_examplePl": "Wielkanoc jest wiosną.",
+      "_itemType": "word"
+    },
+    "v_19_3_01": {
+      "back": "vacances",
+      "exampleFr": "Je pars en vacances.",
+      "_front": "wakacje",
+      "_examplePl": "Jadę na wakacje.",
+      "_itemType": "word"
+    },
+    "v_19_3_02": {
+      "back": "congé",
+      "exampleFr": "J'ai congé en juillet.",
+      "_front": "urlop",
+      "_examplePl": "Mam urlop w lipcu.",
+      "_itemType": "word"
+    },
+    "v_19_3_03": {
+      "back": "plage",
+      "exampleFr": "Je vais à la plage.",
+      "endingNote": "Direction : na + accusatif\nplaża → plaż{ę}",
+      "_front": "plaża",
+      "_examplePl": "Jadę na plażę.",
+      "_itemType": "word"
+    },
+    "v_19_3_04": {
+      "back": "montagne",
+      "exampleFr": "Je vais à la montagne.",
+      "_front": "góry",
+      "_examplePl": "Jadę w góry.",
+      "_itemType": "word"
+    },
+    "v_19_3_05": {
+      "back": "Il y a du vent.",
+      "_front": "Wieje wiatr.",
+      "_itemType": "phrase"
+    },
+    "v_19_3_06": {
+      "back": "voyage",
+      "exampleFr": "Bon voyage !",
+      "endingNote": "Dans un souhait : le génitif\npodróż → podróż{y}",
+      "_front": "podróż",
+      "_examplePl": "Dobrej podróży!",
+      "_itemType": "word"
+    },
+    "v_19_3_07": {
+      "back": "carte",
+      "exampleFr": "Où est la carte ?",
+      "_front": "mapa",
+      "_examplePl": "Gdzie jest mapa?",
+      "_itemType": "word"
+    },
+    "v_19_4_01": {
+      "back": "inviter",
+      "exampleFr": "Je t'invite à prendre un café.",
+      "_front": "zaprosić",
+      "_examplePl": "Zapraszam cię na kawę.",
+      "_itemType": "word"
+    },
+    "v_19_4_02": {
+      "back": "Tu as envie de… ?",
+      "exampleFr": "Tu as envie d'un café ?",
+      "_front": "Masz ochotę…?",
+      "_examplePl": "Masz ochotę na kawę?",
+      "_itemType": "word"
+    },
+    "v_19_4_03": {
+      "back": "Avec plaisir !",
+      "exampleFr": "Avec plaisir !",
+      "_front": "Chętnie!",
+      "_examplePl": "Chętnie!",
+      "_itemType": "word"
+    },
+    "v_19_4_04": {
+      "back": "Malheureusement je ne peux pas",
+      "exampleFr": "Malheureusement je ne peux pas, je dois travailler.",
+      "_front": "Niestety nie mogę",
+      "_examplePl": "Niestety nie mogę, muszę pracować.",
+      "_itemType": "word"
+    },
+    "v_19_4_05": {
+      "back": "Peut-être une autre fois",
+      "exampleFr": "Peut-être une autre fois.",
+      "_front": "Może innym razem",
+      "_examplePl": "Może innym razem.",
+      "_itemType": "word"
+    },
+    "v_19_4_06": {
+      "back": "se retrouver",
+      "exampleFr": "Où se retrouve-t-on ?",
+      "endingNote": "La terminaison indique la personne (nous)\nspotkać się → spotka{my} (nous)",
+      "_front": "spotkać się",
+      "_examplePl": "Gdzie się spotkamy?",
+      "_itemType": "word"
+    },
+    "v_19_4_07": {
+      "back": "À quelle heure ?",
+      "exampleFr": "À quelle heure se retrouve-t-on ?",
+      "_front": "O której?",
+      "_examplePl": "O której się spotkamy?",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_19_1_01": {
+      "question": "Que veut dire « ciepło » ?",
+      "options": [
+        "chaud",
+        "tiède, doux",
+        "il neige"
+      ],
+      "explanation": "ciepło = tiède, doux.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "tiède, doux"
+    },
+    "ex_19_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pogoda = météo, temps ; zimno = froid ; gorąco = chaud ; pada deszcz = il pleut.",
+      "pairs": [
+        {
+          "right": "météo, temps"
+        },
+        {
+          "right": "froid"
+        },
+        {
+          "right": "chaud"
+        },
+        {
+          "right": "il pleut"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pogoda",
+        "zimno",
+        "gorąco",
+        "pada deszcz"
+      ]
+    },
+    "ex_19_1_03": {
+      "question": "Remets dans l'ordre : « Aujourd'hui il fait froid. »",
+      "explanation": "Dzisiaj jest zimno. = Aujourd'hui il fait froid.",
+      "_type": "word_order",
+      "_correctAnswer": "Dzisiaj jest zimno."
+    },
+    "ex_19_1_04": {
+      "question": "Complète : Jest ___. (« Il fait doux. »)",
+      "options": [
+        "pogoda",
+        "zimno",
+        "ciepło"
+      ],
+      "explanation": "ciepło = tiède, doux.",
+      "_type": "fill_blank",
+      "_correctAnswer": "ciepło"
+    },
+    "ex_19_1_05": {
+      "question": "Comment dit-on « chaud » ?",
+      "options": [
+        "gorąco",
+        "pada śnieg",
+        "stopnie"
+      ],
+      "explanation": "gorąco = chaud.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "gorąco"
+    },
+    "ex_19_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaka jest dzisiaj pogoda? = Quel temps fait-il aujourd'hui ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaka jest dzisiaj pogoda?"
+    },
+    "ex_19_2_01": {
+      "question": "Que veut dire « wiosna » ?",
+      "options": [
+        "hiver",
+        "printemps",
+        "été"
+      ],
+      "explanation": "wiosna = printemps.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "printemps"
+    },
+    "ex_19_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wiosna = printemps ; lato = été ; jesień = automne ; zima = hiver.",
+      "pairs": [
+        {
+          "right": "printemps"
+        },
+        {
+          "right": "été"
+        },
+        {
+          "right": "automne"
+        },
+        {
+          "right": "hiver"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wiosna",
+        "lato",
+        "jesień",
+        "zima"
+      ]
+    },
+    "ex_19_2_03": {
+      "question": "Complète : ___ pada deszcz. (« En automne, il pleut. »)",
+      "options": [
+        "Wiosną",
+        "Latem",
+        "Jesienią"
+      ],
+      "explanation": "jesień = automne. Dans « Jesienią pada deszcz. », la forme est « Jesienią ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Jesienią"
+    },
+    "ex_19_2_04": {
+      "question": "Remets dans l'ordre : « En été, il fait chaud. »",
+      "explanation": "Latem jest gorąco. = En été, il fait chaud.",
+      "_type": "word_order",
+      "_correctAnswer": "Latem jest gorąco."
+    },
+    "ex_19_2_05": {
+      "question": "Comment dit-on « été » ?",
+      "options": [
+        "lato",
+        "zima",
+        "Wesołych Świąt!"
+      ],
+      "explanation": "lato = été.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "lato"
+    },
+    "ex_19_2_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : ⛄ = zima ; 🗓️ = pora roku ; 🎄 = Wesołych Świąt! ; 🐣 = Wielkanoc.",
+      "pairs": [
+        {
+          "right": "zima"
+        },
+        {
+          "right": "pora roku"
+        },
+        {
+          "right": "Wesołych Świąt!"
+        },
+        {
+          "right": "Wielkanoc"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "⛄",
+        "🗓️",
+        "🎄",
+        "🐣"
+      ]
+    },
+    "ex_19_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wiosną jest ciepło. = Au printemps, il fait doux.",
+      "_type": "word_order",
+      "_correctAnswer": "Wiosną jest ciepło."
+    },
+    "ex_19_3_01": {
+      "question": "Que veut dire « urlop » ?",
+      "options": [
+        "Il y a du vent.",
+        "congé",
+        "plage"
+      ],
+      "explanation": "urlop = congé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "congé"
+    },
+    "ex_19_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wakacje = vacances ; urlop = congé ; plaża = plage ; góry = montagne.",
+      "pairs": [
+        {
+          "right": "vacances"
+        },
+        {
+          "right": "congé"
+        },
+        {
+          "right": "plage"
+        },
+        {
+          "right": "montagne"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wakacje",
+        "urlop",
+        "plaża",
+        "góry"
+      ]
+    },
+    "ex_19_3_03": {
+      "question": "Complète : Dobrej ___! (« Bon voyage ! »)",
+      "options": [
+        "wakacje",
+        "urlop",
+        "podróży"
+      ],
+      "explanation": "podróż = voyage. Dans « Dobrej podróży! », la forme est « podróży ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "podróży"
+    },
+    "ex_19_3_04": {
+      "question": "Remets dans l'ordre : « J'ai congé en juillet. »",
+      "explanation": "Mam urlop w lipcu. = J'ai congé en juillet.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam urlop w lipcu."
+    },
+    "ex_19_3_05": {
+      "question": "Comment dit-on « plage » ?",
+      "options": [
+        "plaża",
+        "Wieje wiatr.",
+        "mapa"
+      ],
+      "explanation": "plaża = plage.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "plaża"
+    },
+    "ex_19_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🏖️ = wakacje ; 💨 = Wieje wiatr. ; 🧭 = podróż ; 🗺️ = mapa.",
+      "pairs": [
+        {
+          "right": "wakacje"
+        },
+        {
+          "right": "Wieje wiatr."
+        },
+        {
+          "right": "podróż"
+        },
+        {
+          "right": "mapa"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🏖️",
+        "💨",
+        "🧭",
+        "🗺️"
+      ]
+    },
+    "ex_19_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jadę na wakacje. = Je pars en vacances.",
+      "_type": "word_order",
+      "_correctAnswer": "Jadę na wakacje."
+    },
+    "ex_19_4_01": {
+      "question": "Que veut dire « Masz ochotę…? » ?",
+      "options": [
+        "Avec plaisir !",
+        "Tu as envie de… ?",
+        "Peut-être une autre fois"
+      ],
+      "explanation": "Masz ochotę…? = Tu as envie de… ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Tu as envie de… ?"
+    },
+    "ex_19_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : zaprosić = inviter ; Masz ochotę…? = Tu as envie de… ? ; Chętnie! = Avec plaisir ! ; Niestety nie mogę = Malheureusement je ne peux pas.",
+      "pairs": [
+        {
+          "right": "inviter"
+        },
+        {
+          "right": "Tu as envie de… ?"
+        },
+        {
+          "right": "Avec plaisir !"
+        },
+        {
+          "right": "Malheureusement je ne peux pas"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "zaprosić",
+        "Masz ochotę…?",
+        "Chętnie!",
+        "Niestety nie mogę"
+      ]
+    },
+    "ex_19_4_03": {
+      "question": "Comment dit-on « Malheureusement je ne peux pas » ?",
+      "options": [
+        "spotkać się",
+        "zaprosić",
+        "Niestety nie mogę"
+      ],
+      "explanation": "Niestety nie mogę = Malheureusement je ne peux pas.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Niestety nie mogę"
+    },
+    "ex_19_4_04": {
+      "question": "Remets dans l'ordre : « À quelle heure se retrouve-t-on ? »",
+      "explanation": "O której się spotkamy? = À quelle heure se retrouve-t-on ?",
+      "_type": "word_order",
+      "_correctAnswer": "O której się spotkamy?"
+    },
+    "ex_19_4_05": {
+      "question": "Comment dit-on « Avec plaisir ! » ?",
+      "options": [
+        "Chętnie!",
+        "Może innym razem",
+        "O której?"
+      ],
+      "explanation": "Chętnie! = Avec plaisir !",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Chętnie!"
+    },
+    "ex_19_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 💌 = zaprosić ; 😄 = Chętnie! ; 🔜 = Może innym razem ; 🤝 = spotkać się.",
+      "pairs": [
+        {
+          "right": "zaprosić"
+        },
+        {
+          "right": "Chętnie!"
+        },
+        {
+          "right": "Może innym razem"
+        },
+        {
+          "right": "spotkać się"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "💌",
+        "😄",
+        "🔜",
+        "🤝"
+      ]
+    },
+    "ex_19_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Niestety nie mogę, muszę pracować. = Malheureusement je ne peux pas, je dois travailler.",
+      "_type": "word_order",
+      "_correctAnswer": "Niestety nie mogę, muszę pracować."
+    }
+  }
+}

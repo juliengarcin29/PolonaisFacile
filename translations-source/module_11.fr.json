@@ -1,0 +1,1070 @@
+{
+  "lessons": {
+    "lesson_11_1": {
+      "title": "Les couleurs (1)",
+      "description": "Nommer les couleurs de base. L'adjectif s'accorde : czerwony, czerwona, czerwone."
+    },
+    "lesson_11_2": {
+      "title": "Les vêtements (1)",
+      "description": "Nommer les vêtements de base."
+    },
+    "lesson_11_3": {
+      "title": "Les vêtements (2)",
+      "description": "Autres vêtements et taille."
+    },
+    "lesson_11_4": {
+      "title": "Les couleurs (2)",
+      "description": "Autres couleurs et nuances."
+    },
+    "lesson_11_5": {
+      "title": "Tailles et adjectifs",
+      "description": "Dire qu'un vêtement est trop grand ou trop petit."
+    },
+    "lesson_11_6": {
+      "title": "Décrire : bon, mauvais, neuf, vieux",
+      "description": "Les adjectifs les plus fréquents. L'adjectif s'accorde : nowy, nowa, nowe."
+    },
+    "lesson_11_7": {
+      "title": "Acheter un vêtement",
+      "description": "Faire un achat réel : chercher, essayer, demander une autre taille, décider."
+    }
+  },
+  "vocab": {
+    "v_11_1_01": {
+      "back": "couleur",
+      "exampleFr": "Quelle couleur est-ce ?",
+      "_front": "kolor",
+      "_examplePl": "Jaki to kolor?",
+      "_itemType": "word"
+    },
+    "v_11_1_02": {
+      "back": "rouge",
+      "exampleFr": "La tomate est rouge.",
+      "_front": "czerwony",
+      "_examplePl": "Pomidor jest czerwony.",
+      "_itemType": "word"
+    },
+    "v_11_1_03": {
+      "back": "bleu",
+      "exampleFr": "L'eau est bleue.",
+      "endingNote": "L'adjectif s'accorde avec le nom (woda : féminin)\nniebieski → niebiesk{a}",
+      "_front": "niebieski",
+      "_examplePl": "Woda jest niebieska.",
+      "_itemType": "word"
+    },
+    "v_11_1_04": {
+      "back": "noir",
+      "exampleFr": "Le café est noir.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kawa : féminin)\nczarny → czarn{a}",
+      "_front": "czarny",
+      "_examplePl": "Kawa jest czarna.",
+      "_itemType": "word"
+    },
+    "v_11_1_05": {
+      "back": "blanc",
+      "exampleFr": "Le lait est blanc.",
+      "endingNote": "L'adjectif s'accorde avec le nom (mleko : neutre)\nbiały → biał{e}",
+      "_front": "biały",
+      "_examplePl": "Mleko jest białe.",
+      "_itemType": "word"
+    },
+    "v_11_1_06": {
+      "back": "vert",
+      "exampleFr": "Le concombre est vert.",
+      "_front": "zielony",
+      "_examplePl": "Ogórek jest zielony.",
+      "_itemType": "word"
+    },
+    "v_11_1_07": {
+      "back": "jaune",
+      "exampleFr": "Le citron est jaune.",
+      "endingNote": "L'adjectif s'accorde avec le nom (cytryna : féminin)\nżółty → żółt{a}",
+      "_front": "żółty",
+      "_examplePl": "Cytryna jest żółta.",
+      "_itemType": "word"
+    },
+    "v_11_2_01": {
+      "back": "chemise",
+      "exampleFr": "C'est une chemise blanche.",
+      "_front": "koszula",
+      "_examplePl": "To jest biała koszula.",
+      "_itemType": "word"
+    },
+    "v_11_2_02": {
+      "back": "pantalon",
+      "exampleFr": "Je voudrais un pantalon noir.",
+      "_front": "spodnie",
+      "_examplePl": "Poproszę czarne spodnie.",
+      "_itemType": "word"
+    },
+    "v_11_2_03": {
+      "back": "chaussures",
+      "exampleFr": "J'achète des chaussures bleues.",
+      "_front": "buty",
+      "_examplePl": "Kupuję niebieskie buty.",
+      "_itemType": "word"
+    },
+    "v_11_2_04": {
+      "back": "pull",
+      "exampleFr": "C'est un pull vert.",
+      "_front": "sweter",
+      "_examplePl": "To jest zielony sweter.",
+      "_itemType": "word"
+    },
+    "v_11_2_05": {
+      "back": "veste",
+      "exampleFr": "C'est une veste rouge.",
+      "_front": "kurtka",
+      "_examplePl": "To jest czerwona kurtka.",
+      "_itemType": "word"
+    },
+    "v_11_2_06": {
+      "back": "manteau",
+      "exampleFr": "C'est un manteau noir.",
+      "_front": "płaszcz",
+      "_examplePl": "To jest czarny płaszcz.",
+      "_itemType": "word"
+    },
+    "v_11_2_07": {
+      "back": "costume",
+      "exampleFr": "C'est un costume noir.",
+      "_front": "garnitur",
+      "_examplePl": "To jest czarny garnitur.",
+      "_itemType": "word"
+    },
+    "v_11_3_01": {
+      "back": "robe",
+      "exampleFr": "C'est une robe rouge.",
+      "_front": "sukienka",
+      "_examplePl": "To jest czerwona sukienka.",
+      "_itemType": "word"
+    },
+    "v_11_3_02": {
+      "back": "jupe",
+      "exampleFr": "C'est une jupe verte.",
+      "_front": "spódnica",
+      "_examplePl": "To jest zielona spódnica.",
+      "_itemType": "word"
+    },
+    "v_11_3_03": {
+      "back": "chaussettes",
+      "exampleFr": "Ce sont des chaussettes jaunes.",
+      "_front": "skarpetki",
+      "_examplePl": "To są żółte skarpetki.",
+      "_itemType": "word"
+    },
+    "v_11_3_04": {
+      "back": "t-shirt",
+      "exampleFr": "C'est un t-shirt bleu.",
+      "_front": "koszulka",
+      "_examplePl": "To jest niebieska koszulka.",
+      "_itemType": "word"
+    },
+    "v_11_3_05": {
+      "back": "casquette, bonnet",
+      "exampleFr": "C'est une casquette noire.",
+      "_front": "czapka",
+      "_examplePl": "To jest czarna czapka.",
+      "_itemType": "word"
+    },
+    "v_11_3_06": {
+      "back": "taille, pointure",
+      "exampleFr": "Quelle taille est-ce ?",
+      "_front": "rozmiar",
+      "_examplePl": "Jaki to rozmiar?",
+      "_itemType": "word"
+    },
+    "v_11_3_07": {
+      "back": "écharpe",
+      "exampleFr": "C'est une écharpe rouge.",
+      "_front": "szalik",
+      "_examplePl": "To jest czerwony szalik.",
+      "_itemType": "word"
+    },
+    "v_11_4_01": {
+      "back": "gris",
+      "exampleFr": "Ce manteau est gris.",
+      "_front": "szary",
+      "_examplePl": "Ten płaszcz jest szary.",
+      "_itemType": "word"
+    },
+    "v_11_4_02": {
+      "back": "marron",
+      "exampleFr": "Le pain est marron.",
+      "_front": "brązowy",
+      "_examplePl": "Chleb jest brązowy.",
+      "_itemType": "word"
+    },
+    "v_11_4_03": {
+      "back": "rose",
+      "exampleFr": "La robe est rose.",
+      "endingNote": "L'adjectif s'accorde avec le nom (sukienka : féminin)\nróżowy → różow{a}",
+      "_front": "różowy",
+      "_examplePl": "Sukienka jest różowa.",
+      "_itemType": "word"
+    },
+    "v_11_4_04": {
+      "back": "orange",
+      "exampleFr": "La carotte est orange.",
+      "endingNote": "L'adjectif s'accorde avec le nom (marchewka : féminin)\npomarańczowy → pomarańczow{a}",
+      "_front": "pomarańczowy",
+      "_examplePl": "Marchewka jest pomarańczowa.",
+      "_itemType": "word"
+    },
+    "v_11_4_05": {
+      "back": "clair",
+      "exampleFr": "La bière est blonde.",
+      "endingNote": "L'adjectif s'accorde avec le nom (piwo : neutre)\njasny → jasn{e}",
+      "_front": "jasny",
+      "_examplePl": "Piwo jest jasne.",
+      "_itemType": "word"
+    },
+    "v_11_4_06": {
+      "back": "foncé",
+      "exampleFr": "La bière est brune.",
+      "endingNote": "L'adjectif s'accorde avec le nom (piwo : neutre)\nciemny → ciemn{e}",
+      "_front": "ciemny",
+      "_examplePl": "Piwo jest ciemne.",
+      "_itemType": "word"
+    },
+    "v_11_4_07": {
+      "back": "violet",
+      "exampleFr": "L'écharpe est violette.",
+      "_front": "fioletowy",
+      "_examplePl": "Szalik jest fioletowy.",
+      "_itemType": "word"
+    },
+    "v_11_5_01": {
+      "back": "grand",
+      "exampleFr": "La veste est grande.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kurtka : féminin)\nduży → duż{a}",
+      "_front": "duży",
+      "_examplePl": "Kurtka jest duża.",
+      "_itemType": "word"
+    },
+    "v_11_5_02": {
+      "back": "petit",
+      "exampleFr": "Un petit café, s'il vous plaît.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kawę : féminin)\nmały → mał{ą}",
+      "_front": "mały",
+      "_examplePl": "Poproszę małą kawę.",
+      "_itemType": "word"
+    },
+    "v_11_5_03": {
+      "back": "joli",
+      "exampleFr": "Le pull est joli.",
+      "_front": "ładny",
+      "_examplePl": "Sweter jest ładny.",
+      "_itemType": "word"
+    },
+    "v_11_5_04": {
+      "back": "moche",
+      "exampleFr": "Le manteau est moche.",
+      "_front": "brzydki",
+      "_examplePl": "Płaszcz jest brzydki.",
+      "_itemType": "word"
+    },
+    "v_11_5_05": {
+      "back": "trop petit",
+      "exampleFr": "Le pantalon est trop petit.",
+      "endingNote": "Au pluriel : l'adjectif prend -e\nmały → mał{e}",
+      "_front": "za mały",
+      "_examplePl": "Spodnie są za małe.",
+      "_itemType": "word"
+    },
+    "v_11_5_06": {
+      "back": "trop grand",
+      "exampleFr": "La chemise est trop grande.",
+      "endingNote": "L'adjectif s'accorde avec le nom (koszula : féminin)\nduży → duż{a}",
+      "_front": "za duży",
+      "_examplePl": "Koszula jest za duża.",
+      "_itemType": "word"
+    },
+    "v_11_5_07": {
+      "back": "confortable",
+      "exampleFr": "Le pull est confortable.",
+      "_front": "wygodny",
+      "_examplePl": "Sweter jest wygodny.",
+      "_itemType": "word"
+    },
+    "v_11_6_01": {
+      "back": "bon",
+      "exampleFr": "La soupe est bonne.",
+      "endingNote": "L'adjectif s'accorde avec le nom (zupa : féminin)\ndobry → dobr{a}",
+      "_front": "dobry",
+      "_examplePl": "Zupa jest dobra.",
+      "_itemType": "word"
+    },
+    "v_11_6_02": {
+      "back": "mauvais",
+      "exampleFr": "Ce café est mauvais.",
+      "_front": "zły",
+      "_examplePl": "Ta kawa jest zła.",
+      "_itemType": "word"
+    },
+    "v_11_6_03": {
+      "back": "neuf, nouveau",
+      "exampleFr": "Le manteau est neuf.",
+      "_front": "nowy",
+      "_examplePl": "Płaszcz jest nowy.",
+      "_itemType": "word"
+    },
+    "v_11_6_04": {
+      "back": "vieux, ancien",
+      "exampleFr": "Le pull est vieux.",
+      "_front": "stary",
+      "_examplePl": "Sweter jest stary.",
+      "_itemType": "word"
+    },
+    "v_11_6_05": {
+      "back": "jeune",
+      "exampleFr": "Mon fils est jeune.",
+      "_front": "młody",
+      "_examplePl": "Mój syn jest młody.",
+      "_itemType": "word"
+    },
+    "v_11_6_06": {
+      "back": "long",
+      "exampleFr": "La jupe est longue.",
+      "endingNote": "L'adjectif s'accorde avec le nom (spódnica : féminin)\ndługi → dług{a}",
+      "_front": "długi",
+      "_examplePl": "Spódnica jest długa.",
+      "_itemType": "word"
+    },
+    "v_11_6_07": {
+      "back": "court",
+      "exampleFr": "La veste est courte.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kurtka : féminin)\nkrótki → krótk{a}",
+      "_front": "krótki",
+      "_examplePl": "Kurtka jest krótka.",
+      "_itemType": "word"
+    },
+    "v_11_7_01": {
+      "back": "Je cherche…",
+      "exampleFr": "Je cherche un pantalon noir.",
+      "_front": "Szukam…",
+      "_examplePl": "Szukam czarnych spodni.",
+      "_itemType": "word"
+    },
+    "v_11_7_02": {
+      "back": "Puis-je essayer ?",
+      "exampleFr": "Puis-je essayer le pull ?",
+      "_front": "Czy mogę przymierzyć?",
+      "_examplePl": "Czy mogę przymierzyć sweter?",
+      "_itemType": "word"
+    },
+    "v_11_7_03": {
+      "back": "cabine d'essayage",
+      "exampleFr": "Où est la cabine d'essayage ?",
+      "_front": "przymierzalnia",
+      "_examplePl": "Gdzie jest przymierzalnia?",
+      "_itemType": "word"
+    },
+    "v_11_7_04": {
+      "back": "Y a-t-il une autre taille ?",
+      "_front": "Czy jest inny rozmiar?",
+      "_itemType": "phrase"
+    },
+    "v_11_7_05": {
+      "back": "Je le prends",
+      "exampleFr": "Je le prends, merci.",
+      "_front": "Biorę to",
+      "_examplePl": "Biorę to, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_11_7_06": {
+      "back": "Y en a-t-il dans une autre couleur ?",
+      "_front": "Czy jest w innym kolorze?",
+      "_itemType": "phrase"
+    },
+    "v_11_7_07": {
+      "back": "soldes",
+      "exampleFr": "Le pull est en solde.",
+      "endingNote": "Où l'on est : na + locatif\nwyprzedaż → wyprzedaż{y}",
+      "_front": "wyprzedaż",
+      "_examplePl": "Sweter jest na wyprzedaży.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_11_1_01": {
+      "question": "Que veut dire « zielony » ?",
+      "options": [
+        "jaune",
+        "vert",
+        "rouge"
+      ],
+      "explanation": "zielony = vert.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "vert"
+    },
+    "ex_11_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : kolor = couleur ; czarny = noir ; biały = blanc ; zielony = vert.",
+      "pairs": [
+        {
+          "right": "couleur"
+        },
+        {
+          "right": "noir"
+        },
+        {
+          "right": "blanc"
+        },
+        {
+          "right": "vert"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "kolor",
+        "czarny",
+        "biały",
+        "zielony"
+      ]
+    },
+    "ex_11_1_03": {
+      "question": "Complète : Woda jest ___. (« L'eau est bleue. »)",
+      "options": [
+        "kolor",
+        "czerwony",
+        "niebieska"
+      ],
+      "explanation": "niebieski = bleu. Dans « Woda jest niebieska. », la forme est « niebieska ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "niebieska"
+    },
+    "ex_11_1_04": {
+      "question": "Remets dans l'ordre : « La tomate est rouge. »",
+      "explanation": "Pomidor jest czerwony. = La tomate est rouge.",
+      "_type": "word_order",
+      "_correctAnswer": "Pomidor jest czerwony."
+    },
+    "ex_11_1_05": {
+      "question": "Comment dit-on « jaune » ?",
+      "options": [
+        "żółty",
+        "czerwony",
+        "czarny"
+      ],
+      "explanation": "żółty = jaune.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "żółty"
+    },
+    "ex_11_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : czerwony = rouge ; niebieski = bleu ; czarny = noir ; biały = blanc.",
+      "pairs": [
+        {
+          "right": "rouge"
+        },
+        {
+          "right": "bleu"
+        },
+        {
+          "right": "noir"
+        },
+        {
+          "right": "blanc"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "czerwony",
+        "niebieski",
+        "czarny",
+        "biały"
+      ]
+    },
+    "ex_11_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaki to kolor? = Quelle couleur est-ce ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaki to kolor?"
+    },
+    "ex_11_2_01": {
+      "question": "Que veut dire « spodnie » ?",
+      "options": [
+        "chaussures",
+        "pantalon",
+        "veste"
+      ],
+      "explanation": "spodnie = pantalon.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "pantalon"
+    },
+    "ex_11_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : koszula = chemise ; spodnie = pantalon ; buty = chaussures ; sweter = pull.",
+      "pairs": [
+        {
+          "right": "chemise"
+        },
+        {
+          "right": "pantalon"
+        },
+        {
+          "right": "chaussures"
+        },
+        {
+          "right": "pull"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "koszula",
+        "spodnie",
+        "buty",
+        "sweter"
+      ]
+    },
+    "ex_11_2_03": {
+      "question": "Complète : To jest czerwona ___. (« C'est une veste rouge. »)",
+      "options": [
+        "koszula",
+        "spodnie",
+        "kurtka"
+      ],
+      "explanation": "kurtka = veste.",
+      "_type": "fill_blank",
+      "_correctAnswer": "kurtka"
+    },
+    "ex_11_2_04": {
+      "question": "Remets dans l'ordre : « J'achète des chaussures bleues. »",
+      "explanation": "Kupuję niebieskie buty. = J'achète des chaussures bleues.",
+      "_type": "word_order",
+      "_correctAnswer": "Kupuję niebieskie buty."
+    },
+    "ex_11_2_05": {
+      "question": "Comment dit-on « chaussures » ?",
+      "options": [
+        "buty",
+        "kurtka",
+        "garnitur"
+      ],
+      "explanation": "buty = chaussures.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "buty"
+    },
+    "ex_11_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : koszula = chemise ; kurtka = veste ; płaszcz = manteau ; garnitur = costume.",
+      "pairs": [
+        {
+          "right": "chemise"
+        },
+        {
+          "right": "veste"
+        },
+        {
+          "right": "manteau"
+        },
+        {
+          "right": "costume"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "koszula",
+        "kurtka",
+        "płaszcz",
+        "garnitur"
+      ]
+    },
+    "ex_11_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Poproszę czarne spodnie. = Je voudrais un pantalon noir.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę czarne spodnie."
+    },
+    "ex_11_3_01": {
+      "question": "Que veut dire « skarpetki » ?",
+      "options": [
+        "t-shirt",
+        "chaussettes",
+        "taille, pointure"
+      ],
+      "explanation": "skarpetki = chaussettes.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "chaussettes"
+    },
+    "ex_11_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : spódnica = jupe ; skarpetki = chaussettes ; koszulka = t-shirt ; czapka = casquette, bonnet.",
+      "pairs": [
+        {
+          "right": "jupe"
+        },
+        {
+          "right": "chaussettes"
+        },
+        {
+          "right": "t-shirt"
+        },
+        {
+          "right": "casquette, bonnet"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "spódnica",
+        "skarpetki",
+        "koszulka",
+        "czapka"
+      ]
+    },
+    "ex_11_3_03": {
+      "question": "Complète : To jest czerwona ___. (« C'est une robe rouge. »)",
+      "options": [
+        "spódnica",
+        "skarpetki",
+        "sukienka"
+      ],
+      "explanation": "sukienka = robe.",
+      "_type": "fill_blank",
+      "_correctAnswer": "sukienka"
+    },
+    "ex_11_3_04": {
+      "question": "Remets dans l'ordre : « Quelle taille est-ce ? »",
+      "explanation": "Jaki to rozmiar? = Quelle taille est-ce ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaki to rozmiar?"
+    },
+    "ex_11_3_05": {
+      "question": "Comment dit-on « t-shirt » ?",
+      "options": [
+        "koszulka",
+        "rozmiar",
+        "sukienka"
+      ],
+      "explanation": "koszulka = t-shirt.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "koszulka"
+    },
+    "ex_11_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : sukienka = robe ; spódnica = jupe ; rozmiar = taille, pointure ; szalik = écharpe.",
+      "pairs": [
+        {
+          "right": "robe"
+        },
+        {
+          "right": "jupe"
+        },
+        {
+          "right": "taille, pointure"
+        },
+        {
+          "right": "écharpe"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "sukienka",
+        "spódnica",
+        "rozmiar",
+        "szalik"
+      ]
+    },
+    "ex_11_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To jest niebieska koszulka. = C'est un t-shirt bleu.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest niebieska koszulka."
+    },
+    "ex_11_4_01": {
+      "question": "Que veut dire « jasny » ?",
+      "options": [
+        "foncé",
+        "clair",
+        "gris"
+      ],
+      "explanation": "jasny = clair.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "clair"
+    },
+    "ex_11_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pomarańczowy = orange ; jasny = clair ; ciemny = foncé ; fioletowy = violet.",
+      "pairs": [
+        {
+          "right": "orange"
+        },
+        {
+          "right": "clair"
+        },
+        {
+          "right": "foncé"
+        },
+        {
+          "right": "violet"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pomarańczowy",
+        "jasny",
+        "ciemny",
+        "fioletowy"
+      ]
+    },
+    "ex_11_4_03": {
+      "question": "Complète : Sukienka jest ___. (« La robe est rose. »)",
+      "options": [
+        "szary",
+        "brązowy",
+        "różowa"
+      ],
+      "explanation": "różowy = rose. Dans « Sukienka jest różowa. », la forme est « różowa ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "różowa"
+    },
+    "ex_11_4_04": {
+      "question": "Remets dans l'ordre : « Le pain est marron. »",
+      "explanation": "Chleb jest brązowy. = Le pain est marron.",
+      "_type": "word_order",
+      "_correctAnswer": "Chleb jest brązowy."
+    },
+    "ex_11_4_05": {
+      "question": "Comment dit-on « foncé » ?",
+      "options": [
+        "ciemny",
+        "szary",
+        "różowy"
+      ],
+      "explanation": "ciemny = foncé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ciemny"
+    },
+    "ex_11_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : szary = gris ; brązowy = marron ; różowy = rose ; pomarańczowy = orange.",
+      "pairs": [
+        {
+          "right": "gris"
+        },
+        {
+          "right": "marron"
+        },
+        {
+          "right": "rose"
+        },
+        {
+          "right": "orange"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "szary",
+        "brązowy",
+        "różowy",
+        "pomarańczowy"
+      ]
+    },
+    "ex_11_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Ten płaszcz jest szary. = Ce manteau est gris.",
+      "_type": "word_order",
+      "_correctAnswer": "Ten płaszcz jest szary."
+    },
+    "ex_11_5_01": {
+      "question": "Que veut dire « wygodny » ?",
+      "options": [
+        "grand",
+        "confortable",
+        "joli"
+      ],
+      "explanation": "wygodny = confortable.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "confortable"
+    },
+    "ex_11_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : duży = grand ; mały = petit ; za mały = trop petit ; za duży = trop grand.",
+      "pairs": [
+        {
+          "right": "grand"
+        },
+        {
+          "right": "petit"
+        },
+        {
+          "right": "trop petit"
+        },
+        {
+          "right": "trop grand"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "duży",
+        "mały",
+        "za mały",
+        "za duży"
+      ]
+    },
+    "ex_11_5_03": {
+      "question": "Complète : Sweter jest ___. (« Le pull est joli. »)",
+      "options": [
+        "duża",
+        "małą",
+        "ładny"
+      ],
+      "explanation": "ładny = joli.",
+      "_type": "fill_blank",
+      "_correctAnswer": "ładny"
+    },
+    "ex_11_5_04": {
+      "question": "Remets dans l'ordre : « Un petit café, s'il vous plaît. »",
+      "explanation": "Poproszę małą kawę. = Un petit café, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę małą kawę."
+    },
+    "ex_11_5_05": {
+      "question": "Comment dit-on « grand » ?",
+      "options": [
+        "duży",
+        "ładny",
+        "za mały"
+      ],
+      "explanation": "duży = grand.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "duży"
+    },
+    "ex_11_5_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : ładny = joli ; brzydki = moche ; za mały = trop petit ; za duży = trop grand.",
+      "pairs": [
+        {
+          "right": "joli"
+        },
+        {
+          "right": "moche"
+        },
+        {
+          "right": "trop petit"
+        },
+        {
+          "right": "trop grand"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "ładny",
+        "brzydki",
+        "za mały",
+        "za duży"
+      ]
+    },
+    "ex_11_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kurtka jest duża. = La veste est grande.",
+      "_type": "word_order",
+      "_correctAnswer": "Kurtka jest duża."
+    },
+    "ex_11_6_01": {
+      "question": "Que veut dire « dobry » ?",
+      "options": [
+        "mauvais",
+        "bon",
+        "vieux, ancien"
+      ],
+      "explanation": "dobry = bon.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "bon"
+    },
+    "ex_11_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dobry = bon ; zły = mauvais ; nowy = neuf, nouveau ; stary = vieux, ancien.",
+      "pairs": [
+        {
+          "right": "bon"
+        },
+        {
+          "right": "mauvais"
+        },
+        {
+          "right": "neuf, nouveau"
+        },
+        {
+          "right": "vieux, ancien"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dobry",
+        "zły",
+        "nowy",
+        "stary"
+      ]
+    },
+    "ex_11_6_03": {
+      "question": "Complète : Płaszcz jest ___. (« Le manteau est neuf. »)",
+      "options": [
+        "dobra",
+        "zła",
+        "nowy"
+      ],
+      "explanation": "nowy = neuf, nouveau.",
+      "_type": "fill_blank",
+      "_correctAnswer": "nowy"
+    },
+    "ex_11_6_04": {
+      "question": "Remets dans l'ordre : « Ce café est mauvais. »",
+      "explanation": "Ta kawa jest zła. = Ce café est mauvais.",
+      "_type": "word_order",
+      "_correctAnswer": "Ta kawa jest zła."
+    },
+    "ex_11_6_05": {
+      "question": "Comment dit-on « mauvais » ?",
+      "options": [
+        "zły",
+        "stary",
+        "długi"
+      ],
+      "explanation": "zły = mauvais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "zły"
+    },
+    "ex_11_6_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : stary = vieux, ancien ; młody = jeune ; długi = long ; krótki = court.",
+      "pairs": [
+        {
+          "right": "vieux, ancien"
+        },
+        {
+          "right": "jeune"
+        },
+        {
+          "right": "long"
+        },
+        {
+          "right": "court"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "stary",
+        "młody",
+        "długi",
+        "krótki"
+      ]
+    },
+    "ex_11_6_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Zupa jest dobra. = La soupe est bonne.",
+      "_type": "word_order",
+      "_correctAnswer": "Zupa jest dobra."
+    },
+    "ex_11_7_01": {
+      "question": "Que veut dire « Szukam… » ?",
+      "options": [
+        "Puis-je essayer ?",
+        "Je cherche…",
+        "Y a-t-il une autre taille ?"
+      ],
+      "explanation": "Szukam… = Je cherche…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je cherche…"
+    },
+    "ex_11_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Szukam… = Je cherche… ; Czy mogę przymierzyć? = Puis-je essayer ? ; przymierzalnia = cabine d'essayage ; Czy jest inny rozmiar? = Y a-t-il une autre taille ?",
+      "pairs": [
+        {
+          "right": "Je cherche…"
+        },
+        {
+          "right": "Puis-je essayer ?"
+        },
+        {
+          "right": "cabine d'essayage"
+        },
+        {
+          "right": "Y a-t-il une autre taille ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Szukam…",
+        "Czy mogę przymierzyć?",
+        "przymierzalnia",
+        "Czy jest inny rozmiar?"
+      ]
+    },
+    "ex_11_7_03": {
+      "question": "Complète : ___ to, dziękuję. (« Je le prends, merci. »)",
+      "options": [
+        "Szukam",
+        "przymierzalnia",
+        "Biorę"
+      ],
+      "explanation": "Biorę to = Je le prends. Dans « Biorę to, dziękuję. », la forme est « Biorę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Biorę"
+    },
+    "ex_11_7_04": {
+      "question": "Remets dans l'ordre : « Puis-je essayer le pull ? »",
+      "explanation": "Czy mogę przymierzyć sweter? = Puis-je essayer le pull ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy mogę przymierzyć sweter?"
+    },
+    "ex_11_7_05": {
+      "question": "Comment dit-on « Puis-je essayer ? » ?",
+      "options": [
+        "Czy mogę przymierzyć?",
+        "Czy jest inny rozmiar?",
+        "Czy jest w innym kolorze?"
+      ],
+      "explanation": "Czy mogę przymierzyć? = Puis-je essayer ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Czy mogę przymierzyć?"
+    },
+    "ex_11_7_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Czy jest inny rozmiar? = Y a-t-il une autre taille ? ; Biorę to = Je le prends ; Czy jest w innym kolorze? = Y en a-t-il dans une autre couleur ? ; wyprzedaż = soldes.",
+      "pairs": [
+        {
+          "right": "Y a-t-il une autre taille ?"
+        },
+        {
+          "right": "Je le prends"
+        },
+        {
+          "right": "Y en a-t-il dans une autre couleur ?"
+        },
+        {
+          "right": "soldes"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Czy jest inny rozmiar?",
+        "Biorę to",
+        "Czy jest w innym kolorze?",
+        "wyprzedaż"
+      ]
+    },
+    "ex_11_7_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Szukam czarnych spodni. = Je cherche un pantalon noir.",
+      "_type": "word_order",
+      "_correctAnswer": "Szukam czarnych spodni."
+    }
+  }
+}

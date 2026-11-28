@@ -1,0 +1,309 @@
+{
+  "lessons": {
+    "lesson_6_1": {
+      "title": "Nombres de 0 à 5",
+      "description": "Compter jusqu'à cinq, en situation de commande."
+    },
+    "lesson_6_2": {
+      "title": "Nombres de 6 à 12",
+      "description": "Compter jusqu'à douze."
+    }
+  },
+  "vocab": {
+    "v_6_1_01": {
+      "back": "numéro",
+      "exampleFr": "Quel est ce numéro ?",
+      "_front": "numer",
+      "_examplePl": "Jaki to numer?",
+      "_itemType": "word"
+    },
+    "v_6_1_02": {
+      "back": "zéro",
+      "exampleFr": "Numéro zéro, s'il vous plaît.",
+      "_front": "zero",
+      "_examplePl": "Numer zero, proszę.",
+      "_itemType": "word"
+    },
+    "v_6_1_03": {
+      "back": "un",
+      "exampleFr": "Je voudrais un café.",
+      "endingNote": "« Un » s'accorde avec le nom (kawę : féminin)\njeden → jed{ną}",
+      "_front": "jeden",
+      "_examplePl": "Poproszę jedną kawę.",
+      "_itemType": "word"
+    },
+    "v_6_1_04": {
+      "back": "deux",
+      "exampleFr": "Je voudrais deux thés.",
+      "_front": "dwa",
+      "_examplePl": "Poproszę dwie herbaty.",
+      "_itemType": "word"
+    },
+    "v_6_1_05": {
+      "back": "trois",
+      "exampleFr": "Je voudrais trzy eaux.",
+      "_front": "trzy",
+      "_examplePl": "Poproszę trzy wody.",
+      "_itemType": "word"
+    },
+    "v_6_1_06": {
+      "back": "quatre",
+      "exampleFr": "Je voudrais quatre cafés.",
+      "_front": "cztery",
+      "_examplePl": "Poproszę cztery kawy.",
+      "_itemType": "word"
+    },
+    "v_6_1_07": {
+      "back": "cinq",
+      "exampleFr": "Je voudrais cinq thés.",
+      "_front": "pięć",
+      "_examplePl": "Poproszę pięć herbat.",
+      "_itemType": "word"
+    },
+    "v_6_2_01": {
+      "back": "six",
+      "exampleFr": "Table numéro six.",
+      "_front": "sześć",
+      "_examplePl": "Stolik numer sześć.",
+      "_itemType": "word"
+    },
+    "v_6_2_02": {
+      "back": "sept",
+      "exampleFr": "Numéro sept, s'il vous plaît.",
+      "_front": "siedem",
+      "_examplePl": "Numer siedem, proszę.",
+      "_itemType": "word"
+    },
+    "v_6_2_03": {
+      "back": "huit",
+      "exampleFr": "Table numéro huit.",
+      "_front": "osiem",
+      "_examplePl": "Stolik numer osiem.",
+      "_itemType": "word"
+    },
+    "v_6_2_04": {
+      "back": "neuf",
+      "exampleFr": "Table numéro neuf.",
+      "_front": "dziewięć",
+      "_examplePl": "Stolik numer dziewięć.",
+      "_itemType": "word"
+    },
+    "v_6_2_05": {
+      "back": "dix",
+      "exampleFr": "Table numéro dix.",
+      "_front": "dziesięć",
+      "_examplePl": "Stolik numer dziesięć.",
+      "_itemType": "word"
+    },
+    "v_6_2_06": {
+      "back": "onze",
+      "exampleFr": "Table numéro onze.",
+      "_front": "jedenaście",
+      "_examplePl": "Stolik numer jedenaście.",
+      "_itemType": "word"
+    },
+    "v_6_2_07": {
+      "back": "douze",
+      "exampleFr": "Numéro douze, s'il vous plaît.",
+      "_front": "dwanaście",
+      "_examplePl": "Numer dwanaście, proszę.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_6_1_01": {
+      "question": "Que veut dire « trzy » ?",
+      "options": [
+        "numéro",
+        "trois",
+        "quatre"
+      ],
+      "explanation": "trzy = trois.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "trois"
+    },
+    "ex_6_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : jeden = un ; dwa = deux ; cztery = quatre ; pięć = cinq.",
+      "pairs": [
+        {
+          "right": "un"
+        },
+        {
+          "right": "deux"
+        },
+        {
+          "right": "quatre"
+        },
+        {
+          "right": "cinq"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "jeden",
+        "dwa",
+        "cztery",
+        "pięć"
+      ]
+    },
+    "ex_6_1_03": {
+      "question": "Complète : Poproszę ___ wody. (« Je voudrais trois eaux. »)",
+      "options": [
+        "zero",
+        "cztery",
+        "trzy"
+      ],
+      "explanation": "trzy = trois.",
+      "_type": "fill_blank",
+      "_correctAnswer": "trzy"
+    },
+    "ex_6_1_04": {
+      "question": "Remets dans l'ordre : « Numéro zéro, s'il vous plaît. »",
+      "explanation": "Numer zero, proszę. = Numéro zéro, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Numer zero, proszę."
+    },
+    "ex_6_1_05": {
+      "question": "Comment dit-on « quatre » ?",
+      "options": [
+        "cztery",
+        "numer",
+        "jeden"
+      ],
+      "explanation": "cztery = quatre.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "cztery"
+    },
+    "ex_6_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : numer = numéro ; zero = zéro ; jeden = un ; dwa = deux.",
+      "pairs": [
+        {
+          "right": "numéro"
+        },
+        {
+          "right": "zéro"
+        },
+        {
+          "right": "un"
+        },
+        {
+          "right": "deux"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "numer",
+        "zero",
+        "jeden",
+        "dwa"
+      ]
+    },
+    "ex_6_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaki to numer? = Quel est ce numéro ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaki to numer?"
+    },
+    "ex_6_2_01": {
+      "question": "Que veut dire « jedenaście » ?",
+      "options": [
+        "douze",
+        "onze",
+        "sept"
+      ],
+      "explanation": "jedenaście = onze.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "onze"
+    },
+    "ex_6_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : sześć = six ; dziewięć = neuf ; dziesięć = dix ; dwanaście = douze.",
+      "pairs": [
+        {
+          "right": "six"
+        },
+        {
+          "right": "neuf"
+        },
+        {
+          "right": "dix"
+        },
+        {
+          "right": "douze"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "sześć",
+        "dziewięć",
+        "dziesięć",
+        "dwanaście"
+      ]
+    },
+    "ex_6_2_03": {
+      "question": "Complète : Stolik numer ___. (« Table numéro huit. »)",
+      "options": [
+        "sześć",
+        "siedem",
+        "osiem"
+      ],
+      "explanation": "osiem = huit.",
+      "_type": "fill_blank",
+      "_correctAnswer": "osiem"
+    },
+    "ex_6_2_04": {
+      "question": "Remets dans l'ordre : « Numéro sept, s'il vous plaît. »",
+      "explanation": "Numer siedem, proszę. = Numéro sept, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Numer siedem, proszę."
+    },
+    "ex_6_2_05": {
+      "question": "Comment dit-on « douze » ?",
+      "options": [
+        "dwanaście",
+        "siedem",
+        "dziewięć"
+      ],
+      "explanation": "dwanaście = douze.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dwanaście"
+    },
+    "ex_6_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : siedem = sept ; osiem = huit ; dziewięć = neuf ; dziesięć = dix.",
+      "pairs": [
+        {
+          "right": "sept"
+        },
+        {
+          "right": "huit"
+        },
+        {
+          "right": "neuf"
+        },
+        {
+          "right": "dix"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "siedem",
+        "osiem",
+        "dziewięć",
+        "dziesięć"
+      ]
+    },
+    "ex_6_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Stolik numer sześć. = Table numéro six.",
+      "_type": "word_order",
+      "_correctAnswer": "Stolik numer sześć."
+    }
+  }
+}

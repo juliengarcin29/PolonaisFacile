@@ -1,0 +1,596 @@
+{
+  "lessons": {
+    "lesson_13_1": {
+      "title": "Jour, nuit, semaine, mois, année",
+      "description": "Les unités de temps de base et la question « À quelle heure ? »."
+    },
+    "lesson_13_2": {
+      "title": "Les jours de la semaine",
+      "description": "Nommer les jours. Après « w », le mardi/mercredi... prend une forme : w środę, w sobotę."
+    },
+    "lesson_13_3": {
+      "title": "Les mois : janvier à juin",
+      "description": "Nommer les mois. Après « w » : w styczniu, w marcu, w maju..."
+    },
+    "lesson_13_4": {
+      "title": "Les mois : juillet à décembre",
+      "description": "Nommer les mois, suite."
+    }
+  },
+  "vocab": {
+    "v_13_1_01": {
+      "back": "jour",
+      "exampleFr": "Quel jour est-ce ?",
+      "_front": "dzień",
+      "_examplePl": "Jaki to dzień?",
+      "_itemType": "word"
+    },
+    "v_13_1_02": {
+      "back": "nuit",
+      "exampleFr": "La nuit est sombre.",
+      "_front": "noc",
+      "_examplePl": "Noc jest ciemna.",
+      "_itemType": "word"
+    },
+    "v_13_1_03": {
+      "back": "semaine",
+      "exampleFr": "Une semaine a sept jours.",
+      "_front": "tydzień",
+      "_examplePl": "Tydzień ma siedem dni.",
+      "_itemType": "word"
+    },
+    "v_13_1_04": {
+      "back": "mois",
+      "exampleFr": "Quel mois est-ce ?",
+      "_front": "miesiąc",
+      "_examplePl": "Jaki to miesiąc?",
+      "_itemType": "word"
+    },
+    "v_13_1_05": {
+      "back": "année",
+      "exampleFr": "L'année a douze mois.",
+      "_front": "rok",
+      "_examplePl": "Rok ma dwanaście miesięcy.",
+      "_itemType": "word"
+    },
+    "v_13_1_06": {
+      "back": "week-end",
+      "exampleFr": "Ce week-end, je suis à Cracovie.",
+      "_front": "weekend",
+      "_examplePl": "W weekend jestem w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_13_1_07": {
+      "back": "À quelle heure ?",
+      "exampleFr": "À quelle heure ?",
+      "_front": "O której?",
+      "_examplePl": "O której godzinie?",
+      "_itemType": "word"
+    },
+    "v_13_2_01": {
+      "back": "lundi",
+      "exampleFr": "Aujourd'hui, c'est lundi.",
+      "_front": "poniedziałek",
+      "_examplePl": "Dzisiaj jest poniedziałek.",
+      "_itemType": "word"
+    },
+    "v_13_2_02": {
+      "back": "mardi",
+      "exampleFr": "Demain, c'est mardi.",
+      "_front": "wtorek",
+      "_examplePl": "Jutro jest wtorek.",
+      "_itemType": "word"
+    },
+    "v_13_2_03": {
+      "back": "mercredi",
+      "exampleFr": "À mercredi !",
+      "endingNote": "Jour de la semaine : w + accusatif\nśroda → środ{ę}",
+      "_front": "środa",
+      "_examplePl": "Do zobaczenia w środę!",
+      "_itemType": "word"
+    },
+    "v_13_2_04": {
+      "back": "jeudi",
+      "exampleFr": "À jeudi !",
+      "_front": "czwartek",
+      "_examplePl": "Do zobaczenia w czwartek!",
+      "_itemType": "word"
+    },
+    "v_13_2_05": {
+      "back": "vendredi",
+      "exampleFr": "Vendredi soir, à bientôt !",
+      "_front": "piątek",
+      "_examplePl": "W piątek wieczorem, do zobaczenia!",
+      "_itemType": "word"
+    },
+    "v_13_2_06": {
+      "back": "samedi",
+      "exampleFr": "À samedi matin !",
+      "endingNote": "Jour de la semaine : w + accusatif\nsobota → sobot{ę}",
+      "_front": "sobota",
+      "_examplePl": "Do zobaczenia w sobotę rano!",
+      "_itemType": "word"
+    },
+    "v_13_2_07": {
+      "back": "dimanche",
+      "exampleFr": "Aujourd'hui, c'est dimanche.",
+      "_front": "niedziela",
+      "_examplePl": "Dzisiaj jest niedziela.",
+      "_itemType": "word"
+    },
+    "v_13_3_01": {
+      "back": "date",
+      "exampleFr": "Quelle est la date ?",
+      "_front": "data",
+      "_examplePl": "Jaka jest data?",
+      "_itemType": "word"
+    },
+    "v_13_3_02": {
+      "back": "janvier",
+      "exampleFr": "À janvier !",
+      "endingNote": "Mois : w + locatif\nstyczeń → stycz{niu}",
+      "_front": "styczeń",
+      "_examplePl": "Do zobaczenia w styczniu!",
+      "_itemType": "word"
+    },
+    "v_13_3_03": {
+      "back": "février",
+      "exampleFr": "Maintenant, on est en février.",
+      "_front": "luty",
+      "_examplePl": "Teraz mamy luty.",
+      "_itemType": "word"
+    },
+    "v_13_3_04": {
+      "back": "mars",
+      "exampleFr": "À mars !",
+      "endingNote": "Mois : w + locatif\nmarzec → mar{cu}",
+      "_front": "marzec",
+      "_examplePl": "Do zobaczenia w marcu!",
+      "_itemType": "word"
+    },
+    "v_13_3_05": {
+      "back": "avril",
+      "exampleFr": "Maintenant, on est en avril.",
+      "_front": "kwiecień",
+      "_examplePl": "Teraz mamy kwiecień.",
+      "_itemType": "word"
+    },
+    "v_13_3_06": {
+      "back": "mai",
+      "exampleFr": "À mai !",
+      "endingNote": "Mois : w + locatif\nmaj → maj{u}",
+      "_front": "maj",
+      "_examplePl": "Do zobaczenia w maju!",
+      "_itemType": "word"
+    },
+    "v_13_3_07": {
+      "back": "juin",
+      "exampleFr": "Maintenant, on est en juin.",
+      "_front": "czerwiec",
+      "_examplePl": "Teraz mamy czerwiec.",
+      "_itemType": "word"
+    },
+    "v_13_4_01": {
+      "back": "juillet",
+      "exampleFr": "À juillet !",
+      "endingNote": "Mois : w + locatif\nlipiec → lip{cu}",
+      "_front": "lipiec",
+      "_examplePl": "Do zobaczenia w lipcu!",
+      "_itemType": "word"
+    },
+    "v_13_4_02": {
+      "back": "août",
+      "exampleFr": "Maintenant, on est en août.",
+      "_front": "sierpień",
+      "_examplePl": "Teraz mamy sierpień.",
+      "_itemType": "word"
+    },
+    "v_13_4_03": {
+      "back": "septembre",
+      "exampleFr": "Maintenant, on est en septembre.",
+      "_front": "wrzesień",
+      "_examplePl": "Teraz mamy wrzesień.",
+      "_itemType": "word"
+    },
+    "v_13_4_04": {
+      "back": "octobre",
+      "exampleFr": "À octobre !",
+      "endingNote": "Mois : w + locatif\npaździernik → październik{u}",
+      "_front": "październik",
+      "_examplePl": "Do zobaczenia w październiku!",
+      "_itemType": "word"
+    },
+    "v_13_4_05": {
+      "back": "novembre",
+      "exampleFr": "Maintenant, on est en novembre.",
+      "_front": "listopad",
+      "_examplePl": "Teraz mamy listopad.",
+      "_itemType": "word"
+    },
+    "v_13_4_06": {
+      "back": "décembre",
+      "exampleFr": "À décembre !",
+      "_front": "grudzień",
+      "_examplePl": "Do zobaczenia w grudniu!",
+      "_itemType": "word"
+    },
+    "v_13_4_07": {
+      "back": "Noël",
+      "exampleFr": "Noël est en décembre.",
+      "_front": "Boże Narodzenie",
+      "_examplePl": "Boże Narodzenie jest w grudniu.",
+      "_itemType": "word"
+    },
+    "v_13_4_08": {
+      "back": "Nouvel An",
+      "exampleFr": "Le Nouvel An est en janvier.",
+      "_front": "Nowy Rok",
+      "_examplePl": "Nowy Rok jest w styczniu.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_13_1_01": {
+      "question": "Que veut dire « rok » ?",
+      "options": [
+        "jour",
+        "année",
+        "week-end"
+      ],
+      "explanation": "rok = année.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "année"
+    },
+    "ex_13_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : miesiąc = mois ; rok = année ; weekend = week-end ; O której? = À quelle heure ?",
+      "pairs": [
+        {
+          "right": "mois"
+        },
+        {
+          "right": "année"
+        },
+        {
+          "right": "week-end"
+        },
+        {
+          "right": "À quelle heure ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "miesiąc",
+        "rok",
+        "weekend",
+        "O której?"
+      ]
+    },
+    "ex_13_1_03": {
+      "question": "Complète : ___ ma siedem dni. (« Une semaine a sept jours. »)",
+      "options": [
+        "dzień",
+        "Noc",
+        "Tydzień"
+      ],
+      "explanation": "tydzień = semaine.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Tydzień"
+    },
+    "ex_13_1_04": {
+      "question": "Remets dans l'ordre : « La nuit est sombre. »",
+      "explanation": "Noc jest ciemna. = La nuit est sombre.",
+      "_type": "word_order",
+      "_correctAnswer": "Noc jest ciemna."
+    },
+    "ex_13_1_05": {
+      "question": "Comment dit-on « week-end » ?",
+      "options": [
+        "weekend",
+        "dzień",
+        "tydzień"
+      ],
+      "explanation": "weekend = week-end.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "weekend"
+    },
+    "ex_13_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dzień = jour ; noc = nuit ; tydzień = semaine ; miesiąc = mois.",
+      "pairs": [
+        {
+          "right": "jour"
+        },
+        {
+          "right": "nuit"
+        },
+        {
+          "right": "semaine"
+        },
+        {
+          "right": "mois"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dzień",
+        "noc",
+        "tydzień",
+        "miesiąc"
+      ]
+    },
+    "ex_13_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaki to dzień? = Quel jour est-ce ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaki to dzień?"
+    },
+    "ex_13_2_01": {
+      "question": "Que veut dire « piątek » ?",
+      "options": [
+        "lundi",
+        "vendredi",
+        "samedi"
+      ],
+      "explanation": "piątek = vendredi.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "vendredi"
+    },
+    "ex_13_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : czwartek = jeudi ; piątek = vendredi ; sobota = samedi ; niedziela = dimanche.",
+      "pairs": [
+        {
+          "right": "jeudi"
+        },
+        {
+          "right": "vendredi"
+        },
+        {
+          "right": "samedi"
+        },
+        {
+          "right": "dimanche"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "czwartek",
+        "piątek",
+        "sobota",
+        "niedziela"
+      ]
+    },
+    "ex_13_2_03": {
+      "question": "Complète : Do zobaczenia w ___! (« À mercredi ! »)",
+      "options": [
+        "poniedziałek",
+        "wtorek",
+        "środę"
+      ],
+      "explanation": "środa = mercredi. Dans « Do zobaczenia w środę! », la forme est « środę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "środę"
+    },
+    "ex_13_2_04": {
+      "question": "Remets dans l'ordre : « Demain, c'est mardi. »",
+      "explanation": "Jutro jest wtorek. = Demain, c'est mardi.",
+      "_type": "word_order",
+      "_correctAnswer": "Jutro jest wtorek."
+    },
+    "ex_13_2_05": {
+      "question": "Comment dit-on « samedi » ?",
+      "options": [
+        "sobota",
+        "poniedziałek",
+        "środa"
+      ],
+      "explanation": "sobota = samedi.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sobota"
+    },
+    "ex_13_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : poniedziałek = lundi ; wtorek = mardi ; środa = mercredi ; czwartek = jeudi.",
+      "pairs": [
+        {
+          "right": "lundi"
+        },
+        {
+          "right": "mardi"
+        },
+        {
+          "right": "mercredi"
+        },
+        {
+          "right": "jeudi"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "poniedziałek",
+        "wtorek",
+        "środa",
+        "czwartek"
+      ]
+    },
+    "ex_13_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Dzisiaj jest poniedziałek. = Aujourd'hui, c'est lundi.",
+      "_type": "word_order",
+      "_correctAnswer": "Dzisiaj jest poniedziałek."
+    },
+    "ex_13_3_01": {
+      "question": "Que veut dire « marzec » ?",
+      "options": [
+        "avril",
+        "mars",
+        "juin"
+      ],
+      "explanation": "marzec = mars.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "mars"
+    },
+    "ex_13_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : data = date ; marzec = mars ; kwiecień = avril ; maj = mai.",
+      "pairs": [
+        {
+          "right": "date"
+        },
+        {
+          "right": "mars"
+        },
+        {
+          "right": "avril"
+        },
+        {
+          "right": "mai"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "data",
+        "marzec",
+        "kwiecień",
+        "maj"
+      ]
+    },
+    "ex_13_3_03": {
+      "question": "Complète : Teraz mamy ___. (« Maintenant, on est en février. »)",
+      "options": [
+        "data",
+        "styczniu",
+        "luty"
+      ],
+      "explanation": "luty = février.",
+      "_type": "fill_blank",
+      "_correctAnswer": "luty"
+    },
+    "ex_13_3_04": {
+      "question": "Remets dans l'ordre : « À janvier ! »",
+      "explanation": "Do zobaczenia w styczniu! = À janvier !",
+      "_type": "word_order",
+      "_correctAnswer": "Do zobaczenia w styczniu!"
+    },
+    "ex_13_3_05": {
+      "question": "Comment dit-on « avril » ?",
+      "options": [
+        "kwiecień",
+        "czerwiec",
+        "styczeń"
+      ],
+      "explanation": "kwiecień = avril.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kwiecień"
+    },
+    "ex_13_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : data = date ; styczeń = janvier ; luty = février ; czerwiec = juin.",
+      "pairs": [
+        {
+          "right": "date"
+        },
+        {
+          "right": "janvier"
+        },
+        {
+          "right": "février"
+        },
+        {
+          "right": "juin"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "data",
+        "styczeń",
+        "luty",
+        "czerwiec"
+      ]
+    },
+    "ex_13_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaka jest data? = Quelle est la date ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaka jest data?"
+    },
+    "ex_13_4_01": {
+      "question": "Que veut dire « Nowy Rok » ?",
+      "options": [
+        "juillet",
+        "Nouvel An",
+        "septembre"
+      ],
+      "explanation": "Nowy Rok = Nouvel An.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Nouvel An"
+    },
+    "ex_13_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : październik = octobre ; listopad = novembre ; grudzień = décembre ; Boże Narodzenie = Noël.",
+      "pairs": [
+        {
+          "right": "octobre"
+        },
+        {
+          "right": "novembre"
+        },
+        {
+          "right": "décembre"
+        },
+        {
+          "right": "Noël"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "październik",
+        "listopad",
+        "grudzień",
+        "Boże Narodzenie"
+      ]
+    },
+    "ex_13_4_03": {
+      "question": "Remets dans l'ordre : « Maintenant, on est en août. »",
+      "explanation": "Teraz mamy sierpień. = Maintenant, on est en août.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz mamy sierpień."
+    },
+    "ex_13_4_04": {
+      "question": "Complète : Teraz mamy ___. (« Maintenant, on est en septembre. »)",
+      "options": [
+        "lipcu",
+        "sierpień",
+        "wrzesień"
+      ],
+      "explanation": "wrzesień = septembre.",
+      "_type": "fill_blank",
+      "_correctAnswer": "wrzesień"
+    },
+    "ex_13_4_05": {
+      "question": "Comment dit-on « juillet » ?",
+      "options": [
+        "lipiec",
+        "wrzesień",
+        "listopad"
+      ],
+      "explanation": "lipiec = juillet.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "lipiec"
+    },
+    "ex_13_4_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Do zobaczenia w lipcu! = À juillet !",
+      "_type": "word_order",
+      "_correctAnswer": "Do zobaczenia w lipcu!"
+    }
+  }
+}

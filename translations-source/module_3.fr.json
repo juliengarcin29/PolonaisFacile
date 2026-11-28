@@ -1,0 +1,554 @@
+{
+  "lessons": {
+    "lesson_3_1": {
+      "title": "Demander quelque chose",
+      "description": "Formuler une demande polie. « Poproszę… » est la structure centrale, réutilisée dans tout le cursus."
+    },
+    "lesson_3_2": {
+      "title": "Les mots interrogatifs",
+      "description": "Poser les questions de base. « Który / która » est vu avec l'heure, « dlaczego » avec les raisons (A2), « kiedy » avec le temps."
+    },
+    "lesson_3_3": {
+      "title": "Réponses courantes",
+      "description": "Réagir comme un Polonais dans une conversation."
+    },
+    "lesson_3_4": {
+      "title": "Demander de l'aide",
+      "description": "Alerter, demander de l'aide et se faire comprendre."
+    }
+  },
+  "vocab": {
+    "v_3_1_01": {
+      "back": "eau",
+      "exampleFr": "Y a-t-il de l'eau ?",
+      "_front": "woda",
+      "_examplePl": "Czy jest woda?",
+      "_itemType": "word"
+    },
+    "v_3_1_02": {
+      "back": "Je voudrais…",
+      "exampleFr": "Je voudrais de l'eau.",
+      "_front": "Poproszę…",
+      "_examplePl": "Poproszę wodę.",
+      "_itemType": "word"
+    },
+    "v_3_1_03": {
+      "back": "toilettes",
+      "exampleFr": "Où sont les toilettes ?",
+      "_front": "toaleta",
+      "_examplePl": "Gdzie jest toaleta?",
+      "_itemType": "word"
+    },
+    "v_3_1_04": {
+      "back": "Où est… ?",
+      "exampleFr": "Où est l'eau ?",
+      "_front": "Gdzie jest…?",
+      "_examplePl": "Gdzie jest woda?",
+      "_itemType": "word"
+    },
+    "v_3_1_05": {
+      "back": "Peut-on s'asseoir ?",
+      "_front": "Czy można usiąść?",
+      "_itemType": "phrase"
+    },
+    "v_3_1_06": {
+      "back": "ici",
+      "exampleFr": "Asseyez-vous ici, s'il vous plaît.",
+      "_front": "tutaj",
+      "_examplePl": "Proszę usiąść tutaj.",
+      "_itemType": "word"
+    },
+    "v_3_1_07": {
+      "back": "Y a-t-il… ?",
+      "exampleFr": "Y a-t-il des toilettes ici ?",
+      "_front": "Czy jest…?",
+      "_examplePl": "Czy jest tutaj toaleta?",
+      "_itemType": "word"
+    },
+    "v_3_1_08": {
+      "back": "J'ai besoin de…",
+      "exampleFr": "J'ai besoin d'eau.",
+      "_front": "Potrzebuję…",
+      "_examplePl": "Potrzebuję wody.",
+      "_itemType": "word"
+    },
+    "v_3_2_01": {
+      "back": "quoi, que",
+      "exampleFr": "Qu'est-ce que c'est ?",
+      "_front": "co",
+      "_examplePl": "Co to jest?",
+      "_itemType": "word"
+    },
+    "v_3_2_02": {
+      "back": "où",
+      "exampleFr": "Où sont les toilettes ?",
+      "_front": "gdzie",
+      "_examplePl": "Gdzie jest toaleta?",
+      "_itemType": "word"
+    },
+    "v_3_2_03": {
+      "back": "Combien ça coûte ?",
+      "_front": "Ile to kosztuje?",
+      "_itemType": "phrase"
+    },
+    "v_3_2_04": {
+      "back": "comment",
+      "exampleFr": "Comment t'appelles-tu ?",
+      "_front": "jak",
+      "_examplePl": "Jak masz na imię?",
+      "_itemType": "word"
+    },
+    "v_3_2_05": {
+      "back": "qui",
+      "exampleFr": "Qui est-ce ?",
+      "_front": "kto",
+      "_examplePl": "Kto to jest?",
+      "_itemType": "word"
+    },
+    "v_3_2_06": {
+      "back": "est-ce que",
+      "exampleFr": "Y a-t-il de l'eau ?",
+      "_front": "czy",
+      "_examplePl": "Czy jest woda?",
+      "_itemType": "word"
+    },
+    "v_3_2_07": {
+      "back": "quel, quelle sorte de",
+      "exampleFr": "Quel est ce numéro ?",
+      "_front": "jaki",
+      "_examplePl": "Jaki to numer?",
+      "_itemType": "word"
+    },
+    "v_3_3_01": {
+      "back": "Bien sûr",
+      "exampleFr": "Peut-on s'asseoir ? — Bien sûr !",
+      "_front": "Oczywiście",
+      "_examplePl": "Czy można usiąść? — Oczywiście!",
+      "_itemType": "word"
+    },
+    "v_3_3_02": {
+      "back": "Pas de problème",
+      "exampleFr": "Pas de problème.",
+      "_front": "Nie ma problemu",
+      "_examplePl": "Nie ma problemu.",
+      "_itemType": "word"
+    },
+    "v_3_3_03": {
+      "back": "D'accord, ça va",
+      "exampleFr": "D'accord, merci.",
+      "_front": "W porządku",
+      "_examplePl": "W porządku, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_3_3_04": {
+      "back": "Super",
+      "exampleFr": "Super, merci !",
+      "_front": "Super",
+      "_examplePl": "Super, dziękuję!",
+      "_itemType": "word"
+    },
+    "v_3_3_05": {
+      "back": "Vraiment ?",
+      "exampleFr": "J'habite à Cracovie. — Vraiment ?",
+      "_front": "Naprawdę?",
+      "_examplePl": "Mieszkam w Krakowie. — Naprawdę?",
+      "_itemType": "word"
+    },
+    "v_3_3_06": {
+      "back": "Dommage",
+      "exampleFr": "Il n'y a pas d'eau. — Dommage.",
+      "_front": "Szkoda",
+      "_examplePl": "Nie ma wody. — Szkoda.",
+      "_itemType": "word"
+    },
+    "v_3_3_07": {
+      "back": "Peut-être",
+      "exampleFr": "Peut-être oui, peut-être non.",
+      "_front": "Może",
+      "_examplePl": "Może tak, może nie.",
+      "_itemType": "word"
+    },
+    "v_3_3_08": {
+      "back": "D'accord, marché conclu",
+      "exampleFr": "D'accord ! À bientôt !",
+      "_front": "Zgoda",
+      "_examplePl": "Zgoda! Do zobaczenia!",
+      "_itemType": "word"
+    },
+    "v_3_4_01": {
+      "back": "Au secours !",
+      "_front": "Pomocy!",
+      "_itemType": "phrase"
+    },
+    "v_3_4_02": {
+      "back": "Aidez-moi, s'il vous plaît !",
+      "_front": "Proszę mi pomóc!",
+      "_itemType": "phrase"
+    },
+    "v_3_4_03": {
+      "back": "Pouvez-vous m'aider ?",
+      "_front": "Czy może mi pan pomóc?",
+      "_itemType": "phrase"
+    },
+    "v_3_4_04": {
+      "back": "Parlez-vous anglais ?",
+      "_front": "Czy mówi pan po angielsku?",
+      "_itemType": "phrase"
+    },
+    "v_3_4_05": {
+      "back": "Pouvez-vous l'écrire ?",
+      "_front": "Może pan to napisać?",
+      "_itemType": "phrase"
+    },
+    "v_3_4_06": {
+      "back": "Je ne parle pas bien polonais",
+      "_front": "Nie mówię dobrze po polsku",
+      "_itemType": "phrase"
+    },
+    "v_3_4_07": {
+      "back": "police",
+      "exampleFr": "Où est la police ?",
+      "_front": "policja",
+      "_examplePl": "Gdzie jest policja?",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_3_1_01": {
+      "question": "Que veut dire « Poproszę… » ?",
+      "options": [
+        "Peut-on s'asseoir ?",
+        "Je voudrais…",
+        "toilettes"
+      ],
+      "explanation": "Poproszę… = Je voudrais…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je voudrais…"
+    },
+    "ex_3_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : woda = eau ; Poproszę… = Je voudrais… ; Gdzie jest…? = Où est… ? ; Czy jest…? = Y a-t-il… ?",
+      "pairs": [
+        {
+          "right": "eau"
+        },
+        {
+          "right": "Je voudrais…"
+        },
+        {
+          "right": "Où est… ?"
+        },
+        {
+          "right": "Y a-t-il… ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "woda",
+        "Poproszę…",
+        "Gdzie jest…?",
+        "Czy jest…?"
+      ]
+    },
+    "ex_3_1_03": {
+      "question": "Remets dans l'ordre : « Où sont les toilettes ? »",
+      "explanation": "Gdzie jest toaleta? = Où sont les toilettes ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest toaleta?"
+    },
+    "ex_3_1_04": {
+      "question": "Complète : Proszę usiąść ___. (« Asseyez-vous ici, s'il vous plaît. »)",
+      "options": [
+        "woda",
+        "toaleta",
+        "tutaj"
+      ],
+      "explanation": "tutaj = ici.",
+      "_type": "fill_blank",
+      "_correctAnswer": "tutaj"
+    },
+    "ex_3_1_05": {
+      "question": "Comment dit-on « toilettes » ?",
+      "options": [
+        "toaleta",
+        "Czy można usiąść?",
+        "Czy jest…?"
+      ],
+      "explanation": "toaleta = toilettes.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "toaleta"
+    },
+    "ex_3_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy jest woda? = Y a-t-il de l'eau ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest woda?"
+    },
+    "ex_3_2_01": {
+      "question": "Que veut dire « jaki » ?",
+      "options": [
+        "Combien ça coûte ?",
+        "quel, quelle sorte de",
+        "quoi, que"
+      ],
+      "explanation": "jaki = quel, quelle sorte de.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "quel, quelle sorte de"
+    },
+    "ex_3_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : co = quoi, que ; Ile to kosztuje? = Combien ça coûte ? ; jak = comment ; czy = est-ce que.",
+      "pairs": [
+        {
+          "right": "quoi, que"
+        },
+        {
+          "right": "Combien ça coûte ?"
+        },
+        {
+          "right": "comment"
+        },
+        {
+          "right": "est-ce que"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "co",
+        "Ile to kosztuje?",
+        "jak",
+        "czy"
+      ]
+    },
+    "ex_3_2_03": {
+      "question": "Comment dit-on « où » ?",
+      "options": [
+        "jak",
+        "czy",
+        "gdzie"
+      ],
+      "explanation": "gdzie = où.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "gdzie"
+    },
+    "ex_3_2_04": {
+      "question": "Remets dans l'ordre : « Où sont les toilettes ? »",
+      "explanation": "Gdzie jest toaleta? = Où sont les toilettes ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest toaleta?"
+    },
+    "ex_3_2_05": {
+      "question": "Comment dit-on « quoi, que » ?",
+      "options": [
+        "co",
+        "Ile to kosztuje?",
+        "kto"
+      ],
+      "explanation": "co = quoi, que.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "co"
+    },
+    "ex_3_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : gdzie = où ; Ile to kosztuje? = Combien ça coûte ? ; jak = comment ; czy = est-ce que.",
+      "pairs": [
+        {
+          "right": "où"
+        },
+        {
+          "right": "Combien ça coûte ?"
+        },
+        {
+          "right": "comment"
+        },
+        {
+          "right": "est-ce que"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "gdzie",
+        "Ile to kosztuje?",
+        "jak",
+        "czy"
+      ]
+    },
+    "ex_3_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Co to jest? = Qu'est-ce que c'est ?",
+      "_type": "word_order",
+      "_correctAnswer": "Co to jest?"
+    },
+    "ex_3_3_01": {
+      "question": "Que veut dire « W porządku » ?",
+      "options": [
+        "Dommage",
+        "D'accord, ça va",
+        "Super"
+      ],
+      "explanation": "W porządku = D'accord, ça va.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "D'accord, ça va"
+    },
+    "ex_3_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Oczywiście = Bien sûr ; Nie ma problemu = Pas de problème ; Super = Super ; Może = Peut-être.",
+      "pairs": [
+        {
+          "right": "Bien sûr"
+        },
+        {
+          "right": "Pas de problème"
+        },
+        {
+          "right": "Super"
+        },
+        {
+          "right": "Peut-être"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Oczywiście",
+        "Nie ma problemu",
+        "Super",
+        "Może"
+      ]
+    },
+    "ex_3_3_03": {
+      "question": "Remets dans l'ordre : « D'accord, merci. »",
+      "explanation": "W porządku, dziękuję. = D'accord, merci.",
+      "_type": "word_order",
+      "_correctAnswer": "W porządku, dziękuję."
+    },
+    "ex_3_3_04": {
+      "question": "Complète : Czy można usiąść? — ___! (« Peut-on s'asseoir ? — Bien sûr ! »)",
+      "options": [
+        "problemu",
+        "porządku",
+        "Oczywiście"
+      ],
+      "explanation": "Oczywiście = Bien sûr.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Oczywiście"
+    },
+    "ex_3_3_05": {
+      "question": "Comment dit-on « Super » ?",
+      "options": [
+        "Super",
+        "Szkoda",
+        "Zgoda"
+      ],
+      "explanation": "Super = Super.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Super"
+    },
+    "ex_3_3_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Nie ma problemu. = Pas de problème.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie ma problemu."
+    },
+    "ex_3_4_01": {
+      "question": "Que veut dire « policja » ?",
+      "options": [
+        "Au secours !",
+        "police",
+        "Pouvez-vous m'aider ?"
+      ],
+      "explanation": "policja = police.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "police"
+    },
+    "ex_3_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Pomocy! = Au secours ! ; Proszę mi pomóc! = Aidez-moi, s'il vous plaît ! ; Czy może mi pan pomóc? = Pouvez-vous m'aider ? ; Czy mówi pan po angielsku? = Parlez-vous anglais ?",
+      "pairs": [
+        {
+          "right": "Au secours !"
+        },
+        {
+          "right": "Aidez-moi, s'il vous plaît !"
+        },
+        {
+          "right": "Pouvez-vous m'aider ?"
+        },
+        {
+          "right": "Parlez-vous anglais ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Pomocy!",
+        "Proszę mi pomóc!",
+        "Czy może mi pan pomóc?",
+        "Czy mówi pan po angielsku?"
+      ]
+    },
+    "ex_3_4_03": {
+      "question": "Comment dit-on « Aidez-moi, s'il vous plaît ! » ?",
+      "options": [
+        "Czy mówi pan po angielsku?",
+        "Nie mówię dobrze po polsku",
+        "Proszę mi pomóc!"
+      ],
+      "explanation": "Proszę mi pomóc! = Aidez-moi, s'il vous plaît !",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Proszę mi pomóc!"
+    },
+    "ex_3_4_04": {
+      "question": "Remets dans l'ordre : « Pouvez-vous m'aider ? »",
+      "explanation": "Czy może mi pan pomóc? = Pouvez-vous m'aider ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy może mi pan pomóc?"
+    },
+    "ex_3_4_05": {
+      "question": "Comment dit-on « Au secours ! » ?",
+      "options": [
+        "Pomocy!",
+        "Czy może mi pan pomóc?",
+        "Może pan to napisać?"
+      ],
+      "explanation": "Pomocy! = Au secours !",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Pomocy!"
+    },
+    "ex_3_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Pomocy! = Au secours ! ; Czy mówi pan po angielsku? = Parlez-vous anglais ? ; Może pan to napisać? = Pouvez-vous l'écrire ? ; Nie mówię dobrze po polsku = Je ne parle pas bien polonais.",
+      "pairs": [
+        {
+          "right": "Au secours !"
+        },
+        {
+          "right": "Parlez-vous anglais ?"
+        },
+        {
+          "right": "Pouvez-vous l'écrire ?"
+        },
+        {
+          "right": "Je ne parle pas bien polonais"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Pomocy!",
+        "Czy mówi pan po angielsku?",
+        "Może pan to napisać?",
+        "Nie mówię dobrze po polsku"
+      ]
+    },
+    "ex_3_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Proszę mi pomóc! = Aidez-moi, s'il vous plaît !",
+      "_type": "word_order",
+      "_correctAnswer": "Proszę mi pomóc!"
+    }
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "lessons": {
+    "lesson_18_1": {
+      "title": "Prendre rendez-vous",
+      "description": "Fixer, déplacer ou annuler un rendez-vous."
+    },
+    "lesson_18_2": {
+      "title": "Le corps : où as-tu mal ?",
+      "description": "Dire où l'on a mal. On apprend directement « Boli mnie głowa. » puis on remplace le mot."
+    },
+    "lesson_18_3": {
+      "title": "À la pharmacie",
+      "description": "Demander un médicament et décrire un petit problème de santé."
+    },
+    "lesson_18_4": {
+      "title": "Maladies courantes",
+      "description": "Dire qu'on est malade ou fatigué."
+    },
+    "lesson_18_5": {
+      "title": "Chez le médecin",
+      "description": "Dire qu'on se sent mal et comprendre les questions de base. Faire relire par un locuteur natif."
+    },
+    "lesson_18_6": {
+      "title": "Expliquer un problème",
+      "description": "Dire que quelque chose est cassé, perdu ou ne marche pas."
+    },
+    "lesson_18_7": {
+      "title": "Urgences",
+      "description": "Comprendre les mots-clés en cas d'urgence. Le numéro d'urgence européen est le 112."
+    }
+  },
+  "vocab": {
+    "v_18_1_01": {
+      "back": "visite, rendez-vous",
+      "exampleFr": "J'ai rendez-vous demain.",
+      "endingNote": "Ce qu'on a : l'accusatif\nwizyta → wizyt{ę}",
+      "_front": "wizyta",
+      "_examplePl": "Mam wizytę jutro.",
+      "_itemType": "word"
+    },
+    "v_18_1_02": {
+      "back": "Je voudrais prendre rendez-vous",
+      "exampleFr": "Je voudrais prendre rendez-vous.",
+      "_front": "Chciałbym się umówić",
+      "_examplePl": "Chciałbym się umówić na wizytę.",
+      "_itemType": "word"
+    },
+    "v_18_1_03": {
+      "back": "créneau, date",
+      "exampleFr": "Y a-t-il un créneau libre ?",
+      "_front": "termin",
+      "_examplePl": "Czy jest wolny termin?",
+      "_itemType": "word"
+    },
+    "v_18_1_04": {
+      "back": "Est-ce que ça peut être… ?",
+      "exampleFr": "Est-ce que demain matin est possible ?",
+      "_front": "Czy może być…?",
+      "_examplePl": "Czy może być jutro rano?",
+      "_itemType": "word"
+    },
+    "v_18_1_05": {
+      "back": "Ça me convient",
+      "exampleFr": "Lundi me convient.",
+      "endingNote": "Le datif : « à moi »\nja → {mi} · Pasuje mi = « ça me convient »",
+      "_front": "Pasuje mi",
+      "_examplePl": "W poniedziałek mi pasuje.",
+      "_itemType": "word"
+    },
+    "v_18_1_06": {
+      "back": "reporter",
+      "exampleFr": "Je dois reporter le rendez-vous.",
+      "_front": "przełożyć",
+      "_examplePl": "Muszę przełożyć wizytę.",
+      "_itemType": "word"
+    },
+    "v_18_1_07": {
+      "back": "annuler",
+      "exampleFr": "Je dois annuler la réunion.",
+      "_front": "odwołać",
+      "_examplePl": "Muszę odwołać spotkanie.",
+      "_itemType": "word"
+    },
+    "v_18_2_01": {
+      "back": "J'ai mal à la tête.",
+      "_front": "Boli mnie głowa.",
+      "_itemType": "phrase"
+    },
+    "v_18_2_02": {
+      "back": "main, bras",
+      "exampleFr": "J'ai mal à la main.",
+      "_front": "ręka",
+      "_examplePl": "Boli mnie ręka.",
+      "_itemType": "word"
+    },
+    "v_18_2_03": {
+      "back": "jambe, pied",
+      "exampleFr": "J'ai mal à la jambe.",
+      "_front": "noga",
+      "_examplePl": "Boli mnie noga.",
+      "_itemType": "word"
+    },
+    "v_18_2_04": {
+      "back": "dent",
+      "exampleFr": "J'ai mal à une dent.",
+      "_front": "ząb",
+      "_examplePl": "Boli mnie ząb.",
+      "_itemType": "word"
+    },
+    "v_18_2_05": {
+      "back": "ventre",
+      "exampleFr": "J'ai mal au ventre.",
+      "_front": "brzuch",
+      "_examplePl": "Boli mnie brzuch.",
+      "_itemType": "word"
+    },
+    "v_18_2_06": {
+      "back": "dos",
+      "exampleFr": "J'ai mal au dos.",
+      "_front": "plecy",
+      "_examplePl": "Bolą mnie plecy.",
+      "_itemType": "word"
+    },
+    "v_18_2_07": {
+      "back": "gorge",
+      "exampleFr": "J'ai mal à la gorge.",
+      "_front": "gardło",
+      "_examplePl": "Boli mnie gardło.",
+      "_itemType": "word"
+    },
+    "v_18_2_08": {
+      "back": "cœur",
+      "exampleFr": "J'ai mal au cœur (au niveau du cœur).",
+      "_front": "serce",
+      "_examplePl": "Boli mnie serce.",
+      "_itemType": "word"
+    },
+    "v_18_3_01": {
+      "back": "médicament",
+      "exampleFr": "J'ai besoin d'un médicament.",
+      "endingNote": "Après « potrzebować » : le génitif\nlekarstwo → lekarstw{a}",
+      "_front": "lekarstwo",
+      "_examplePl": "Potrzebuję lekarstwa.",
+      "_itemType": "word"
+    },
+    "v_18_3_02": {
+      "back": "ordonnance",
+      "exampleFr": "Est-ce sur ordonnance ?",
+      "endingNote": "« na » + accusatif : ce pour quoi c'est prévu\nrecepta → recept{ę}",
+      "_front": "recepta",
+      "_examplePl": "Czy to jest na receptę?",
+      "_itemType": "word"
+    },
+    "v_18_3_03": {
+      "back": "douleur",
+      "exampleFr": "J'ai mal à la tête.",
+      "_front": "ból",
+      "_examplePl": "Mam ból głowy.",
+      "_itemType": "word"
+    },
+    "v_18_3_04": {
+      "back": "comprimés",
+      "exampleFr": "Je voudrais des comprimés contre le mal de tête.",
+      "_front": "tabletki",
+      "_examplePl": "Poproszę tabletki na ból głowy.",
+      "_itemType": "word"
+    },
+    "v_18_3_05": {
+      "back": "rhume",
+      "exampleFr": "J'ai un rhume.",
+      "_front": "przeziębienie",
+      "_examplePl": "Mam przeziębienie.",
+      "_itemType": "word"
+    },
+    "v_18_3_06": {
+      "back": "fièvre",
+      "exampleFr": "J'ai de la fièvre.",
+      "endingNote": "Ce qu'on a : l'accusatif\ngorączka → gorączk{ę}",
+      "_front": "gorączka",
+      "_examplePl": "Mam gorączkę.",
+      "_itemType": "word"
+    },
+    "v_18_3_07": {
+      "back": "vitamines",
+      "exampleFr": "Je voudrais des vitamines.",
+      "_front": "witaminy",
+      "_examplePl": "Poproszę witaminy.",
+      "_itemType": "word"
+    },
+    "v_18_4_01": {
+      "back": "en bonne santé",
+      "exampleFr": "Aujourd'hui, je suis en bonne santé.",
+      "_front": "zdrowy",
+      "_examplePl": "Dzisiaj jestem zdrowy.",
+      "_itemType": "word"
+    },
+    "v_18_4_02": {
+      "back": "toux",
+      "exampleFr": "J'ai de la toux.",
+      "_front": "kaszel",
+      "_examplePl": "Mam kaszel.",
+      "_itemType": "word"
+    },
+    "v_18_4_03": {
+      "back": "nez qui coule",
+      "exampleFr": "J'ai le nez qui coule.",
+      "_front": "katar",
+      "_examplePl": "Mam katar.",
+      "_itemType": "word"
+    },
+    "v_18_4_04": {
+      "back": "grippe",
+      "exampleFr": "J'ai la grippe.",
+      "endingNote": "Ce qu'on a : l'accusatif\ngrypa → gryp{ę}",
+      "_front": "grypa",
+      "_examplePl": "Mam grypę.",
+      "_itemType": "word"
+    },
+    "v_18_4_05": {
+      "back": "fatigué",
+      "exampleFr": "Je suis très fatigué.",
+      "_front": "zmęczony",
+      "_examplePl": "Jestem bardzo zmęczony.",
+      "_itemType": "word"
+    },
+    "v_18_4_06": {
+      "back": "sirop",
+      "exampleFr": "Je voudrais du sirop.",
+      "_front": "syrop",
+      "_examplePl": "Poproszę syrop.",
+      "_itemType": "word"
+    },
+    "v_18_4_07": {
+      "back": "arrêt maladie",
+      "exampleFr": "J'ai besoin d'un arrêt maladie.",
+      "endingNote": "Après « potrzebować » : le génitif\nzwolnienie → zwolnieni{a}",
+      "_front": "zwolnienie",
+      "_examplePl": "Potrzebuję zwolnienia.",
+      "_itemType": "word"
+    },
+    "v_18_5_01": {
+      "back": "médecin",
+      "exampleFr": "J'ai besoin d'un médecin.",
+      "endingNote": "Après « potrzebować » : le génitif\nlekarz → lekarz{a}",
+      "_front": "lekarz",
+      "_examplePl": "Potrzebuję lekarza.",
+      "_itemType": "word"
+    },
+    "v_18_5_02": {
+      "back": "urgences, ambulance",
+      "exampleFr": "Appelez les urgences, s'il vous plaît.",
+      "_front": "pogotowie",
+      "_examplePl": "Proszę zadzwonić po pogotowie.",
+      "_itemType": "word"
+    },
+    "v_18_5_03": {
+      "back": "Je me sens mal",
+      "_front": "Źle się czuję",
+      "_itemType": "phrase"
+    },
+    "v_18_5_04": {
+      "back": "malade",
+      "exampleFr": "Je suis malade.",
+      "endingNote": "L'adjectif suit le genre de la personne\nchora (f) → chor{y} (m)",
+      "_front": "chory / chora",
+      "_examplePl": "Jestem chory.",
+      "_itemType": "word"
+    },
+    "v_18_5_05": {
+      "back": "assurance",
+      "exampleFr": "J'ai une assurance.",
+      "_front": "ubezpieczenie",
+      "_examplePl": "Mam ubezpieczenie.",
+      "_itemType": "word"
+    },
+    "v_18_5_06": {
+      "back": "Je suis allergique à…",
+      "_front": "Jestem uczulony / uczulona na…",
+      "_itemType": "phrase"
+    },
+    "v_18_5_07": {
+      "back": "Où avez-vous mal ?",
+      "exampleFr": "Où avez-vous mal, Monsieur ?",
+      "_front": "Gdzie boli?",
+      "_examplePl": "Gdzie pana boli?",
+      "_itemType": "word"
+    },
+    "v_18_6_01": {
+      "back": "problème",
+      "exampleFr": "J'ai un problème.",
+      "_front": "problem",
+      "_examplePl": "Mam problem.",
+      "_itemType": "word"
+    },
+    "v_18_6_02": {
+      "back": "ne marche pas",
+      "exampleFr": "Le Wi-Fi ne marche pas.",
+      "_front": "nie działa",
+      "_examplePl": "Wi-Fi nie działa.",
+      "_itemType": "word"
+    },
+    "v_18_6_03": {
+      "back": "cassé, en panne",
+      "exampleFr": "Le téléphone est cassé.",
+      "_front": "zepsuty",
+      "_examplePl": "Telefon jest zepsuty.",
+      "_itemType": "word"
+    },
+    "v_18_6_04": {
+      "back": "portefeuille",
+      "exampleFr": "Où est mon portefeuille ?",
+      "_front": "portfel",
+      "_examplePl": "Gdzie jest mój portfel?",
+      "_itemType": "word"
+    },
+    "v_18_6_05": {
+      "back": "perdre",
+      "exampleFr": "J'ai perdu mon portefeuille.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nzgubić → zgubi{łem} (m) · zgubi{łam} (f)",
+      "_front": "zgubić",
+      "_examplePl": "Zgubiłem portfel.",
+      "_itemType": "word"
+    },
+    "v_18_6_06": {
+      "back": "passeport",
+      "exampleFr": "Je n'ai pas mon passeport.",
+      "endingNote": "Après « nie mam / nie ma » : le génitif\npaszport → paszport{u}",
+      "_front": "paszport",
+      "_examplePl": "Nie mam paszportu.",
+      "_itemType": "word"
+    },
+    "v_18_6_07": {
+      "back": "Que s'est-il passé ?",
+      "exampleFr": "Que s'est-il passé ?",
+      "_front": "Co się stało?",
+      "_examplePl": "Co się stało?",
+      "_itemType": "word"
+    },
+    "v_18_7_01": {
+      "back": "accident",
+      "exampleFr": "Il y a un accident.",
+      "_front": "wypadek",
+      "_examplePl": "Jest wypadek.",
+      "_itemType": "word"
+    },
+    "v_18_7_02": {
+      "back": "pompiers",
+      "exampleFr": "Appelez les pompiers, s'il vous plaît.",
+      "endingNote": "Après « zadzwonić po » : l'accusatif\nstraż pożarna → pożarn{ą}",
+      "_front": "straż pożarna",
+      "_examplePl": "Proszę zadzwonić po straż pożarną.",
+      "_itemType": "word"
+    },
+    "v_18_7_03": {
+      "back": "numéro d'urgence",
+      "exampleFr": "Le 112 est le numéro d'urgence.",
+      "_front": "numer alarmowy",
+      "_examplePl": "Sto dwanaście to numer alarmowy.",
+      "_itemType": "word"
+    },
+    "v_18_7_04": {
+      "back": "voler (dérober)",
+      "exampleFr": "On m'a volé mon portefeuille.",
+      "endingNote": "« On m'a volé » : verbe au pluriel + datif\nukraść → ukra{dli} · ja → {mi} (à moi)",
+      "_front": "ukraść",
+      "_examplePl": "Ukradli mi portfel.",
+      "_itemType": "word"
+    },
+    "v_18_7_05": {
+      "back": "Attention !",
+      "exampleFr": "Attention !",
+      "_front": "Uwaga!",
+      "_examplePl": "Uwaga!",
+      "_itemType": "word"
+    },
+    "v_18_7_06": {
+      "back": "appeler (secours)",
+      "exampleFr": "Appelez la police, s'il vous plaît.",
+      "_front": "wezwać",
+      "_examplePl": "Proszę wezwać policję.",
+      "_itemType": "word"
+    },
+    "v_18_7_07": {
+      "back": "incendie",
+      "exampleFr": "Il y a un incendie.",
+      "_front": "pożar",
+      "_examplePl": "Jest pożar.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_18_1_01": {
+      "question": "Que veut dire « Czy może być…? » ?",
+      "options": [
+        "annuler",
+        "Est-ce que ça peut être… ?",
+        "Ça me convient"
+      ],
+      "explanation": "Czy może być…? = Est-ce que ça peut être… ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Est-ce que ça peut être… ?"
+    },
+    "ex_18_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Chciałbym się umówić = Je voudrais prendre rendez-vous ; Czy może być…? = Est-ce que ça peut être… ? ; Pasuje mi = Ça me convient ; przełożyć = reporter.",
+      "pairs": [
+        {
+          "right": "Je voudrais prendre rendez-vous"
+        },
+        {
+          "right": "Est-ce que ça peut être… ?"
+        },
+        {
+          "right": "Ça me convient"
+        },
+        {
+          "right": "reporter"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Chciałbym się umówić",
+        "Czy może być…?",
+        "Pasuje mi",
+        "przełożyć"
+      ]
+    },
+    "ex_18_1_03": {
+      "question": "Complète : Czy jest wolny ___? (« Y a-t-il un créneau libre ? »)",
+      "options": [
+        "wizytę",
+        "pasuje",
+        "termin"
+      ],
+      "explanation": "termin = créneau, date.",
+      "_type": "fill_blank",
+      "_correctAnswer": "termin"
+    },
+    "ex_18_1_04": {
+      "question": "Remets dans l'ordre : « J'ai rendez-vous demain. »",
+      "explanation": "Mam wizytę jutro. = J'ai rendez-vous demain.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam wizytę jutro."
+    },
+    "ex_18_1_05": {
+      "question": "Comment dit-on « Ça me convient » ?",
+      "options": [
+        "Pasuje mi",
+        "odwołać",
+        "Chciałbym się umówić"
+      ],
+      "explanation": "Pasuje mi = Ça me convient.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Pasuje mi"
+    },
+    "ex_18_1_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🩺 = wizyta ; 📅 = Chciałbym się umówić ; 🗓️ = termin ; ❌ = odwołać.",
+      "pairs": [
+        {
+          "right": "wizyta"
+        },
+        {
+          "right": "Chciałbym się umówić"
+        },
+        {
+          "right": "termin"
+        },
+        {
+          "right": "odwołać"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🩺",
+        "📅",
+        "🗓️",
+        "❌"
+      ]
+    },
+    "ex_18_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Chciałbym się umówić na wizytę. = Je voudrais prendre rendez-vous.",
+      "_type": "word_order",
+      "_correctAnswer": "Chciałbym się umówić na wizytę."
+    },
+    "ex_18_2_01": {
+      "question": "Que veut dire « brzuch » ?",
+      "options": [
+        "cœur",
+        "ventre",
+        "dos"
+      ],
+      "explanation": "brzuch = ventre.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ventre"
+    },
+    "ex_18_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Boli mnie głowa. = J'ai mal à la tête. ; ręka = main, bras ; noga = jambe, pied ; ząb = dent.",
+      "pairs": [
+        {
+          "right": "J'ai mal à la tête."
+        },
+        {
+          "right": "main, bras"
+        },
+        {
+          "right": "jambe, pied"
+        },
+        {
+          "right": "dent"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Boli mnie głowa.",
+        "ręka",
+        "noga",
+        "ząb"
+      ]
+    },
+    "ex_18_2_03": {
+      "question": "Remets dans l'ordre : « J'ai mal à une dent. »",
+      "explanation": "Boli mnie ząb. = J'ai mal à une dent.",
+      "_type": "word_order",
+      "_correctAnswer": "Boli mnie ząb."
+    },
+    "ex_18_2_04": {
+      "question": "Complète : Boli mnie ___. (« J'ai mal au ventre. »)",
+      "options": [
+        "ręka",
+        "noga",
+        "brzuch"
+      ],
+      "explanation": "brzuch = ventre.",
+      "_type": "fill_blank",
+      "_correctAnswer": "brzuch"
+    },
+    "ex_18_2_05": {
+      "question": "Comment dit-on « dos » ?",
+      "options": [
+        "plecy",
+        "serce",
+        "ręka"
+      ],
+      "explanation": "plecy = dos.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "plecy"
+    },
+    "ex_18_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Boli mnie głowa. = J'ai mal à la tête.",
+      "_type": "word_order",
+      "_correctAnswer": "Boli mnie głowa."
+    },
+    "ex_18_3_01": {
+      "question": "Que veut dire « ból » ?",
+      "options": [
+        "comprimés",
+        "douleur",
+        "fièvre"
+      ],
+      "explanation": "ból = douleur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "douleur"
+    },
+    "ex_18_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : lekarstwo = médicament ; ból = douleur ; tabletki = comprimés ; przeziębienie = rhume.",
+      "pairs": [
+        {
+          "right": "médicament"
+        },
+        {
+          "right": "douleur"
+        },
+        {
+          "right": "comprimés"
+        },
+        {
+          "right": "rhume"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "lekarstwo",
+        "ból",
+        "tabletki",
+        "przeziębienie"
+      ]
+    },
+    "ex_18_3_03": {
+      "question": "Complète : Potrzebuję ___. (« J'ai besoin d'un médicament. »)",
+      "options": [
+        "receptę",
+        "ból",
+        "lekarstwa"
+      ],
+      "explanation": "lekarstwo = médicament. Dans « Potrzebuję lekarstwa. », la forme est « lekarstwa ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "lekarstwa"
+    },
+    "ex_18_3_04": {
+      "question": "Remets dans l'ordre : « Est-ce sur ordonnance ? »",
+      "explanation": "Czy to jest na receptę? = Est-ce sur ordonnance ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy to jest na receptę?"
+    },
+    "ex_18_3_05": {
+      "question": "Comment dit-on « comprimés » ?",
+      "options": [
+        "tabletki",
+        "gorączka",
+        "lekarstwo"
+      ],
+      "explanation": "tabletki = comprimés.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "tabletki"
+    },
+    "ex_18_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🧴 = lekarstwo ; 📄 = recepta ; 🌡️ = gorączka ; 🍊 = witaminy.",
+      "pairs": [
+        {
+          "right": "lekarstwo"
+        },
+        {
+          "right": "recepta"
+        },
+        {
+          "right": "gorączka"
+        },
+        {
+          "right": "witaminy"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🧴",
+        "📄",
+        "🌡️",
+        "🍊"
+      ]
+    },
+    "ex_18_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mam ból głowy. = J'ai mal à la tête.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam ból głowy."
+    },
+    "ex_18_4_01": {
+      "question": "Que veut dire « grypa » ?",
+      "options": [
+        "arrêt maladie",
+        "grippe",
+        "fatigué"
+      ],
+      "explanation": "grypa = grippe.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "grippe"
+    },
+    "ex_18_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : katar = nez qui coule ; grypa = grippe ; zmęczony = fatigué ; syrop = sirop.",
+      "pairs": [
+        {
+          "right": "nez qui coule"
+        },
+        {
+          "right": "grippe"
+        },
+        {
+          "right": "fatigué"
+        },
+        {
+          "right": "sirop"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "katar",
+        "grypa",
+        "zmęczony",
+        "syrop"
+      ]
+    },
+    "ex_18_4_03": {
+      "question": "Complète : Mam ___. (« J'ai de la toux. »)",
+      "options": [
+        "zdrowy",
+        "katar",
+        "kaszel"
+      ],
+      "explanation": "kaszel = toux.",
+      "_type": "fill_blank",
+      "_correctAnswer": "kaszel"
+    },
+    "ex_18_4_04": {
+      "question": "Remets dans l'ordre : « Aujourd'hui, je suis en bonne santé. »",
+      "explanation": "Dzisiaj jestem zdrowy. = Aujourd'hui, je suis en bonne santé.",
+      "_type": "word_order",
+      "_correctAnswer": "Dzisiaj jestem zdrowy."
+    },
+    "ex_18_4_05": {
+      "question": "Comment dit-on « fatigué » ?",
+      "options": [
+        "zmęczony",
+        "zwolnienie",
+        "kaszel"
+      ],
+      "explanation": "zmęczony = fatigué.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "zmęczony"
+    },
+    "ex_18_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 💪 = zdrowy ; 😷 = kaszel ; 🤧 = katar ; 📝 = zwolnienie.",
+      "pairs": [
+        {
+          "right": "zdrowy"
+        },
+        {
+          "right": "kaszel"
+        },
+        {
+          "right": "katar"
+        },
+        {
+          "right": "zwolnienie"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "💪",
+        "😷",
+        "🤧",
+        "📝"
+      ]
+    },
+    "ex_18_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jestem bardzo zmęczony. = Je suis très fatigué.",
+      "_type": "word_order",
+      "_correctAnswer": "Jestem bardzo zmęczony."
+    },
+    "ex_18_5_01": {
+      "question": "Que veut dire « Gdzie boli? » ?",
+      "options": [
+        "Je me sens mal",
+        "Où avez-vous mal ?",
+        "médecin"
+      ],
+      "explanation": "Gdzie boli? = Où avez-vous mal ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Où avez-vous mal ?"
+    },
+    "ex_18_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : lekarz = médecin ; pogotowie = urgences, ambulance ; chory / chora = malade ; Jestem uczulony / uczulona na… = Je suis allergique à…",
+      "pairs": [
+        {
+          "right": "médecin"
+        },
+        {
+          "right": "urgences, ambulance"
+        },
+        {
+          "right": "malade"
+        },
+        {
+          "right": "Je suis allergique à…"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "lekarz",
+        "pogotowie",
+        "chory / chora",
+        "Jestem uczulony / uczulona na…"
+      ]
+    },
+    "ex_18_5_03": {
+      "question": "Complète : Potrzebuję ___. (« J'ai besoin d'un médecin. »)",
+      "options": [
+        "pogotowie",
+        "ubezpieczenie",
+        "lekarza"
+      ],
+      "explanation": "lekarz = médecin. Dans « Potrzebuję lekarza. », la forme est « lekarza ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "lekarza"
+    },
+    "ex_18_5_04": {
+      "question": "Remets dans l'ordre : « Je me sens mal »",
+      "explanation": "Źle się czuję = Je me sens mal.",
+      "_type": "word_order",
+      "_correctAnswer": "Źle się czuję"
+    },
+    "ex_18_5_05": {
+      "question": "Comment dit-on « médecin » ?",
+      "options": [
+        "lekarz",
+        "Źle się czuję",
+        "ubezpieczenie"
+      ],
+      "explanation": "lekarz = médecin.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "lekarz"
+    },
+    "ex_18_5_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🤒 = Źle się czuję ; 😷 = chory / chora ; 🪪 = ubezpieczenie ; 🌼 = Jestem uczulony / uczulona na…",
+      "pairs": [
+        {
+          "right": "Źle się czuję"
+        },
+        {
+          "right": "chory / chora"
+        },
+        {
+          "right": "ubezpieczenie"
+        },
+        {
+          "right": "Jestem uczulony / uczulona na…"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🤒",
+        "😷",
+        "🪪",
+        "🌼"
+      ]
+    },
+    "ex_18_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Proszę zadzwonić po pogotowie. = Appelez les urgences, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Proszę zadzwonić po pogotowie."
+    },
+    "ex_18_6_01": {
+      "question": "Que veut dire « problem » ?",
+      "options": [
+        "ne marche pas",
+        "problème",
+        "portefeuille"
+      ],
+      "explanation": "problem = problème.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "problème"
+    },
+    "ex_18_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : problem = problème ; nie działa = ne marche pas ; zepsuty = cassé, en panne ; zgubić = perdre.",
+      "pairs": [
+        {
+          "right": "problème"
+        },
+        {
+          "right": "ne marche pas"
+        },
+        {
+          "right": "cassé, en panne"
+        },
+        {
+          "right": "perdre"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "problem",
+        "nie działa",
+        "zepsuty",
+        "zgubić"
+      ]
+    },
+    "ex_18_6_03": {
+      "question": "Complète : Mam ___. (« J'ai un problème. »)",
+      "options": [
+        "działa",
+        "zepsuty",
+        "problem"
+      ],
+      "explanation": "problem = problème.",
+      "_type": "fill_blank",
+      "_correctAnswer": "problem"
+    },
+    "ex_18_6_04": {
+      "question": "Remets dans l'ordre : « Que s'est-il passé ? »",
+      "explanation": "Co się stało? = Que s'est-il passé ?",
+      "_type": "word_order",
+      "_correctAnswer": "Co się stało?"
+    },
+    "ex_18_6_05": {
+      "question": "Comment dit-on « ne marche pas » ?",
+      "options": [
+        "nie działa",
+        "portfel",
+        "paszport"
+      ],
+      "explanation": "nie działa = ne marche pas.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "nie działa"
+    },
+    "ex_18_6_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 👛 = portfel ; 😟 = zgubić ; 🛂 = paszport ; ❓ = Co się stało?",
+      "pairs": [
+        {
+          "right": "portfel"
+        },
+        {
+          "right": "zgubić"
+        },
+        {
+          "right": "paszport"
+        },
+        {
+          "right": "Co się stało?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "👛",
+        "😟",
+        "🛂",
+        "❓"
+      ]
+    },
+    "ex_18_6_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wi-Fi nie działa. = Le Wi-Fi ne marche pas.",
+      "_type": "word_order",
+      "_correctAnswer": "Wi-Fi nie działa."
+    },
+    "ex_18_7_01": {
+      "question": "Que veut dire « wezwać » ?",
+      "options": [
+        "incendie",
+        "appeler (secours)",
+        "pompiers"
+      ],
+      "explanation": "wezwać = appeler (secours).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "appeler (secours)"
+    },
+    "ex_18_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wypadek = accident ; Uwaga! = Attention ! ; wezwać = appeler (secours) ; pożar = incendie.",
+      "pairs": [
+        {
+          "right": "accident"
+        },
+        {
+          "right": "Attention !"
+        },
+        {
+          "right": "appeler (secours)"
+        },
+        {
+          "right": "incendie"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wypadek",
+        "Uwaga!",
+        "wezwać",
+        "pożar"
+      ]
+    },
+    "ex_18_7_03": {
+      "question": "Complète : Jest ___. (« Il y a un accident. »)",
+      "options": [
+        "alarmowy",
+        "Ukradli",
+        "wypadek"
+      ],
+      "explanation": "wypadek = accident.",
+      "_type": "fill_blank",
+      "_correctAnswer": "wypadek"
+    },
+    "ex_18_7_04": {
+      "question": "Remets dans l'ordre : « Le 112 est le numéro d'urgence. »",
+      "explanation": "Sto dwanaście to numer alarmowy. = Le 112 est le numéro d'urgence.",
+      "_type": "word_order",
+      "_correctAnswer": "Sto dwanaście to numer alarmowy."
+    },
+    "ex_18_7_05": {
+      "question": "Comment dit-on « incendie » ?",
+      "options": [
+        "pożar",
+        "straż pożarna",
+        "ukraść"
+      ],
+      "explanation": "pożar = incendie.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "pożar"
+    },
+    "ex_18_7_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🚒 = straż pożarna ; 📞 = numer alarmowy ; 🦹 = ukraść ; ⚠️ = Uwaga!",
+      "pairs": [
+        {
+          "right": "straż pożarna"
+        },
+        {
+          "right": "numer alarmowy"
+        },
+        {
+          "right": "ukraść"
+        },
+        {
+          "right": "Uwaga!"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🚒",
+        "📞",
+        "🦹",
+        "⚠️"
+      ]
+    },
+    "ex_18_7_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Proszę zadzwonić po straż pożarną. = Appelez les pompiers, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Proszę zadzwonić po straż pożarną."
+    }
+  }
+}

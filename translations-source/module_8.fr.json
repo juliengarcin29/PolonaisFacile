@@ -1,0 +1,873 @@
+{
+  "lessons": {
+    "lesson_8_1": {
+      "title": "Le petit-déjeuner",
+      "description": "Commander ou parler d'un petit-déjeuner."
+    },
+    "lesson_8_2": {
+      "title": "Plats polonais",
+      "description": "Reconnaître et commander les plats typiques."
+    },
+    "lesson_8_3": {
+      "title": "Aliments de base",
+      "description": "Nommer les aliments de base et dire son régime."
+    },
+    "lesson_8_4": {
+      "title": "Fruits et légumes",
+      "description": "Nommer les fruits et légumes courants."
+    },
+    "lesson_8_5": {
+      "title": "Les goûts",
+      "description": "Décrire le goût d'un aliment."
+    },
+    "lesson_8_6": {
+      "title": "Faire les courses",
+      "description": "Acheter des produits courants en quantité."
+    }
+  },
+  "vocab": {
+    "v_8_1_01": {
+      "back": "beurre",
+      "exampleFr": "Je voudrais du beurre.",
+      "_front": "masło",
+      "_examplePl": "Poproszę masło.",
+      "_itemType": "word"
+    },
+    "v_8_1_02": {
+      "back": "yaourt",
+      "exampleFr": "Je voudrais un yaourt.",
+      "_front": "jogurt",
+      "_examplePl": "Poproszę jogurt.",
+      "_itemType": "word"
+    },
+    "v_8_1_03": {
+      "back": "miel",
+      "exampleFr": "Un thé au miel.",
+      "_front": "miód",
+      "_examplePl": "Herbata z miodem.",
+      "_itemType": "word"
+    },
+    "v_8_1_04": {
+      "back": "citron",
+      "exampleFr": "Un thé au citron, s'il vous plaît.",
+      "endingNote": "« z » (avec) + instrumental\ncytryna → cytryn{ą}",
+      "_front": "cytryna",
+      "_examplePl": "Herbata z cytryną, proszę.",
+      "_itemType": "word"
+    },
+    "v_8_1_05": {
+      "back": "sandwich",
+      "exampleFr": "Je voudrais un sandwich.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nkanapka → kanapk{ę}",
+      "_front": "kanapka",
+      "_examplePl": "Poproszę kanapkę.",
+      "_itemType": "word"
+    },
+    "v_8_1_06": {
+      "back": "œufs brouillés",
+      "exampleFr": "Je voudrais des œufs brouillés.",
+      "endingNote": "Ce qu'on commande : l'accusatif\njajecznica → jajecznic{ę}",
+      "_front": "jajecznica",
+      "_examplePl": "Poproszę jajecznicę.",
+      "_itemType": "word"
+    },
+    "v_8_1_07": {
+      "back": "gâteau",
+      "exampleFr": "Je voudrais un café et un gâteau.",
+      "_front": "ciasto",
+      "_examplePl": "Poproszę kawę i ciasto.",
+      "_itemType": "word"
+    },
+    "v_8_1_08": {
+      "back": "cheesecake polonais",
+      "exampleFr": "Je voudrais un café et un cheesecake.",
+      "_front": "sernik",
+      "_examplePl": "Poproszę kawę i sernik.",
+      "_itemType": "word"
+    },
+    "v_8_2_01": {
+      "back": "raviolis polonais",
+      "exampleFr": "Je voudrais des pierogi.",
+      "_front": "pierogi",
+      "_examplePl": "Poproszę pierogi.",
+      "_itemType": "word"
+    },
+    "v_8_2_02": {
+      "back": "bigos (choucroute mijotée)",
+      "exampleFr": "Y a-t-il du bigos ?",
+      "_front": "bigos",
+      "_examplePl": "Czy jest bigos?",
+      "_itemType": "word"
+    },
+    "v_8_2_03": {
+      "back": "soupe aigre au levain",
+      "exampleFr": "Je voudrais un żurek.",
+      "_front": "żurek",
+      "_examplePl": "Poproszę żurek.",
+      "_itemType": "word"
+    },
+    "v_8_2_04": {
+      "back": "soupe de betteraves",
+      "exampleFr": "Je voudrais un barszcz.",
+      "_front": "barszcz",
+      "_examplePl": "Poproszę barszcz.",
+      "_itemType": "word"
+    },
+    "v_8_2_05": {
+      "back": "escalope de porc panée",
+      "exampleFr": "Je voudrais une escalope panée.",
+      "_front": "kotlet schabowy",
+      "_examplePl": "Poproszę kotlet schabowy.",
+      "_itemType": "word"
+    },
+    "v_8_2_06": {
+      "back": "pommes de terre",
+      "exampleFr": "Je mange des pommes de terre.",
+      "_front": "ziemniaki",
+      "_examplePl": "Jem ziemniaki.",
+      "_itemType": "word"
+    },
+    "v_8_2_07": {
+      "back": "saucisse",
+      "exampleFr": "Je voudrais une saucisse.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nkiełbasa → kiełbas{ę}",
+      "_front": "kiełbasa",
+      "_examplePl": "Poproszę kiełbasę.",
+      "_itemType": "word"
+    },
+    "v_8_2_08": {
+      "back": "poisson",
+      "exampleFr": "Je mange du poisson et des pommes de terre.",
+      "endingNote": "Ce qu'on mange : l'accusatif\nryba → ryb{ę}",
+      "_front": "ryba",
+      "_examplePl": "Jem rybę i ziemniaki.",
+      "_itemType": "word"
+    },
+    "v_8_3_01": {
+      "back": "viande",
+      "exampleFr": "Y a-t-il de la viande ?",
+      "_front": "mięso",
+      "_examplePl": "Czy jest mięso?",
+      "_itemType": "word"
+    },
+    "v_8_3_02": {
+      "back": "poulet",
+      "exampleFr": "Je voudrais du poulet.",
+      "endingNote": "Ce qu'on commande : l'accusatif (-a pour un masculin vivant)\nkurczak → kurczak{a}",
+      "_front": "kurczak",
+      "_examplePl": "Poproszę kurczaka.",
+      "_itemType": "word"
+    },
+    "v_8_3_03": {
+      "back": "riz",
+      "exampleFr": "Je mange du riz.",
+      "_front": "ryż",
+      "_examplePl": "Jem ryż.",
+      "_itemType": "word"
+    },
+    "v_8_3_04": {
+      "back": "pâtes",
+      "exampleFr": "Y a-t-il des pâtes ?",
+      "_front": "makaron",
+      "_examplePl": "Czy jest makaron?",
+      "_itemType": "word"
+    },
+    "v_8_3_05": {
+      "back": "sel",
+      "exampleFr": "Je voudrais du sel.",
+      "_front": "sól",
+      "_examplePl": "Poproszę sól.",
+      "_itemType": "word"
+    },
+    "v_8_3_06": {
+      "back": "poivre",
+      "exampleFr": "Je voudrais du poivre.",
+      "_front": "pieprz",
+      "_examplePl": "Poproszę pieprz.",
+      "_itemType": "word"
+    },
+    "v_8_3_07": {
+      "back": "végétarien / végétarienne",
+      "exampleFr": "Je suis végétarienne.",
+      "endingNote": "Après « être » + métier ou statut : l'instrumental\nwegetarianka → wegetariank{ą}",
+      "_front": "wegetarianin / wegetarianka",
+      "_examplePl": "Jestem wegetarianką.",
+      "_itemType": "word"
+    },
+    "v_8_4_01": {
+      "back": "fruits",
+      "exampleFr": "Je mange des fruits.",
+      "_front": "owoce",
+      "_examplePl": "Jem owoce.",
+      "_itemType": "word"
+    },
+    "v_8_4_02": {
+      "back": "légumes",
+      "exampleFr": "Je mange des légumes.",
+      "_front": "warzywa",
+      "_examplePl": "Jem warzywa.",
+      "_itemType": "word"
+    },
+    "v_8_4_03": {
+      "back": "fraise",
+      "exampleFr": "Y a-t-il des fraises ?",
+      "endingNote": "Au pluriel : la terminaison change\ntruskawka → truskawk{i}",
+      "_front": "truskawka",
+      "_examplePl": "Czy są truskawki?",
+      "_itemType": "word"
+    },
+    "v_8_4_04": {
+      "back": "banane",
+      "exampleFr": "Y a-t-il une banane ?",
+      "_front": "banan",
+      "_examplePl": "Czy jest banan?",
+      "_itemType": "word"
+    },
+    "v_8_4_05": {
+      "back": "tomate",
+      "exampleFr": "Je voudrais une tomate.",
+      "_front": "pomidor",
+      "_examplePl": "Poproszę pomidor.",
+      "_itemType": "word"
+    },
+    "v_8_4_06": {
+      "back": "concombre",
+      "exampleFr": "Je voudrais un concombre.",
+      "_front": "ogórek",
+      "_examplePl": "Poproszę ogórek.",
+      "_itemType": "word"
+    },
+    "v_8_4_07": {
+      "back": "carotte",
+      "exampleFr": "Je voudrais une carotte.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nmarchewka → marchewk{ę}",
+      "_front": "marchewka",
+      "_examplePl": "Poproszę marchewkę.",
+      "_itemType": "word"
+    },
+    "v_8_4_08": {
+      "back": "oignon",
+      "exampleFr": "Je voudrais un oignon.",
+      "endingNote": "Ce qu'on commande : l'accusatif\ncebula → cebul{ę}",
+      "_front": "cebula",
+      "_examplePl": "Poproszę cebulę.",
+      "_itemType": "word"
+    },
+    "v_8_5_01": {
+      "back": "sucré",
+      "exampleFr": "C'est très sucré.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\nsłodki → słodki{e}",
+      "_front": "słodki",
+      "_examplePl": "To jest bardzo słodkie.",
+      "_itemType": "word"
+    },
+    "v_8_5_02": {
+      "back": "salé",
+      "exampleFr": "C'est salé.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\nsłony → słon{e}",
+      "_front": "słony",
+      "_examplePl": "To jest słone.",
+      "_itemType": "word"
+    },
+    "v_8_5_03": {
+      "back": "acide",
+      "exampleFr": "C'est acide.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\nkwaśny → kwaśn{e}",
+      "_front": "kwaśny",
+      "_examplePl": "To jest kwaśne.",
+      "_itemType": "word"
+    },
+    "v_8_5_04": {
+      "back": "épicé, piquant",
+      "exampleFr": "C'est épicé.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\nostry → ostr{e}",
+      "_front": "ostry",
+      "_examplePl": "To jest ostre.",
+      "_itemType": "word"
+    },
+    "v_8_5_05": {
+      "back": "délicieux",
+      "exampleFr": "C'est délicieux !",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\npyszny → pyszn{e}",
+      "_front": "pyszny",
+      "_examplePl": "To jest pyszne!",
+      "_itemType": "word"
+    },
+    "v_8_5_06": {
+      "back": "frais",
+      "exampleFr": "C'est frais.",
+      "endingNote": "Après « To jest » : l'adjectif prend -e (neutre)\nświeży → śwież{e}",
+      "_front": "świeży",
+      "_examplePl": "To jest świeże.",
+      "_itemType": "word"
+    },
+    "v_8_5_07": {
+      "back": "amer",
+      "exampleFr": "Le café est amer.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kawa : féminin)\ngorzki → gorzk{a}",
+      "_front": "gorzki",
+      "_examplePl": "Kawa jest gorzka.",
+      "_itemType": "word"
+    },
+    "v_8_6_01": {
+      "back": "petit pain",
+      "exampleFr": "Je voudrais deux petits pains.",
+      "endingNote": "Après 2, 3, 4 : le pluriel\nbułka → bułk{i}",
+      "_front": "bułka",
+      "_examplePl": "Poproszę dwie bułki.",
+      "_itemType": "word"
+    },
+    "v_8_6_02": {
+      "back": "fromage",
+      "exampleFr": "Je voudrais du fromage.",
+      "_front": "ser",
+      "_examplePl": "Poproszę ser.",
+      "_itemType": "word"
+    },
+    "v_8_6_03": {
+      "back": "jambon",
+      "exampleFr": "Je voudrais du jambon.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nszynka → szynk{ę}",
+      "_front": "szynka",
+      "_examplePl": "Poproszę szynkę.",
+      "_itemType": "word"
+    },
+    "v_8_6_04": {
+      "back": "œuf",
+      "exampleFr": "Je voudrais dix œufs.",
+      "endingNote": "Après 5 et plus : le génitif pluriel\njajko → jaj{ek}",
+      "_front": "jajko",
+      "_examplePl": "Poproszę dziesięć jajek.",
+      "_itemType": "word"
+    },
+    "v_8_6_05": {
+      "back": "kilo",
+      "exampleFr": "Je voudrais un kilo.",
+      "_front": "kilo",
+      "_examplePl": "Poproszę jedno kilo.",
+      "_itemType": "word"
+    },
+    "v_8_6_06": {
+      "back": "pomme",
+      "exampleFr": "Je voudrais un kilo de pommes.",
+      "endingNote": "Après une quantité : le génitif pluriel\njabłko → jabł{ek}",
+      "_front": "jabłko",
+      "_examplePl": "Poproszę kilo jabłek.",
+      "_itemType": "word"
+    },
+    "v_8_6_07": {
+      "back": "bouteille",
+      "exampleFr": "Je voudrais une bouteille d'eau.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nbutelka → butelk{ę}",
+      "_front": "butelka",
+      "_examplePl": "Poproszę butelkę wody.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_8_1_01": {
+      "question": "Que veut dire « ciasto » ?",
+      "options": [
+        "cheesecake polonais",
+        "gâteau",
+        "yaourt"
+      ],
+      "explanation": "ciasto = gâteau.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "gâteau"
+    },
+    "ex_8_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : jogurt = yaourt ; cytryna = citron ; kanapka = sandwich ; jajecznica = œufs brouillés.",
+      "pairs": [
+        {
+          "right": "yaourt"
+        },
+        {
+          "right": "citron"
+        },
+        {
+          "right": "sandwich"
+        },
+        {
+          "right": "œufs brouillés"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "jogurt",
+        "cytryna",
+        "kanapka",
+        "jajecznica"
+      ]
+    },
+    "ex_8_1_03": {
+      "question": "Remets dans l'ordre : « Un thé au miel. »",
+      "explanation": "Herbata z miodem. = Un thé au miel.",
+      "_type": "word_order",
+      "_correctAnswer": "Herbata z miodem."
+    },
+    "ex_8_1_04": {
+      "question": "Complète : Poproszę ___. (« Je voudrais du beurre. »)",
+      "options": [
+        "jogurt",
+        "miodem",
+        "masło"
+      ],
+      "explanation": "masło = beurre.",
+      "_type": "fill_blank",
+      "_correctAnswer": "masło"
+    },
+    "ex_8_1_05": {
+      "question": "Comment dit-on « cheesecake polonais » ?",
+      "options": [
+        "sernik",
+        "jogurt",
+        "cytryna"
+      ],
+      "explanation": "sernik = cheesecake polonais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sernik"
+    },
+    "ex_8_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Poproszę kawę i ciasto. = Je voudrais un café et un gâteau.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę kawę i ciasto."
+    },
+    "ex_8_2_01": {
+      "question": "Que veut dire « żurek » ?",
+      "options": [
+        "pommes de terre",
+        "soupe aigre au levain",
+        "soupe de betteraves"
+      ],
+      "explanation": "żurek = soupe aigre au levain.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "soupe aigre au levain"
+    },
+    "ex_8_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pierogi = raviolis polonais ; żurek = soupe aigre au levain ; barszcz = soupe de betteraves ; ziemniaki = pommes de terre.",
+      "pairs": [
+        {
+          "right": "raviolis polonais"
+        },
+        {
+          "right": "soupe aigre au levain"
+        },
+        {
+          "right": "soupe de betteraves"
+        },
+        {
+          "right": "pommes de terre"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pierogi",
+        "żurek",
+        "barszcz",
+        "ziemniaki"
+      ]
+    },
+    "ex_8_2_03": {
+      "question": "Remets dans l'ordre : « Je voudrais une escalope panée. »",
+      "explanation": "Poproszę kotlet schabowy. = Je voudrais une escalope panée.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę kotlet schabowy."
+    },
+    "ex_8_2_04": {
+      "question": "Complète : Poproszę ___. (« Je voudrais des pierogi. »)",
+      "options": [
+        "bigos",
+        "żurek",
+        "pierogi"
+      ],
+      "explanation": "pierogi = raviolis polonais.",
+      "_type": "fill_blank",
+      "_correctAnswer": "pierogi"
+    },
+    "ex_8_2_05": {
+      "question": "Comment dit-on « soupe de betteraves » ?",
+      "options": [
+        "barszcz",
+        "ziemniaki",
+        "ryba"
+      ],
+      "explanation": "barszcz = soupe de betteraves.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "barszcz"
+    },
+    "ex_8_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy jest bigos? = Y a-t-il du bigos ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest bigos?"
+    },
+    "ex_8_3_01": {
+      "question": "Que veut dire « ryż » ?",
+      "options": [
+        "poivre",
+        "riz",
+        "pâtes"
+      ],
+      "explanation": "ryż = riz.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "riz"
+    },
+    "ex_8_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : mięso = viande ; kurczak = poulet ; ryż = riz ; sól = sel.",
+      "pairs": [
+        {
+          "right": "viande"
+        },
+        {
+          "right": "poulet"
+        },
+        {
+          "right": "riz"
+        },
+        {
+          "right": "sel"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "mięso",
+        "kurczak",
+        "ryż",
+        "sól"
+      ]
+    },
+    "ex_8_3_03": {
+      "question": "Complète : Jem ___. (« Je mange du riz. »)",
+      "options": [
+        "mięso",
+        "kurczaka",
+        "ryż"
+      ],
+      "explanation": "ryż = riz.",
+      "_type": "fill_blank",
+      "_correctAnswer": "ryż"
+    },
+    "ex_8_3_04": {
+      "question": "Remets dans l'ordre : « Y a-t-il des pâtes ? »",
+      "explanation": "Czy jest makaron? = Y a-t-il des pâtes ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest makaron?"
+    },
+    "ex_8_3_05": {
+      "question": "Comment dit-on « pâtes » ?",
+      "options": [
+        "makaron",
+        "pieprz",
+        "mięso"
+      ],
+      "explanation": "makaron = pâtes.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "makaron"
+    },
+    "ex_8_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🥩 = mięso ; 🍗 = kurczak ; 🌶️ = pieprz ; 🥗 = wegetarianin / wegetarianka.",
+      "pairs": [
+        {
+          "right": "mięso"
+        },
+        {
+          "right": "kurczak"
+        },
+        {
+          "right": "pieprz"
+        },
+        {
+          "right": "wegetarianin / wegetarianka"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🥩",
+        "🍗",
+        "🌶️",
+        "🥗"
+      ]
+    },
+    "ex_8_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy jest mięso? = Y a-t-il de la viande ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest mięso?"
+    },
+    "ex_8_4_01": {
+      "question": "Que veut dire « warzywa » ?",
+      "options": [
+        "fraise",
+        "légumes",
+        "tomate"
+      ],
+      "explanation": "warzywa = légumes.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "légumes"
+    },
+    "ex_8_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : owoce = fruits ; warzywa = légumes ; pomidor = tomate ; ogórek = concombre.",
+      "pairs": [
+        {
+          "right": "fruits"
+        },
+        {
+          "right": "légumes"
+        },
+        {
+          "right": "tomate"
+        },
+        {
+          "right": "concombre"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "owoce",
+        "warzywa",
+        "pomidor",
+        "ogórek"
+      ]
+    },
+    "ex_8_4_03": {
+      "question": "Remets dans l'ordre : « Y a-t-il une banane ? »",
+      "explanation": "Czy jest banan? = Y a-t-il une banane ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest banan?"
+    },
+    "ex_8_4_04": {
+      "question": "Complète : Jem ___. (« Je mange des fruits. »)",
+      "options": [
+        "warzywa",
+        "truskawki",
+        "owoce"
+      ],
+      "explanation": "owoce = fruits.",
+      "_type": "fill_blank",
+      "_correctAnswer": "owoce"
+    },
+    "ex_8_4_05": {
+      "question": "Comment dit-on « tomate » ?",
+      "options": [
+        "pomidor",
+        "marchewka",
+        "owoce"
+      ],
+      "explanation": "pomidor = tomate.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "pomidor"
+    },
+    "ex_8_4_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy są truskawki? = Y a-t-il des fraises ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy są truskawki?"
+    },
+    "ex_8_5_01": {
+      "question": "Que veut dire « słodki » ?",
+      "options": [
+        "salé",
+        "sucré",
+        "épicé, piquant"
+      ],
+      "explanation": "słodki = sucré.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sucré"
+    },
+    "ex_8_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : słodki = sucré ; słony = salé ; kwaśny = acide ; świeży = frais.",
+      "pairs": [
+        {
+          "right": "sucré"
+        },
+        {
+          "right": "salé"
+        },
+        {
+          "right": "acide"
+        },
+        {
+          "right": "frais"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "słodki",
+        "słony",
+        "kwaśny",
+        "świeży"
+      ]
+    },
+    "ex_8_5_03": {
+      "question": "Complète : To jest ___! (« C'est délicieux ! »)",
+      "options": [
+        "słodkie",
+        "słone",
+        "pyszne"
+      ],
+      "explanation": "pyszny = délicieux. Dans « To jest pyszne! », la forme est « pyszne ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "pyszne"
+    },
+    "ex_8_5_04": {
+      "question": "Remets dans l'ordre : « C'est salé. »",
+      "explanation": "To jest słone. = C'est salé.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest słone."
+    },
+    "ex_8_5_05": {
+      "question": "Comment dit-on « salé » ?",
+      "options": [
+        "słony",
+        "ostry",
+        "świeży"
+      ],
+      "explanation": "słony = salé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "słony"
+    },
+    "ex_8_5_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🌶️ = ostry ; 😋 = pyszny ; 🌿 = świeży ; ☕ = gorzki.",
+      "pairs": [
+        {
+          "right": "ostry"
+        },
+        {
+          "right": "pyszny"
+        },
+        {
+          "right": "świeży"
+        },
+        {
+          "right": "gorzki"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🌶️",
+        "😋",
+        "🌿",
+        "☕"
+      ]
+    },
+    "ex_8_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To jest bardzo słodkie. = C'est très sucré.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest bardzo słodkie."
+    },
+    "ex_8_6_01": {
+      "question": "Que veut dire « ser » ?",
+      "options": [
+        "jambon",
+        "fromage",
+        "kilo"
+      ],
+      "explanation": "ser = fromage.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "fromage"
+    },
+    "ex_8_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : bułka = petit pain ; ser = fromage ; szynka = jambon ; jajko = œuf.",
+      "pairs": [
+        {
+          "right": "petit pain"
+        },
+        {
+          "right": "fromage"
+        },
+        {
+          "right": "jambon"
+        },
+        {
+          "right": "œuf"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "bułka",
+        "ser",
+        "szynka",
+        "jajko"
+      ]
+    },
+    "ex_8_6_03": {
+      "question": "Complète : Poproszę ___. (« Je voudrais du fromage. »)",
+      "options": [
+        "bułki",
+        "szynkę",
+        "ser"
+      ],
+      "explanation": "ser = fromage.",
+      "_type": "fill_blank",
+      "_correctAnswer": "ser"
+    },
+    "ex_8_6_04": {
+      "question": "Remets dans l'ordre : « Je voudrais un kilo. »",
+      "explanation": "Poproszę jedno kilo. = Je voudrais un kilo.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę jedno kilo."
+    },
+    "ex_8_6_05": {
+      "question": "Comment dit-on « jambon » ?",
+      "options": [
+        "szynka",
+        "kilo",
+        "butelka"
+      ],
+      "explanation": "szynka = jambon.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "szynka"
+    },
+    "ex_8_6_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🥐 = bułka ; ⚖️ = kilo ; 🍎 = jabłko ; 🍾 = butelka.",
+      "pairs": [
+        {
+          "right": "bułka"
+        },
+        {
+          "right": "kilo"
+        },
+        {
+          "right": "jabłko"
+        },
+        {
+          "right": "butelka"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🥐",
+        "⚖️",
+        "🍎",
+        "🍾"
+      ]
+    },
+    "ex_8_6_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Poproszę dziesięć jajek. = Je voudrais dix œufs.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę dziesięć jajek."
+    }
+  }
+}

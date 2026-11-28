@@ -1,0 +1,1440 @@
+{
+  "lessons": {
+    "lesson_20_1": {
+      "title": "Le passé simple",
+      "description": "Dire ce qu'on a fait. Le passé masculin finit en -łem, le féminin en -łam (byłem / byłam). L'app peut n'afficher que la forme du profil de l'élève."
+    },
+    "lesson_20_2": {
+      "title": "Raconter sa journée d'hier",
+      "description": "Enchaîner des actions au passé avec des connecteurs simples."
+    },
+    "lesson_20_3": {
+      "title": "Le passé des verbes courants",
+      "description": "Passé de avoir, vouloir, pouvoir, devoir, manger, boire, aller (forme masculine / féminine)."
+    },
+    "lesson_20_4": {
+      "title": "Le futur avec « być »",
+      "description": "Dire où l'on sera et ce qui se passera."
+    },
+    "lesson_20_5": {
+      "title": "Les actions futures",
+      "description": "Annoncer une action à venir avec un verbe perfectif : zrobię, kupię… (forme présente, sens futur)."
+    },
+    "lesson_20_6": {
+      "title": "Projets et intentions",
+      "description": "Parler de ses projets et nuancer sa certitude."
+    },
+    "lesson_20_7": {
+      "title": "Préférences et comparaisons",
+      "description": "Choisir, comparer, dire ce qu'on préfère."
+    },
+    "lesson_20_8": {
+      "title": "Donner une raison",
+      "description": "Relier des idées. Chaque mot a un rôle différent : bo = parce que, dlatego = c'est pourquoi, więc = donc, ale = mais."
+    },
+    "lesson_20_9": {
+      "title": "Organiser une sortie",
+      "description": "Proposer, fixer et réserver une sortie."
+    },
+    "lesson_20_10": {
+      "title": "Gérer les imprévus",
+      "description": "Réagir quand un plan change : retard, annulation, oubli."
+    }
+  },
+  "vocab": {
+    "v_20_1_01": {
+      "back": "j'étais, j'ai été",
+      "exampleFr": "J'étais au travail.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nbyć → był{em} (m) · był{am} (f)",
+      "_front": "byłem / byłam",
+      "_examplePl": "Byłem w pracy.",
+      "_itemType": "word"
+    },
+    "v_20_1_02": {
+      "back": "hier",
+      "exampleFr": "Hier, j'étais à Cracovie.",
+      "_front": "wczoraj",
+      "_examplePl": "Wczoraj byłem w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_20_1_03": {
+      "back": "j'ai fait",
+      "exampleFr": "J'ai fait une réservation.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nzrobić → zrobił{em} (m) · zrobił{am} (f)",
+      "_front": "zrobiłem / zrobiłam",
+      "_examplePl": "Zrobiłem rezerwację.",
+      "_itemType": "word"
+    },
+    "v_20_1_04": {
+      "back": "j'y suis allé(e)",
+      "exampleFr": "Je suis allé au cinéma.",
+      "_front": "poszedłem / poszłam",
+      "_examplePl": "Poszedłem do kina.",
+      "_itemType": "word"
+    },
+    "v_20_1_05": {
+      "back": "j'ai acheté",
+      "exampleFr": "J'ai acheté un billet.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nkupić → kupił{em} (m) · kupił{am} (f)",
+      "_front": "kupiłem / kupiłam",
+      "_examplePl": "Kupiłem bilet.",
+      "_itemType": "word"
+    },
+    "v_20_1_06": {
+      "back": "j'ai vu",
+      "exampleFr": "J'ai vu Anna hier.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nwidzieć → widział{em} (m) · widział{am} (f)",
+      "_front": "widziałem / widziałam",
+      "_examplePl": "Widziałem Annę wczoraj.",
+      "_itemType": "word"
+    },
+    "v_20_1_07": {
+      "back": "déjà",
+      "exampleFr": "J'ai déjà été à Cracovie.",
+      "_front": "już",
+      "_examplePl": "Już byłem w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_20_1_08": {
+      "back": "pas encore",
+      "exampleFr": "Je ne suis pas encore allé à Varsovie.",
+      "_front": "jeszcze nie",
+      "_examplePl": "Jeszcze nie byłem w Warszawie.",
+      "_itemType": "word"
+    },
+    "v_20_2_01": {
+      "back": "d'abord",
+      "exampleFr": "D'abord, je suis allé au travail.",
+      "_front": "najpierw",
+      "_examplePl": "Najpierw poszedłem do pracy.",
+      "_itemType": "word"
+    },
+    "v_20_2_02": {
+      "back": "ensuite",
+      "exampleFr": "Ensuite, j'étais en réunion.",
+      "_front": "potem",
+      "_examplePl": "Potem byłem na spotkaniu.",
+      "_itemType": "word"
+    },
+    "v_20_2_03": {
+      "back": "j'ai travaillé",
+      "exampleFr": "J'ai travaillé jusqu'à six heures.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\npracować → pracował{em} (m) · pracował{am} (f)",
+      "_front": "pracowałem / pracowałam",
+      "_examplePl": "Pracowałem do szóstej.",
+      "_itemType": "word"
+    },
+    "v_20_2_04": {
+      "back": "j'ai rencontré",
+      "exampleFr": "J'ai rencontré un collègue.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nspotkać → spotkał{em} (m) · spotkał{am} (f)",
+      "_front": "spotkałem / spotkałam",
+      "_examplePl": "Spotkałem kolegę.",
+      "_itemType": "word"
+    },
+    "v_20_2_05": {
+      "back": "je suis rentré(e)",
+      "exampleFr": "Je suis rentré à sept heures.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nwrócić → wrócił{em} (m) · wrócił{am} (f)",
+      "_front": "wróciłem / wróciłam",
+      "_examplePl": "Wróciłem do domu o siódmej.",
+      "_itemType": "word"
+    },
+    "v_20_2_06": {
+      "back": "j'ai regardé",
+      "exampleFr": "Le soir, j'ai regardé un film.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\noglądać → oglądał{em} (m) · oglądał{am} (f)",
+      "_front": "oglądałem / oglądałam",
+      "_examplePl": "Wieczorem oglądałem film.",
+      "_itemType": "word"
+    },
+    "v_20_2_07": {
+      "back": "j'ai dormi",
+      "exampleFr": "J'ai dormi huit heures.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nspać → spał{em} (m) · spał{am} (f)",
+      "_front": "spałem / spałam",
+      "_examplePl": "Spałem osiem godzin.",
+      "_itemType": "word"
+    },
+    "v_20_3_01": {
+      "back": "j'ai eu, j'avais",
+      "exampleFr": "Hier, j'ai eu une réunion.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nmieć → miał{em} (m) · miał{am} (f)",
+      "_front": "miałem / miałam",
+      "_examplePl": "Wczoraj miałem spotkanie.",
+      "_itemType": "word"
+    },
+    "v_20_3_02": {
+      "back": "j'ai voulu, je voulais",
+      "exampleFr": "Je voulais un café.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nchcieć → chciał{em} (m) · chciał{am} (f)",
+      "_front": "chciałem / chciałam",
+      "_examplePl": "Chciałem kawę.",
+      "_itemType": "word"
+    },
+    "v_20_3_03": {
+      "back": "j'ai pu, je pouvais",
+      "exampleFr": "Je n'ai pas pu dormir.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nmóc → mogł{em} (m) · mogł{am} (f)",
+      "_front": "mogłem / mogłam",
+      "_examplePl": "Nie mogłem spać.",
+      "_itemType": "word"
+    },
+    "v_20_3_04": {
+      "back": "j'ai dû, je devais",
+      "exampleFr": "J'ai dû aller au travail.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nmusieć → musiał{em} (m) · musiał{am} (f)",
+      "_front": "musiałem / musiałam",
+      "_examplePl": "Musiałem iść do pracy.",
+      "_itemType": "word"
+    },
+    "v_20_3_05": {
+      "back": "j'ai mangé",
+      "exampleFr": "J'ai déjeuné.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\njeść → jadł{em} (m) · jadł{am} (f)",
+      "_front": "jadłem / jadłam",
+      "_examplePl": "Jadłem obiad.",
+      "_itemType": "word"
+    },
+    "v_20_3_06": {
+      "back": "j'ai bu",
+      "exampleFr": "J'ai bu un café.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\npić → pił{em} (m) · pił{am} (f)",
+      "_front": "piłem / piłam",
+      "_examplePl": "Piłem kawę.",
+      "_itemType": "word"
+    },
+    "v_20_3_07": {
+      "back": "je suis allé (en véhicule)",
+      "exampleFr": "Je suis allé en train.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\njechać → jechał{em} (m) · jechał{am} (f)",
+      "_front": "jechałem / jechałam",
+      "_examplePl": "Jechałem pociągiem.",
+      "_itemType": "word"
+    },
+    "v_20_4_01": {
+      "back": "je serai",
+      "exampleFr": "Demain, je serai au travail.",
+      "_front": "będę",
+      "_examplePl": "Jutro będę w pracy.",
+      "_itemType": "word"
+    },
+    "v_20_4_02": {
+      "back": "tu seras",
+      "exampleFr": "Seras-tu à la maison demain ?",
+      "_front": "będziesz",
+      "_examplePl": "Będziesz jutro w domu?",
+      "_itemType": "word"
+    },
+    "v_20_4_03": {
+      "back": "il / elle sera, il y aura",
+      "exampleFr": "Demain, il fera froid.",
+      "_front": "będzie",
+      "_examplePl": "Jutro będzie zimno.",
+      "_itemType": "word"
+    },
+    "v_20_4_04": {
+      "back": "nous serons",
+      "exampleFr": "Nous serons à Cracovie.",
+      "_front": "będziemy",
+      "_examplePl": "Będziemy w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_20_4_05": {
+      "back": "vous serez",
+      "exampleFr": "Vous serez riche.",
+      "_front": "będziecie",
+      "_examplePl": "Wy będziecie bogaci.",
+      "_itemType": "word"
+    },
+    "v_20_4_06": {
+      "back": "ils seront",
+      "exampleFr": "Ils seront à Paris.",
+      "_front": "będą",
+      "_examplePl": "Oni będą w Paryżu.",
+      "_itemType": "word"
+    },
+    "v_20_4_07": {
+      "back": "dans (durée)",
+      "exampleFr": "Je serai là dans dix minutes.",
+      "_front": "za",
+      "_examplePl": "Będę za dziesięć minut.",
+      "_itemType": "word"
+    },
+    "v_20_4_08": {
+      "back": "la semaine prochaine",
+      "exampleFr": "La semaine prochaine, je serai à Cracovie.",
+      "_front": "w przyszłym tygodniu",
+      "_examplePl": "W przyszłym tygodniu będę w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_20_5_01": {
+      "back": "je ferai",
+      "exampleFr": "Je ferai une réservation.",
+      "_front": "zrobię",
+      "_examplePl": "Zrobię rezerwację.",
+      "_itemType": "word"
+    },
+    "v_20_5_02": {
+      "back": "j'achèterai",
+      "exampleFr": "J'achèterai un billet demain.",
+      "_front": "kupię",
+      "_examplePl": "Kupię bilet jutro.",
+      "_itemType": "word"
+    },
+    "v_20_5_03": {
+      "back": "j'irai (à pied)",
+      "exampleFr": "J'irai chez le médecin.",
+      "_front": "pójdę",
+      "_examplePl": "Pójdę do lekarza.",
+      "_itemType": "word"
+    },
+    "v_20_5_04": {
+      "back": "j'irai (en véhicule)",
+      "exampleFr": "J'irai en train.",
+      "_front": "pojadę",
+      "_examplePl": "Pojadę pociągiem.",
+      "_itemType": "word"
+    },
+    "v_20_5_05": {
+      "back": "j'appellerai",
+      "exampleFr": "J'appellerai demain.",
+      "_front": "zadzwonię",
+      "_examplePl": "Zadzwonię jutro.",
+      "_itemType": "word"
+    },
+    "v_20_5_06": {
+      "back": "je paierai",
+      "exampleFr": "Je paierai par carte.",
+      "_front": "zapłacę",
+      "_examplePl": "Zapłacę kartą.",
+      "_itemType": "word"
+    },
+    "v_20_5_07": {
+      "back": "je retrouverai",
+      "exampleFr": "Je retrouverai un collègue.",
+      "_front": "spotkam się",
+      "_examplePl": "Spotkam się z kolegą.",
+      "_itemType": "word"
+    },
+    "v_20_6_01": {
+      "back": "prévoir, planifier",
+      "exampleFr": "Je prévois d'être à Cracovie ce week-end.",
+      "_front": "planować",
+      "_examplePl": "Planuję być w Krakowie w weekend.",
+      "_itemType": "word"
+    },
+    "v_20_6_02": {
+      "back": "j'ai l'intention de",
+      "exampleFr": "J'ai l'intention de prendre le train.",
+      "_front": "mam zamiar",
+      "_examplePl": "Mam zamiar jechać pociągiem.",
+      "_itemType": "word"
+    },
+    "v_20_6_03": {
+      "back": "j'espère",
+      "exampleFr": "J'espère qu'il fera doux.",
+      "_front": "mam nadzieję",
+      "_examplePl": "Mam nadzieję, że będzie ciepło.",
+      "_itemType": "word"
+    },
+    "v_20_6_04": {
+      "back": "que",
+      "exampleFr": "Je sais que demain il fera froid.",
+      "_front": "że",
+      "_examplePl": "Wiem, że jutro będzie zimno.",
+      "_itemType": "word"
+    },
+    "v_20_6_05": {
+      "back": "penser",
+      "exampleFr": "Je pense que c'est cher.",
+      "endingNote": "La terminaison indique la personne\nmyśleć → myśl{ę} (je)",
+      "_front": "myśleć",
+      "_examplePl": "Myślę, że to jest drogie.",
+      "_itemType": "word"
+    },
+    "v_20_6_06": {
+      "back": "certainement",
+      "exampleFr": "Je serai là demain, c'est sûr.",
+      "_front": "na pewno",
+      "_examplePl": "Na pewno będę jutro.",
+      "_itemType": "word"
+    },
+    "v_20_6_07": {
+      "back": "sans doute, je crois",
+      "exampleFr": "Je crois que j'irai au cinéma.",
+      "_front": "chyba",
+      "_examplePl": "Chyba pójdę do kina.",
+      "_itemType": "word"
+    },
+    "v_20_6_08": {
+      "back": "on verra",
+      "exampleFr": "On verra lundi.",
+      "_front": "zobaczymy",
+      "_examplePl": "Zobaczymy w poniedziałek.",
+      "_itemType": "word"
+    },
+    "v_20_7_01": {
+      "back": "je préfère",
+      "exampleFr": "Je préfère le thé.",
+      "_front": "wolę",
+      "_examplePl": "Wolę herbatę.",
+      "_itemType": "word"
+    },
+    "v_20_7_02": {
+      "back": "que (comparatif)",
+      "exampleFr": "Je préfère le thé au café.",
+      "_front": "niż",
+      "_examplePl": "Wolę herbatę niż kawę.",
+      "_itemType": "word"
+    },
+    "v_20_7_03": {
+      "back": "meilleur / mieux",
+      "exampleFr": "Il vaut mieux prendre le train.",
+      "_front": "lepszy / najlepiej",
+      "_examplePl": "Lepiej jechać pociągiem.",
+      "_itemType": "word"
+    },
+    "v_20_7_04": {
+      "back": "pire / moins bien",
+      "exampleFr": "Le temps est pire aujourd'hui.",
+      "endingNote": "L'adjectif s'accorde avec le nom (pogoda : féminin)\ngorszy → gorsz{a}",
+      "_front": "gorszy / gorzej",
+      "_examplePl": "Pogoda jest dzisiaj gorsza.",
+      "_itemType": "word"
+    },
+    "v_20_7_05": {
+      "back": "plus grand / plus petit",
+      "exampleFr": "Cette chambre est plus grande.",
+      "_front": "większy / mniejszy",
+      "_examplePl": "Ten pokój jest większy.",
+      "_itemType": "word"
+    },
+    "v_20_7_06": {
+      "back": "moins cher",
+      "exampleFr": "Cet hôtel est moins cher.",
+      "_front": "tańszy",
+      "_examplePl": "Ten hotel jest tańszy.",
+      "_itemType": "word"
+    },
+    "v_20_7_07": {
+      "back": "lequel",
+      "exampleFr": "Lequel préfères-tu ?",
+      "_front": "który",
+      "_examplePl": "Który wolisz?",
+      "_itemType": "word"
+    },
+    "v_20_7_08": {
+      "back": "ce, cette",
+      "exampleFr": "Je préfère cet hôtel.",
+      "_front": "ten / ta / to",
+      "_examplePl": "Wolę ten hotel.",
+      "_itemType": "word"
+    },
+    "v_20_8_01": {
+      "back": "pourquoi",
+      "exampleFr": "Pourquoi pas ?",
+      "_front": "dlaczego",
+      "_examplePl": "Dlaczego nie?",
+      "_itemType": "word"
+    },
+    "v_20_8_02": {
+      "back": "parce que",
+      "exampleFr": "Je ne peux pas, parce que j'ai une réunion.",
+      "_front": "bo",
+      "_examplePl": "Nie mogę, bo mam spotkanie.",
+      "_itemType": "word"
+    },
+    "v_20_8_03": {
+      "back": "c'est pourquoi",
+      "exampleFr": "J'ai une réunion, c'est pourquoi je ne peux pas.",
+      "_front": "dlatego",
+      "_examplePl": "Mam spotkanie, dlatego nie mogę.",
+      "_itemType": "word"
+    },
+    "v_20_8_04": {
+      "back": "temps",
+      "exampleFr": "Je n'ai pas le temps.",
+      "endingNote": "Après « nie mam / nie ma » : le génitif\nczas → czas{u}",
+      "_front": "czas",
+      "_examplePl": "Nie mam czasu.",
+      "_itemType": "word"
+    },
+    "v_20_8_05": {
+      "back": "mais",
+      "exampleFr": "Je veux y aller, mais je n'ai pas le temps.",
+      "_front": "ale",
+      "_examplePl": "Chcę iść, ale nie mam czasu.",
+      "_itemType": "word"
+    },
+    "v_20_8_06": {
+      "back": "ou bien",
+      "exampleFr": "Café ou thé ?",
+      "_front": "albo",
+      "_examplePl": "Kawa albo herbata?",
+      "_itemType": "word"
+    },
+    "v_20_8_07": {
+      "back": "donc",
+      "exampleFr": "Il fait froid, donc je rentre.",
+      "_front": "więc",
+      "_examplePl": "Jest zimno, więc idę do domu.",
+      "_itemType": "word"
+    },
+    "v_20_8_08": {
+      "back": "pour (but)",
+      "exampleFr": "Je vais à la pharmacie pour acheter un médicament.",
+      "_front": "żeby",
+      "_examplePl": "Idę do apteki, żeby kupić lekarstwo.",
+      "_itemType": "word"
+    },
+    "v_20_9_01": {
+      "back": "Que fais-tu ce week-end ?",
+      "exampleFr": "Salut ! Que fais-tu ce week-end ?",
+      "_front": "Co robisz w weekend?",
+      "_examplePl": "Cześć! Co robisz w weekend?",
+      "_itemType": "word"
+    },
+    "v_20_9_02": {
+      "back": "Que dirais-tu de… ?",
+      "exampleFr": "Que dirais-tu d'aller au cinéma ?",
+      "_front": "Co powiesz na…?",
+      "_examplePl": "Co powiesz na kino?",
+      "_itemType": "word"
+    },
+    "v_20_9_03": {
+      "back": "Et si on allait… ?",
+      "exampleFr": "Et si on allait au cinéma ?",
+      "_front": "Może pójdziemy…?",
+      "_examplePl": "Może pójdziemy do kina?",
+      "_itemType": "word"
+    },
+    "v_20_9_04": {
+      "back": "pour le dîner",
+      "exampleFr": "Une table pour dîner, s'il vous plaît.",
+      "_front": "na kolację",
+      "_examplePl": "Poproszę stolik na kolację.",
+      "_itemType": "word"
+    },
+    "v_20_9_05": {
+      "back": "réserver",
+      "exampleFr": "Je peux réserver une table.",
+      "_front": "zarezerwować",
+      "_examplePl": "Mogę zarezerwować stolik.",
+      "_itemType": "word"
+    },
+    "v_20_9_06": {
+      "back": "Retrouvons-nous",
+      "exampleFr": "Retrouvons-nous à sept heures.",
+      "_front": "Spotkajmy się",
+      "_examplePl": "Spotkajmy się o siódmej.",
+      "_itemType": "word"
+    },
+    "v_20_9_07": {
+      "back": "billets",
+      "exampleFr": "J'achèterai les billets de cinéma.",
+      "_front": "bilety",
+      "_examplePl": "Kupię bilety do kina.",
+      "_itemType": "word"
+    },
+    "v_20_10_01": {
+      "back": "annulé",
+      "exampleFr": "Le train est annulé.",
+      "_front": "odwołany",
+      "_examplePl": "Pociąg jest odwołany.",
+      "_itemType": "word"
+    },
+    "v_20_10_02": {
+      "back": "changer",
+      "exampleFr": "Je veux modifier ma réservation.",
+      "_front": "zmienić",
+      "_examplePl": "Chcę zmienić rezerwację.",
+      "_itemType": "word"
+    },
+    "v_20_10_03": {
+      "back": "changement",
+      "exampleFr": "Il y a un changement de quai.",
+      "_front": "zmiana",
+      "_examplePl": "Jest zmiana peronu.",
+      "_itemType": "word"
+    },
+    "v_20_10_04": {
+      "back": "retard",
+      "exampleFr": "Excusez-moi pour le retard.",
+      "_front": "spóźnienie",
+      "_examplePl": "Przepraszam za spóźnienie.",
+      "_itemType": "word"
+    },
+    "v_20_10_05": {
+      "back": "Que dois-je faire ?",
+      "exampleFr": "Le train est annulé. Que dois-je faire ?",
+      "_front": "Co mam zrobić?",
+      "_examplePl": "Pociąg jest odwołany. Co mam zrobić?",
+      "_itemType": "word"
+    },
+    "v_20_10_06": {
+      "back": "oublier",
+      "exampleFr": "J'ai oublié le mot de passe.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nzapomnieć → zapomni{ałem} (m) · zapomni{ałam} (f)",
+      "_front": "zapomnieć",
+      "_examplePl": "Zapomniałem hasła.",
+      "_itemType": "word"
+    },
+    "v_20_10_07": {
+      "back": "Il n'y a pas de mal",
+      "exampleFr": "Excusez-moi pour le retard. — Il n'y a pas de mal.",
+      "_front": "Nic się nie stało",
+      "_examplePl": "Przepraszam za spóźnienie. — Nic się nie stało.",
+      "_itemType": "word"
+    },
+    "v_20_10_08": {
+      "back": "Je me débrouillerai",
+      "exampleFr": "Merci, je me débrouillerai.",
+      "_front": "Poradzę sobie",
+      "_examplePl": "Dziękuję, poradzę sobie.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_20_1_01": {
+      "question": "Que veut dire « zrobiłem / zrobiłam » ?",
+      "options": [
+        "j'ai vu",
+        "j'ai fait",
+        "j'y suis allé(e)"
+      ],
+      "explanation": "zrobiłem / zrobiłam = j'ai fait.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "j'ai fait"
+    },
+    "ex_20_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : byłem / byłam = j'étais, j'ai été ; wczoraj = hier ; zrobiłem / zrobiłam = j'ai fait ; poszedłem / poszłam = j'y suis allé(e).",
+      "pairs": [
+        {
+          "right": "j'étais, j'ai été"
+        },
+        {
+          "right": "hier"
+        },
+        {
+          "right": "j'ai fait"
+        },
+        {
+          "right": "j'y suis allé(e)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "byłem / byłam",
+        "wczoraj",
+        "zrobiłem / zrobiłam",
+        "poszedłem / poszłam"
+      ]
+    },
+    "ex_20_1_03": {
+      "question": "Remets dans l'ordre : « Hier, j'étais à Cracovie. »",
+      "explanation": "Wczoraj byłem w Krakowie. = Hier, j'étais à Cracovie.",
+      "_type": "word_order",
+      "_correctAnswer": "Wczoraj byłem w Krakowie."
+    },
+    "ex_20_1_04": {
+      "question": "Complète : ___ byłem w Krakowie. (« J'ai déjà été à Cracovie. »)",
+      "options": [
+        "Wczoraj",
+        "Jeszcze",
+        "Już"
+      ],
+      "explanation": "już = déjà.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Już"
+    },
+    "ex_20_1_05": {
+      "question": "Comment dit-on « j'ai acheté » ?",
+      "options": [
+        "kupiłem / kupiłam",
+        "już",
+        "byłem / byłam"
+      ],
+      "explanation": "kupiłem / kupiłam = j'ai acheté.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kupiłem / kupiłam"
+    },
+    "ex_20_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Byłem w pracy. = J'étais au travail.",
+      "_type": "word_order",
+      "_correctAnswer": "Byłem w pracy."
+    },
+    "ex_20_2_01": {
+      "question": "Que veut dire « pracowałem / pracowałam » ?",
+      "options": [
+        "j'ai regardé",
+        "j'ai travaillé",
+        "j'ai rencontré"
+      ],
+      "explanation": "pracowałem / pracowałam = j'ai travaillé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "j'ai travaillé"
+    },
+    "ex_20_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : potem = ensuite ; pracowałem / pracowałam = j'ai travaillé ; spotkałem / spotkałam = j'ai rencontré ; wróciłem / wróciłam = je suis rentré(e).",
+      "pairs": [
+        {
+          "right": "ensuite"
+        },
+        {
+          "right": "j'ai travaillé"
+        },
+        {
+          "right": "j'ai rencontré"
+        },
+        {
+          "right": "je suis rentré(e)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "potem",
+        "pracowałem / pracowałam",
+        "spotkałem / spotkałam",
+        "wróciłem / wróciłam"
+      ]
+    },
+    "ex_20_2_03": {
+      "question": "Comment dit-on « je suis rentré(e) » ?",
+      "options": [
+        "spałem / spałam",
+        "potem",
+        "wróciłem / wróciłam"
+      ],
+      "explanation": "wróciłem / wróciłam = je suis rentré(e).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "wróciłem / wróciłam"
+    },
+    "ex_20_2_04": {
+      "question": "Remets dans l'ordre : « Ensuite, j'étais en réunion. »",
+      "explanation": "Potem byłem na spotkaniu. = Ensuite, j'étais en réunion.",
+      "_type": "word_order",
+      "_correctAnswer": "Potem byłem na spotkaniu."
+    },
+    "ex_20_2_05": {
+      "question": "Comment dit-on « j'ai rencontré » ?",
+      "options": [
+        "spotkałem / spotkałam",
+        "oglądałem / oglądałam",
+        "najpierw"
+      ],
+      "explanation": "spotkałem / spotkałam = j'ai rencontré.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "spotkałem / spotkałam"
+    },
+    "ex_20_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : najpierw = d'abord ; potem = ensuite ; oglądałem / oglądałam = j'ai regardé ; spałem / spałam = j'ai dormi.",
+      "pairs": [
+        {
+          "right": "d'abord"
+        },
+        {
+          "right": "ensuite"
+        },
+        {
+          "right": "j'ai regardé"
+        },
+        {
+          "right": "j'ai dormi"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "najpierw",
+        "potem",
+        "oglądałem / oglądałam",
+        "spałem / spałam"
+      ]
+    },
+    "ex_20_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Najpierw poszedłem do pracy. = D'abord, je suis allé au travail.",
+      "_type": "word_order",
+      "_correctAnswer": "Najpierw poszedłem do pracy."
+    },
+    "ex_20_3_01": {
+      "question": "Que veut dire « jechałem / jechałam » ?",
+      "options": [
+        "j'ai eu, j'avais",
+        "je suis allé (en véhicule)",
+        "j'ai pu, je pouvais"
+      ],
+      "explanation": "jechałem / jechałam = je suis allé (en véhicule).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "je suis allé (en véhicule)"
+    },
+    "ex_20_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : miałem / miałam = j'ai eu, j'avais ; chciałem / chciałam = j'ai voulu, je voulais ; jadłem / jadłam = j'ai mangé ; piłem / piłam = j'ai bu.",
+      "pairs": [
+        {
+          "right": "j'ai eu, j'avais"
+        },
+        {
+          "right": "j'ai voulu, je voulais"
+        },
+        {
+          "right": "j'ai mangé"
+        },
+        {
+          "right": "j'ai bu"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "miałem / miałam",
+        "chciałem / chciałam",
+        "jadłem / jadłam",
+        "piłem / piłam"
+      ]
+    },
+    "ex_20_3_03": {
+      "question": "Comment dit-on « j'ai voulu, je voulais » ?",
+      "options": [
+        "musiałem / musiałam",
+        "piłem / piłam",
+        "chciałem / chciałam"
+      ],
+      "explanation": "chciałem / chciałam = j'ai voulu, je voulais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "chciałem / chciałam"
+    },
+    "ex_20_3_04": {
+      "question": "Remets dans l'ordre : « J'ai dû aller au travail. »",
+      "explanation": "Musiałem iść do pracy. = J'ai dû aller au travail.",
+      "_type": "word_order",
+      "_correctAnswer": "Musiałem iść do pracy."
+    },
+    "ex_20_3_05": {
+      "question": "Comment dit-on « j'ai eu, j'avais » ?",
+      "options": [
+        "miałem / miałam",
+        "mogłem / mogłam",
+        "jadłem / jadłam"
+      ],
+      "explanation": "miałem / miałam = j'ai eu, j'avais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "miałem / miałam"
+    },
+    "ex_20_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : mogłem / mogłam = j'ai pu, je pouvais ; musiałem / musiałam = j'ai dû, je devais ; jadłem / jadłam = j'ai mangé ; piłem / piłam = j'ai bu.",
+      "pairs": [
+        {
+          "right": "j'ai pu, je pouvais"
+        },
+        {
+          "right": "j'ai dû, je devais"
+        },
+        {
+          "right": "j'ai mangé"
+        },
+        {
+          "right": "j'ai bu"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "mogłem / mogłam",
+        "musiałem / musiałam",
+        "jadłem / jadłam",
+        "piłem / piłam"
+      ]
+    },
+    "ex_20_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wczoraj miałem spotkanie. = Hier, j'ai eu une réunion.",
+      "_type": "word_order",
+      "_correctAnswer": "Wczoraj miałem spotkanie."
+    },
+    "ex_20_4_01": {
+      "question": "Que veut dire « będę » ?",
+      "options": [
+        "nous serons",
+        "je serai",
+        "tu seras"
+      ],
+      "explanation": "będę = je serai.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "je serai"
+    },
+    "ex_20_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : będę = je serai ; będzie = il / elle sera, il y aura ; za = dans (durée) ; w przyszłym tygodniu = la semaine prochaine.",
+      "pairs": [
+        {
+          "right": "je serai"
+        },
+        {
+          "right": "il / elle sera, il y aura"
+        },
+        {
+          "right": "dans (durée)"
+        },
+        {
+          "right": "la semaine prochaine"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "będę",
+        "będzie",
+        "za",
+        "w przyszłym tygodniu"
+      ]
+    },
+    "ex_20_4_03": {
+      "question": "Complète : ___ jutro w domu? (« Seras-tu à la maison demain ? »)",
+      "options": [
+        "będę",
+        "będzie",
+        "Będziesz"
+      ],
+      "explanation": "będziesz = tu seras.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Będziesz"
+    },
+    "ex_20_4_04": {
+      "question": "Remets dans l'ordre : « Demain, il fera froid. »",
+      "explanation": "Jutro będzie zimno. = Demain, il fera froid.",
+      "_type": "word_order",
+      "_correctAnswer": "Jutro będzie zimno."
+    },
+    "ex_20_4_05": {
+      "question": "Comment dit-on « tu seras » ?",
+      "options": [
+        "będziesz",
+        "będziemy",
+        "za"
+      ],
+      "explanation": "będziesz = tu seras.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "będziesz"
+    },
+    "ex_20_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : będziemy = nous serons ; będą = ils seront ; będziecie = vous serez ; w przyszłym tygodniu = la semaine prochaine.",
+      "pairs": [
+        {
+          "right": "nous serons"
+        },
+        {
+          "right": "ils seront"
+        },
+        {
+          "right": "vous serez"
+        },
+        {
+          "right": "la semaine prochaine"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "będziemy",
+        "będą",
+        "będziecie",
+        "w przyszłym tygodniu"
+      ]
+    },
+    "ex_20_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jutro będę w pracy. = Demain, je serai au travail.",
+      "_type": "word_order",
+      "_correctAnswer": "Jutro będę w pracy."
+    },
+    "ex_20_5_01": {
+      "question": "Que veut dire « zrobię » ?",
+      "options": [
+        "j'achèterai",
+        "je ferai",
+        "j'irai (en véhicule)"
+      ],
+      "explanation": "zrobię = je ferai.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "je ferai"
+    },
+    "ex_20_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : zrobię = je ferai ; kupię = j'achèterai ; pójdę = j'irai (à pied) ; pojadę = j'irai (en véhicule).",
+      "pairs": [
+        {
+          "right": "je ferai"
+        },
+        {
+          "right": "j'achèterai"
+        },
+        {
+          "right": "j'irai (à pied)"
+        },
+        {
+          "right": "j'irai (en véhicule)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "zrobię",
+        "kupię",
+        "pójdę",
+        "pojadę"
+      ]
+    },
+    "ex_20_5_03": {
+      "question": "Complète : ___ rezerwację. (« Je ferai une réservation. »)",
+      "options": [
+        "Kupię",
+        "Pojadę",
+        "Zrobię"
+      ],
+      "explanation": "zrobię = je ferai.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Zrobię"
+    },
+    "ex_20_5_04": {
+      "question": "Remets dans l'ordre : « J'irai chez le médecin. »",
+      "explanation": "Pójdę do lekarza. = J'irai chez le médecin.",
+      "_type": "word_order",
+      "_correctAnswer": "Pójdę do lekarza."
+    },
+    "ex_20_5_05": {
+      "question": "Comment dit-on « j'achèterai » ?",
+      "options": [
+        "kupię",
+        "pojadę",
+        "zapłacę"
+      ],
+      "explanation": "kupię = j'achèterai.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kupię"
+    },
+    "ex_20_5_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pojadę = j'irai (en véhicule) ; zadzwonię = j'appellerai ; zapłacę = je paierai ; spotkam się = je retrouverai.",
+      "pairs": [
+        {
+          "right": "j'irai (en véhicule)"
+        },
+        {
+          "right": "j'appellerai"
+        },
+        {
+          "right": "je paierai"
+        },
+        {
+          "right": "je retrouverai"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pojadę",
+        "zadzwonię",
+        "zapłacę",
+        "spotkam się"
+      ]
+    },
+    "ex_20_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kupię bilet jutro. = J'achèterai un billet demain.",
+      "_type": "word_order",
+      "_correctAnswer": "Kupię bilet jutro."
+    },
+    "ex_20_6_01": {
+      "question": "Que veut dire « myśleć » ?",
+      "options": [
+        "certainement",
+        "penser",
+        "on verra"
+      ],
+      "explanation": "myśleć = penser.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "penser"
+    },
+    "ex_20_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : planować = prévoir, planifier ; mam zamiar = j'ai l'intention de ; mam nadzieję = j'espère ; że = que.",
+      "pairs": [
+        {
+          "right": "prévoir, planifier"
+        },
+        {
+          "right": "j'ai l'intention de"
+        },
+        {
+          "right": "j'espère"
+        },
+        {
+          "right": "que"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "planować",
+        "mam zamiar",
+        "mam nadzieję",
+        "że"
+      ]
+    },
+    "ex_20_6_03": {
+      "question": "Remets dans l'ordre : « Je pense que c'est cher. »",
+      "explanation": "Myślę, że to jest drogie. = Je pense que c'est cher.",
+      "_type": "word_order",
+      "_correctAnswer": "Myślę, że to jest drogie."
+    },
+    "ex_20_6_04": {
+      "question": "Complète : Na ___ będę jutro. (« Je serai là demain, c'est sûr. »)",
+      "options": [
+        "Planuję",
+        "zamiar",
+        "pewno"
+      ],
+      "explanation": "na pewno = certainement. Dans « Na pewno będę jutro. », la forme est « pewno ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "pewno"
+    },
+    "ex_20_6_05": {
+      "question": "Comment dit-on « certainement » ?",
+      "options": [
+        "na pewno",
+        "zobaczymy",
+        "mam zamiar"
+      ],
+      "explanation": "na pewno = certainement.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "na pewno"
+    },
+    "ex_20_6_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wiem, że jutro będzie zimno. = Je sais que demain il fera froid.",
+      "_type": "word_order",
+      "_correctAnswer": "Wiem, że jutro będzie zimno."
+    },
+    "ex_20_7_01": {
+      "question": "Que veut dire « lepszy / najlepiej » ?",
+      "options": [
+        "moins cher",
+        "meilleur / mieux",
+        "pire / moins bien"
+      ],
+      "explanation": "lepszy / najlepiej = meilleur / mieux.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "meilleur / mieux"
+    },
+    "ex_20_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wolę = je préfère ; niż = que (comparatif) ; który = lequel ; ten / ta / to = ce, cette.",
+      "pairs": [
+        {
+          "right": "je préfère"
+        },
+        {
+          "right": "que (comparatif)"
+        },
+        {
+          "right": "lequel"
+        },
+        {
+          "right": "ce, cette"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wolę",
+        "niż",
+        "który",
+        "ten / ta / to"
+      ]
+    },
+    "ex_20_7_03": {
+      "question": "Remets dans l'ordre : « Il vaut mieux prendre le train. »",
+      "explanation": "Lepiej jechać pociągiem. = Il vaut mieux prendre le train.",
+      "_type": "word_order",
+      "_correctAnswer": "Lepiej jechać pociągiem."
+    },
+    "ex_20_7_04": {
+      "question": "Complète : ___ herbatę. (« Je préfère le thé. »)",
+      "options": [
+        "niż",
+        "tańszy",
+        "Wolę"
+      ],
+      "explanation": "wolę = je préfère.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Wolę"
+    },
+    "ex_20_7_05": {
+      "question": "Comment dit-on « pire / moins bien » ?",
+      "options": [
+        "gorszy / gorzej",
+        "tańszy",
+        "ten / ta / to"
+      ],
+      "explanation": "gorszy / gorzej = pire / moins bien.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "gorszy / gorzej"
+    },
+    "ex_20_7_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wolę herbatę niż kawę. = Je préfère le thé au café.",
+      "_type": "word_order",
+      "_correctAnswer": "Wolę herbatę niż kawę."
+    },
+    "ex_20_8_01": {
+      "question": "Que veut dire « dlatego » ?",
+      "options": [
+        "ou bien",
+        "c'est pourquoi",
+        "temps"
+      ],
+      "explanation": "dlatego = c'est pourquoi.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "c'est pourquoi"
+    },
+    "ex_20_8_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dlaczego = pourquoi ; bo = parce que ; czas = temps ; ale = mais.",
+      "pairs": [
+        {
+          "right": "pourquoi"
+        },
+        {
+          "right": "parce que"
+        },
+        {
+          "right": "temps"
+        },
+        {
+          "right": "mais"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dlaczego",
+        "bo",
+        "czas",
+        "ale"
+      ]
+    },
+    "ex_20_8_03": {
+      "question": "Remets dans l'ordre : « J'ai une réunion, c'est pourquoi je ne peux pas. »",
+      "explanation": "Mam spotkanie, dlatego nie mogę. = J'ai une réunion, c'est pourquoi je ne peux pas.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam spotkanie, dlatego nie mogę."
+    },
+    "ex_20_8_04": {
+      "question": "Complète : ___ nie? (« Pourquoi pas ? »)",
+      "options": [
+        "dlatego",
+        "czasu",
+        "Dlaczego"
+      ],
+      "explanation": "dlaczego = pourquoi.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Dlaczego"
+    },
+    "ex_20_8_05": {
+      "question": "Comment dit-on « temps » ?",
+      "options": [
+        "czas",
+        "albo",
+        "żeby"
+      ],
+      "explanation": "czas = temps.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "czas"
+    },
+    "ex_20_8_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Nie mogę, bo mam spotkanie. = Je ne peux pas, parce que j'ai une réunion.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie mogę, bo mam spotkanie."
+    },
+    "ex_20_9_01": {
+      "question": "Que veut dire « Może pójdziemy…? » ?",
+      "options": [
+        "Retrouvons-nous",
+        "Et si on allait… ?",
+        "pour le dîner"
+      ],
+      "explanation": "Może pójdziemy…? = Et si on allait… ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Et si on allait… ?"
+    },
+    "ex_20_9_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Co robisz w weekend? = Que fais-tu ce week-end ? ; Może pójdziemy…? = Et si on allait… ? ; na kolację = pour le dîner ; zarezerwować = réserver.",
+      "pairs": [
+        {
+          "right": "Que fais-tu ce week-end ?"
+        },
+        {
+          "right": "Et si on allait… ?"
+        },
+        {
+          "right": "pour le dîner"
+        },
+        {
+          "right": "réserver"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Co robisz w weekend?",
+        "Może pójdziemy…?",
+        "na kolację",
+        "zarezerwować"
+      ]
+    },
+    "ex_20_9_03": {
+      "question": "Complète : Co ___ na kino? (« Que dirais-tu d'aller au cinéma ? »)",
+      "options": [
+        "kolację",
+        "zarezerwować",
+        "powiesz"
+      ],
+      "explanation": "Co powiesz na…? = Que dirais-tu de… ? Dans « Co powiesz na kino? », la forme est « powiesz ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "powiesz"
+    },
+    "ex_20_9_04": {
+      "question": "Remets dans l'ordre : « Retrouvons-nous à sept heures. »",
+      "explanation": "Spotkajmy się o siódmej. = Retrouvons-nous à sept heures.",
+      "_type": "word_order",
+      "_correctAnswer": "Spotkajmy się o siódmej."
+    },
+    "ex_20_9_05": {
+      "question": "Comment dit-on « pour le dîner » ?",
+      "options": [
+        "na kolację",
+        "Spotkajmy się",
+        "Co robisz w weekend?"
+      ],
+      "explanation": "na kolację = pour le dîner.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "na kolację"
+    },
+    "ex_20_9_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Co robisz w weekend? = Que fais-tu ce week-end ? ; Co powiesz na…? = Que dirais-tu de… ? ; Spotkajmy się = Retrouvons-nous ; bilety = billets.",
+      "pairs": [
+        {
+          "right": "Que fais-tu ce week-end ?"
+        },
+        {
+          "right": "Que dirais-tu de… ?"
+        },
+        {
+          "right": "Retrouvons-nous"
+        },
+        {
+          "right": "billets"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Co robisz w weekend?",
+        "Co powiesz na…?",
+        "Spotkajmy się",
+        "bilety"
+      ]
+    },
+    "ex_20_9_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Cześć! Co robisz w weekend? = Salut ! Que fais-tu ce week-end ?",
+      "_type": "word_order",
+      "_correctAnswer": "Cześć! Co robisz w weekend?"
+    },
+    "ex_20_10_01": {
+      "question": "Que veut dire « Co mam zrobić? » ?",
+      "options": [
+        "Je me débrouillerai",
+        "Que dois-je faire ?",
+        "oublier"
+      ],
+      "explanation": "Co mam zrobić? = Que dois-je faire ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Que dois-je faire ?"
+    },
+    "ex_20_10_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : odwołany = annulé ; zmiana = changement ; spóźnienie = retard ; Nic się nie stało = Il n'y a pas de mal.",
+      "pairs": [
+        {
+          "right": "annulé"
+        },
+        {
+          "right": "changement"
+        },
+        {
+          "right": "retard"
+        },
+        {
+          "right": "Il n'y a pas de mal"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "odwołany",
+        "zmiana",
+        "spóźnienie",
+        "Nic się nie stało"
+      ]
+    },
+    "ex_20_10_03": {
+      "question": "Remets dans l'ordre : « Le train est annulé. Que dois-je faire ? »",
+      "explanation": "Pociąg jest odwołany. Co mam zrobić? = Le train est annulé. Que dois-je faire ?",
+      "_type": "word_order",
+      "_correctAnswer": "Pociąg jest odwołany. Co mam zrobić?"
+    },
+    "ex_20_10_04": {
+      "question": "Complète : Chcę ___ rezerwację. (« Je veux modifier ma réservation. »)",
+      "options": [
+        "odwołany",
+        "zmiana",
+        "zmienić"
+      ],
+      "explanation": "zmienić = changer.",
+      "_type": "fill_blank",
+      "_correctAnswer": "zmienić"
+    },
+    "ex_20_10_05": {
+      "question": "Comment dit-on « oublier » ?",
+      "options": [
+        "zapomnieć",
+        "Poradzę sobie",
+        "zmienić"
+      ],
+      "explanation": "zapomnieć = oublier.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "zapomnieć"
+    },
+    "ex_20_10_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Pociąg jest odwołany. = Le train est annulé.",
+      "_type": "word_order",
+      "_correctAnswer": "Pociąg jest odwołany."
+    }
+  }
+}

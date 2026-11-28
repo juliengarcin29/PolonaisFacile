@@ -1,0 +1,1040 @@
+{
+  "lessons": {
+    "lesson_2_1": {
+      "title": "Saluer",
+      "description": "Dire bonjour et au revoir. Dzień dobry est poli et valable toute la journée. Cześć est familier et sert aussi à dire au revoir."
+    },
+    "lesson_2_2": {
+      "title": "Remercier, s'excuser, politesse",
+      "description": "Être poli dès la première minute."
+    },
+    "lesson_2_3": {
+      "title": "Se présenter",
+      "description": "Donner son prénom et demander celui de l'autre. Mam na imię… (prénom) est la forme la plus simple ; Nazywam się… s'emploie avec le nom complet, plus formel."
+    },
+    "lesson_2_4": {
+      "title": "D'où je viens, où j'habite",
+      "description": "Dire son pays, sa ville et sa nationalité. La forme change dans la phrase : Francuz → Jestem Francuzem."
+    },
+    "lesson_2_5": {
+      "title": "Être : jestem, jesteś, jest…",
+      "description": "Les formes du verbe être. Le polonais omet souvent le pronom (Jestem… suffit) ; on garde on / ona / oni pour la 3e personne."
+    },
+    "lesson_2_6": {
+      "title": "Oui, non, je comprends",
+      "description": "Survivre quand on ne comprend pas : comprendre, faire répéter, demander le sens d'un mot."
+    },
+    "lesson_2_7": {
+      "title": "Prendre des nouvelles",
+      "description": "Demander et donner des nouvelles. Chaque expression est apprise telle quelle (pas de phrase d'exemple séparée)."
+    }
+  },
+  "vocab": {
+    "v_2_1_01": {
+      "back": "Bonjour",
+      "exampleFr": "Bonjour, Madame Anna.",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nAnna → Ann{o}",
+      "_front": "Dzień dobry",
+      "_examplePl": "Dzień dobry, pani Anno.",
+      "_itemType": "word"
+    },
+    "v_2_1_02": {
+      "back": "Salut",
+      "exampleFr": "Salut, Kasia !",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nKasia → Kasi{u}",
+      "_front": "Cześć",
+      "_examplePl": "Cześć, Kasiu!",
+      "_itemType": "word"
+    },
+    "v_2_1_03": {
+      "back": "Bonsoir",
+      "exampleFr": "Bonsoir, Monsieur Piotr.",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\npan → pan{ie} · Piotr → Piotrz{e}",
+      "_front": "Dobry wieczór",
+      "_examplePl": "Dobry wieczór, panie Piotrze.",
+      "_itemType": "word"
+    },
+    "v_2_1_04": {
+      "back": "Au revoir",
+      "exampleFr": "Au revoir, Madame Anna.",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nAnna → Ann{o}",
+      "_front": "Do widzenia",
+      "_examplePl": "Do widzenia, pani Anno.",
+      "_itemType": "word"
+    },
+    "v_2_1_05": {
+      "back": "À plus tard",
+      "exampleFr": "Salut, à plus tard !",
+      "_front": "Na razie",
+      "_examplePl": "Cześć, na razie!",
+      "_itemType": "word"
+    },
+    "v_2_1_06": {
+      "back": "À bientôt",
+      "exampleFr": "À bientôt, Kasia !",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nKasia → Kasi{u}",
+      "_front": "Do zobaczenia",
+      "_examplePl": "Do zobaczenia, Kasiu!",
+      "_itemType": "word"
+    },
+    "v_2_1_07": {
+      "back": "Bonne nuit",
+      "exampleFr": "Bonne nuit, Kasia !",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nKasia → Kasi{u}",
+      "_front": "Dobranoc",
+      "_examplePl": "Dobranoc, Kasiu!",
+      "_itemType": "word"
+    },
+    "v_2_2_01": {
+      "back": "Merci",
+      "exampleFr": "Merci, Madame Anna.",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\nAnna → Ann{o}",
+      "_front": "Dziękuję",
+      "_examplePl": "Dziękuję, pani Anno.",
+      "_itemType": "word"
+    },
+    "v_2_2_02": {
+      "back": "très, beaucoup",
+      "exampleFr": "Merci beaucoup !",
+      "_front": "bardzo",
+      "_examplePl": "Dziękuję bardzo!",
+      "_itemType": "word"
+    },
+    "v_2_2_03": {
+      "back": "S'il vous plaît / Voilà",
+      "exampleFr": "Je vous en prie. / Voilà.",
+      "_front": "Proszę",
+      "_examplePl": "Proszę bardzo.",
+      "_itemType": "word"
+    },
+    "v_2_2_04": {
+      "back": "Pardon, excusez-moi",
+      "exampleFr": "Excusez-moi, Monsieur Piotr.",
+      "endingNote": "S'adresser à quelqu'un : le vocatif\npan → pan{ie} · Piotr → Piotrz{e}",
+      "_front": "Przepraszam",
+      "_examplePl": "Przepraszam, panie Piotrze.",
+      "_itemType": "word"
+    },
+    "v_2_2_05": {
+      "back": "De rien",
+      "exampleFr": "Merci ! — De rien.",
+      "_front": "Nie ma za co",
+      "_examplePl": "Dziękuję! — Nie ma za co.",
+      "_itemType": "word"
+    },
+    "v_2_2_06": {
+      "back": "Ce n'est pas grave",
+      "exampleFr": "Pardon ! — Ce n'est pas grave.",
+      "_front": "Nic nie szkodzi",
+      "_examplePl": "Przepraszam! — Nic nie szkodzi.",
+      "_itemType": "word"
+    },
+    "v_2_2_07": {
+      "back": "Je suis désolé(e)",
+      "exampleFr": "Je suis désolé, Monsieur Piotr.",
+      "endingNote": "Le datif : « à moi »\nja → {mi} · Przykro mi = « triste à moi »",
+      "_front": "Przykro mi",
+      "_examplePl": "Przykro mi, panie Piotrze.",
+      "_itemType": "word"
+    },
+    "v_2_3_01": {
+      "back": "Je suis",
+      "exampleFr": "Je suis Marc.",
+      "_front": "Jestem",
+      "_examplePl": "Jestem Marc.",
+      "_itemType": "word"
+    },
+    "v_2_3_02": {
+      "back": "Je m'appelle… (prénom)",
+      "exampleFr": "Je m'appelle Marc.",
+      "_front": "Mam na imię…",
+      "_examplePl": "Mam na imię Marc.",
+      "_itemType": "word"
+    },
+    "v_2_3_03": {
+      "back": "Comment t'appelles-tu ?",
+      "exampleFr": "Salut ! Comment tu t'appelles ?",
+      "_front": "Jak masz na imię?",
+      "_examplePl": "Cześć! Jak masz na imię?",
+      "_itemType": "word"
+    },
+    "v_2_3_04": {
+      "back": "Enchanté",
+      "exampleFr": "Salut, je suis Marc. Enchanté !",
+      "endingNote": "Le datif : « à moi »\nja → {mi} · Miło mi = « agréable à moi »",
+      "_front": "Miło mi",
+      "_examplePl": "Cześć, jestem Marc. Miło mi!",
+      "_itemType": "word"
+    },
+    "v_2_3_05": {
+      "back": "Et toi ?",
+      "exampleFr": "Je suis Marc. Et toi ?",
+      "_front": "A ty?",
+      "_examplePl": "Jestem Marc. A ty?",
+      "_itemType": "word"
+    },
+    "v_2_3_06": {
+      "back": "Et vous (M/Mme) ?",
+      "exampleFr": "Je suis Marc. Et vous ?",
+      "_front": "A pan? / A pani?",
+      "_examplePl": "Jestem Marc. A pan?",
+      "_itemType": "word"
+    },
+    "v_2_3_07": {
+      "back": "Je m'appelle… (nom complet)",
+      "exampleFr": "Je m'appelle Marc Dupont.",
+      "_front": "Nazywam się…",
+      "_examplePl": "Nazywam się Marc Dupont.",
+      "_itemType": "word"
+    },
+    "v_2_4_01": {
+      "back": "D'où viens-tu ?",
+      "exampleFr": "Salut ! D'où viens-tu ?",
+      "_front": "Skąd jesteś?",
+      "_examplePl": "Cześć! Skąd jesteś?",
+      "_itemType": "word"
+    },
+    "v_2_4_02": {
+      "back": "Je viens de…",
+      "exampleFr": "Je viens de Paris.",
+      "_front": "Jestem z…",
+      "_examplePl": "Jestem z Paryża.",
+      "_itemType": "word"
+    },
+    "v_2_4_03": {
+      "back": "France",
+      "exampleFr": "Je viens de France.",
+      "endingNote": "Origine : z + génitif\nFrancja → Francj{i}",
+      "_front": "Francja",
+      "_examplePl": "Jestem z Francji.",
+      "_itemType": "word"
+    },
+    "v_2_4_04": {
+      "back": "Pologne",
+      "exampleFr": "Vous êtes de Pologne ?",
+      "endingNote": "Origine : z + génitif\nPolska → Polsk{i}",
+      "_front": "Polska",
+      "_examplePl": "Czy pan jest z Polski?",
+      "_itemType": "word"
+    },
+    "v_2_4_05": {
+      "back": "J'habite à…",
+      "exampleFr": "J'habite à Cracovie.",
+      "_front": "Mieszkam w…",
+      "_examplePl": "Mieszkam w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_2_4_06": {
+      "back": "Où habites-tu ?",
+      "exampleFr": "Où habites-tu ? — J'habite à Paris.",
+      "endingNote": "La terminaison indique la personne\nmieszkasz (tu) → mieszka{m} (je)",
+      "_front": "Gdzie mieszkasz?",
+      "_examplePl": "Gdzie mieszkasz? — Mieszkam w Paryżu.",
+      "_itemType": "word"
+    },
+    "v_2_4_07": {
+      "back": "Français / Française",
+      "exampleFr": "Je suis Français.",
+      "endingNote": "Après « être » + nationalité : l'instrumental\nFrancuz → Francuz{em} · Francuzka → Francuzk{ą}",
+      "_front": "Francuz / Francuzka",
+      "_examplePl": "Jestem Francuzem.",
+      "_itemType": "word"
+    },
+    "v_2_5_01": {
+      "back": "C'est…",
+      "exampleFr": "C'est Kasia.",
+      "_front": "To jest…",
+      "_examplePl": "To jest Kasia.",
+      "_itemType": "word"
+    },
+    "v_2_5_02": {
+      "back": "je suis",
+      "exampleFr": "Je suis à Cracovie.",
+      "_front": "jestem",
+      "_examplePl": "Jestem w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_2_5_03": {
+      "back": "tu es",
+      "exampleFr": "Tu es de Pologne ?",
+      "_front": "jesteś",
+      "_examplePl": "Jesteś z Polski?",
+      "_itemType": "word"
+    },
+    "v_2_5_04": {
+      "back": "il est",
+      "exampleFr": "Il est de France.",
+      "_front": "on jest",
+      "_examplePl": "On jest z Francji.",
+      "_itemType": "word"
+    },
+    "v_2_5_05": {
+      "back": "elle est",
+      "exampleFr": "Elle est de Pologne.",
+      "_front": "ona jest",
+      "_examplePl": "Ona jest z Polski.",
+      "_itemType": "word"
+    },
+    "v_2_5_06": {
+      "back": "nous sommes",
+      "exampleFr": "Nous sommes à Paris.",
+      "_front": "jesteśmy",
+      "_examplePl": "Jesteśmy w Paryżu.",
+      "_itemType": "word"
+    },
+    "v_2_5_07": {
+      "back": "vous êtes",
+      "exampleFr": "Vous êtes de Varsovie.",
+      "_front": "jesteście",
+      "_examplePl": "Jesteście z Warszawy.",
+      "_itemType": "word"
+    },
+    "v_2_5_08": {
+      "back": "ils sont",
+      "exampleFr": "Ils sont de France.",
+      "_front": "oni są",
+      "_examplePl": "Oni są z Francji.",
+      "_itemType": "word"
+    },
+    "v_2_6_01": {
+      "back": "oui",
+      "exampleFr": "Oui, merci.",
+      "_front": "tak",
+      "_examplePl": "Tak, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_2_6_02": {
+      "back": "non",
+      "exampleFr": "Non, merci.",
+      "_front": "nie",
+      "_examplePl": "Nie, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_2_6_03": {
+      "back": "Je comprends",
+      "exampleFr": "Oui, je comprends.",
+      "_front": "Rozumiem",
+      "_examplePl": "Tak, rozumiem.",
+      "_itemType": "word"
+    },
+    "v_2_6_04": {
+      "back": "Je ne comprends pas",
+      "exampleFr": "Excusez-moi, je ne comprends pas.",
+      "_front": "Nie rozumiem",
+      "_examplePl": "Przepraszam, nie rozumiem.",
+      "_itemType": "word"
+    },
+    "v_2_6_05": {
+      "back": "Répétez, s'il vous plaît",
+      "exampleFr": "Pardon, répétez, s'il vous plaît.",
+      "_front": "Proszę powtórzyć",
+      "_examplePl": "Przepraszam, proszę powtórzyć.",
+      "_itemType": "word"
+    },
+    "v_2_6_06": {
+      "back": "Parlez plus lentement, s'il vous plaît",
+      "exampleFr": "Excusez-moi, parlez plus lentement.",
+      "_front": "Proszę mówić wolniej",
+      "_examplePl": "Przepraszam, proszę mówić wolniej.",
+      "_itemType": "word"
+    },
+    "v_2_6_07": {
+      "back": "Qu'est-ce que ça veut dire ?",
+      "exampleFr": "Excusez-moi, qu'est-ce que ça veut dire ?",
+      "_front": "Co to znaczy?",
+      "_examplePl": "Przepraszam, co to znaczy?",
+      "_itemType": "word"
+    },
+    "v_2_6_08": {
+      "back": "Je parle un peu polonais",
+      "exampleFr": "Je parle un peu polonais.",
+      "_front": "Mówię trochę po polsku",
+      "_examplePl": "Mówię trochę po polsku.",
+      "_itemType": "word"
+    },
+    "v_2_7_01": {
+      "back": "Comment vas-tu ?",
+      "_front": "Jak się masz?",
+      "_itemType": "phrase"
+    },
+    "v_2_7_02": {
+      "back": "Quoi de neuf ?",
+      "_front": "Co słychać?",
+      "_itemType": "phrase"
+    },
+    "v_2_7_03": {
+      "back": "Bien, merci",
+      "_front": "Dobrze, dziękuję",
+      "_itemType": "phrase"
+    },
+    "v_2_7_04": {
+      "back": "Pas mal",
+      "_front": "Nieźle",
+      "_itemType": "phrase"
+    },
+    "v_2_7_05": {
+      "back": "Comme ci, comme ça",
+      "_front": "Tak sobie",
+      "_itemType": "phrase"
+    },
+    "v_2_7_06": {
+      "back": "Tout va bien ?",
+      "_front": "Wszystko w porządku?",
+      "_itemType": "phrase"
+    },
+    "v_2_7_07": {
+      "back": "Et vous, comment allez-vous ?",
+      "_front": "A u pana? / A u pani?",
+      "_itemType": "phrase"
+    },
+    "v_2_7_08": {
+      "back": "Rien de neuf",
+      "_front": "Nic nowego",
+      "_itemType": "phrase"
+    }
+  },
+  "exercises": {
+    "ex_2_1_01": {
+      "question": "Que veut dire « Dobranoc » ?",
+      "options": [
+        "Bonjour",
+        "Bonne nuit",
+        "Bonsoir"
+      ],
+      "explanation": "Dobranoc = Bonne nuit. On le dit le soir, avant de se coucher.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Bonne nuit"
+    },
+    "ex_2_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Dzień dobry est poli (toute la journée). Cześć est familier (amis, famille).",
+      "pairs": [
+        {
+          "right": "Bonjour"
+        },
+        {
+          "right": "Salut"
+        },
+        {
+          "right": "Au revoir"
+        },
+        {
+          "right": "Bonne nuit"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Dzień dobry",
+        "Cześć",
+        "Do widzenia",
+        "Dobranoc"
+      ]
+    },
+    "ex_2_1_03": {
+      "question": "Complète : ___, Kasiu! (« Salut, Kasia ! »)",
+      "options": [
+        "widzenia",
+        "razie",
+        "Cześć"
+      ],
+      "explanation": "Cześć = Salut. Familier : avec des amis ou la famille.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Cześć"
+    },
+    "ex_2_1_04": {
+      "question": "Remets dans l'ordre : « Bonsoir, Monsieur Piotr. »",
+      "explanation": "Dobry wieczór = Bonsoir ; « panie Piotrze » = Monsieur Piotr.",
+      "_type": "word_order",
+      "_correctAnswer": "Dobry wieczór, panie Piotrze."
+    },
+    "ex_2_1_05": {
+      "question": "Comment dit-on « Bonjour » ?",
+      "options": [
+        "Dzień dobry",
+        "Dobry wieczór",
+        "Na razie"
+      ],
+      "explanation": "Dzień dobry = Bonjour. Poli et valable toute la journée.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Dzień dobry"
+    },
+    "ex_2_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Na razie = À plus tard (familier). Do zobaczenia = À bientôt.",
+      "pairs": [
+        {
+          "right": "Bonsoir"
+        },
+        {
+          "right": "Au revoir"
+        },
+        {
+          "right": "À plus tard"
+        },
+        {
+          "right": "À bientôt"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Dobry wieczór",
+        "Do widzenia",
+        "Na razie",
+        "Do zobaczenia"
+      ]
+    },
+    "ex_2_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Dzień dobry, pani Anno. = Bonjour, Madame Anna.",
+      "_type": "word_order",
+      "_correctAnswer": "Dzień dobry, pani Anno."
+    },
+    "ex_2_2_01": {
+      "question": "Que veut dire « Dziękuję » ?",
+      "options": [
+        "Pardon, excusez-moi",
+        "Merci",
+        "très, beaucoup"
+      ],
+      "explanation": "Dziękuję = Merci.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Merci"
+    },
+    "ex_2_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Dziękuję = Merci ; bardzo = très, beaucoup ; Proszę = S'il vous plaît / Voilà ; Przepraszam = Pardon, excusez-moi.",
+      "pairs": [
+        {
+          "right": "Merci"
+        },
+        {
+          "right": "très, beaucoup"
+        },
+        {
+          "right": "S'il vous plaît / Voilà"
+        },
+        {
+          "right": "Pardon, excusez-moi"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Dziękuję",
+        "bardzo",
+        "Proszę",
+        "Przepraszam"
+      ]
+    },
+    "ex_2_2_03": {
+      "question": "Complète : Dziękuję ___! (« Merci beaucoup ! »)",
+      "options": [
+        "Dziękuję",
+        "Przepraszam",
+        "bardzo"
+      ],
+      "explanation": "bardzo = très, beaucoup.",
+      "_type": "fill_blank",
+      "_correctAnswer": "bardzo"
+    },
+    "ex_2_2_04": {
+      "question": "Remets dans l'ordre : « Excusez-moi, Monsieur Piotr. »",
+      "explanation": "Przepraszam, panie Piotrze. = Excusez-moi, Monsieur Piotr.",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, panie Piotrze."
+    },
+    "ex_2_2_05": {
+      "question": "Comment dit-on « très, beaucoup » ?",
+      "options": [
+        "bardzo",
+        "Przepraszam",
+        "Nic nie szkodzi"
+      ],
+      "explanation": "bardzo = très, beaucoup.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "bardzo"
+    },
+    "ex_2_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Proszę = S'il vous plaît / Voilà ; Nie ma za co = De rien ; Nic nie szkodzi = Ce n'est pas grave ; Przykro mi = Je suis désolé(e).",
+      "pairs": [
+        {
+          "right": "S'il vous plaît / Voilà"
+        },
+        {
+          "right": "De rien"
+        },
+        {
+          "right": "Ce n'est pas grave"
+        },
+        {
+          "right": "Je suis désolé(e)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Proszę",
+        "Nie ma za co",
+        "Nic nie szkodzi",
+        "Przykro mi"
+      ]
+    },
+    "ex_2_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Dziękuję, pani Anno. = Merci, Madame Anna.",
+      "_type": "word_order",
+      "_correctAnswer": "Dziękuję, pani Anno."
+    },
+    "ex_2_3_01": {
+      "question": "Que veut dire « Nazywam się… » ?",
+      "options": [
+        "Comment t'appelles-tu ?",
+        "Je m'appelle… (nom complet)",
+        "Je suis"
+      ],
+      "explanation": "Nazywam się… = Je m'appelle… (nom complet).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je m'appelle… (nom complet)"
+    },
+    "ex_2_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Jestem = Je suis ; Mam na imię… = Je m'appelle… (prénom) ; Jak masz na imię? = Comment tu t'appelles ? ; A ty? = Et toi ?",
+      "pairs": [
+        {
+          "right": "Je suis"
+        },
+        {
+          "right": "Je m'appelle… (prénom)"
+        },
+        {
+          "right": "Comment t'appelles-tu ?"
+        },
+        {
+          "right": "Et toi ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Jestem",
+        "Mam na imię…",
+        "Jak masz na imię?",
+        "A ty?"
+      ]
+    },
+    "ex_2_3_03": {
+      "question": "Comment dit-on « Je m'appelle… (prénom) » ?",
+      "options": [
+        "Miło mi",
+        "A pan? / A pani?",
+        "Mam na imię…"
+      ],
+      "explanation": "Mam na imię… = Je m'appelle… (prénom).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Mam na imię…"
+    },
+    "ex_2_3_04": {
+      "question": "Remets dans l'ordre : « Salut ! Comment tu t'appelles ? »",
+      "explanation": "Cześć! Jak masz na imię? = Salut ! Comment tu t'appelles ?",
+      "_type": "word_order",
+      "_correctAnswer": "Cześć! Jak masz na imię?"
+    },
+    "ex_2_3_05": {
+      "question": "Comment dit-on « Je suis » ?",
+      "options": [
+        "Jestem",
+        "Jak masz na imię?",
+        "A ty?"
+      ],
+      "explanation": "Jestem = Je suis.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Jestem"
+    },
+    "ex_2_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Jestem = Je suis ; Miło mi = Enchanté ; A ty? = Et toi ? ; A pan? / A pani? = Et vous ?",
+      "pairs": [
+        {
+          "right": "Je suis"
+        },
+        {
+          "right": "Enchanté"
+        },
+        {
+          "right": "Et toi ?"
+        },
+        {
+          "right": "Et vous ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Jestem",
+        "Miło mi",
+        "A ty?",
+        "A pan? / A pani?"
+      ]
+    },
+    "ex_2_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mam na imię Marc. = Je m'appelle Marc.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam na imię Marc."
+    },
+    "ex_2_4_01": {
+      "question": "Que veut dire « Francuz / Francuzka » ?",
+      "options": [
+        "D'où viens-tu ?",
+        "Français / Française",
+        "France"
+      ],
+      "explanation": "Francuz / Francuzka = Français / Française.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Français / Française"
+    },
+    "ex_2_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Skąd jesteś? = D'où viens-tu ? ; Jestem z… = Je viens de… ; Mieszkam w… = J'habite à… ; Gdzie mieszkasz? = Où habites-tu ?",
+      "pairs": [
+        {
+          "right": "D'où viens-tu ?"
+        },
+        {
+          "right": "Je viens de…"
+        },
+        {
+          "right": "J'habite à…"
+        },
+        {
+          "right": "Où habites-tu ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Skąd jesteś?",
+        "Jestem z…",
+        "Mieszkam w…",
+        "Gdzie mieszkasz?"
+      ]
+    },
+    "ex_2_4_03": {
+      "question": "Complète : Jestem z ___. (« Je viens de France. »)",
+      "options": [
+        "Polski",
+        "Mieszkam",
+        "Francji"
+      ],
+      "explanation": "Francja = France. Dans « Jestem z Francji. », la forme est « Francji ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Francji"
+    },
+    "ex_2_4_04": {
+      "question": "Remets dans l'ordre : « Je viens de Paris. »",
+      "explanation": "Jestem z Paryża. = Je viens de Paris.",
+      "_type": "word_order",
+      "_correctAnswer": "Jestem z Paryża."
+    },
+    "ex_2_4_05": {
+      "question": "Comment dit-on « D'où viens-tu ? » ?",
+      "options": [
+        "Skąd jesteś?",
+        "Francja",
+        "Mieszkam w…"
+      ],
+      "explanation": "Skąd jesteś? = D'où viens-tu ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Skąd jesteś?"
+    },
+    "ex_2_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Francja = France ; Polska = Pologne ; Mieszkam w… = J'habite à… ; Gdzie mieszkasz? = Où habites-tu ?",
+      "pairs": [
+        {
+          "right": "France"
+        },
+        {
+          "right": "Pologne"
+        },
+        {
+          "right": "J'habite à…"
+        },
+        {
+          "right": "Où habites-tu ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Francja",
+        "Polska",
+        "Mieszkam w…",
+        "Gdzie mieszkasz?"
+      ]
+    },
+    "ex_2_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Cześć! Skąd jesteś? = Salut ! D'où viens-tu ?",
+      "_type": "word_order",
+      "_correctAnswer": "Cześć! Skąd jesteś?"
+    },
+    "ex_2_5_01": {
+      "question": "Que veut dire « jestem » ?",
+      "options": [
+        "elle est",
+        "je suis",
+        "tu es"
+      ],
+      "explanation": "jestem = je suis.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "je suis"
+    },
+    "ex_2_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : To jest… = C'est… ; jestem = je suis ; jesteś = tu es ; on jest = il est.",
+      "pairs": [
+        {
+          "right": "C'est…"
+        },
+        {
+          "right": "je suis"
+        },
+        {
+          "right": "tu es"
+        },
+        {
+          "right": "il est"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "To jest…",
+        "jestem",
+        "jesteś",
+        "on jest"
+      ]
+    },
+    "ex_2_5_03": {
+      "question": "Complète : ___ z Polski? (« Tu es de Pologne ? »)",
+      "options": [
+        "Ona",
+        "Jesteśmy",
+        "Jesteś"
+      ],
+      "explanation": "jesteś = tu es.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Jesteś"
+    },
+    "ex_2_5_04": {
+      "question": "Remets dans l'ordre : « Je suis à Cracovie. »",
+      "explanation": "Jestem w Krakowie. = Je suis à Cracovie.",
+      "_type": "word_order",
+      "_correctAnswer": "Jestem w Krakowie."
+    },
+    "ex_2_5_05": {
+      "question": "Comment dit-on « tu es » ?",
+      "options": [
+        "jesteś",
+        "ona jest",
+        "oni są"
+      ],
+      "explanation": "jesteś = tu es.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "jesteś"
+    },
+    "ex_2_5_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : jesteście = vous ; ona jest = elle est ; jesteśmy = nous sommes ; oni są = ils sont.",
+      "pairs": [
+        {
+          "right": "vous êtes"
+        },
+        {
+          "right": "elle est"
+        },
+        {
+          "right": "nous sommes"
+        },
+        {
+          "right": "ils sont"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "jesteście",
+        "ona jest",
+        "jesteśmy",
+        "oni są"
+      ]
+    },
+    "ex_2_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To jest Kasia. = C'est Kasia.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest Kasia."
+    },
+    "ex_2_6_01": {
+      "question": "Que veut dire « tak » ?",
+      "options": [
+        "Je ne comprends pas",
+        "oui",
+        "non"
+      ],
+      "explanation": "tak = oui.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "oui"
+    },
+    "ex_2_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : tak = oui ; nie = non ; Proszę mówić wolniej = Parlez plus lentement, s'il vous plaît ; Co to znaczy? = Qu'est-ce que ça veut dire ?",
+      "pairs": [
+        {
+          "right": "oui"
+        },
+        {
+          "right": "non"
+        },
+        {
+          "right": "Parlez plus lentement, s'il vous plaît"
+        },
+        {
+          "right": "Qu'est-ce que ça veut dire ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "tak",
+        "nie",
+        "Proszę mówić wolniej",
+        "Co to znaczy?"
+      ]
+    },
+    "ex_2_6_03": {
+      "question": "Remets dans l'ordre : « Pardon, répétez, s'il vous plaît. »",
+      "explanation": "Przepraszam, proszę powtórzyć. = Pardon, répétez, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, proszę powtórzyć."
+    },
+    "ex_2_6_04": {
+      "question": "Complète : Tak, ___. (« Oui, je comprends. »)",
+      "options": [
+        "powtórzyć",
+        "znaczy",
+        "rozumiem"
+      ],
+      "explanation": "Rozumiem = Je comprends.",
+      "_type": "fill_blank",
+      "_correctAnswer": "rozumiem"
+    },
+    "ex_2_6_05": {
+      "question": "Comment dit-on « non » ?",
+      "options": [
+        "nie",
+        "Nie rozumiem",
+        "Proszę mówić wolniej"
+      ],
+      "explanation": "nie = non.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "nie"
+    },
+    "ex_2_6_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Przepraszam, nie rozumiem. = Excusez-moi, je ne comprends pas.",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, nie rozumiem."
+    },
+    "ex_2_7_01": {
+      "question": "Que veut dire « Co słychać? » ?",
+      "options": [
+        "Bien, merci",
+        "Quoi de neuf ?",
+        "Comme ci, comme ça"
+      ],
+      "explanation": "Co słychać? = Quoi de neuf ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Quoi de neuf ?"
+    },
+    "ex_2_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Jak się masz? = Comment vas-tu ? ; Co słychać? = Quoi de neuf ? ; Dobrze, dziękuję = Bien, merci ; Nieźle = Pas mal.",
+      "pairs": [
+        {
+          "right": "Comment vas-tu ?"
+        },
+        {
+          "right": "Quoi de neuf ?"
+        },
+        {
+          "right": "Bien, merci"
+        },
+        {
+          "right": "Pas mal"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Jak się masz?",
+        "Co słychać?",
+        "Dobrze, dziękuję",
+        "Nieźle"
+      ]
+    },
+    "ex_2_7_03": {
+      "question": "Remets dans l'ordre : « Tout va bien ? »",
+      "explanation": "Wszystko w porządku? = Tout va bien ?",
+      "_type": "word_order",
+      "_correctAnswer": "Wszystko w porządku?"
+    },
+    "ex_2_7_04": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Jak się masz? = Comment vas-tu ? ; Tak sobie = Comme ci, comme ça ; A u pana? / A u pani? = Et vous, comment allez-vous ? ; Nic nowego = Rien de neuf.",
+      "pairs": [
+        {
+          "right": "Comment vas-tu ?"
+        },
+        {
+          "right": "Comme ci, comme ça"
+        },
+        {
+          "right": "Et vous, comment allez-vous ?"
+        },
+        {
+          "right": "Rien de neuf"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Jak się masz?",
+        "Tak sobie",
+        "A u pana? / A u pani?",
+        "Nic nowego"
+      ]
+    },
+    "ex_2_7_05": {
+      "question": "Comment dit-on « Bien, merci » ?",
+      "options": [
+        "Tak sobie",
+        "A u pana? / A u pani?",
+        "Dobrze, dziękuję"
+      ],
+      "explanation": "Dobrze, dziękuję = Bien, merci.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Dobrze, dziękuję"
+    },
+    "ex_2_7_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jak się masz? = Comment vas-tu ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jak się masz?"
+    }
+  }
+}

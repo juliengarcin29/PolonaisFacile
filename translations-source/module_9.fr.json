@@ -1,0 +1,759 @@
+{
+  "lessons": {
+    "lesson_9_1": {
+      "title": "Argent et prix",
+      "description": "Comprendre un prix en zlotys. 1 = jeden złoty ; 2, 3, 4 = złote ; 5 et plus = złotych. Un zloty = 100 groszy."
+    },
+    "lesson_9_2": {
+      "title": "Nombres de 13 à 19",
+      "description": "Comprendre les nombres de 13 à 19, avec des prix et des numéros de table."
+    },
+    "lesson_9_3": {
+      "title": "Les dizaines de 20 à 80",
+      "description": "Comprendre les dizaines dans des prix."
+    },
+    "lesson_9_4": {
+      "title": "De 90 à mille",
+      "description": "Finir les dizaines puis les centaines. Astuce : 200 = -ście, 300 et 400 = -sta, 500 à 900 = -set."
+    },
+    "lesson_9_5": {
+      "title": "Composer les nombres",
+      "description": "Composer 21 à 99 en juxtaposant dizaine et unité : dwadzieścia jeden. Attention au zloty : après 2, 3, 4 (sauf 12 à 14) on dit « złote »."
+    }
+  },
+  "vocab": {
+    "v_9_1_01": {
+      "back": "Combien je dois ?",
+      "_front": "Ile płacę?",
+      "_itemType": "phrase"
+    },
+    "v_9_1_02": {
+      "back": "zloty",
+      "exampleFr": "Ça coûte cinq zlotys.",
+      "endingNote": "Après 5 et plus : le génitif pluriel\nzłoty → złoty{ch}",
+      "_front": "złoty",
+      "_examplePl": "To kosztuje pięć złotych.",
+      "_itemType": "word"
+    },
+    "v_9_1_03": {
+      "back": "centime polonais",
+      "exampleFr": "Ça coûte dix centimes.",
+      "endingNote": "Après 5 et plus : le génitif pluriel\ngrosz → grosz{y}",
+      "_front": "grosz",
+      "_examplePl": "To kosztuje dziesięć groszy.",
+      "_itemType": "word"
+    },
+    "v_9_1_04": {
+      "back": "gratuit",
+      "exampleFr": "C'est gratuit.",
+      "_front": "za darmo",
+      "_examplePl": "To jest za darmo.",
+      "_itemType": "word"
+    },
+    "v_9_1_05": {
+      "back": "petite monnaie",
+      "exampleFr": "Je n'ai pas de monnaie.",
+      "endingNote": "Après « nie mam / nie ma » : le génitif\ndrobne → drobn{ych}",
+      "_front": "drobne",
+      "_examplePl": "Nie mam drobnych.",
+      "_itemType": "word"
+    },
+    "v_9_1_06": {
+      "back": "beaucoup",
+      "exampleFr": "Ça coûte beaucoup.",
+      "_front": "dużo",
+      "_examplePl": "To kosztuje dużo.",
+      "_itemType": "word"
+    },
+    "v_9_1_07": {
+      "back": "peu",
+      "exampleFr": "Ça coûte peu.",
+      "_front": "mało",
+      "_examplePl": "To kosztuje mało.",
+      "_itemType": "word"
+    },
+    "v_9_2_01": {
+      "back": "treize",
+      "exampleFr": "Table numéro treize.",
+      "_front": "trzynaście",
+      "_examplePl": "Stolik numer trzynaście.",
+      "_itemType": "word"
+    },
+    "v_9_2_02": {
+      "back": "quatorze",
+      "exampleFr": "Ça coûte quatorze zlotys.",
+      "_front": "czternaście",
+      "_examplePl": "To kosztuje czternaście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_2_03": {
+      "back": "quinze",
+      "exampleFr": "Ça coûte quinze zlotys.",
+      "_front": "piętnaście",
+      "_examplePl": "To kosztuje piętnaście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_2_04": {
+      "back": "seize",
+      "exampleFr": "Table numéro seize.",
+      "_front": "szesnaście",
+      "_examplePl": "Stolik numer szesnaście.",
+      "_itemType": "word"
+    },
+    "v_9_2_05": {
+      "back": "dix-sept",
+      "exampleFr": "Ça coûte dix-sept zlotys.",
+      "_front": "siedemnaście",
+      "_examplePl": "To kosztuje siedemnaście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_2_06": {
+      "back": "dix-huit",
+      "exampleFr": "Ça coûte dix-huit zlotys.",
+      "_front": "osiemnaście",
+      "_examplePl": "To kosztuje osiemnaście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_2_07": {
+      "back": "dix-neuf",
+      "exampleFr": "Ça coûte dix-neuf zlotys.",
+      "_front": "dziewiętnaście",
+      "_examplePl": "To kosztuje dziewiętnaście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_01": {
+      "back": "vingt",
+      "exampleFr": "Ça coûte vingt zlotys.",
+      "_front": "dwadzieścia",
+      "_examplePl": "To kosztuje dwadzieścia złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_02": {
+      "back": "trente",
+      "exampleFr": "Combien ça coûte ? — Trente zlotys.",
+      "_front": "trzydzieści",
+      "_examplePl": "Ile to kosztuje? — Trzydzieści złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_03": {
+      "back": "quarante",
+      "exampleFr": "Ça coûte quarante zlotys.",
+      "_front": "czterdzieści",
+      "_examplePl": "To kosztuje czterdzieści złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_04": {
+      "back": "cinquante",
+      "exampleFr": "Combien ça coûte ? — Cinquante zlotys.",
+      "_front": "pięćdziesiąt",
+      "_examplePl": "Ile to kosztuje? — Pięćdziesiąt złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_05": {
+      "back": "soixante",
+      "exampleFr": "Ça coûte soixante zlotys.",
+      "_front": "sześćdziesiąt",
+      "_examplePl": "To kosztuje sześćdziesiąt złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_06": {
+      "back": "soixante-dix",
+      "exampleFr": "Combien ça coûte ? — Soixante-dix zlotys.",
+      "_front": "siedemdziesiąt",
+      "_examplePl": "Ile to kosztuje? — Siedemdziesiąt złotych.",
+      "_itemType": "word"
+    },
+    "v_9_3_07": {
+      "back": "quatre-vingts",
+      "exampleFr": "Ça coûte quatre-vingts zlotys.",
+      "_front": "osiemdziesiąt",
+      "_examplePl": "To kosztuje osiemdziesiąt złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_01": {
+      "back": "quatre-vingt-dix",
+      "exampleFr": "Ça coûte quatre-vingt-dix zlotys.",
+      "_front": "dziewięćdziesiąt",
+      "_examplePl": "To kosztuje dziewięćdziesiąt złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_02": {
+      "back": "cent",
+      "exampleFr": "Ça coûte cent zlotys.",
+      "_front": "sto",
+      "_examplePl": "To kosztuje sto złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_03": {
+      "back": "deux cents",
+      "exampleFr": "Combien ça coûte ? — Deux cents zlotys.",
+      "_front": "dwieście",
+      "_examplePl": "Ile to kosztuje? — Dwieście złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_04": {
+      "back": "trois cents",
+      "exampleFr": "Ça coûte trois cents zlotys.",
+      "_front": "trzysta",
+      "_examplePl": "To kosztuje trzysta złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_05": {
+      "back": "quatre cents",
+      "exampleFr": "Ça coûte quatre cents zlotys.",
+      "_front": "czterysta",
+      "_examplePl": "To kosztuje czterysta złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_06": {
+      "back": "cinq cents",
+      "exampleFr": "Combien ça coûte ? — Cinq cents zlotys.",
+      "_front": "pięćset",
+      "_examplePl": "Ile to kosztuje? — Pięćset złotych.",
+      "_itemType": "word"
+    },
+    "v_9_4_07": {
+      "back": "mille",
+      "exampleFr": "Ça coûte mille zlotys.",
+      "_front": "tysiąc",
+      "_examplePl": "To kosztuje tysiąc złotych.",
+      "_itemType": "word"
+    },
+    "v_9_5_01": {
+      "back": "21",
+      "exampleFr": "Ça coûte vingt et un zlotys.",
+      "_front": "dwadzieścia jeden",
+      "_examplePl": "To kosztuje dwadzieścia jeden złotych.",
+      "_itemType": "word"
+    },
+    "v_9_5_02": {
+      "back": "35",
+      "exampleFr": "Ça coûte trente-cinq zlotys.",
+      "_front": "trzydzieści pięć",
+      "_examplePl": "To kosztuje trzydzieści pięć złotych.",
+      "_itemType": "word"
+    },
+    "v_9_5_03": {
+      "back": "42",
+      "exampleFr": "Ça coûte quarante-deux zlotys.",
+      "_front": "czterdzieści dwa",
+      "_examplePl": "To kosztuje czterdzieści dwa złote.",
+      "_itemType": "word"
+    },
+    "v_9_5_04": {
+      "back": "58",
+      "exampleFr": "Ça coûte cinquante-huit zlotys.",
+      "_front": "pięćdziesiąt osiem",
+      "_examplePl": "To kosztuje pięćdziesiąt osiem złotych.",
+      "_itemType": "word"
+    },
+    "v_9_5_05": {
+      "back": "73",
+      "exampleFr": "Ça coûte soixante-treize zlotys.",
+      "_front": "siedemdziesiąt trzy",
+      "_examplePl": "To kosztuje siedemdziesiąt trzy złote.",
+      "_itemType": "word"
+    },
+    "v_9_5_06": {
+      "back": "99",
+      "exampleFr": "Ça coûte quatre-vingt-dix-neuf zlotys.",
+      "_front": "dziewięćdziesiąt dziewięć",
+      "_examplePl": "To kosztuje dziewięćdziesiąt dziewięć złotych.",
+      "_itemType": "word"
+    },
+    "v_9_5_07": {
+      "back": "120",
+      "exampleFr": "Ça coûte cent vingt zlotys.",
+      "_front": "sto dwadzieścia",
+      "_examplePl": "To kosztuje sto dwadzieścia złotych.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_9_1_01": {
+      "question": "Que veut dire « Ile płacę? » ?",
+      "options": [
+        "gratuit",
+        "Combien je dois ?",
+        "zloty"
+      ],
+      "explanation": "Ile płacę? = Combien je dois ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Combien je dois ?"
+    },
+    "ex_9_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Ile płacę? = Combien je dois ? ; złoty = zloty ; za darmo = gratuit ; drobne = petite monnaie.",
+      "pairs": [
+        {
+          "right": "Combien je dois ?"
+        },
+        {
+          "right": "zloty"
+        },
+        {
+          "right": "gratuit"
+        },
+        {
+          "right": "petite monnaie"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Ile płacę?",
+        "złoty",
+        "za darmo",
+        "drobne"
+      ]
+    },
+    "ex_9_1_03": {
+      "question": "Complète : To kosztuje dziesięć ___. (« Ça coûte dix centimes. »)",
+      "options": [
+        "złotych",
+        "darmo",
+        "groszy"
+      ],
+      "explanation": "grosz = centime polonais. Dans « To kosztuje dziesięć groszy. », la forme est « groszy ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "groszy"
+    },
+    "ex_9_1_04": {
+      "question": "Remets dans l'ordre : « Ça coûte beaucoup. »",
+      "explanation": "To kosztuje dużo. = Ça coûte beaucoup.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje dużo."
+    },
+    "ex_9_1_05": {
+      "question": "Comment dit-on « centime polonais » ?",
+      "options": [
+        "grosz",
+        "drobne",
+        "mało"
+      ],
+      "explanation": "grosz = centime polonais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "grosz"
+    },
+    "ex_9_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Ile płacę? = Combien je dois ? ; złoty = zloty ; dużo = beaucoup ; mało = peu.",
+      "pairs": [
+        {
+          "right": "Combien je dois ?"
+        },
+        {
+          "right": "zloty"
+        },
+        {
+          "right": "beaucoup"
+        },
+        {
+          "right": "peu"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Ile płacę?",
+        "złoty",
+        "dużo",
+        "mało"
+      ]
+    },
+    "ex_9_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To kosztuje pięć złotych. = Ça coûte cinq zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje pięć złotych."
+    },
+    "ex_9_2_01": {
+      "question": "Que veut dire « szesnaście » ?",
+      "options": [
+        "dix-neuf",
+        "seize",
+        "dix-sept"
+      ],
+      "explanation": "szesnaście = seize.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "seize"
+    },
+    "ex_9_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : piętnaście = quinze ; szesnaście = seize ; siedemnaście = dix-sept ; osiemnaście = dix-huit.",
+      "pairs": [
+        {
+          "right": "quinze"
+        },
+        {
+          "right": "seize"
+        },
+        {
+          "right": "dix-sept"
+        },
+        {
+          "right": "dix-huit"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "piętnaście",
+        "szesnaście",
+        "siedemnaście",
+        "osiemnaście"
+      ]
+    },
+    "ex_9_2_03": {
+      "question": "Complète : To kosztuje ___ złotych. (« Ça coûte quatorze zlotys. »)",
+      "options": [
+        "trzynaście",
+        "piętnaście",
+        "czternaście"
+      ],
+      "explanation": "czternaście = quatorze.",
+      "_type": "fill_blank",
+      "_correctAnswer": "czternaście"
+    },
+    "ex_9_2_04": {
+      "question": "Remets dans l'ordre : « Table numéro treize. »",
+      "explanation": "Stolik numer trzynaście. = Table numéro treize.",
+      "_type": "word_order",
+      "_correctAnswer": "Stolik numer trzynaście."
+    },
+    "ex_9_2_05": {
+      "question": "Comment dit-on « dix-sept » ?",
+      "options": [
+        "siedemnaście",
+        "dziewiętnaście",
+        "czternaście"
+      ],
+      "explanation": "siedemnaście = dix-sept.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "siedemnaście"
+    },
+    "ex_9_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : trzynaście = treize ; czternaście = quatorze ; piętnaście = quinze ; dziewiętnaście = dix-neuf.",
+      "pairs": [
+        {
+          "right": "treize"
+        },
+        {
+          "right": "quatorze"
+        },
+        {
+          "right": "quinze"
+        },
+        {
+          "right": "dix-neuf"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "trzynaście",
+        "czternaście",
+        "piętnaście",
+        "dziewiętnaście"
+      ]
+    },
+    "ex_9_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To kosztuje piętnaście złotych. = Ça coûte quinze zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje piętnaście złotych."
+    },
+    "ex_9_3_01": {
+      "question": "Que veut dire « dwadzieścia » ?",
+      "options": [
+        "cinquante",
+        "vingt",
+        "trente"
+      ],
+      "explanation": "dwadzieścia = vingt.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "vingt"
+    },
+    "ex_9_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dwadzieścia = vingt ; trzydzieści = trente ; czterdzieści = quarante ; pięćdziesiąt = cinquante.",
+      "pairs": [
+        {
+          "right": "vingt"
+        },
+        {
+          "right": "trente"
+        },
+        {
+          "right": "quarante"
+        },
+        {
+          "right": "cinquante"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dwadzieścia",
+        "trzydzieści",
+        "czterdzieści",
+        "pięćdziesiąt"
+      ]
+    },
+    "ex_9_3_03": {
+      "question": "Complète : Ile to kosztuje? — ___ złotych. (« Combien ça coûte ? — Trente zlotys. »)",
+      "options": [
+        "dwadzieścia",
+        "czterdzieści",
+        "Trzydzieści"
+      ],
+      "explanation": "trzydzieści = trente.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Trzydzieści"
+    },
+    "ex_9_3_04": {
+      "question": "Remets dans l'ordre : « Ça coûte quarante zlotys. »",
+      "explanation": "To kosztuje czterdzieści złotych. = Ça coûte quarante zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje czterdzieści złotych."
+    },
+    "ex_9_3_05": {
+      "question": "Comment dit-on « trente » ?",
+      "options": [
+        "trzydzieści",
+        "pięćdziesiąt",
+        "siedemdziesiąt"
+      ],
+      "explanation": "trzydzieści = trente.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "trzydzieści"
+    },
+    "ex_9_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pięćdziesiąt = cinquante ; sześćdziesiąt = soixante ; siedemdziesiąt = soixante-dix ; osiemdziesiąt = quatre-vingts.",
+      "pairs": [
+        {
+          "right": "cinquante"
+        },
+        {
+          "right": "soixante"
+        },
+        {
+          "right": "soixante-dix"
+        },
+        {
+          "right": "quatre-vingts"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pięćdziesiąt",
+        "sześćdziesiąt",
+        "siedemdziesiąt",
+        "osiemdziesiąt"
+      ]
+    },
+    "ex_9_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To kosztuje dwadzieścia złotych. = Ça coûte vingt zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje dwadzieścia złotych."
+    },
+    "ex_9_4_01": {
+      "question": "Que veut dire « sto » ?",
+      "options": [
+        "deux cents",
+        "cent",
+        "quatre cents"
+      ],
+      "explanation": "sto = cent.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "cent"
+    },
+    "ex_9_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dziewięćdziesiąt = quatre-vingt-dix ; sto = cent ; dwieście = deux cents ; trzysta = trois cents.",
+      "pairs": [
+        {
+          "right": "quatre-vingt-dix"
+        },
+        {
+          "right": "cent"
+        },
+        {
+          "right": "deux cents"
+        },
+        {
+          "right": "trois cents"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dziewięćdziesiąt",
+        "sto",
+        "dwieście",
+        "trzysta"
+      ]
+    },
+    "ex_9_4_03": {
+      "question": "Complète : Ile to kosztuje? — ___ złotych. (« Combien ça coûte ? — Deux cents zlotys. »)",
+      "options": [
+        "dziewięćdziesiąt",
+        "sto",
+        "Dwieście"
+      ],
+      "explanation": "dwieście = deux cents.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Dwieście"
+    },
+    "ex_9_4_04": {
+      "question": "Remets dans l'ordre : « Ça coûte mille zlotys. »",
+      "explanation": "To kosztuje tysiąc złotych. = Ça coûte mille zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje tysiąc złotych."
+    },
+    "ex_9_4_05": {
+      "question": "Comment dit-on « deux cents » ?",
+      "options": [
+        "dwieście",
+        "czterysta",
+        "tysiąc"
+      ],
+      "explanation": "dwieście = deux cents.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dwieście"
+    },
+    "ex_9_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dziewięćdziesiąt = quatre-vingt-dix ; czterysta = quatre cents ; pięćset = cinq cents ; tysiąc = mille.",
+      "pairs": [
+        {
+          "right": "quatre-vingt-dix"
+        },
+        {
+          "right": "quatre cents"
+        },
+        {
+          "right": "cinq cents"
+        },
+        {
+          "right": "mille"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dziewięćdziesiąt",
+        "czterysta",
+        "pięćset",
+        "tysiąc"
+      ]
+    },
+    "ex_9_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To kosztuje sto złotych. = Ça coûte cent zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje sto złotych."
+    },
+    "ex_9_5_01": {
+      "question": "Que veut dire « sto dwadzieścia » ?",
+      "options": [
+        "21",
+        "120",
+        "42"
+      ],
+      "explanation": "sto dwadzieścia = 120.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "120"
+    },
+    "ex_9_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dwadzieścia jeden = 21 ; trzydzieści pięć = 35 ; dziewięćdziesiąt dziewięć = 99 ; sto dwadzieścia = 120.",
+      "pairs": [
+        {
+          "right": "21"
+        },
+        {
+          "right": "35"
+        },
+        {
+          "right": "99"
+        },
+        {
+          "right": "120"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dwadzieścia jeden",
+        "trzydzieści pięć",
+        "dziewięćdziesiąt dziewięć",
+        "sto dwadzieścia"
+      ]
+    },
+    "ex_9_5_03": {
+      "question": "Comment dit-on « 35 » ?",
+      "options": [
+        "pięćdziesiąt osiem",
+        "dziewięćdziesiąt dziewięć",
+        "trzydzieści pięć"
+      ],
+      "explanation": "trzydzieści pięć = 35.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "trzydzieści pięć"
+    },
+    "ex_9_5_04": {
+      "question": "Remets dans l'ordre : « Ça coûte trente-cinq zlotys. »",
+      "explanation": "To kosztuje trzydzieści pięć złotych. = Ça coûte trente-cinq zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje trzydzieści pięć złotych."
+    },
+    "ex_9_5_05": {
+      "question": "Comment dit-on « 21 » ?",
+      "options": [
+        "dwadzieścia jeden",
+        "czterdzieści dwa",
+        "siedemdziesiąt trzy"
+      ],
+      "explanation": "dwadzieścia jeden = 21.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dwadzieścia jeden"
+    },
+    "ex_9_5_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : czterdzieści dwa = 42 ; pięćdziesiąt osiem = 58 ; siedemdziesiąt trzy = 73 ; dziewięćdziesiąt dziewięć = 99.",
+      "pairs": [
+        {
+          "right": "42"
+        },
+        {
+          "right": "58"
+        },
+        {
+          "right": "73"
+        },
+        {
+          "right": "99"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "czterdzieści dwa",
+        "pięćdziesiąt osiem",
+        "siedemdziesiąt trzy",
+        "dziewięćdziesiąt dziewięć"
+      ]
+    },
+    "ex_9_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To kosztuje dwadzieścia jeden złotych. = Ça coûte vingt et un zlotys.",
+      "_type": "word_order",
+      "_correctAnswer": "To kosztuje dwadzieścia jeden złotych."
+    }
+  }
+}

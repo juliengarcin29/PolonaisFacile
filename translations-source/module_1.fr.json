@@ -1,0 +1,454 @@
+{
+  "lessons": {
+    "lesson_1_1": {
+      "title": "Sons 1 : ą, ę, ó/u, ł, y, j",
+      "description": "Reconnaître les sons propres au polonais. Le son, avec un repère français approximatif, puis 3 mots simples qui le contiennent. L'audio natif de Kasia fait foi."
+    },
+    "lesson_1_2": {
+      "title": "Sons 2 : ś, ć, ń, ź, ż, c",
+      "description": "Entendre les sons « doux » et les distinguer des sons durs. L'audio natif de Kasia fait foi."
+    },
+    "lesson_1_3": {
+      "title": "Sons 3 : cz, sz, rz, ch/h, dzi, dź, dż",
+      "description": "Lire les groupes de lettres les plus fréquents. L'audio natif de Kasia fait foi."
+    }
+  },
+  "vocab": {
+    "v_1_1_01": {
+      "back": "voyelle nasale, proche de « on » (varie un peu selon le contexte)",
+      "exampleFr": "ils sont, farine, angle",
+      "_front": "ą",
+      "_examplePl": "są, mąka, kąt",
+      "_itemType": "sound"
+    },
+    "v_1_1_02": {
+      "back": "voyelle nasale, proche de « ain » ; en fin de mot, un simple « è »",
+      "exampleFr": "main, viande, prénom",
+      "_front": "ę",
+      "_examplePl": "ręka, mięso, imię",
+      "_itemType": "sound"
+    },
+    "v_1_1_03": {
+      "back": "comme dans « rouge »",
+      "exampleFr": "mon, chaussures, rue",
+      "_front": "ó / u",
+      "_examplePl": "mój, buty, ulica",
+      "_itemType": "sound"
+    },
+    "v_1_1_04": {
+      "back": "comme le « w » de « oiseau »",
+      "exampleFr": "lit, petit, joli",
+      "_front": "ł",
+      "_examplePl": "łóżko, mały, ładny",
+      "_itemType": "sound"
+    },
+    "v_1_1_05": {
+      "back": "ni « i » ni « é » : voyelle propre au polonais, à écouter ; repère « e » court",
+      "exampleFr": "fils, poisson, nous",
+      "_front": "y",
+      "_examplePl": "syn, ryba, my",
+      "_itemType": "sound"
+    },
+    "v_1_1_06": {
+      "back": "comme dans « yeux »",
+      "exampleFr": "moi, comment, œuf",
+      "_front": "j",
+      "_examplePl": "ja, jak, jajko",
+      "_itemType": "sound"
+    },
+    "v_1_2_01": {
+      "back": "un « chi » doux, la langue vers le palais",
+      "exampleFr": "mercredi, sept, neige",
+      "_front": "ś / si",
+      "_examplePl": "środa, siedem, śnieg",
+      "_itemType": "sound"
+    },
+    "v_1_2_02": {
+      "back": "un « tchi » doux et bref",
+      "exampleFr": "cinq, doux (météo), gâteau",
+      "_front": "ć / ci",
+      "_examplePl": "pięć, ciepło, ciasto",
+      "_itemType": "sound"
+    },
+    "v_1_2_03": {
+      "back": "comme dans « agneau »",
+      "exampleFr": "jour, non, ciel",
+      "_front": "ń / ni",
+      "_examplePl": "dzień, nie, niebo",
+      "_itemType": "sound"
+    },
+    "v_1_2_04": {
+      "back": "un « j » doux",
+      "exampleFr": "mal, hiver, vert",
+      "_front": "ź / zi",
+      "_examplePl": "źle, zima, zielony",
+      "_itemType": "sound"
+    },
+    "v_1_2_05": {
+      "back": "un « j » plus dur, comme dans « jour »",
+      "exampleFr": "épouse, déjà, blague",
+      "_front": "ż",
+      "_examplePl": "żona, już, żart",
+      "_itemType": "sound"
+    },
+    "v_1_2_06": {
+      "back": "comme dans « tsar »",
+      "exampleFr": "nuit, prix, rue",
+      "_front": "c",
+      "_examplePl": "noc, cena, ulica",
+      "_itemType": "sound"
+    },
+    "v_1_3_01": {
+      "back": "comme dans « tchèque »",
+      "exampleFr": "temps, est-ce que, noir",
+      "_front": "cz",
+      "_examplePl": "czas, czy, czarny",
+      "_itemType": "sound"
+    },
+    "v_1_3_02": {
+      "back": "comme dans « chat »",
+      "exampleFr": "armoire, école, chef",
+      "_front": "sz",
+      "_examplePl": "szafa, szkoła, szef",
+      "_itemType": "sound"
+    },
+    "v_1_3_03": {
+      "back": "même son que ż (« j ») ; devient « ch » après p, t, k, ch",
+      "exampleFr": "mer, rivière, bien",
+      "_front": "rz",
+      "_examplePl": "morze, rzeka, dobrze",
+      "_itemType": "sound"
+    },
+    "v_1_3_04": {
+      "back": "un « h » frotté au fond de la gorge et expiré",
+      "exampleFr": "pain, thé, hôtel",
+      "_front": "ch / h",
+      "_examplePl": "chleb, herbata, hotel",
+      "_itemType": "sound"
+    },
+    "v_1_3_05": {
+      "back": "comme dans « Djibouti »",
+      "exampleFr": "grand-père, sanglier, son",
+      "_front": "dź, dzi",
+      "_examplePl": "dziadek, dzik, dźwięk",
+      "_itemType": "sound"
+    },
+    "v_1_3_06": {
+      "back": "comme dans « djembé »",
+      "exampleFr": "confiture, jean, lombric",
+      "_front": "dż",
+      "_examplePl": "dżem, dżinsy, dżdżownica",
+      "_itemType": "sound"
+    }
+  },
+  "exercises": {
+    "ex_1_1_01": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ę",
+        "ą",
+        "ó / u"
+      ],
+      "explanation": "« są » (ils sont) contient le son ą : voyelle nasale, proche de « on ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ą"
+    },
+    "ex_1_1_02": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ó / u",
+        "ł",
+        "ę"
+      ],
+      "explanation": "« ręka » (main) contient le son ę : proche de « ain ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ę"
+    },
+    "ex_1_1_03": {
+      "question": "Associe chaque lettre à sa prononciation.",
+      "explanation": "Repères : ą = on, ę = ain (ou è en fin de mot), ó / u = ou, ł = w.",
+      "pairs": [
+        {
+          "right": "on"
+        },
+        {
+          "right": "ain / è"
+        },
+        {
+          "right": "ou"
+        },
+        {
+          "right": "w"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "ą",
+        "ę",
+        "ó / u",
+        "ł"
+      ]
+    },
+    "ex_1_1_04": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ó / u",
+        "ł",
+        "ą"
+      ],
+      "explanation": "« buty » (chaussures) : le u se prononce « ou ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ó / u"
+    },
+    "ex_1_1_05": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "j",
+        "ł",
+        "ę"
+      ],
+      "explanation": "« mały » (petit) : le ł se prononce comme un « w ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ł"
+    },
+    "ex_1_1_06": {
+      "question": "Écoute : quel mot entends-tu ?",
+      "options": [
+        "kot",
+        "kąt"
+      ],
+      "explanation": "« kąt » (angle) contient le ą nasal ; « kot » (chat) a un simple « o ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kąt"
+    },
+    "ex_1_1_07": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "j",
+        "ą",
+        "y"
+      ],
+      "explanation": "« my » (nous) contient le y, voyelle propre au polonais : repère « e » court.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "y"
+    },
+    "ex_1_1_08": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "j",
+        "ą",
+        "ę"
+      ],
+      "explanation": "« jajko » (œuf) commence par j, prononcé « y ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "j"
+    },
+    "ex_1_2_01": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ć / ci",
+        "ś / si",
+        "ń / ni"
+      ],
+      "explanation": "« środa » (mercredi) commence par ś : un « chi » doux, la langue vers le palais.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ś / si"
+    },
+    "ex_1_2_02": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ń / ni",
+        "ź / zi",
+        "ć / ci"
+      ],
+      "explanation": "« pięć » (cinq) finit par ć : un « tchi » doux et bref.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ć / ci"
+    },
+    "ex_1_2_03": {
+      "question": "Associe chaque lettre à sa prononciation.",
+      "explanation": "Repères : ś = chi, ć = tchi, ń = gn, ź = j (doux).",
+      "pairs": [
+        {
+          "right": "chi"
+        },
+        {
+          "right": "tchi"
+        },
+        {
+          "right": "gn"
+        },
+        {
+          "right": "j"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "ś / si",
+        "ć / ci",
+        "ń / ni",
+        "ź / zi"
+      ]
+    },
+    "ex_1_2_04": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ń / ni",
+        "ź / zi",
+        "ż"
+      ],
+      "explanation": "« nie » (non) contient ń : comme dans « agneau ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ń / ni"
+    },
+    "ex_1_2_05": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ż",
+        "c",
+        "ź / zi"
+      ],
+      "explanation": "« zima » (hiver) contient zi : un « j » doux.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ź / zi"
+    },
+    "ex_1_2_06": {
+      "question": "Écoute : quel mot entends-tu ?",
+      "options": [
+        "czy",
+        "ci"
+      ],
+      "explanation": "« ci » se prononce « tchi » doux ; « czy » se prononce « tch », plus dur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ci"
+    },
+    "ex_1_2_07": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ż",
+        "c",
+        "ś / si"
+      ],
+      "explanation": "« żart » (blague) commence par ż : un « j » plus dur, comme dans « jour ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ż"
+    },
+    "ex_1_2_08": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "ś / si",
+        "ć / ci",
+        "c"
+      ],
+      "explanation": "« ulica » (rue) contient c : comme dans « tsar ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "c"
+    },
+    "ex_1_3_01": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "sz",
+        "cz",
+        "rz"
+      ],
+      "explanation": "« czas » (temps) commence par cz : comme dans « tchèque ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "cz"
+    },
+    "ex_1_3_02": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "rz",
+        "ch / h",
+        "sz"
+      ],
+      "explanation": "« szafa » (armoire) commence par sz : comme dans « chat ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sz"
+    },
+    "ex_1_3_03": {
+      "question": "Associe chaque lettre à sa prononciation.",
+      "explanation": "Repères : cz = tch, sz = ch, rz = j (ou ch après p, t, k, ch), ch / h = (r)h.",
+      "pairs": [
+        {
+          "right": "tch"
+        },
+        {
+          "right": "ch"
+        },
+        {
+          "right": "j / ch"
+        },
+        {
+          "right": "(r)h"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "cz",
+        "sz",
+        "rz",
+        "ch / h"
+      ]
+    },
+    "ex_1_3_04": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "rz",
+        "ch / h",
+        "dz"
+      ],
+      "explanation": "« rzeka » (rivière) commence par rz : même son que ż, un « j ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "rz"
+    },
+    "ex_1_3_05": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "dz",
+        "ch / h",
+        "dź / dż"
+      ],
+      "explanation": "« herbata » (thé) commence par h : un « h » frotté au fond de la gorge.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ch / h"
+    },
+    "ex_1_3_06": {
+      "question": "Écoute : quel mot entends-tu ?",
+      "options": [
+        "kasa",
+        "kasza"
+      ],
+      "explanation": "« kasza » contient sz (« ch »), « kasa » a un simple « s ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kasza"
+    },
+    "ex_1_3_07": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "dź",
+        "dż",
+        "cz",
+        "dz"
+      ],
+      "explanation": "« niedźwiedź » (ours) contient dź : un « d » collé à un « ź » formant le son \"dji\", court et rapide car consonne dure.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dź"
+    },
+    "ex_1_3_08": {
+      "question": "Écoute le mot : quel son entends-tu ?",
+      "options": [
+        "dź",
+        "dż",
+        "cz",
+        "sz"
+      ],
+      "explanation": "« dżem » (confiture) commence par dż : comme dans « djembé ».",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dż"
+    }
+  }
+}

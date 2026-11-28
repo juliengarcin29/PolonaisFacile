@@ -1,0 +1,569 @@
+{
+  "lessons": {
+    "lesson_12_1": {
+      "title": "Maintenant, aujourd'hui, demain",
+      "description": "Situer un moment simplement. « Która jest godzina ? » : la forme « która » est apprise ici telle quelle."
+    },
+    "lesson_12_2": {
+      "title": "L'heure : de 1 h à 7 h",
+      "description": "Dire l'heure pile. On utilise un ordinal féminin : Jest pierwsza."
+    },
+    "lesson_12_3": {
+      "title": "L'heure : de 8 h à 12 h",
+      "description": "Dire l'heure pile, suite."
+    },
+    "lesson_12_4": {
+      "title": "Demi, quart, minutes",
+      "description": "Dire l'heure avec les minutes. « wpół do czwartej » = 3 h 30 (on vise la 4e heure)."
+    }
+  },
+  "vocab": {
+    "v_12_1_01": {
+      "back": "Quelle heure est-il ?",
+      "_front": "Która jest godzina?",
+      "_itemType": "phrase"
+    },
+    "v_12_1_02": {
+      "back": "maintenant",
+      "exampleFr": "Pas maintenant, merci.",
+      "_front": "teraz",
+      "_examplePl": "Teraz nie, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_12_1_03": {
+      "back": "quand",
+      "exampleFr": "On se voit quand ?",
+      "_front": "kiedy",
+      "_examplePl": "Kiedy do zobaczenia?",
+      "_itemType": "word"
+    },
+    "v_12_1_04": {
+      "back": "aujourd'hui",
+      "exampleFr": "Pas aujourd'hui, merci.",
+      "_front": "dzisiaj",
+      "_examplePl": "Dzisiaj nie, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_12_1_05": {
+      "back": "demain",
+      "exampleFr": "À demain !",
+      "_front": "jutro",
+      "_examplePl": "Do zobaczenia jutro!",
+      "_itemType": "word"
+    },
+    "v_12_1_06": {
+      "back": "hier",
+      "exampleFr": "Hier, aujourd'hui, demain.",
+      "_front": "wczoraj",
+      "_examplePl": "Wczoraj, dzisiaj, jutro.",
+      "_itemType": "word"
+    },
+    "v_12_1_07": {
+      "back": "le matin",
+      "exampleFr": "À demain matin !",
+      "_front": "rano",
+      "_examplePl": "Do zobaczenia rano!",
+      "_itemType": "word"
+    },
+    "v_12_1_08": {
+      "back": "le soir",
+      "exampleFr": "À ce soir !",
+      "_front": "wieczorem",
+      "_examplePl": "Do zobaczenia wieczorem!",
+      "_itemType": "word"
+    },
+    "v_12_2_01": {
+      "back": "une heure",
+      "exampleFr": "Il est une heure.",
+      "_front": "pierwsza",
+      "_examplePl": "Teraz jest pierwsza.",
+      "_itemType": "word"
+    },
+    "v_12_2_02": {
+      "back": "deux heures",
+      "exampleFr": "Il est deux heures.",
+      "_front": "druga",
+      "_examplePl": "Teraz jest druga.",
+      "_itemType": "word"
+    },
+    "v_12_2_03": {
+      "back": "trois heures",
+      "exampleFr": "Il est trois heures.",
+      "_front": "trzecia",
+      "_examplePl": "Teraz jest trzecia.",
+      "_itemType": "word"
+    },
+    "v_12_2_04": {
+      "back": "quatre heures",
+      "exampleFr": "Il est quatre heures.",
+      "_front": "czwarta",
+      "_examplePl": "Teraz jest czwarta.",
+      "_itemType": "word"
+    },
+    "v_12_2_05": {
+      "back": "cinq heures",
+      "exampleFr": "Il est cinq heures.",
+      "_front": "piąta",
+      "_examplePl": "Teraz jest piąta.",
+      "_itemType": "word"
+    },
+    "v_12_2_06": {
+      "back": "six heures",
+      "exampleFr": "Il est six heures.",
+      "_front": "szósta",
+      "_examplePl": "Teraz jest szósta.",
+      "_itemType": "word"
+    },
+    "v_12_2_07": {
+      "back": "sept heures",
+      "exampleFr": "Il est sept heures.",
+      "_front": "siódma",
+      "_examplePl": "Teraz jest siódma.",
+      "_itemType": "word"
+    },
+    "v_12_3_01": {
+      "back": "huit heures",
+      "exampleFr": "Il est huit heures.",
+      "_front": "ósma",
+      "_examplePl": "Teraz jest ósma.",
+      "_itemType": "word"
+    },
+    "v_12_3_02": {
+      "back": "neuf heures",
+      "exampleFr": "Il est neuf heures.",
+      "_front": "dziewiąta",
+      "_examplePl": "Teraz jest dziewiąta.",
+      "_itemType": "word"
+    },
+    "v_12_3_03": {
+      "back": "dix heures",
+      "exampleFr": "Il est dix heures.",
+      "_front": "dziesiąta",
+      "_examplePl": "Teraz jest dziesiąta.",
+      "_itemType": "word"
+    },
+    "v_12_3_04": {
+      "back": "onze heures",
+      "exampleFr": "Il est onze heures.",
+      "_front": "jedenasta",
+      "_examplePl": "Teraz jest jedenasta.",
+      "_itemType": "word"
+    },
+    "v_12_3_05": {
+      "back": "douze heures",
+      "exampleFr": "Il est douze heures.",
+      "_front": "dwunasta",
+      "_examplePl": "Teraz jest dwunasta.",
+      "_itemType": "word"
+    },
+    "v_12_3_06": {
+      "back": "heure (durée)",
+      "exampleFr": "C'est une heure.",
+      "_front": "godzina",
+      "_examplePl": "To jest jedna godzina.",
+      "_itemType": "word"
+    },
+    "v_12_3_07": {
+      "back": "déjà",
+      "exampleFr": "Il est déjà huit heures.",
+      "_front": "już",
+      "_examplePl": "Już jest ósma.",
+      "_itemType": "word"
+    },
+    "v_12_4_01": {
+      "back": "et demie",
+      "exampleFr": "Il est trois heures et demie.",
+      "_front": "wpół do",
+      "_examplePl": "Jest wpół do czwartej.",
+      "_itemType": "word"
+    },
+    "v_12_4_02": {
+      "back": "quart d'heure",
+      "exampleFr": "Cinq heures moins le quart.",
+      "_front": "kwadrans",
+      "_examplePl": "Za kwadrans piąta.",
+      "_itemType": "word"
+    },
+    "v_12_4_03": {
+      "back": "après",
+      "exampleFr": "Il est deux heures cinq.",
+      "_front": "po",
+      "_examplePl": "Jest pięć po drugiej.",
+      "_itemType": "word"
+    },
+    "v_12_4_04": {
+      "back": "moins, dans",
+      "exampleFr": "Il est six heures moins dix.",
+      "_front": "za",
+      "_examplePl": "Jest za dziesięć szósta.",
+      "_itemType": "word"
+    },
+    "v_12_4_05": {
+      "back": "midi",
+      "exampleFr": "Il est midi.",
+      "_front": "południe",
+      "_examplePl": "Jest południe.",
+      "_itemType": "word"
+    },
+    "v_12_4_06": {
+      "back": "minuit",
+      "exampleFr": "Il est minuit.",
+      "_front": "północ",
+      "_examplePl": "Jest północ.",
+      "_itemType": "word"
+    },
+    "v_12_4_07": {
+      "back": "minute",
+      "exampleFr": "Dans deux minutes.",
+      "endingNote": "Après 2, 3, 4 : le pluriel\nminuta → minut{y}",
+      "_front": "minuta",
+      "_examplePl": "Za dwie minuty.",
+      "_itemType": "word"
+    },
+    "v_12_4_08": {
+      "back": "l'après-midi",
+      "exampleFr": "À cet après-midi !",
+      "_front": "po południu",
+      "_examplePl": "Do zobaczenia po południu!",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_12_1_01": {
+      "question": "Que veut dire « teraz » ?",
+      "options": [
+        "demain",
+        "maintenant",
+        "quand"
+      ],
+      "explanation": "teraz = maintenant.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "maintenant"
+    },
+    "ex_12_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Która jest godzina? = Quelle heure est-il ? ; kiedy = quand ; jutro = demain ; wczoraj = hier.",
+      "pairs": [
+        {
+          "right": "Quelle heure est-il ?"
+        },
+        {
+          "right": "quand"
+        },
+        {
+          "right": "demain"
+        },
+        {
+          "right": "hier"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Która jest godzina?",
+        "kiedy",
+        "jutro",
+        "wczoraj"
+      ]
+    },
+    "ex_12_1_03": {
+      "question": "Remets dans l'ordre : « Pas maintenant, merci. »",
+      "explanation": "Teraz nie, dziękuję. = Pas maintenant, merci.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz nie, dziękuję."
+    },
+    "ex_12_1_04": {
+      "question": "Complète : ___ nie, dziękuję. (« Pas aujourd'hui, merci. »)",
+      "options": [
+        "Teraz",
+        "jutro",
+        "Dzisiaj"
+      ],
+      "explanation": "dzisiaj = aujourd'hui.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Dzisiaj"
+    },
+    "ex_12_1_05": {
+      "question": "Comment dit-on « quand » ?",
+      "options": [
+        "kiedy",
+        "jutro",
+        "rano"
+      ],
+      "explanation": "kiedy = quand.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "kiedy"
+    },
+    "ex_12_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Która jest godzina? = Quelle heure est-il ?",
+      "_type": "word_order",
+      "_correctAnswer": "Która jest godzina?"
+    },
+    "ex_12_2_01": {
+      "question": "Que veut dire « piąta » ?",
+      "options": [
+        "six heures",
+        "cinq heures",
+        "une heure"
+      ],
+      "explanation": "piąta = cinq heures.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "cinq heures"
+    },
+    "ex_12_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : czwarta = quatre heures ; piąta = cinq heures ; szósta = six heures ; siódma = sept heures.",
+      "pairs": [
+        {
+          "right": "quatre heures"
+        },
+        {
+          "right": "cinq heures"
+        },
+        {
+          "right": "six heures"
+        },
+        {
+          "right": "sept heures"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "czwarta",
+        "piąta",
+        "szósta",
+        "siódma"
+      ]
+    },
+    "ex_12_2_03": {
+      "question": "Complète : Teraz jest ___. (« Il est trois heures. »)",
+      "options": [
+        "pierwsza",
+        "druga",
+        "trzecia"
+      ],
+      "explanation": "trzecia = trois heures.",
+      "_type": "fill_blank",
+      "_correctAnswer": "trzecia"
+    },
+    "ex_12_2_04": {
+      "question": "Remets dans l'ordre : « Il est deux heures. »",
+      "explanation": "Teraz jest druga. = Il est deux heures.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz jest druga."
+    },
+    "ex_12_2_05": {
+      "question": "Comment dit-on « six heures » ?",
+      "options": [
+        "szósta",
+        "pierwsza",
+        "trzecia"
+      ],
+      "explanation": "szósta = six heures.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "szósta"
+    },
+    "ex_12_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pierwsza = une heure ; druga = deux heures ; trzecia = trois heures ; czwarta = quatre heures.",
+      "pairs": [
+        {
+          "right": "une heure"
+        },
+        {
+          "right": "deux heures"
+        },
+        {
+          "right": "trois heures"
+        },
+        {
+          "right": "quatre heures"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pierwsza",
+        "druga",
+        "trzecia",
+        "czwarta"
+      ]
+    },
+    "ex_12_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Teraz jest pierwsza. = Il est une heure.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz jest pierwsza."
+    },
+    "ex_12_3_01": {
+      "question": "Que veut dire « godzina » ?",
+      "options": [
+        "déjà",
+        "heure (durée)",
+        "neuf heures"
+      ],
+      "explanation": "godzina = heure (durée).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "heure (durée)"
+    },
+    "ex_12_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : ósma = huit heures ; jedenasta = onze heures ; dwunasta = douze heures ; godzina = heure (durée).",
+      "pairs": [
+        {
+          "right": "huit heures"
+        },
+        {
+          "right": "onze heures"
+        },
+        {
+          "right": "douze heures"
+        },
+        {
+          "right": "heure (durée)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "ósma",
+        "jedenasta",
+        "dwunasta",
+        "godzina"
+      ]
+    },
+    "ex_12_3_03": {
+      "question": "Complète : Teraz jest ___. (« Il est dix heures. »)",
+      "options": [
+        "ósma",
+        "dziewiąta",
+        "dziesiąta"
+      ],
+      "explanation": "dziesiąta = dix heures.",
+      "_type": "fill_blank",
+      "_correctAnswer": "dziesiąta"
+    },
+    "ex_12_3_04": {
+      "question": "Remets dans l'ordre : « Il est neuf heures. »",
+      "explanation": "Teraz jest dziewiąta. = Il est neuf heures.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz jest dziewiąta."
+    },
+    "ex_12_3_05": {
+      "question": "Comment dit-on « déjà » ?",
+      "options": [
+        "już",
+        "dziewiąta",
+        "jedenasta"
+      ],
+      "explanation": "już = déjà.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "już"
+    },
+    "ex_12_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dziewiąta = neuf heures ; dziesiąta = dix heures ; jedenasta = onze heures ; dwunasta = douze heures.",
+      "pairs": [
+        {
+          "right": "neuf heures"
+        },
+        {
+          "right": "dix heures"
+        },
+        {
+          "right": "onze heures"
+        },
+        {
+          "right": "douze heures"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dziewiąta",
+        "dziesiąta",
+        "jedenasta",
+        "dwunasta"
+      ]
+    },
+    "ex_12_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Teraz jest ósma. = Il est huit heures.",
+      "_type": "word_order",
+      "_correctAnswer": "Teraz jest ósma."
+    },
+    "ex_12_4_01": {
+      "question": "Que veut dire « południe » ?",
+      "options": [
+        "l'après-midi",
+        "midi",
+        "minuit"
+      ],
+      "explanation": "południe = midi.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "midi"
+    },
+    "ex_12_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wpół do = et demie ; kwadrans = quart d'heure ; po = après ; za = moins, dans.",
+      "pairs": [
+        {
+          "right": "et demie"
+        },
+        {
+          "right": "quart d'heure"
+        },
+        {
+          "right": "après"
+        },
+        {
+          "right": "moins, dans"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wpół do",
+        "kwadrans",
+        "po",
+        "za"
+      ]
+    },
+    "ex_12_4_03": {
+      "question": "Remets dans l'ordre : « Il est six heures moins dix. »",
+      "explanation": "Jest za dziesięć szósta. = Il est six heures moins dix.",
+      "_type": "word_order",
+      "_correctAnswer": "Jest za dziesięć szósta."
+    },
+    "ex_12_4_04": {
+      "question": "Complète : Za dwie ___. (« Dans deux minutes. »)",
+      "options": [
+        "wpół",
+        "kwadrans",
+        "minuty"
+      ],
+      "explanation": "minuta = minute. Dans « Za dwie minuty. », la forme est « minuty ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "minuty"
+    },
+    "ex_12_4_05": {
+      "question": "Comment dit-on « minuit » ?",
+      "options": [
+        "północ",
+        "po południu",
+        "kwadrans"
+      ],
+      "explanation": "północ = minuit.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "północ"
+    },
+    "ex_12_4_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jest pięć po drugiej. = Il est deux heures cinq.",
+      "_type": "word_order",
+      "_correctAnswer": "Jest pięć po drugiej."
+    }
+  }
+}

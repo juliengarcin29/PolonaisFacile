@@ -1,0 +1,600 @@
+{
+  "lessons": {
+    "lesson_7_1": {
+      "title": "La famille proche",
+      "description": "Nommer ses proches. « Mam brata / siostrę » : le mot change de forme après « mam »."
+    },
+    "lesson_7_2": {
+      "title": "Couple et enfants",
+      "description": "Parler de son conjoint et de ses enfants."
+    },
+    "lesson_7_3": {
+      "title": "Famille élargie et amis",
+      "description": "Nommer grands-parents, oncles, tantes, cousins, amis et voisins."
+    },
+    "lesson_7_4": {
+      "title": "Ma famille en pratique",
+      "description": "Présenter sa famille avec des phrases toutes faites."
+    }
+  },
+  "vocab": {
+    "v_7_1_01": {
+      "back": "famille",
+      "exampleFr": "C'est ma famille.",
+      "_front": "rodzina",
+      "_examplePl": "To jest moja rodzina.",
+      "_itemType": "word"
+    },
+    "v_7_1_02": {
+      "back": "maman",
+      "exampleFr": "C'est ma maman.",
+      "_front": "mama",
+      "_examplePl": "To jest moja mama.",
+      "_itemType": "word"
+    },
+    "v_7_1_03": {
+      "back": "papa",
+      "exampleFr": "C'est mon papa.",
+      "_front": "tata",
+      "_examplePl": "To jest mój tata.",
+      "_itemType": "word"
+    },
+    "v_7_1_04": {
+      "back": "parents",
+      "exampleFr": "Ce sont mes parents.",
+      "_front": "rodzice",
+      "_examplePl": "To są moi rodzice.",
+      "_itemType": "word"
+    },
+    "v_7_1_05": {
+      "back": "frère",
+      "exampleFr": "J'ai un frère.",
+      "endingNote": "Ce qu'on a : l'accusatif (-a pour un masculin vivant)\nbrat → brat{a}",
+      "_front": "brat",
+      "_examplePl": "Mam brata.",
+      "_itemType": "word"
+    },
+    "v_7_1_06": {
+      "back": "sœur",
+      "exampleFr": "J'ai une sœur.",
+      "endingNote": "Ce qu'on a : l'accusatif\nsiostra → siostr{ę}",
+      "_front": "siostra",
+      "_examplePl": "Mam siostrę.",
+      "_itemType": "word"
+    },
+    "v_7_1_07": {
+      "back": "enfant",
+      "exampleFr": "J'ai un enfant.",
+      "_front": "dziecko",
+      "_examplePl": "Mam jedno dziecko.",
+      "_itemType": "word"
+    },
+    "v_7_2_01": {
+      "back": "mari",
+      "exampleFr": "Mon mari habite à Paris.",
+      "_front": "mąż",
+      "_examplePl": "Mój mąż mieszka w Paryżu.",
+      "_itemType": "word"
+    },
+    "v_7_2_02": {
+      "back": "épouse",
+      "exampleFr": "Ma femme est de Pologne.",
+      "_front": "żona",
+      "_examplePl": "Moja żona jest z Polski.",
+      "_itemType": "word"
+    },
+    "v_7_2_03": {
+      "back": "fils",
+      "exampleFr": "J'ai un fils.",
+      "endingNote": "Ce qu'on a : l'accusatif (-a pour un masculin vivant)\nsyn → syn{a}",
+      "_front": "syn",
+      "_examplePl": "Mam syna.",
+      "_itemType": "word"
+    },
+    "v_7_2_04": {
+      "back": "fille",
+      "exampleFr": "J'ai une fille.",
+      "endingNote": "Ce qu'on a : l'accusatif\ncórka → córk{ę}",
+      "_front": "córka",
+      "_examplePl": "Mam córkę.",
+      "_itemType": "word"
+    },
+    "v_7_2_05": {
+      "back": "petit ami",
+      "exampleFr": "C'est mon petit ami.",
+      "_front": "chłopak",
+      "_examplePl": "To jest mój chłopak.",
+      "_itemType": "word"
+    },
+    "v_7_2_06": {
+      "back": "petite amie",
+      "exampleFr": "C'est ma petite amie.",
+      "_front": "dziewczyna",
+      "_examplePl": "To jest moja dziewczyna.",
+      "_itemType": "word"
+    },
+    "v_7_2_07": {
+      "back": "fiancé / fiancée",
+      "exampleFr": "C'est mon fiancé.",
+      "endingNote": "Masculin / féminin : la terminaison change\nnarzeczona (f) → narzeczon{y} (m)",
+      "_front": "narzeczony / narzeczona",
+      "_examplePl": "To jest mój narzeczony.",
+      "_itemType": "word"
+    },
+    "v_7_3_01": {
+      "back": "grand-père",
+      "exampleFr": "Mon grand-père habite en Pologne.",
+      "_front": "dziadek",
+      "_examplePl": "Mój dziadek mieszka w Polsce.",
+      "_itemType": "word"
+    },
+    "v_7_3_02": {
+      "back": "grand-mère",
+      "exampleFr": "Ma grand-mère habite à Cracovie.",
+      "_front": "babcia",
+      "_examplePl": "Moja babcia mieszka w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_7_3_03": {
+      "back": "oncle",
+      "exampleFr": "Mon oncle habite à Paris.",
+      "_front": "wujek",
+      "_examplePl": "Mój wujek mieszka w Paryżu.",
+      "_itemType": "word"
+    },
+    "v_7_3_04": {
+      "back": "tante",
+      "exampleFr": "C'est ma tante.",
+      "_front": "ciocia",
+      "_examplePl": "To jest moja ciocia.",
+      "_itemType": "word"
+    },
+    "v_7_3_05": {
+      "back": "cousin / cousine",
+      "exampleFr": "C'est mon cousin.",
+      "_front": "kuzyn / kuzynka",
+      "_examplePl": "To jest mój kuzyn.",
+      "_itemType": "word"
+    },
+    "v_7_3_06": {
+      "back": "ami / amie",
+      "exampleFr": "C'est mon ami.",
+      "endingNote": "Masculin / féminin : la terminaison change\nprzyjaciółka (f) → przyjaci{el} (m)",
+      "_front": "przyjaciel / przyjaciółka",
+      "_examplePl": "To jest mój przyjaciel.",
+      "_itemType": "word"
+    },
+    "v_7_3_07": {
+      "back": "voisin / voisine",
+      "exampleFr": "C'est mon voisin.",
+      "_front": "sąsiad / sąsiadka",
+      "_examplePl": "To jest mój sąsiad.",
+      "_itemType": "word"
+    },
+    "v_7_4_01": {
+      "back": "J'ai un frère et une sœur.",
+      "_front": "Mam brata i siostrę.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_02": {
+      "back": "J'ai deux enfants.",
+      "_front": "Mam dwoje dzieci.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_03": {
+      "back": "Je n'ai pas de frère ni de sœur.",
+      "_front": "Nie mam rodzeństwa.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_04": {
+      "back": "Ma famille habite en France.",
+      "_front": "Moja rodzina mieszka we Francji.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_05": {
+      "back": "Je suis marié(e).",
+      "_front": "Jestem żonaty. / Jestem mężatką.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_06": {
+      "back": "C'est ma famille.",
+      "_front": "To jest moja rodzina.",
+      "_itemType": "phrase"
+    },
+    "v_7_4_07": {
+      "back": "J'habite avec ma famille.",
+      "_front": "Mieszkam z rodziną.",
+      "_itemType": "phrase"
+    }
+  },
+  "exercises": {
+    "ex_7_1_01": {
+      "question": "Que veut dire « siostra » ?",
+      "options": [
+        "enfant",
+        "sœur",
+        "maman"
+      ],
+      "explanation": "siostra = sœur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sœur"
+    },
+    "ex_7_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : rodzina = famille ; rodzice = parents ; brat = frère ; siostra = sœur.",
+      "pairs": [
+        {
+          "right": "famille"
+        },
+        {
+          "right": "parents"
+        },
+        {
+          "right": "frère"
+        },
+        {
+          "right": "sœur"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "rodzina",
+        "rodzice",
+        "brat",
+        "siostra"
+      ]
+    },
+    "ex_7_1_03": {
+      "question": "Complète : To jest mój ___. (« C'est mon papa. »)",
+      "options": [
+        "rodzina",
+        "mama",
+        "tata"
+      ],
+      "explanation": "tata = papa.",
+      "_type": "fill_blank",
+      "_correctAnswer": "tata"
+    },
+    "ex_7_1_04": {
+      "question": "Remets dans l'ordre : « C'est ma maman. »",
+      "explanation": "To jest moja mama. = C'est ma maman.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest moja mama."
+    },
+    "ex_7_1_05": {
+      "question": "Comment dit-on « enfant » ?",
+      "options": [
+        "dziecko",
+        "mama",
+        "rodzice"
+      ],
+      "explanation": "dziecko = enfant.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "dziecko"
+    },
+    "ex_7_1_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 👩 = mama ; 👨 = tata ; 👫 = rodzice ; 👦 = brat.",
+      "pairs": [
+        {
+          "right": "mama"
+        },
+        {
+          "right": "tata"
+        },
+        {
+          "right": "rodzice"
+        },
+        {
+          "right": "brat"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "👩",
+        "👨",
+        "👫",
+        "👦"
+      ]
+    },
+    "ex_7_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To jest moja rodzina. = C'est ma famille.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest moja rodzina."
+    },
+    "ex_7_2_01": {
+      "question": "Que veut dire « żona » ?",
+      "options": [
+        "fils",
+        "épouse",
+        "petit ami"
+      ],
+      "explanation": "żona = épouse.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "épouse"
+    },
+    "ex_7_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : mąż = mari ; żona = épouse ; syn = fils ; córka = fille.",
+      "pairs": [
+        {
+          "right": "mari"
+        },
+        {
+          "right": "épouse"
+        },
+        {
+          "right": "fils"
+        },
+        {
+          "right": "fille"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "mąż",
+        "żona",
+        "syn",
+        "córka"
+      ]
+    },
+    "ex_7_2_03": {
+      "question": "Complète : Mam ___. (« J'ai un fils. »)",
+      "options": [
+        "mąż",
+        "żona",
+        "syna"
+      ],
+      "explanation": "syn = fils. Dans « Mam syna. », la forme est « syna ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "syna"
+    },
+    "ex_7_2_04": {
+      "question": "Remets dans l'ordre : « Ma femme est de Pologne. »",
+      "explanation": "Moja żona jest z Polski. = Ma femme est de Pologne.",
+      "_type": "word_order",
+      "_correctAnswer": "Moja żona jest z Polski."
+    },
+    "ex_7_2_05": {
+      "question": "Comment dit-on « fils » ?",
+      "options": [
+        "syn",
+        "chłopak",
+        "narzeczony / narzeczona"
+      ],
+      "explanation": "syn = fils.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "syn"
+    },
+    "ex_7_2_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🤵 = mąż ; 👧 = córka ; 👨 = chłopak ; 👩 = dziewczyna.",
+      "pairs": [
+        {
+          "right": "mąż"
+        },
+        {
+          "right": "córka"
+        },
+        {
+          "right": "chłopak"
+        },
+        {
+          "right": "dziewczyna"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🤵",
+        "👧",
+        "👨",
+        "👩"
+      ]
+    },
+    "ex_7_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mój mąż mieszka w Paryżu. = Mon mari habite à Paris.",
+      "_type": "word_order",
+      "_correctAnswer": "Mój mąż mieszka w Paryżu."
+    },
+    "ex_7_3_01": {
+      "question": "Que veut dire « wujek » ?",
+      "options": [
+        "ami / amie",
+        "oncle",
+        "tante"
+      ],
+      "explanation": "wujek = oncle.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "oncle"
+    },
+    "ex_7_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dziadek = grand-père ; babcia = grand-mère ; ciocia = tante ; kuzyn / kuzynka = cousin / cousine.",
+      "pairs": [
+        {
+          "right": "grand-père"
+        },
+        {
+          "right": "grand-mère"
+        },
+        {
+          "right": "tante"
+        },
+        {
+          "right": "cousin / cousine"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dziadek",
+        "babcia",
+        "ciocia",
+        "kuzyn / kuzynka"
+      ]
+    },
+    "ex_7_3_03": {
+      "question": "Complète : Mój ___ mieszka w Paryżu. (« Mon oncle habite à Paris. »)",
+      "options": [
+        "dziadek",
+        "babcia",
+        "wujek"
+      ],
+      "explanation": "wujek = oncle.",
+      "_type": "fill_blank",
+      "_correctAnswer": "wujek"
+    },
+    "ex_7_3_04": {
+      "question": "Remets dans l'ordre : « Ma grand-mère habite à Cracovie. »",
+      "explanation": "Moja babcia mieszka w Krakowie. = Ma grand-mère habite à Cracovie.",
+      "_type": "word_order",
+      "_correctAnswer": "Moja babcia mieszka w Krakowie."
+    },
+    "ex_7_3_05": {
+      "question": "Comment dit-on « tante » ?",
+      "options": [
+        "ciocia",
+        "przyjaciel / przyjaciółka",
+        "dziadek"
+      ],
+      "explanation": "ciocia = tante.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ciocia"
+    },
+    "ex_7_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 👴 = dziadek ; 👵 = babcia ; 🫂 = przyjaciel / przyjaciółka ; 🏘️ = sąsiad / sąsiadka.",
+      "pairs": [
+        {
+          "right": "dziadek"
+        },
+        {
+          "right": "babcia"
+        },
+        {
+          "right": "przyjaciel / przyjaciółka"
+        },
+        {
+          "right": "sąsiad / sąsiadka"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "👴",
+        "👵",
+        "🫂",
+        "🏘️"
+      ]
+    },
+    "ex_7_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mój dziadek mieszka w Polsce. = Mon grand-père habite en Pologne.",
+      "_type": "word_order",
+      "_correctAnswer": "Mój dziadek mieszka w Polsce."
+    },
+    "ex_7_4_01": {
+      "question": "Que veut dire « Mam brata i siostrę. » ?",
+      "options": [
+        "J'ai deux enfants.",
+        "J'ai un frère et une sœur.",
+        "Ma famille habite en France."
+      ],
+      "explanation": "Mam brata i siostrę. = J'ai un frère et une sœur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "J'ai un frère et une sœur."
+    },
+    "ex_7_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Mam brata i siostrę. = J'ai un frère et une sœur. ; Mam dwoje dzieci. = J'ai deux enfants. ; Nie mam rodzeństwa. = Je n'ai pas de frère ni de sœur. ; Moja rodzina mieszka we Francji. = Ma famille habite en France.",
+      "pairs": [
+        {
+          "right": "J'ai un frère et une sœur."
+        },
+        {
+          "right": "J'ai deux enfants."
+        },
+        {
+          "right": "Je n'ai pas de frère ni de sœur."
+        },
+        {
+          "right": "Ma famille habite en France."
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Mam brata i siostrę.",
+        "Mam dwoje dzieci.",
+        "Nie mam rodzeństwa.",
+        "Moja rodzina mieszka we Francji."
+      ]
+    },
+    "ex_7_4_03": {
+      "question": "Comment dit-on « Je n'ai pas de frère ni de sœur. » ?",
+      "options": [
+        "Jestem żonaty. / Jestem mężatką.",
+        "Mieszkam z rodziną.",
+        "Nie mam rodzeństwa."
+      ],
+      "explanation": "Nie mam rodzeństwa. = Je n'ai pas de frère ni de sœur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Nie mam rodzeństwa."
+    },
+    "ex_7_4_04": {
+      "question": "Remets dans l'ordre : « J'ai deux enfants. »",
+      "explanation": "Mam dwoje dzieci. = J'ai deux enfants.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam dwoje dzieci."
+    },
+    "ex_7_4_05": {
+      "question": "Comment dit-on « J'ai deux enfants. » ?",
+      "options": [
+        "Mam dwoje dzieci.",
+        "Moja rodzina mieszka we Francji.",
+        "To jest moja rodzina."
+      ],
+      "explanation": "Mam dwoje dzieci. = J'ai deux enfants.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Mam dwoje dzieci."
+    },
+    "ex_7_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🙅 = Nie mam rodzeństwa. ; 💑 = Jestem żonaty. / Jestem mężatką. ; 👨‍👩‍👧 = To jest moja rodzina. ; 🏠 = Mieszkam z rodziną.",
+      "pairs": [
+        {
+          "right": "Nie mam rodzeństwa."
+        },
+        {
+          "right": "Jestem żonaty. / Jestem mężatką."
+        },
+        {
+          "right": "To jest moja rodzina."
+        },
+        {
+          "right": "Mieszkam z rodziną."
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🙅",
+        "💑",
+        "👨‍👩‍👧",
+        "🏠"
+      ]
+    },
+    "ex_7_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mam brata i siostrę. = J'ai un frère et une sœur.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam brata i siostrę."
+    }
+  }
+}

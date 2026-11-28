@@ -1,0 +1,551 @@
+{
+  "lessons": {
+    "lesson_4_1": {
+      "title": "Commander un café",
+      "description": "Commander une boisson chaude."
+    },
+    "lesson_4_2": {
+      "title": "Boire et manger",
+      "description": "Parler de ce qu'on boit et mange, et nommer les repas."
+    },
+    "lesson_4_3": {
+      "title": "Au restaurant",
+      "description": "Demander une table, un conseil, l'addition."
+    },
+    "lesson_4_4": {
+      "title": "Au restaurant : le service",
+      "description": "Comprendre ce que dit le serveur et payer."
+    }
+  },
+  "vocab": {
+    "v_4_1_01": {
+      "back": "Je voudrais…",
+      "exampleFr": "Je voudrais de l'eau.",
+      "_front": "Poproszę…",
+      "_examplePl": "Poproszę wodę.",
+      "_itemType": "word"
+    },
+    "v_4_1_02": {
+      "back": "café",
+      "exampleFr": "Je voudrais un café.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nkawa → kaw{ę}",
+      "_front": "kawa",
+      "_examplePl": "Poproszę kawę.",
+      "_itemType": "word"
+    },
+    "v_4_1_03": {
+      "back": "thé",
+      "exampleFr": "Je voudrais un thé.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nherbata → herbat{ę}",
+      "_front": "herbata",
+      "_examplePl": "Poproszę herbatę.",
+      "_itemType": "word"
+    },
+    "v_4_1_04": {
+      "back": "lait",
+      "exampleFr": "Un café au lait, s'il vous plaît.",
+      "endingNote": "« z » (avec) + instrumental\nmleko → mlek{iem}",
+      "_front": "mleko",
+      "_examplePl": "Kawę z mlekiem, proszę.",
+      "_itemType": "word"
+    },
+    "v_4_1_05": {
+      "back": "sucre",
+      "exampleFr": "Y a-t-il du sucre ?",
+      "_front": "cukier",
+      "_examplePl": "Czy jest cukier?",
+      "_itemType": "word"
+    },
+    "v_4_1_06": {
+      "back": "avec",
+      "exampleFr": "Je voudrais un thé avec du sucre.",
+      "_front": "z",
+      "_examplePl": "Poproszę herbatę z cukrem.",
+      "_itemType": "word"
+    },
+    "v_4_1_07": {
+      "back": "sans",
+      "exampleFr": "Je voudrais un café sans sucre.",
+      "_front": "bez",
+      "_examplePl": "Poproszę kawę bez cukru.",
+      "_itemType": "word"
+    },
+    "v_4_1_08": {
+      "back": "et",
+      "exampleFr": "Je voudrais un café et un thé.",
+      "_front": "i",
+      "_examplePl": "Poproszę kawę i herbatę.",
+      "_itemType": "word"
+    },
+    "v_4_2_01": {
+      "back": "boire",
+      "exampleFr": "Je bois du café et du thé.",
+      "_front": "pić",
+      "_examplePl": "Piję kawę i herbatę.",
+      "_itemType": "word"
+    },
+    "v_4_2_02": {
+      "back": "manger",
+      "exampleFr": "Qu'est-ce que tu manges ?",
+      "_front": "jeść",
+      "_examplePl": "Co jesz?",
+      "_itemType": "word"
+    },
+    "v_4_2_03": {
+      "back": "petit-déjeuner",
+      "exampleFr": "Je prends le petit-déjeuner.",
+      "_front": "śniadanie",
+      "_examplePl": "Jem śniadanie.",
+      "_itemType": "word"
+    },
+    "v_4_2_04": {
+      "back": "déjeuner, repas principal",
+      "exampleFr": "Je prends le déjeuner.",
+      "_front": "obiad",
+      "_examplePl": "Jem obiad.",
+      "_itemType": "word"
+    },
+    "v_4_2_05": {
+      "back": "dîner",
+      "exampleFr": "Je prends le dîner.",
+      "endingNote": "Ce qu'on mange : l'accusatif\nkolacja → kolacj{ę}",
+      "_front": "kolacja",
+      "_examplePl": "Jem kolację.",
+      "_itemType": "word"
+    },
+    "v_4_2_06": {
+      "back": "pain",
+      "exampleFr": "Je voudrais du pain.",
+      "_front": "chleb",
+      "_examplePl": "Poproszę chleb.",
+      "_itemType": "word"
+    },
+    "v_4_2_07": {
+      "back": "soupe",
+      "exampleFr": "Je voudrais une soupe.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nzupa → zup{ę}",
+      "_front": "zupa",
+      "_examplePl": "Poproszę zupę.",
+      "_itemType": "word"
+    },
+    "v_4_2_08": {
+      "back": "bière",
+      "exampleFr": "Une bière, s'il vous plaît.",
+      "_front": "piwo",
+      "_examplePl": "Jedno piwo, proszę.",
+      "_itemType": "word"
+    },
+    "v_4_3_01": {
+      "back": "table",
+      "exampleFr": "Une table, s'il vous plaît.",
+      "_front": "stolik",
+      "_examplePl": "Poproszę stolik.",
+      "_itemType": "word"
+    },
+    "v_4_3_02": {
+      "back": "menu, carte",
+      "exampleFr": "La carte, s'il vous plaît.",
+      "_front": "menu",
+      "_examplePl": "Poproszę menu.",
+      "_itemType": "word"
+    },
+    "v_4_3_03": {
+      "back": "Que me conseillez-vous ?",
+      "exampleFr": "Excusez-moi, que me conseillez-vous ?",
+      "_front": "Co pan poleca?",
+      "_examplePl": "Przepraszam, co pan poleca?",
+      "_itemType": "word"
+    },
+    "v_4_3_04": {
+      "back": "plat du jour",
+      "exampleFr": "Je voudrais le plat du jour.",
+      "_front": "danie dnia",
+      "_examplePl": "Poproszę danie dnia.",
+      "_itemType": "word"
+    },
+    "v_4_3_05": {
+      "back": "addition",
+      "exampleFr": "L'addition, s'il vous plaît.",
+      "_front": "rachunek",
+      "_examplePl": "Poproszę rachunek.",
+      "_itemType": "word"
+    },
+    "v_4_3_06": {
+      "back": "Bon appétit !",
+      "exampleFr": "Bon appétit ! — Merci !",
+      "_front": "Smacznego!",
+      "_examplePl": "Smacznego! — Dziękuję!",
+      "_itemType": "word"
+    },
+    "v_4_3_07": {
+      "back": "Est-ce sans viande ?",
+      "_front": "Czy to jest bez mięsa?",
+      "_itemType": "phrase"
+    },
+    "v_4_3_08": {
+      "back": "encore un",
+      "exampleFr": "Encore une bière, s'il vous plaît.",
+      "_front": "jeszcze jedno",
+      "_examplePl": "Jeszcze jedno piwo, proszę.",
+      "_itemType": "word"
+    },
+    "v_4_4_01": {
+      "back": "serveur / serveuse",
+      "exampleFr": "Le serveur est ici.",
+      "_front": "kelner / kelnerka",
+      "_examplePl": "Kelner jest tutaj.",
+      "_itemType": "word"
+    },
+    "v_4_4_02": {
+      "back": "Autre chose ?",
+      "exampleFr": "Autre chose ? — Non, merci.",
+      "_front": "Coś jeszcze?",
+      "_examplePl": "Coś jeszcze? — Nie, dziękuję.",
+      "_itemType": "word"
+    },
+    "v_4_4_03": {
+      "back": "Je vous l'apporte tout de suite",
+      "_front": "Już podaję",
+      "_itemType": "phrase"
+    },
+    "v_4_4_04": {
+      "back": "à emporter",
+      "exampleFr": "Un café à emporter, s'il vous plaît.",
+      "_front": "na wynos",
+      "_examplePl": "Kawa na wynos, proszę.",
+      "_itemType": "word"
+    },
+    "v_4_4_05": {
+      "back": "eau gazeuse",
+      "exampleFr": "Je voudrais de l'eau gazeuse.",
+      "endingNote": "Ce qu'on commande : l'accusatif\nwoda gazowana → wod{ę} gazowan{ą}",
+      "_front": "woda gazowana",
+      "_examplePl": "Poproszę wodę gazowaną.",
+      "_itemType": "word"
+    },
+    "v_4_4_06": {
+      "back": "Santé !",
+      "_front": "Na zdrowie!",
+      "_itemType": "phrase"
+    },
+    "v_4_4_07": {
+      "back": "pourboire",
+      "exampleFr": "Voilà, le pourboire.",
+      "_front": "napiwek",
+      "_examplePl": "Proszę, napiwek.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_4_1_01": {
+      "question": "Que veut dire « Poproszę… » ?",
+      "options": [
+        "café",
+        "Je voudrais…",
+        "lait"
+      ],
+      "explanation": "Poproszę… = Je voudrais…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je voudrais…"
+    },
+    "ex_4_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Poproszę… = Je voudrais… ; kawa = café ; herbata = thé ; mleko = lait.",
+      "pairs": [
+        {
+          "right": "Je voudrais…"
+        },
+        {
+          "right": "café"
+        },
+        {
+          "right": "thé"
+        },
+        {
+          "right": "lait"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Poproszę…",
+        "kawa",
+        "herbata",
+        "mleko"
+      ]
+    },
+    "ex_4_1_03": {
+      "question": "Remets dans l'ordre : « Je voudrais un café sans sucre. »",
+      "explanation": "Poproszę kawę bez cukru. = Je voudrais un café sans sucre.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę kawę bez cukru."
+    },
+    "ex_4_1_04": {
+      "question": "Complète : Poproszę ___. (« Je voudrais un café. »)",
+      "options": [
+        "herbatę",
+        "mlekiem",
+        "kawę"
+      ],
+      "explanation": "kawa = café. Dans « Poproszę kawę. », la forme est « kawę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "kawę"
+    },
+    "ex_4_1_05": {
+      "question": "Comment dit-on « thé » ?",
+      "options": [
+        "herbata",
+        "cukier",
+        "bez"
+      ],
+      "explanation": "herbata = thé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "herbata"
+    },
+    "ex_4_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Poproszę herbatę z cukrem. = Je voudrais un thé avec du sucre.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę herbatę z cukrem."
+    },
+    "ex_4_2_01": {
+      "question": "Que veut dire « pić » ?",
+      "options": [
+        "déjeuner, repas principal",
+        "boire",
+        "manger"
+      ],
+      "explanation": "pić = boire.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "boire"
+    },
+    "ex_4_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : śniadanie = petit-déjeuner ; obiad = déjeuner, repas principal ; kolacja = dîner ; chleb = pain.",
+      "pairs": [
+        {
+          "right": "petit-déjeuner"
+        },
+        {
+          "right": "déjeuner, repas principal"
+        },
+        {
+          "right": "dîner"
+        },
+        {
+          "right": "pain"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "śniadanie",
+        "obiad",
+        "kolacja",
+        "chleb"
+      ]
+    },
+    "ex_4_2_03": {
+      "question": "Remets dans l'ordre : « Une bière, s'il vous plaît. »",
+      "explanation": "Jedno piwo, proszę. = Une bière, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Jedno piwo, proszę."
+    },
+    "ex_4_2_04": {
+      "question": "Complète : Co ___? (« Qu'est-ce que tu manges ? »)",
+      "options": [
+        "śniadanie",
+        "obiad",
+        "jesz"
+      ],
+      "explanation": "jeść = manger. Dans « Co jesz? », la forme est « jesz ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "jesz"
+    },
+    "ex_4_2_05": {
+      "question": "Comment dit-on « manger » ?",
+      "options": [
+        "jeść",
+        "obiad",
+        "chleb"
+      ],
+      "explanation": "jeść = manger.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "jeść"
+    },
+    "ex_4_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Piję kawę i herbatę. = Je bois du café et du thé.",
+      "_type": "word_order",
+      "_correctAnswer": "Piję kawę i herbatę."
+    },
+    "ex_4_3_01": {
+      "question": "Que veut dire « menu » ?",
+      "options": [
+        "Que me conseillez-vous ?",
+        "menu, carte",
+        "addition"
+      ],
+      "explanation": "menu = menu, carte.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "menu, carte"
+    },
+    "ex_4_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : stolik = table ; menu = menu, carte ; rachunek = addition ; Smacznego! = Bon appétit !",
+      "pairs": [
+        {
+          "right": "table"
+        },
+        {
+          "right": "menu, carte"
+        },
+        {
+          "right": "addition"
+        },
+        {
+          "right": "Bon appétit !"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "stolik",
+        "menu",
+        "rachunek",
+        "Smacznego!"
+      ]
+    },
+    "ex_4_3_03": {
+      "question": "Remets dans l'ordre : « Je voudrais le plat du jour. »",
+      "explanation": "Poproszę danie dnia. = Je voudrais le plat du jour.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę danie dnia."
+    },
+    "ex_4_3_04": {
+      "question": "Complète : Poproszę ___. (« Une table, s'il vous plaît. »)",
+      "options": [
+        "menu",
+        "poleca",
+        "stolik"
+      ],
+      "explanation": "stolik = table.",
+      "_type": "fill_blank",
+      "_correctAnswer": "stolik"
+    },
+    "ex_4_3_05": {
+      "question": "Comment dit-on « addition » ?",
+      "options": [
+        "rachunek",
+        "Czy to jest bez mięsa?",
+        "stolik"
+      ],
+      "explanation": "rachunek = addition.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "rachunek"
+    },
+    "ex_4_3_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Przepraszam, co pan poleca? = Excusez-moi, que me conseillez-vous ?",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, co pan poleca?"
+    },
+    "ex_4_4_01": {
+      "question": "Que veut dire « Coś jeszcze? » ?",
+      "options": [
+        "Je vous l'apporte tout de suite",
+        "Autre chose ?",
+        "eau gazeuse"
+      ],
+      "explanation": "Coś jeszcze? = Autre chose ?",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Autre chose ?"
+    },
+    "ex_4_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Coś jeszcze? = Autre chose ? ; Już podaję = Je vous l'apporte tout de suite ; na wynos = à emporter ; woda gazowana = eau gazeuse.",
+      "pairs": [
+        {
+          "right": "Autre chose ?"
+        },
+        {
+          "right": "Je vous l'apporte tout de suite"
+        },
+        {
+          "right": "à emporter"
+        },
+        {
+          "right": "eau gazeuse"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Coś jeszcze?",
+        "Już podaję",
+        "na wynos",
+        "woda gazowana"
+      ]
+    },
+    "ex_4_4_03": {
+      "question": "Comment dit-on « à emporter » ?",
+      "options": [
+        "Na zdrowie!",
+        "kelner / kelnerka",
+        "na wynos"
+      ],
+      "explanation": "na wynos = à emporter.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "na wynos"
+    },
+    "ex_4_4_04": {
+      "question": "Remets dans l'ordre : « Le serveur est ici. »",
+      "explanation": "Kelner jest tutaj. = Le serveur est ici.",
+      "_type": "word_order",
+      "_correctAnswer": "Kelner jest tutaj."
+    },
+    "ex_4_4_05": {
+      "question": "Comment dit-on « Je vous l'apporte tout de suite » ?",
+      "options": [
+        "Już podaję",
+        "woda gazowana",
+        "napiwek"
+      ],
+      "explanation": "Już podaję = Je vous l'apporte tout de suite.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Już podaję"
+    },
+    "ex_4_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🤵 = kelner / kelnerka ; ❓ = Coś jeszcze? ; 🏃 = Już podaję ; 🥂 = Na zdrowie!",
+      "pairs": [
+        {
+          "right": "kelner / kelnerka"
+        },
+        {
+          "right": "Coś jeszcze?"
+        },
+        {
+          "right": "Już podaję"
+        },
+        {
+          "right": "Na zdrowie!"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🤵",
+        "❓",
+        "🏃",
+        "🥂"
+      ]
+    },
+    "ex_4_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kawa na wynos, proszę. = Un café à emporter, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Kawa na wynos, proszę."
+    }
+  }
+}

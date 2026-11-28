@@ -1,0 +1,1201 @@
+{
+  "lessons": {
+    "lesson_15_1": {
+      "title": "Réserver une chambre d'hôtel",
+      "description": "Réserver, demander une chambre libre et la clé."
+    },
+    "lesson_15_2": {
+      "title": "Les pièces de la maison",
+      "description": "Nommer les pièces et les ouvertures."
+    },
+    "lesson_15_3": {
+      "title": "Louer un logement",
+      "description": "Le vocabulaire utile pour louer et gérer un logement quand on s'installe."
+    },
+    "lesson_15_4": {
+      "title": "Les meubles",
+      "description": "Nommer les meubles principaux."
+    },
+    "lesson_15_5": {
+      "title": "Électroménager et objets",
+      "description": "Nommer les équipements courants d'un logement."
+    },
+    "lesson_15_6": {
+      "title": "Objets du quotidien",
+      "description": "Nommer des objets courants."
+    },
+    "lesson_15_7": {
+      "title": "Où est… ? Prépositions de lieu",
+      "description": "Situer un objet : sur, sous, derrière, entre, au-dessus, là-bas."
+    },
+    "lesson_15_8": {
+      "title": "Les tâches ménagères",
+      "description": "Dire ce qu'on fait à la maison."
+    }
+  },
+  "vocab": {
+    "v_15_1_01": {
+      "back": "hôtel",
+      "exampleFr": "Cet hôtel est-il près ?",
+      "_front": "hotel",
+      "_examplePl": "Czy ten hotel jest blisko?",
+      "_itemType": "word"
+    },
+    "v_15_1_02": {
+      "back": "libre",
+      "exampleFr": "Cette place est-elle libre ?",
+      "endingNote": "L'adjectif s'accorde avec le nom (miejsce : neutre)\nwolny → woln{e}",
+      "_front": "wolny",
+      "_examplePl": "Czy to miejsce jest wolne?",
+      "_itemType": "word"
+    },
+    "v_15_1_03": {
+      "back": "chambre",
+      "exampleFr": "Y a-t-il une chambre libre ?",
+      "_front": "pokój",
+      "_examplePl": "Czy jest wolny pokój?",
+      "_itemType": "word"
+    },
+    "v_15_1_04": {
+      "back": "réservation",
+      "exampleFr": "J'ai une réservation.",
+      "endingNote": "Ce qu'on a : l'accusatif\nrezerwacja → rezerwacj{ę}",
+      "_front": "rezerwacja",
+      "_examplePl": "Mam rezerwację.",
+      "_itemType": "word"
+    },
+    "v_15_1_05": {
+      "back": "nuit",
+      "exampleFr": "Pour deux nuits, s'il vous plaît.",
+      "endingNote": "Après 2, 3, 4 : le pluriel\nnoc → noc{e}",
+      "_front": "noc",
+      "_examplePl": "Na dwie noce, proszę.",
+      "_itemType": "word"
+    },
+    "v_15_1_06": {
+      "back": "clé",
+      "exampleFr": "La clé, s'il vous plaît.",
+      "_front": "klucz",
+      "_examplePl": "Poproszę klucz.",
+      "_itemType": "word"
+    },
+    "v_15_1_07": {
+      "back": "chambre double",
+      "exampleFr": "Je voudrais une chambre double.",
+      "_front": "pokój dwuosobowy",
+      "_examplePl": "Poproszę pokój dwuosobowy.",
+      "_itemType": "word"
+    },
+    "v_15_2_01": {
+      "back": "maison",
+      "exampleFr": "J'habite dans une maison.",
+      "endingNote": "Où l'on est : w + locatif\ndom → dom{u}",
+      "_front": "dom",
+      "_examplePl": "Mieszkam w domu.",
+      "_itemType": "word"
+    },
+    "v_15_2_02": {
+      "back": "cuisine",
+      "exampleFr": "Où est la cuisine ?",
+      "_front": "kuchnia",
+      "_examplePl": "Gdzie jest kuchnia?",
+      "_itemType": "word"
+    },
+    "v_15_2_03": {
+      "back": "salle de bain",
+      "exampleFr": "Où est la salle de bain ?",
+      "_front": "łazienka",
+      "_examplePl": "Gdzie jest łazienka?",
+      "_itemType": "word"
+    },
+    "v_15_2_04": {
+      "back": "chambre à coucher",
+      "exampleFr": "C'est la chambre à coucher.",
+      "_front": "sypialnia",
+      "_examplePl": "To jest sypialnia.",
+      "_itemType": "word"
+    },
+    "v_15_2_05": {
+      "back": "salon",
+      "exampleFr": "Où est le salon ?",
+      "_front": "salon",
+      "_examplePl": "Gdzie jest salon?",
+      "_itemType": "word"
+    },
+    "v_15_2_06": {
+      "back": "porte",
+      "exampleFr": "La porte est fermée.",
+      "_front": "drzwi",
+      "_examplePl": "Drzwi są zamknięte.",
+      "_itemType": "word"
+    },
+    "v_15_2_07": {
+      "back": "fenêtre",
+      "exampleFr": "La fenêtre est grande.",
+      "_front": "okno",
+      "_examplePl": "Okno jest duże.",
+      "_itemType": "word"
+    },
+    "v_15_2_08": {
+      "back": "balcon",
+      "exampleFr": "Le balcon est petit.",
+      "_front": "balkon",
+      "_examplePl": "Balkon jest mały.",
+      "_itemType": "word"
+    },
+    "v_15_3_01": {
+      "back": "louer",
+      "exampleFr": "Je loue un appartement à Cracovie.",
+      "_front": "wynajmować",
+      "_examplePl": "Wynajmuję mieszkanie w Krakowie.",
+      "_itemType": "word"
+    },
+    "v_15_3_02": {
+      "back": "loyer",
+      "exampleFr": "Le loyer est cher.",
+      "_front": "czynsz",
+      "_examplePl": "Czynsz jest drogi.",
+      "_itemType": "word"
+    },
+    "v_15_3_03": {
+      "back": "factures",
+      "exampleFr": "Les factures sont chères.",
+      "_front": "rachunki",
+      "_examplePl": "Rachunki są drogie.",
+      "_itemType": "word"
+    },
+    "v_15_3_04": {
+      "back": "contrat de location",
+      "exampleFr": "Où est le contrat de location ?",
+      "_front": "umowa najmu",
+      "_examplePl": "Gdzie jest umowa najmu?",
+      "_itemType": "word"
+    },
+    "v_15_3_05": {
+      "back": "propriétaire",
+      "exampleFr": "C'est le propriétaire de l'appartement.",
+      "_front": "właściciel / właścicielka",
+      "_examplePl": "To jest właściciel mieszkania.",
+      "_itemType": "word"
+    },
+    "v_15_3_06": {
+      "back": "caution",
+      "exampleFr": "Y a-t-il une caution ?",
+      "_front": "kaucja",
+      "_examplePl": "Czy jest kaucja?",
+      "_itemType": "word"
+    },
+    "v_15_3_07": {
+      "back": "ascenseur",
+      "exampleFr": "Y a-t-il un ascenseur ici ?",
+      "_front": "winda",
+      "_examplePl": "Czy jest tutaj winda?",
+      "_itemType": "word"
+    },
+    "v_15_4_01": {
+      "back": "table",
+      "exampleFr": "Le café est sur la table.",
+      "_front": "stół",
+      "_examplePl": "Kawa jest na stole.",
+      "_itemType": "word"
+    },
+    "v_15_4_02": {
+      "back": "chaise",
+      "exampleFr": "Y a-t-il une chaise ?",
+      "_front": "krzesło",
+      "_examplePl": "Czy jest krzesło?",
+      "_itemType": "word"
+    },
+    "v_15_4_03": {
+      "back": "canapé",
+      "exampleFr": "Le canapé est rouge.",
+      "_front": "kanapa",
+      "_examplePl": "Kanapa jest czerwona.",
+      "_itemType": "word"
+    },
+    "v_15_4_04": {
+      "back": "bureau (meuble)",
+      "exampleFr": "Le café est sur le bureau.",
+      "endingNote": "Où l'on est : na + locatif\nbiurko → biurk{u}",
+      "_front": "biurko",
+      "_examplePl": "Kawa jest na biurku.",
+      "_itemType": "word"
+    },
+    "v_15_4_05": {
+      "back": "fauteuil",
+      "exampleFr": "Le fauteuil est gris.",
+      "_front": "fotel",
+      "_examplePl": "Fotel jest szary.",
+      "_itemType": "word"
+    },
+    "v_15_4_06": {
+      "back": "étagère",
+      "exampleFr": "Le pain est sur l'étagère.",
+      "endingNote": "Où l'on est : na + locatif (k devient c)\npółka → pół{ce}",
+      "_front": "półka",
+      "_examplePl": "Chleb jest na półce.",
+      "_itemType": "word"
+    },
+    "v_15_4_07": {
+      "back": "lit",
+      "exampleFr": "Le lit est grand.",
+      "_front": "łóżko",
+      "_examplePl": "Łóżko jest duże.",
+      "_itemType": "word"
+    },
+    "v_15_5_01": {
+      "back": "réfrigérateur",
+      "exampleFr": "Le lait est dans le réfrigérateur.",
+      "endingNote": "Où l'on est : w + locatif (k devient c)\nlodówka → lodów{ce}",
+      "_front": "lodówka",
+      "_examplePl": "Mleko jest w lodówce.",
+      "_itemType": "word"
+    },
+    "v_15_5_02": {
+      "back": "armoire",
+      "exampleFr": "La chemise est dans l'armoire.",
+      "endingNote": "Où l'on est : w + locatif\nszafa → szaf{ie}",
+      "_front": "szafa",
+      "_examplePl": "Koszula jest w szafie.",
+      "_itemType": "word"
+    },
+    "v_15_5_03": {
+      "back": "machine à laver",
+      "exampleFr": "La machine à laver est là-bas.",
+      "_front": "pralka",
+      "_examplePl": "Pralka jest tam.",
+      "_itemType": "word"
+    },
+    "v_15_5_04": {
+      "back": "bouilloire",
+      "exampleFr": "La bouilloire est noire.",
+      "_front": "czajnik",
+      "_examplePl": "Czajnik jest czarny.",
+      "_itemType": "word"
+    },
+    "v_15_5_05": {
+      "back": "télévision",
+      "exampleFr": "La télévision est grande.",
+      "_front": "telewizor",
+      "_examplePl": "Telewizor jest duży.",
+      "_itemType": "word"
+    },
+    "v_15_5_06": {
+      "back": "lampe",
+      "exampleFr": "La lampe est noire.",
+      "_front": "lampa",
+      "_examplePl": "Lampa jest czarna.",
+      "_itemType": "word"
+    },
+    "v_15_5_07": {
+      "back": "tasse, mug",
+      "exampleFr": "C'est ma tasse.",
+      "_front": "kubek",
+      "_examplePl": "To jest mój kubek.",
+      "_itemType": "word"
+    },
+    "v_15_6_01": {
+      "back": "lunettes",
+      "exampleFr": "Où sont mes lunettes ?",
+      "_front": "okulary",
+      "_examplePl": "Gdzie są moje okulary?",
+      "_itemType": "word"
+    },
+    "v_15_6_02": {
+      "back": "ordinateur",
+      "exampleFr": "L'ordinateur est ici.",
+      "_front": "komputer",
+      "_examplePl": "Komputer jest tutaj.",
+      "_itemType": "word"
+    },
+    "v_15_6_03": {
+      "back": "stylo",
+      "exampleFr": "Je voudrais un stylo.",
+      "_front": "długopis",
+      "_examplePl": "Poproszę długopis.",
+      "_itemType": "word"
+    },
+    "v_15_6_04": {
+      "back": "parapluie",
+      "exampleFr": "C'est un parapluie noir.",
+      "_front": "parasol",
+      "_examplePl": "To jest czarny parasol.",
+      "_itemType": "word"
+    },
+    "v_15_6_05": {
+      "back": "sac à dos",
+      "exampleFr": "C'est un sac à dos vert.",
+      "_front": "plecak",
+      "_examplePl": "To jest zielony plecak.",
+      "_itemType": "word"
+    },
+    "v_15_6_06": {
+      "back": "écouteurs",
+      "exampleFr": "Où sont mes écouteurs ?",
+      "_front": "słuchawki",
+      "_examplePl": "Gdzie są moje słuchawki?",
+      "_itemType": "word"
+    },
+    "v_15_6_07": {
+      "back": "brosse à dents",
+      "exampleFr": "Où est la brosse à dents ?",
+      "_front": "szczoteczka",
+      "_examplePl": "Gdzie jest szczoteczka?",
+      "_itemType": "word"
+    },
+    "v_15_7_01": {
+      "back": "sur",
+      "exampleFr": "La clé est sur la table.",
+      "_front": "na",
+      "_examplePl": "Klucz jest na stole.",
+      "_itemType": "word"
+    },
+    "v_15_7_02": {
+      "back": "sous",
+      "exampleFr": "La clé est sous la chaise.",
+      "_front": "pod",
+      "_examplePl": "Klucz jest pod krzesłem.",
+      "_itemType": "word"
+    },
+    "v_15_7_03": {
+      "back": "derrière",
+      "exampleFr": "La clé est derrière le réfrigérateur.",
+      "_front": "za",
+      "_examplePl": "Klucz jest za lodówką.",
+      "_itemType": "word"
+    },
+    "v_15_7_04": {
+      "back": "entre",
+      "exampleFr": "La lampe est entre le canapé et le fauteuil.",
+      "_front": "między",
+      "_examplePl": "Lampa jest między kanapą a fotelem.",
+      "_itemType": "word"
+    },
+    "v_15_7_05": {
+      "back": "au-dessus de",
+      "exampleFr": "La lampe est au-dessus du canapé.",
+      "_front": "nad",
+      "_examplePl": "Lampa jest nad kanapą.",
+      "_itemType": "word"
+    },
+    "v_15_7_06": {
+      "back": "là-bas",
+      "exampleFr": "Le réfrigérateur est là-bas.",
+      "_front": "tam",
+      "_examplePl": "Lodówka jest tam.",
+      "_itemType": "word"
+    },
+    "v_15_7_07": {
+      "back": "devant",
+      "exampleFr": "La clé est devant le réfrigérateur.",
+      "_front": "przed",
+      "_examplePl": "Klucz jest przed lodówką.",
+      "_itemType": "word"
+    },
+    "v_15_8_01": {
+      "back": "ranger, nettoyer",
+      "exampleFr": "Je range le salon.",
+      "endingNote": "La terminaison indique la personne\nsprzątać → sprząta{m} (je)",
+      "_front": "sprzątać",
+      "_examplePl": "Sprzątam salon.",
+      "_itemType": "word"
+    },
+    "v_15_8_02": {
+      "back": "faire la vaisselle",
+      "exampleFr": "Je fais la vaisselle dans la cuisine.",
+      "endingNote": "La terminaison indique la personne\nzmywać → zmywa{m} (je)",
+      "_front": "zmywać",
+      "_examplePl": "Zmywam w kuchni.",
+      "_itemType": "word"
+    },
+    "v_15_8_03": {
+      "back": "faire la lessive",
+      "exampleFr": "Je lave la chemise.",
+      "_front": "prać",
+      "_examplePl": "Piorę koszulę.",
+      "_itemType": "word"
+    },
+    "v_15_8_04": {
+      "back": "repasser",
+      "exampleFr": "Je repasse la chemise.",
+      "_front": "prasować",
+      "_examplePl": "Prasuję koszulę.",
+      "_itemType": "word"
+    },
+    "v_15_8_05": {
+      "back": "passer l'aspirateur",
+      "exampleFr": "Je passe l'aspirateur dans le salon.",
+      "endingNote": "La terminaison indique la personne\nodkurzać → odkurza{m} (je)",
+      "_front": "odkurzać",
+      "_examplePl": "Odkurzam salon.",
+      "_itemType": "word"
+    },
+    "v_15_8_06": {
+      "back": "sortir les poubelles",
+      "exampleFr": "Je sors les poubelles.",
+      "endingNote": "La terminaison indique la personne\nwyrzucać → wyrzuca{m} (je)",
+      "_front": "wyrzucać śmieci",
+      "_examplePl": "Wyrzucam śmieci.",
+      "_itemType": "word"
+    },
+    "v_15_8_07": {
+      "back": "courses",
+      "exampleFr": "Je vais faire les courses.",
+      "_front": "zakupy",
+      "_examplePl": "Idę na zakupy.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_15_1_01": {
+      "question": "Que veut dire « hotel » ?",
+      "options": [
+        "libre",
+        "hôtel",
+        "réservation"
+      ],
+      "explanation": "hotel = hôtel.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "hôtel"
+    },
+    "ex_15_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : hotel = hôtel ; wolny = libre ; pokój = chambre ; pokój dwuosobowy = chambre double.",
+      "pairs": [
+        {
+          "right": "hôtel"
+        },
+        {
+          "right": "libre"
+        },
+        {
+          "right": "chambre"
+        },
+        {
+          "right": "chambre double"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "hotel",
+        "wolny",
+        "pokój",
+        "pokój dwuosobowy"
+      ]
+    },
+    "ex_15_1_03": {
+      "question": "Complète : Mam ___. (« J'ai une réservation. »)",
+      "options": [
+        "hotel",
+        "wolne",
+        "rezerwację"
+      ],
+      "explanation": "rezerwacja = réservation. Dans « Mam rezerwację. », la forme est « rezerwację ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "rezerwację"
+    },
+    "ex_15_1_04": {
+      "question": "Remets dans l'ordre : « Y a-t-il une chambre libre ? »",
+      "explanation": "Czy jest wolny pokój? = Y a-t-il une chambre libre ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest wolny pokój?"
+    },
+    "ex_15_1_05": {
+      "question": "Comment dit-on « libre » ?",
+      "options": [
+        "wolny",
+        "rezerwacja",
+        "klucz"
+      ],
+      "explanation": "wolny = libre.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "wolny"
+    },
+    "ex_15_1_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 📝 = rezerwacja ; 🌙 = noc ; 🔑 = klucz ; 👫 = pokój dwuosobowy.",
+      "pairs": [
+        {
+          "right": "rezerwacja"
+        },
+        {
+          "right": "noc"
+        },
+        {
+          "right": "klucz"
+        },
+        {
+          "right": "pokój dwuosobowy"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "📝",
+        "🌙",
+        "🔑",
+        "👫"
+      ]
+    },
+    "ex_15_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Czy ten hotel jest blisko? = Cet hôtel est-il près ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy ten hotel jest blisko?"
+    },
+    "ex_15_2_01": {
+      "question": "Que veut dire « salon » ?",
+      "options": [
+        "balcon",
+        "salon",
+        "porte"
+      ],
+      "explanation": "salon = salon.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "salon"
+    },
+    "ex_15_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : dom = maison ; kuchnia = cuisine ; łazienka = salle de bain ; sypialnia = chambre à coucher.",
+      "pairs": [
+        {
+          "right": "maison"
+        },
+        {
+          "right": "cuisine"
+        },
+        {
+          "right": "salle de bain"
+        },
+        {
+          "right": "chambre à coucher"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "dom",
+        "kuchnia",
+        "łazienka",
+        "sypialnia"
+      ]
+    },
+    "ex_15_2_03": {
+      "question": "Remets dans l'ordre : « Où est la salle de bain ? »",
+      "explanation": "Gdzie jest łazienka? = Où est la salle de bain ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest łazienka?"
+    },
+    "ex_15_2_04": {
+      "question": "Complète : ___ są zamknięte. (« La porte est fermée. »)",
+      "options": [
+        "domu",
+        "kuchnia",
+        "Drzwi"
+      ],
+      "explanation": "drzwi = porte.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Drzwi"
+    },
+    "ex_15_2_05": {
+      "question": "Comment dit-on « porte » ?",
+      "options": [
+        "drzwi",
+        "balkon",
+        "kuchnia"
+      ],
+      "explanation": "drzwi = porte.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "drzwi"
+    },
+    "ex_15_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mieszkam w domu. = J'habite dans une maison.",
+      "_type": "word_order",
+      "_correctAnswer": "Mieszkam w domu."
+    },
+    "ex_15_3_01": {
+      "question": "Que veut dire « wynajmować » ?",
+      "options": [
+        "contrat de location",
+        "louer",
+        "loyer"
+      ],
+      "explanation": "wynajmować = louer.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "louer"
+    },
+    "ex_15_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wynajmować = louer ; czynsz = loyer ; rachunki = factures ; umowa najmu = contrat de location.",
+      "pairs": [
+        {
+          "right": "louer"
+        },
+        {
+          "right": "loyer"
+        },
+        {
+          "right": "factures"
+        },
+        {
+          "right": "contrat de location"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wynajmować",
+        "czynsz",
+        "rachunki",
+        "umowa najmu"
+      ]
+    },
+    "ex_15_3_03": {
+      "question": "Complète : ___ są drogie. (« Les factures sont chères. »)",
+      "options": [
+        "Wynajmuję",
+        "Czynsz",
+        "Rachunki"
+      ],
+      "explanation": "rachunki = factures.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Rachunki"
+    },
+    "ex_15_3_04": {
+      "question": "Remets dans l'ordre : « Le loyer est cher. »",
+      "explanation": "Czynsz jest drogi. = Le loyer est cher.",
+      "_type": "word_order",
+      "_correctAnswer": "Czynsz jest drogi."
+    },
+    "ex_15_3_05": {
+      "question": "Comment dit-on « loyer » ?",
+      "options": [
+        "czynsz",
+        "umowa najmu",
+        "kaucja"
+      ],
+      "explanation": "czynsz = loyer.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "czynsz"
+    },
+    "ex_15_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 📃 = umowa najmu ; 🧑‍💼 = właściciel / właścicielka ; 💰 = kaucja ; 🛗 = winda.",
+      "pairs": [
+        {
+          "right": "umowa najmu"
+        },
+        {
+          "right": "właściciel / właścicielka"
+        },
+        {
+          "right": "kaucja"
+        },
+        {
+          "right": "winda"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "📃",
+        "🧑‍💼",
+        "💰",
+        "🛗"
+      ]
+    },
+    "ex_15_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wynajmuję mieszkanie w Krakowie. = Je loue un appartement à Cracovie.",
+      "_type": "word_order",
+      "_correctAnswer": "Wynajmuję mieszkanie w Krakowie."
+    },
+    "ex_15_4_01": {
+      "question": "Que veut dire « kanapa » ?",
+      "options": [
+        "bureau (meuble)",
+        "canapé",
+        "étagère"
+      ],
+      "explanation": "kanapa = canapé.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "canapé"
+    },
+    "ex_15_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : stół = table ; krzesło = chaise ; biurko = bureau (meuble) ; fotel = fauteuil.",
+      "pairs": [
+        {
+          "right": "table"
+        },
+        {
+          "right": "chaise"
+        },
+        {
+          "right": "bureau (meuble)"
+        },
+        {
+          "right": "fauteuil"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "stół",
+        "krzesło",
+        "biurko",
+        "fotel"
+      ]
+    },
+    "ex_15_4_03": {
+      "question": "Complète : ___ jest czerwona. (« Le canapé est rouge. »)",
+      "options": [
+        "stole",
+        "krzesło",
+        "Kanapa"
+      ],
+      "explanation": "kanapa = canapé.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Kanapa"
+    },
+    "ex_15_4_04": {
+      "question": "Remets dans l'ordre : « Y a-t-il une chaise ? »",
+      "explanation": "Czy jest krzesło? = Y a-t-il une chaise ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest krzesło?"
+    },
+    "ex_15_4_05": {
+      "question": "Comment dit-on « bureau (meuble) » ?",
+      "options": [
+        "biurko",
+        "półka",
+        "stół"
+      ],
+      "explanation": "biurko = bureau (meuble).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "biurko"
+    },
+    "ex_15_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🪵 = stół ; 🪑 = krzesło ; 📚 = półka ; 🛏️ = łóżko.",
+      "pairs": [
+        {
+          "right": "stół"
+        },
+        {
+          "right": "krzesło"
+        },
+        {
+          "right": "półka"
+        },
+        {
+          "right": "łóżko"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🪵",
+        "🪑",
+        "📚",
+        "🛏️"
+      ]
+    },
+    "ex_15_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kawa jest na stole. = Le café est sur la table.",
+      "_type": "word_order",
+      "_correctAnswer": "Kawa jest na stole."
+    },
+    "ex_15_5_01": {
+      "question": "Que veut dire « pralka » ?",
+      "options": [
+        "bouilloire",
+        "machine à laver",
+        "lampe"
+      ],
+      "explanation": "pralka = machine à laver.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "machine à laver"
+    },
+    "ex_15_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : lodówka = réfrigérateur ; pralka = machine à laver ; czajnik = bouilloire ; telewizor = télévision.",
+      "pairs": [
+        {
+          "right": "réfrigérateur"
+        },
+        {
+          "right": "machine à laver"
+        },
+        {
+          "right": "bouilloire"
+        },
+        {
+          "right": "télévision"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "lodówka",
+        "pralka",
+        "czajnik",
+        "telewizor"
+      ]
+    },
+    "ex_15_5_03": {
+      "question": "Complète : Koszula jest w ___. (« La chemise est dans l'armoire. »)",
+      "options": [
+        "lodówce",
+        "Pralka",
+        "szafie"
+      ],
+      "explanation": "szafa = armoire. Dans « Koszula jest w szafie. », la forme est « szafie ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "szafie"
+    },
+    "ex_15_5_04": {
+      "question": "Remets dans l'ordre : « La machine à laver est là-bas. »",
+      "explanation": "Pralka jest tam. = La machine à laver est là-bas.",
+      "_type": "word_order",
+      "_correctAnswer": "Pralka jest tam."
+    },
+    "ex_15_5_05": {
+      "question": "Comment dit-on « bouilloire » ?",
+      "options": [
+        "czajnik",
+        "lampa",
+        "lodówka"
+      ],
+      "explanation": "czajnik = bouilloire.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "czajnik"
+    },
+    "ex_15_5_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🧊 = lodówka ; 🗄️ = szafa ; 💡 = lampa ; ☕ = kubek.",
+      "pairs": [
+        {
+          "right": "lodówka"
+        },
+        {
+          "right": "szafa"
+        },
+        {
+          "right": "lampa"
+        },
+        {
+          "right": "kubek"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🧊",
+        "🗄️",
+        "💡",
+        "☕"
+      ]
+    },
+    "ex_15_5_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Mleko jest w lodówce. = Le lait est dans le réfrigérateur.",
+      "_type": "word_order",
+      "_correctAnswer": "Mleko jest w lodówce."
+    },
+    "ex_15_6_01": {
+      "question": "Que veut dire « plecak » ?",
+      "options": [
+        "lunettes",
+        "sac à dos",
+        "écouteurs"
+      ],
+      "explanation": "plecak = sac à dos.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sac à dos"
+    },
+    "ex_15_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : parasol = parapluie ; plecak = sac à dos ; słuchawki = écouteurs ; szczoteczka = brosse à dents.",
+      "pairs": [
+        {
+          "right": "parapluie"
+        },
+        {
+          "right": "sac à dos"
+        },
+        {
+          "right": "écouteurs"
+        },
+        {
+          "right": "brosse à dents"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "parasol",
+        "plecak",
+        "słuchawki",
+        "szczoteczka"
+      ]
+    },
+    "ex_15_6_03": {
+      "question": "Complète : Poproszę ___. (« Je voudrais un stylo. »)",
+      "options": [
+        "okulary",
+        "Komputer",
+        "długopis"
+      ],
+      "explanation": "długopis = stylo.",
+      "_type": "fill_blank",
+      "_correctAnswer": "długopis"
+    },
+    "ex_15_6_04": {
+      "question": "Remets dans l'ordre : « L'ordinateur est ici. »",
+      "explanation": "Komputer jest tutaj. = L'ordinateur est ici.",
+      "_type": "word_order",
+      "_correctAnswer": "Komputer jest tutaj."
+    },
+    "ex_15_6_05": {
+      "question": "Comment dit-on « écouteurs » ?",
+      "options": [
+        "słuchawki",
+        "okulary",
+        "długopis"
+      ],
+      "explanation": "słuchawki = écouteurs.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "słuchawki"
+    },
+    "ex_15_6_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 👓 = okulary ; 💻 = komputer ; 🖊️ = długopis ; ☂️ = parasol.",
+      "pairs": [
+        {
+          "right": "okulary"
+        },
+        {
+          "right": "komputer"
+        },
+        {
+          "right": "długopis"
+        },
+        {
+          "right": "parasol"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "👓",
+        "💻",
+        "🖊️",
+        "☂️"
+      ]
+    },
+    "ex_15_6_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie są moje okulary? = Où sont mes lunettes ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie są moje okulary?"
+    },
+    "ex_15_7_01": {
+      "question": "Que veut dire « na » ?",
+      "options": [
+        "entre",
+        "sur",
+        "sous"
+      ],
+      "explanation": "na = sur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sur"
+    },
+    "ex_15_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : na = sur ; pod = sous ; za = derrière ; między = entre.",
+      "pairs": [
+        {
+          "right": "sur"
+        },
+        {
+          "right": "sous"
+        },
+        {
+          "right": "derrière"
+        },
+        {
+          "right": "entre"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "na",
+        "pod",
+        "za",
+        "między"
+      ]
+    },
+    "ex_15_7_03": {
+      "question": "Complète : Lodówka jest ___. (« Le réfrigérateur est là-bas. »)",
+      "options": [
+        "pod",
+        "między",
+        "tam"
+      ],
+      "explanation": "tam = là-bas.",
+      "_type": "fill_blank",
+      "_correctAnswer": "tam"
+    },
+    "ex_15_7_04": {
+      "question": "Remets dans l'ordre : « La clé est sous la chaise. »",
+      "explanation": "Klucz jest pod krzesłem. = La clé est sous la chaise.",
+      "_type": "word_order",
+      "_correctAnswer": "Klucz jest pod krzesłem."
+    },
+    "ex_15_7_05": {
+      "question": "Comment dit-on « sous » ?",
+      "options": [
+        "pod",
+        "między",
+        "tam"
+      ],
+      "explanation": "pod = sous.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "pod"
+    },
+    "ex_15_7_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🔙 = za ; ⏫ = nad ; 👉 = tam ; ⏪ = przed.",
+      "pairs": [
+        {
+          "right": "za"
+        },
+        {
+          "right": "nad"
+        },
+        {
+          "right": "tam"
+        },
+        {
+          "right": "przed"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🔙",
+        "⏫",
+        "👉",
+        "⏪"
+      ]
+    },
+    "ex_15_7_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Klucz jest na stole. = La clé est sur la table.",
+      "_type": "word_order",
+      "_correctAnswer": "Klucz jest na stole."
+    },
+    "ex_15_8_01": {
+      "question": "Que veut dire « wyrzucać śmieci » ?",
+      "options": [
+        "courses",
+        "sortir les poubelles",
+        "faire la vaisselle"
+      ],
+      "explanation": "wyrzucać śmieci = sortir les poubelles.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "sortir les poubelles"
+    },
+    "ex_15_8_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : sprzątać = ranger, nettoyer ; prać = faire la lessive ; odkurzać = passer l'aspirateur ; wyrzucać śmieci = sortir les poubelles.",
+      "pairs": [
+        {
+          "right": "ranger, nettoyer"
+        },
+        {
+          "right": "faire la lessive"
+        },
+        {
+          "right": "passer l'aspirateur"
+        },
+        {
+          "right": "sortir les poubelles"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "sprzątać",
+        "prać",
+        "odkurzać",
+        "wyrzucać śmieci"
+      ]
+    },
+    "ex_15_8_03": {
+      "question": "Complète : ___ salon. (« Je range le salon. »)",
+      "options": [
+        "Zmywam",
+        "Prasuję",
+        "Sprzątam"
+      ],
+      "explanation": "sprzątać = ranger, nettoyer. Dans « Sprzątam salon. », la forme est « Sprzątam ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Sprzątam"
+    },
+    "ex_15_8_04": {
+      "question": "Remets dans l'ordre : « Je vais faire les courses. »",
+      "explanation": "Idę na zakupy. = Je vais faire les courses.",
+      "_type": "word_order",
+      "_correctAnswer": "Idę na zakupy."
+    },
+    "ex_15_8_05": {
+      "question": "Comment dit-on « courses » ?",
+      "options": [
+        "zakupy",
+        "zmywać",
+        "prasować"
+      ],
+      "explanation": "zakupy = courses.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "zakupy"
+    },
+    "ex_15_8_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🍽️ = zmywać ; 🧺 = prać ; 👔 = prasować ; 🌫️ = odkurzać.",
+      "pairs": [
+        {
+          "right": "zmywać"
+        },
+        {
+          "right": "prać"
+        },
+        {
+          "right": "prasować"
+        },
+        {
+          "right": "odkurzać"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🍽️",
+        "🧺",
+        "👔",
+        "🌫️"
+      ]
+    },
+    "ex_15_8_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Zmywam w kuchni. = Je fais la vaisselle dans la cuisine.",
+      "_type": "word_order",
+      "_correctAnswer": "Zmywam w kuchni."
+    }
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "lessons": {
+    "lesson_17_1": {
+      "title": "Téléphone et internet",
+      "description": "Gérer téléphone, Wi-Fi et recharge."
+    },
+    "lesson_17_2": {
+      "title": "Banque et poste",
+      "description": "Gérer l'argent et envoyer un colis."
+    },
+    "lesson_17_3": {
+      "title": "Administration de base",
+      "description": "Se débrouiller dans un bureau administratif."
+    },
+    "lesson_17_4": {
+      "title": "Écrire un message simple",
+      "description": "Envoyer de courts messages utiles."
+    }
+  },
+  "vocab": {
+    "v_17_1_01": {
+      "back": "téléphone",
+      "exampleFr": "Où est mon téléphone ?",
+      "_front": "telefon",
+      "_examplePl": "Gdzie jest mój telefon?",
+      "_itemType": "word"
+    },
+    "v_17_1_02": {
+      "back": "numéro de téléphone",
+      "exampleFr": "Quel est votre numéro de téléphone ?",
+      "_front": "numer telefonu",
+      "_examplePl": "Jaki jest pana numer telefonu?",
+      "_itemType": "word"
+    },
+    "v_17_1_03": {
+      "back": "Wi-Fi",
+      "exampleFr": "Y a-t-il du Wi-Fi ici ?",
+      "_front": "Wi-Fi",
+      "_examplePl": "Czy jest tutaj Wi-Fi?",
+      "_itemType": "word"
+    },
+    "v_17_1_04": {
+      "back": "mot de passe",
+      "exampleFr": "Quel est le mot de passe du Wi-Fi ?",
+      "_front": "hasło",
+      "_examplePl": "Jakie jest hasło do Wi-Fi?",
+      "_itemType": "word"
+    },
+    "v_17_1_05": {
+      "back": "appeler",
+      "exampleFr": "J'appellerai demain.",
+      "endingNote": "Pour parler de demain : le futur\nzadzwonić → zadzwoni{ę} (j'appellerai)",
+      "_front": "zadzwonić",
+      "_examplePl": "Zadzwonię jutro.",
+      "_itemType": "word"
+    },
+    "v_17_1_06": {
+      "back": "chargeur",
+      "exampleFr": "Avez-vous un chargeur ?",
+      "endingNote": "Ce qu'on a : l'accusatif\nładowarka → ładowark{ę}",
+      "_front": "ładowarka",
+      "_examplePl": "Czy ma pan ładowarkę?",
+      "_itemType": "word"
+    },
+    "v_17_1_07": {
+      "back": "internet",
+      "exampleFr": "Il n'y a pas d'internet.",
+      "endingNote": "Après « nie mam / nie ma » : le génitif\ninternet → internet{u}",
+      "_front": "internet",
+      "_examplePl": "Nie ma internetu.",
+      "_itemType": "word"
+    },
+    "v_17_1_08": {
+      "back": "e-mail",
+      "exampleFr": "Quelle est ton adresse e-mail ?",
+      "_front": "e-mail",
+      "_examplePl": "Jaki jest twój adres e-mail?",
+      "_itemType": "word"
+    },
+    "v_17_2_01": {
+      "back": "banque",
+      "exampleFr": "Où est la banque ?",
+      "_front": "bank",
+      "_examplePl": "Gdzie jest bank?",
+      "_itemType": "word"
+    },
+    "v_17_2_02": {
+      "back": "compte",
+      "exampleFr": "J'ai un compte en banque.",
+      "_front": "konto",
+      "_examplePl": "Mam konto w banku.",
+      "_itemType": "word"
+    },
+    "v_17_2_03": {
+      "back": "argent",
+      "exampleFr": "Je n'ai pas d'argent.",
+      "_front": "pieniądze",
+      "_examplePl": "Nie mam pieniędzy.",
+      "_itemType": "word"
+    },
+    "v_17_2_04": {
+      "back": "retirer",
+      "exampleFr": "Je veux retirer de l'argent.",
+      "_front": "wypłacić",
+      "_examplePl": "Chcę wypłacić pieniądze.",
+      "_itemType": "word"
+    },
+    "v_17_2_05": {
+      "back": "virement",
+      "exampleFr": "Je fais un virement.",
+      "_front": "przelew",
+      "_examplePl": "Robię przelew.",
+      "_itemType": "word"
+    },
+    "v_17_2_06": {
+      "back": "poste",
+      "exampleFr": "Où est la poste ?",
+      "_front": "poczta",
+      "_examplePl": "Gdzie jest poczta?",
+      "_itemType": "word"
+    },
+    "v_17_2_07": {
+      "back": "colis",
+      "exampleFr": "J'ai un colis.",
+      "endingNote": "Ce qu'on a : l'accusatif\npaczka → paczk{ę}",
+      "_front": "paczka",
+      "_examplePl": "Mam paczkę.",
+      "_itemType": "word"
+    },
+    "v_17_2_08": {
+      "back": "consigne de colis (InPost)",
+      "exampleFr": "Le colis est dans la consigne.",
+      "endingNote": "Où l'on est : w + locatif (t devient ci)\npaczkomat → paczkoma{cie}",
+      "_front": "paczkomat",
+      "_examplePl": "Paczka jest w paczkomacie.",
+      "_itemType": "word"
+    },
+    "v_17_3_01": {
+      "back": "administration, bureau",
+      "exampleFr": "Où est l'administration ?",
+      "_front": "urząd",
+      "_examplePl": "Gdzie jest urząd?",
+      "_itemType": "word"
+    },
+    "v_17_3_02": {
+      "back": "document",
+      "exampleFr": "J'ai besoin d'un document.",
+      "endingNote": "Après « potrzebować » : le génitif\ndokument → dokument{u}",
+      "_front": "dokument",
+      "_examplePl": "Potrzebuję dokumentu.",
+      "_itemType": "word"
+    },
+    "v_17_3_03": {
+      "back": "carte d'identité",
+      "exampleFr": "Votre carte d'identité, s'il vous plaît.",
+      "_front": "dowód osobisty",
+      "_examplePl": "Poproszę dowód osobisty.",
+      "_itemType": "word"
+    },
+    "v_17_3_04": {
+      "back": "formulaire",
+      "exampleFr": "Où est le formulaire ?",
+      "_front": "formularz",
+      "_examplePl": "Gdzie jest formularz?",
+      "_itemType": "word"
+    },
+    "v_17_3_05": {
+      "back": "signer",
+      "exampleFr": "Où dois-je signer ?",
+      "_front": "podpisać",
+      "_examplePl": "Gdzie mam podpisać?",
+      "_itemType": "word"
+    },
+    "v_17_3_06": {
+      "back": "contrat",
+      "exampleFr": "Je signe le contrat.",
+      "endingNote": "Ce qu'on signe : l'accusatif\numowa → umow{ę}",
+      "_front": "umowa",
+      "_examplePl": "Podpisuję umowę.",
+      "_itemType": "word"
+    },
+    "v_17_3_07": {
+      "back": "numéro d'identification polonais",
+      "exampleFr": "Je n'ai pas encore de numéro PESEL.",
+      "_front": "PESEL",
+      "_examplePl": "Nie mam jeszcze numeru PESEL.",
+      "_itemType": "word"
+    },
+    "v_17_4_01": {
+      "back": "message",
+      "exampleFr": "J'ai un message d'Anna.",
+      "_front": "wiadomość",
+      "_examplePl": "Mam wiadomość od Anny.",
+      "_itemType": "word"
+    },
+    "v_17_4_02": {
+      "back": "Merci ! (familier)",
+      "exampleFr": "Merci, à demain !",
+      "_front": "Dzięki!",
+      "_examplePl": "Dzięki, do jutra!",
+      "_itemType": "word"
+    },
+    "v_17_4_03": {
+      "back": "Je suis arrivé",
+      "exampleFr": "Je suis déjà ici.",
+      "_front": "Już jestem",
+      "_examplePl": "Już jestem tutaj.",
+      "_itemType": "word"
+    },
+    "v_17_4_04": {
+      "back": "en retard (personne)",
+      "exampleFr": "Je suis en retard.",
+      "endingNote": "L'adjectif suit le genre de la personne\nspóźniona (f) → spóźnion{y} (m)",
+      "_front": "spóźniony / spóźniona",
+      "_examplePl": "Jestem spóźniony.",
+      "_itemType": "word"
+    },
+    "v_17_4_05": {
+      "back": "en route",
+      "exampleFr": "Je suis en route.",
+      "_front": "w drodze",
+      "_examplePl": "Jestem w drodze.",
+      "_itemType": "word"
+    },
+    "v_17_4_06": {
+      "back": "Cordialement / Salutations",
+      "exampleFr": "Cordialement et à bientôt !",
+      "_front": "Pozdrawiam",
+      "_examplePl": "Pozdrawiam i do zobaczenia!",
+      "_itemType": "word"
+    },
+    "v_17_4_07": {
+      "back": "Fais-moi signe",
+      "exampleFr": "Fais-moi signe !",
+      "_front": "Daj znać",
+      "_examplePl": "Daj znać!",
+      "_itemType": "word"
+    },
+    "v_17_4_08": {
+      "back": "d'accord, OK",
+      "exampleFr": "OK, merci !",
+      "_front": "okej",
+      "_examplePl": "Okej, dzięki!",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_17_1_01": {
+      "question": "Que veut dire « zadzwonić » ?",
+      "options": [
+        "chargeur",
+        "appeler",
+        "e-mail"
+      ],
+      "explanation": "zadzwonić = appeler.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "appeler"
+    },
+    "ex_17_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : telefon = téléphone ; numer telefonu = numéro de téléphone ; Wi-Fi = Wi-Fi ; hasło = mot de passe.",
+      "pairs": [
+        {
+          "right": "téléphone"
+        },
+        {
+          "right": "numéro de téléphone"
+        },
+        {
+          "right": "Wi-Fi"
+        },
+        {
+          "right": "mot de passe"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "telefon",
+        "numer telefonu",
+        "Wi-Fi",
+        "hasło"
+      ]
+    },
+    "ex_17_1_03": {
+      "question": "Remets dans l'ordre : « Y a-t-il du Wi-Fi ici ? »",
+      "explanation": "Czy jest tutaj Wi-Fi? = Y a-t-il du Wi-Fi ici ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy jest tutaj Wi-Fi?"
+    },
+    "ex_17_1_04": {
+      "question": "Complète : ___ jutro. (« J'appellerai demain. »)",
+      "options": [
+        "telefon",
+        "telefonu",
+        "Zadzwonię"
+      ],
+      "explanation": "zadzwonić = appeler. Dans « Zadzwonię jutro. », la forme est « Zadzwonię ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Zadzwonię"
+    },
+    "ex_17_1_05": {
+      "question": "Comment dit-on « chargeur » ?",
+      "options": [
+        "ładowarka",
+        "e-mail",
+        "numer telefonu"
+      ],
+      "explanation": "ładowarka = chargeur.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "ładowarka"
+    },
+    "ex_17_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest mój telefon? = Où est mon téléphone ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest mój telefon?"
+    },
+    "ex_17_2_01": {
+      "question": "Que veut dire « przelew » ?",
+      "options": [
+        "consigne de colis (InPost)",
+        "virement",
+        "poste"
+      ],
+      "explanation": "przelew = virement.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "virement"
+    },
+    "ex_17_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : bank = banque ; konto = compte ; pieniądze = argent ; wypłacić = retirer.",
+      "pairs": [
+        {
+          "right": "banque"
+        },
+        {
+          "right": "compte"
+        },
+        {
+          "right": "argent"
+        },
+        {
+          "right": "retirer"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "bank",
+        "konto",
+        "pieniądze",
+        "wypłacić"
+      ]
+    },
+    "ex_17_2_03": {
+      "question": "Remets dans l'ordre : « Je n'ai pas d'argent. »",
+      "explanation": "Nie mam pieniędzy. = Je n'ai pas d'argent.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie mam pieniędzy."
+    },
+    "ex_17_2_04": {
+      "question": "Complète : Paczka jest w ___. (« Le colis est dans la consigne. »)",
+      "options": [
+        "bank",
+        "konto",
+        "paczkomacie"
+      ],
+      "explanation": "paczkomat = consigne de colis (InPost). Dans « Paczka jest w paczkomacie. », la forme est « paczkomacie ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "paczkomacie"
+    },
+    "ex_17_2_05": {
+      "question": "Comment dit-on « poste » ?",
+      "options": [
+        "poczta",
+        "paczkomat",
+        "konto"
+      ],
+      "explanation": "poczta = poste.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "poczta"
+    },
+    "ex_17_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest bank? = Où est la banque ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest bank?"
+    },
+    "ex_17_3_01": {
+      "question": "Que veut dire « dowód osobisty » ?",
+      "options": [
+        "contrat",
+        "carte d'identité",
+        "formulaire"
+      ],
+      "explanation": "dowód osobisty = carte d'identité.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "carte d'identité"
+    },
+    "ex_17_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : urząd = administration, bureau ; dowód osobisty = carte d'identité ; formularz = formulaire ; podpisać = signer.",
+      "pairs": [
+        {
+          "right": "administration, bureau"
+        },
+        {
+          "right": "carte d'identité"
+        },
+        {
+          "right": "formulaire"
+        },
+        {
+          "right": "signer"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "urząd",
+        "dowód osobisty",
+        "formularz",
+        "podpisać"
+      ]
+    },
+    "ex_17_3_03": {
+      "question": "Complète : Potrzebuję ___. (« J'ai besoin d'un document. »)",
+      "options": [
+        "urząd",
+        "formularz",
+        "dokumentu"
+      ],
+      "explanation": "dokument = document. Dans « Potrzebuję dokumentu. », la forme est « dokumentu ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "dokumentu"
+    },
+    "ex_17_3_04": {
+      "question": "Remets dans l'ordre : « Votre carte d'identité, s'il vous plaît. »",
+      "explanation": "Poproszę dowód osobisty. = Votre carte d'identité, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Poproszę dowód osobisty."
+    },
+    "ex_17_3_05": {
+      "question": "Comment dit-on « formulaire » ?",
+      "options": [
+        "formularz",
+        "umowa",
+        "urząd"
+      ],
+      "explanation": "formularz = formulaire.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "formularz"
+    },
+    "ex_17_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : urząd = administration, bureau ; dokument = document ; umowa = contrat ; PESEL = numéro d'identification polonais.",
+      "pairs": [
+        {
+          "right": "administration, bureau"
+        },
+        {
+          "right": "document"
+        },
+        {
+          "right": "contrat"
+        },
+        {
+          "right": "numéro d'identification polonais"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "urząd",
+        "dokument",
+        "umowa",
+        "PESEL"
+      ]
+    },
+    "ex_17_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest urząd? = Où est l'administration ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest urząd?"
+    },
+    "ex_17_4_01": {
+      "question": "Que veut dire « Pozdrawiam » ?",
+      "options": [
+        "Fais-moi signe",
+        "Cordialement / Salutations",
+        "message"
+      ],
+      "explanation": "Pozdrawiam = Cordialement / Salutations.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Cordialement / Salutations"
+    },
+    "ex_17_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Dzięki! = Merci ! (familier) ; Już jestem = Je suis arrivé ; spóźniony / spóźniona = en retard (personne) ; w drodze = en route.",
+      "pairs": [
+        {
+          "right": "Merci ! (familier)"
+        },
+        {
+          "right": "Je suis arrivé"
+        },
+        {
+          "right": "en retard (personne)"
+        },
+        {
+          "right": "en route"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Dzięki!",
+        "Już jestem",
+        "spóźniony / spóźniona",
+        "w drodze"
+      ]
+    },
+    "ex_17_4_03": {
+      "question": "Remets dans l'ordre : « J'ai un message d'Anna. »",
+      "explanation": "Mam wiadomość od Anny. = J'ai un message d'Anna.",
+      "_type": "word_order",
+      "_correctAnswer": "Mam wiadomość od Anny."
+    },
+    "ex_17_4_04": {
+      "question": "Complète : ___, dzięki! (« OK, merci ! »)",
+      "options": [
+        "wiadomość",
+        "Dzięki",
+        "Okej"
+      ],
+      "explanation": "okej = d'accord, OK.",
+      "_type": "fill_blank",
+      "_correctAnswer": "Okej"
+    },
+    "ex_17_4_05": {
+      "question": "Comment dit-on « Fais-moi signe » ?",
+      "options": [
+        "Daj znać",
+        "wiadomość",
+        "Już jestem"
+      ],
+      "explanation": "Daj znać = Fais-moi signe.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Daj znać"
+    },
+    "ex_17_4_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Dzięki, do jutra! = Merci, à demain !",
+      "_type": "word_order",
+      "_correctAnswer": "Dzięki, do jutra!"
+    }
+  }
+}

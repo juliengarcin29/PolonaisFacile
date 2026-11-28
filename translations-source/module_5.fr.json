@@ -1,0 +1,610 @@
+{
+  "lessons": {
+    "lesson_5_1": {
+      "title": "Vouloir, pouvoir, devoir",
+      "description": "On apprend d'abord les formes à employer (Chcę…, Mogę…, Muszę…) ; les infinitifs viendront ensuite. Ces verbes multiplient les phrases possibles."
+    },
+    "lesson_5_2": {
+      "title": "Avoir : mam, masz, ma…",
+      "description": "Les formes du verbe avoir, indispensables pour parler de ce qu'on possède et de sa famille."
+    },
+    "lesson_5_3": {
+      "title": "Aimer et goûts",
+      "description": "Dire ce qu'on aime, ce qu'on n'aime pas."
+    },
+    "lesson_5_4": {
+      "title": "Savoir, connaître, apprendre",
+      "description": "Parler de ce qu'on sait et apprendre le polonais. Wiedzieć = savoir (un fait), znać = connaître (quelqu'un, un lieu)."
+    }
+  },
+  "vocab": {
+    "v_5_1_01": {
+      "back": "Je veux…",
+      "exampleFr": "Je veux un café.",
+      "_front": "Chcę…",
+      "_examplePl": "Chcę kawę.",
+      "_itemType": "word"
+    },
+    "v_5_1_02": {
+      "back": "Je ne veux pas…",
+      "exampleFr": "Je ne veux pas de sucre.",
+      "_front": "Nie chcę…",
+      "_examplePl": "Nie chcę cukru.",
+      "_itemType": "word"
+    },
+    "v_5_1_03": {
+      "back": "Je peux…",
+      "exampleFr": "Je peux boire de l'eau.",
+      "_front": "Mogę…",
+      "_examplePl": "Mogę pić wodę.",
+      "_itemType": "word"
+    },
+    "v_5_1_04": {
+      "back": "Je ne peux pas…",
+      "exampleFr": "Désolé, je ne peux pas.",
+      "_front": "Nie mogę…",
+      "_examplePl": "Przepraszam, nie mogę.",
+      "_itemType": "word"
+    },
+    "v_5_1_05": {
+      "back": "Puis-je… ?",
+      "exampleFr": "Puis-je m'asseoir ?",
+      "_front": "Czy mogę…?",
+      "_examplePl": "Czy mogę usiąść?",
+      "_itemType": "word"
+    },
+    "v_5_1_06": {
+      "back": "Je dois…",
+      "exampleFr": "Je dois manger de la soupe.",
+      "_front": "Muszę…",
+      "_examplePl": "Muszę jeść zupę.",
+      "_itemType": "word"
+    },
+    "v_5_1_07": {
+      "back": "Je sais (faire)…",
+      "exampleFr": "Je me débrouille un peu en polonais.",
+      "_front": "Umiem…",
+      "_examplePl": "Umiem trochę po polsku.",
+      "_itemType": "word"
+    },
+    "v_5_2_01": {
+      "back": "J'ai…",
+      "exampleFr": "J'ai de l'eau.",
+      "_front": "Mam…",
+      "_examplePl": "Mam wodę.",
+      "_itemType": "word"
+    },
+    "v_5_2_02": {
+      "back": "Je n'ai pas…",
+      "exampleFr": "Je n'ai pas de sucre.",
+      "_front": "Nie mam…",
+      "_examplePl": "Nie mam cukru.",
+      "_itemType": "word"
+    },
+    "v_5_2_03": {
+      "back": "Tu as… ?",
+      "exampleFr": "Tu as du thé ?",
+      "_front": "Masz…?",
+      "_examplePl": "Masz herbatę?",
+      "_itemType": "word"
+    },
+    "v_5_2_04": {
+      "back": "Avez-vous… ?",
+      "exampleFr": "Avez-vous de l'eau ?",
+      "_front": "Czy ma pan…?",
+      "_examplePl": "Czy ma pan wodę?",
+      "_itemType": "word"
+    },
+    "v_5_2_05": {
+      "back": "Il / elle a…",
+      "exampleFr": "Elle a un café.",
+      "_front": "Ma…",
+      "_examplePl": "Ona ma kawę.",
+      "_itemType": "word"
+    },
+    "v_5_2_06": {
+      "back": "Nous avons…",
+      "exampleFr": "Nous avons de l'eau.",
+      "_front": "Mamy…",
+      "_examplePl": "Mamy wodę.",
+      "_itemType": "word"
+    },
+    "v_5_2_07": {
+      "back": "Ils ont…",
+      "exampleFr": "Ils ont du café.",
+      "_front": "Mają…",
+      "_examplePl": "Oni mają kawę.",
+      "_itemType": "word"
+    },
+    "v_5_3_01": {
+      "back": "J'aime bien…",
+      "exampleFr": "J'aime le café.",
+      "_front": "Lubię…",
+      "_examplePl": "Lubię kawę.",
+      "_itemType": "word"
+    },
+    "v_5_3_02": {
+      "back": "Je n'aime pas…",
+      "exampleFr": "Je n'aime pas la bière.",
+      "_front": "Nie lubię…",
+      "_examplePl": "Nie lubię piwa.",
+      "_itemType": "word"
+    },
+    "v_5_3_03": {
+      "back": "J'adore…",
+      "exampleFr": "J'adore Cracovie.",
+      "_front": "Uwielbiam…",
+      "_examplePl": "Uwielbiam Kraków.",
+      "_itemType": "word"
+    },
+    "v_5_3_04": {
+      "back": "Ça me plaît",
+      "exampleFr": "Ce thé me plaît.",
+      "endingNote": "Le datif : « à moi »\nja → {mi} · Podoba mi się = « plaît à moi »",
+      "_front": "Podoba mi się…",
+      "_examplePl": "Podoba mi się ta herbata.",
+      "_itemType": "word"
+    },
+    "v_5_3_05": {
+      "back": "J'aime le goût",
+      "exampleFr": "La soupe me plaît beaucoup.",
+      "endingNote": "Le datif : « à moi »\nja → {mi} · Smakuje mi = « bon goût pour moi »",
+      "_front": "Smakuje mi",
+      "_examplePl": "Zupa bardzo mi smakuje.",
+      "_itemType": "word"
+    },
+    "v_5_3_06": {
+      "back": "préféré",
+      "exampleFr": "C'est mon café préféré.",
+      "endingNote": "L'adjectif s'accorde avec le nom (kawa : féminin)\nulubiony → ulubion{a}",
+      "_front": "ulubiony",
+      "_examplePl": "To jest moja ulubiona kawa.",
+      "_itemType": "word"
+    },
+    "v_5_3_07": {
+      "back": "aimer (amour)",
+      "exampleFr": "J'aime la Pologne.",
+      "endingNote": "La terminaison indique la personne\nkochać → kocha{m} (je)",
+      "_front": "kochać",
+      "_examplePl": "Kocham Polskę.",
+      "_itemType": "word"
+    },
+    "v_5_4_01": {
+      "back": "savoir",
+      "exampleFr": "Je sais où sont les toilettes.",
+      "_front": "wiedzieć",
+      "_examplePl": "Wiem, gdzie jest toaleta.",
+      "_itemType": "word"
+    },
+    "v_5_4_02": {
+      "back": "je ne sais pas",
+      "exampleFr": "Désolé, je ne sais pas.",
+      "_front": "nie wiem",
+      "_examplePl": "Przepraszam, nie wiem.",
+      "_itemType": "word"
+    },
+    "v_5_4_03": {
+      "back": "connaître",
+      "exampleFr": "Je connais Cracovie.",
+      "endingNote": "La terminaison indique la personne\nznać → zna{m} (je)",
+      "_front": "znać",
+      "_examplePl": "Znam Kraków.",
+      "_itemType": "word"
+    },
+    "v_5_4_04": {
+      "back": "apprendre, étudier",
+      "exampleFr": "J'apprends le polonais.",
+      "endingNote": "La terminaison indique la personne\nuczyć się → ucz{ę} się (je)",
+      "_front": "uczyć się",
+      "_examplePl": "Uczę się polskiego.",
+      "_itemType": "word"
+    },
+    "v_5_4_05": {
+      "back": "Comment dit-on ça en polonais ?",
+      "_front": "Jak to jest po polsku?",
+      "_itemType": "phrase"
+    },
+    "v_5_4_06": {
+      "back": "Comment ça s'écrit ?",
+      "_front": "Jak to się pisze?",
+      "_itemType": "phrase"
+    },
+    "v_5_4_07": {
+      "back": "langue",
+      "exampleFr": "C'est la langue polonaise.",
+      "_front": "język",
+      "_examplePl": "To jest język polski.",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_5_1_01": {
+      "question": "Que veut dire « Umiem… » ?",
+      "options": [
+        "Je peux…",
+        "Je sais (faire)…",
+        "Je veux…"
+      ],
+      "explanation": "Umiem… = Je sais (faire)…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je sais (faire)…"
+    },
+    "ex_5_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Chcę… = Je veux… ; Nie chcę… = Je ne veux pas… ; Czy mogę…? = Puis-je… ? ; Muszę… = Je dois…",
+      "pairs": [
+        {
+          "right": "Je veux…"
+        },
+        {
+          "right": "Je ne veux pas…"
+        },
+        {
+          "right": "Puis-je… ?"
+        },
+        {
+          "right": "Je dois…"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Chcę…",
+        "Nie chcę…",
+        "Czy mogę…?",
+        "Muszę…"
+      ]
+    },
+    "ex_5_1_03": {
+      "question": "Complète : ___ kawę. (« Je veux un café. »)",
+      "options": [
+        "Mogę",
+        "mogę",
+        "Chcę"
+      ],
+      "explanation": "Chcę… = Je veux… Dans « Chcę kawę. », la forme est « Chcę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Chcę"
+    },
+    "ex_5_1_04": {
+      "question": "Remets dans l'ordre : « Je peux boire de l'eau. »",
+      "explanation": "Mogę pić wodę. = Je peux boire de l'eau.",
+      "_type": "word_order",
+      "_correctAnswer": "Mogę pić wodę."
+    },
+    "ex_5_1_05": {
+      "question": "Comment dit-on « Je veux… » ?",
+      "options": [
+        "Chcę…",
+        "Mogę…",
+        "Czy mogę…?"
+      ],
+      "explanation": "Chcę… = Je veux…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Chcę…"
+    },
+    "ex_5_1_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Mogę… = Je peux… ; Nie mogę… = Je ne peux pas… ; Czy mogę…? = Puis-je… ? ; Muszę… = Je dois…",
+      "pairs": [
+        {
+          "right": "Je peux…"
+        },
+        {
+          "right": "Je ne peux pas…"
+        },
+        {
+          "right": "Puis-je… ?"
+        },
+        {
+          "right": "Je dois…"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Mogę…",
+        "Nie mogę…",
+        "Czy mogę…?",
+        "Muszę…"
+      ]
+    },
+    "ex_5_1_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Nie chcę cukru. = Je ne veux pas de sucre.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie chcę cukru."
+    },
+    "ex_5_2_01": {
+      "question": "Que veut dire « Mam… » ?",
+      "options": [
+        "Avez-vous… ?",
+        "J'ai…",
+        "Je n'ai pas…"
+      ],
+      "explanation": "Mam… = J'ai…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "J'ai…"
+    },
+    "ex_5_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Mam… = J'ai… ; Nie mam… = Je n'ai pas… ; Masz…? = Tu as… ? ; Czy ma pan…? = Avez-vous… ?",
+      "pairs": [
+        {
+          "right": "J'ai…"
+        },
+        {
+          "right": "Je n'ai pas…"
+        },
+        {
+          "right": "Tu as… ?"
+        },
+        {
+          "right": "Avez-vous… ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Mam…",
+        "Nie mam…",
+        "Masz…?",
+        "Czy ma pan…?"
+      ]
+    },
+    "ex_5_2_03": {
+      "question": "Complète : ___ herbatę? (« Tu as du thé ? »)",
+      "options": [
+        "Mamy",
+        "mają",
+        "Masz"
+      ],
+      "explanation": "Masz…? = Tu as… ? Dans « Masz herbatę? », la forme est « Masz ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Masz"
+    },
+    "ex_5_2_04": {
+      "question": "Remets dans l'ordre : « Avez-vous de l'eau ? »",
+      "explanation": "Czy ma pan wodę? = Avez-vous de l'eau ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy ma pan wodę?"
+    },
+    "ex_5_2_05": {
+      "question": "Comment dit-on « Je n'ai pas… » ?",
+      "options": [
+        "Nie mam…",
+        "Czy ma pan…?",
+        "Mamy…"
+      ],
+      "explanation": "Nie mam… = Je n'ai pas…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Nie mam…"
+    },
+    "ex_5_2_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Mam… = J'ai… ; Ma… = Il / elle a… ; Mamy… = Nous avons… ; Mają… = Ils ont…",
+      "pairs": [
+        {
+          "right": "J'ai…"
+        },
+        {
+          "right": "Il / elle a…"
+        },
+        {
+          "right": "Nous avons…"
+        },
+        {
+          "right": "Ils ont…"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Mam…",
+        "Ma…",
+        "Mamy…",
+        "Mają…"
+      ]
+    },
+    "ex_5_2_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Nie mam cukru. = Je ne veux pas de sucre.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie mam cukru."
+    },
+    "ex_5_3_01": {
+      "question": "Que veut dire « Nie lubię… » ?",
+      "options": [
+        "J'adore…",
+        "Je n'aime pas…",
+        "J'aime le goût"
+      ],
+      "explanation": "Nie lubię… = Je n'aime pas…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je n'aime pas…"
+    },
+    "ex_5_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Lubię… = J'aime bien… ; Nie lubię… = Je n'aime pas… ; Uwielbiam… = J'adore… ; Smakuje mi = J'aime le goût.",
+      "pairs": [
+        {
+          "right": "J'aime bien…"
+        },
+        {
+          "right": "Je n'aime pas…"
+        },
+        {
+          "right": "J'adore…"
+        },
+        {
+          "right": "J'aime le goût"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Lubię…",
+        "Nie lubię…",
+        "Uwielbiam…",
+        "Smakuje mi"
+      ]
+    },
+    "ex_5_3_03": {
+      "question": "Complète : ___ kawę. (« J'aime le café. »)",
+      "options": [
+        "Uwielbiam",
+        "smakuje",
+        "Lubię"
+      ],
+      "explanation": "Lubię… = J'aime bien… Dans « Lubię kawę. », la forme est « Lubię ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Lubię"
+    },
+    "ex_5_3_04": {
+      "question": "Remets dans l'ordre : « Ce thé me plaît. »",
+      "explanation": "Podoba mi się ta herbata. = Ce thé me plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Podoba mi się ta herbata."
+    },
+    "ex_5_3_05": {
+      "question": "Comment dit-on « J'adore… » ?",
+      "options": [
+        "Uwielbiam…",
+        "Smakuje mi",
+        "kochać"
+      ],
+      "explanation": "Uwielbiam… = J'adore…",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Uwielbiam…"
+    },
+    "ex_5_3_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Lubię… = J'aime bien… ; Uwielbiam… = J'adore… ; ulubiony = préféré ; kochać = aimer (amour).",
+      "pairs": [
+        {
+          "right": "J'aime bien…"
+        },
+        {
+          "right": "J'adore…"
+        },
+        {
+          "right": "préféré"
+        },
+        {
+          "right": "aimer (amour)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Lubię…",
+        "Uwielbiam…",
+        "ulubiony",
+        "kochać"
+      ]
+    },
+    "ex_5_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Nie lubię piwa. = Je n'aime pas la bière.",
+      "_type": "word_order",
+      "_correctAnswer": "Nie lubię piwa."
+    },
+    "ex_5_4_01": {
+      "question": "Que veut dire « wiedzieć » ?",
+      "options": [
+        "apprendre, étudier",
+        "savoir",
+        "je ne sais pas"
+      ],
+      "explanation": "wiedzieć = savoir.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "savoir"
+    },
+    "ex_5_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : wiedzieć = savoir ; nie wiem = je ne sais pas ; uczyć się = apprendre, étudier ; Jak to jest po polsku? = Comment dit-on ça en polonais ?",
+      "pairs": [
+        {
+          "right": "savoir"
+        },
+        {
+          "right": "je ne sais pas"
+        },
+        {
+          "right": "apprendre, étudier"
+        },
+        {
+          "right": "Comment dit-on ça en polonais ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "wiedzieć",
+        "nie wiem",
+        "uczyć się",
+        "Jak to jest po polsku?"
+      ]
+    },
+    "ex_5_4_03": {
+      "question": "Complète : ___ Kraków. (« Je connais Cracovie. »)",
+      "options": [
+        "Wiem",
+        "język",
+        "Znam"
+      ],
+      "explanation": "znać = connaître. Dans « Znam Kraków. », la forme est « Znam ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Znam"
+    },
+    "ex_5_4_04": {
+      "question": "Remets dans l'ordre : « Désolé, je ne sais pas. »",
+      "explanation": "Przepraszam, nie wiem. = Désolé, je ne sais pas.",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, nie wiem."
+    },
+    "ex_5_4_05": {
+      "question": "Comment dit-on « je ne sais pas » ?",
+      "options": [
+        "nie wiem",
+        "uczyć się",
+        "Jak to się pisze?"
+      ],
+      "explanation": "nie wiem = je ne sais pas.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "nie wiem"
+    },
+    "ex_5_4_06": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : uczyć się = apprendre, étudier ; Jak to jest po polsku? = Comment dit-on ça en polonais ? ; Jak to się pisze? = Comment ça s'écrit ? ; język = langue.",
+      "pairs": [
+        {
+          "right": "apprendre, étudier"
+        },
+        {
+          "right": "Comment dit-on ça en polonais ?"
+        },
+        {
+          "right": "Comment ça s'écrit ?"
+        },
+        {
+          "right": "langue"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "uczyć się",
+        "Jak to jest po polsku?",
+        "Jak to się pisze?",
+        "język"
+      ]
+    },
+    "ex_5_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Wiem, gdzie jest toaleta. = Je sais où sont les toilettes.",
+      "_type": "word_order",
+      "_correctAnswer": "Wiem, gdzie jest toaleta."
+    }
+  }
+}

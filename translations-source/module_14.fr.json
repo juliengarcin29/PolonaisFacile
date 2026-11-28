@@ -1,0 +1,1288 @@
+{
+  "lessons": {
+    "lesson_14_1": {
+      "title": "Bus et tram",
+      "description": "Se débrouiller dans les transports en commun."
+    },
+    "lesson_14_2": {
+      "title": "Le train",
+      "description": "Acheter un billet de train, trouver son quai et sa place."
+    },
+    "lesson_14_3": {
+      "title": "Taxi et voiture",
+      "description": "Se faire emmener : destination, distance, arrêt."
+    },
+    "lesson_14_4": {
+      "title": "Demander son chemin",
+      "description": "Se repérer à pied et dire qu'on est perdu."
+    },
+    "lesson_14_5": {
+      "title": "Les directions",
+      "description": "Comprendre et donner des indications simples."
+    },
+    "lesson_14_6": {
+      "title": "Les lieux de la ville",
+      "description": "Nommer les lieux utiles en ville."
+    },
+    "lesson_14_7": {
+      "title": "Les verbes de déplacement",
+      "description": "Aller à pied / en véhicule, une fois / d'habitude. On commence par des phrases concrètes (Idę…, Jadę…) avant d'opposer les quatre verbes."
+    },
+    "lesson_14_8": {
+      "title": "À l'aéroport",
+      "description": "Se repérer dans un aéroport."
+    },
+    "lesson_14_9": {
+      "title": "Comprendre une adresse",
+      "description": "Lire et dire une adresse polonaise."
+    }
+  },
+  "vocab": {
+    "v_14_1_01": {
+      "back": "bus",
+      "exampleFr": "Quand passe le bus ?",
+      "_front": "autobus",
+      "_examplePl": "Kiedy jest autobus?",
+      "_itemType": "word"
+    },
+    "v_14_1_02": {
+      "back": "tram",
+      "exampleFr": "Est-ce le tram numéro quatre ?",
+      "_front": "tramwaj",
+      "_examplePl": "Czy to jest tramwaj numer cztery?",
+      "_itemType": "word"
+    },
+    "v_14_1_03": {
+      "back": "arrêt",
+      "exampleFr": "Où est l'arrêt ?",
+      "_front": "przystanek",
+      "_examplePl": "Gdzie jest przystanek?",
+      "_itemType": "word"
+    },
+    "v_14_1_04": {
+      "back": "billet",
+      "exampleFr": "Un billet, s'il vous plaît.",
+      "_front": "bilet",
+      "_examplePl": "Jeden bilet, proszę.",
+      "_itemType": "word"
+    },
+    "v_14_1_05": {
+      "back": "composter",
+      "exampleFr": "Comment composter le billet ?",
+      "_front": "skasować",
+      "_examplePl": "Jak skasować bilet?",
+      "_itemType": "word"
+    },
+    "v_14_1_06": {
+      "back": "Est-ce que ça va au centre ?",
+      "_front": "Czy to jedzie do centrum?",
+      "_itemType": "phrase"
+    },
+    "v_14_1_07": {
+      "back": "Où dois-je descendre ?",
+      "_front": "Gdzie mam wysiąść?",
+      "_itemType": "phrase"
+    },
+    "v_14_1_08": {
+      "back": "horaires",
+      "exampleFr": "Où sont les horaires ?",
+      "_front": "rozkład jazdy",
+      "_examplePl": "Gdzie jest rozkład jazdy?",
+      "_itemType": "word"
+    },
+    "v_14_2_01": {
+      "back": "train",
+      "exampleFr": "Quand est le train ?",
+      "_front": "pociąg",
+      "_examplePl": "Kiedy jest pociąg?",
+      "_itemType": "word"
+    },
+    "v_14_2_02": {
+      "back": "gare",
+      "exampleFr": "Où est la gare ?",
+      "_front": "dworzec",
+      "_examplePl": "Gdzie jest dworzec?",
+      "_itemType": "word"
+    },
+    "v_14_2_03": {
+      "back": "quai",
+      "exampleFr": "C'est quel quai ?",
+      "_front": "peron",
+      "_examplePl": "Który to peron?",
+      "_itemType": "word"
+    },
+    "v_14_2_04": {
+      "back": "aller simple",
+      "exampleFr": "Un billet aller simple, s'il vous plaît.",
+      "_front": "w jedną stronę",
+      "_examplePl": "Poproszę bilet w jedną stronę.",
+      "_itemType": "word"
+    },
+    "v_14_2_05": {
+      "back": "billet aller-retour",
+      "exampleFr": "Un billet aller-retour, s'il vous plaît.",
+      "_front": "bilet powrotny",
+      "_examplePl": "Poproszę bilet powrotny.",
+      "_itemType": "word"
+    },
+    "v_14_2_06": {
+      "back": "place",
+      "exampleFr": "Où est ma place ?",
+      "_front": "miejsce",
+      "_examplePl": "Gdzie jest moje miejsce?",
+      "_itemType": "word"
+    },
+    "v_14_2_07": {
+      "back": "en retard",
+      "exampleFr": "Le train est en retard.",
+      "_front": "opóźniony",
+      "_examplePl": "Pociąg jest opóźniony.",
+      "_itemType": "word"
+    },
+    "v_14_2_08": {
+      "back": "correspondance",
+      "exampleFr": "Où est la correspondance ?",
+      "_front": "przesiadka",
+      "_examplePl": "Gdzie jest przesiadka?",
+      "_itemType": "word"
+    },
+    "v_14_3_01": {
+      "back": "taxi",
+      "exampleFr": "Où est le taxi ?",
+      "_front": "taksówka",
+      "_examplePl": "Gdzie jest taksówka?",
+      "_itemType": "word"
+    },
+    "v_14_3_02": {
+      "back": "À… s'il vous plaît",
+      "exampleFr": "À la gare, s'il vous plaît.",
+      "_front": "Proszę do…",
+      "_examplePl": "Proszę do dworca.",
+      "_itemType": "word"
+    },
+    "v_14_3_03": {
+      "back": "aéroport",
+      "exampleFr": "À l'aéroport, s'il vous plaît.",
+      "_front": "lotnisko",
+      "_examplePl": "Proszę na lotnisko.",
+      "_itemType": "word"
+    },
+    "v_14_3_04": {
+      "back": "loin",
+      "exampleFr": "C'est loin ?",
+      "_front": "daleko",
+      "_examplePl": "Czy to daleko?",
+      "_itemType": "word"
+    },
+    "v_14_3_05": {
+      "back": "près",
+      "exampleFr": "C'est près.",
+      "_front": "blisko",
+      "_examplePl": "To jest blisko.",
+      "_itemType": "word"
+    },
+    "v_14_3_06": {
+      "back": "s'arrêter",
+      "exampleFr": "Arrêtez-vous ici, s'il vous plaît.",
+      "_front": "zatrzymać się",
+      "_examplePl": "Proszę się tutaj zatrzymać.",
+      "_itemType": "word"
+    },
+    "v_14_3_07": {
+      "back": "voiture",
+      "exampleFr": "Je vais en voiture.",
+      "endingNote": "Le moyen de transport : l'instrumental\nsamochód → samoch{odem}",
+      "_front": "samochód",
+      "_examplePl": "Jadę samochodem.",
+      "_itemType": "word"
+    },
+    "v_14_4_01": {
+      "back": "Comment aller à pied à… ?",
+      "exampleFr": "Comment aller à la gare ?",
+      "_front": "Jak dojść do…?",
+      "_examplePl": "Jak dojść do dworca?",
+      "_itemType": "word"
+    },
+    "v_14_4_02": {
+      "back": "rue",
+      "exampleFr": "C'est la rue Floriańska.",
+      "_front": "ulica",
+      "_examplePl": "To jest ulica Floriańska.",
+      "_itemType": "word"
+    },
+    "v_14_4_03": {
+      "back": "place du marché",
+      "exampleFr": "Où est la place du marché ?",
+      "_front": "rynek",
+      "_examplePl": "Gdzie jest rynek?",
+      "_itemType": "word"
+    },
+    "v_14_4_04": {
+      "back": "d'ici",
+      "exampleFr": "C'est loin d'ici ?",
+      "_front": "stąd",
+      "_examplePl": "Czy to daleko stąd?",
+      "_itemType": "word"
+    },
+    "v_14_4_05": {
+      "back": "Je suis perdu(e)",
+      "exampleFr": "Excusez-moi, je suis perdu.",
+      "endingNote": "Passé : -łem (homme) / -łam (femme)\nzgubić → zgubił{em} (m) · zgubił{am} (f)",
+      "_front": "Zgubiłem się / Zgubiłam się",
+      "_examplePl": "Przepraszam, zgubiłem się.",
+      "_itemType": "word"
+    },
+    "v_14_4_06": {
+      "back": "à pied",
+      "exampleFr": "C'est à cinq minutes à pied.",
+      "_front": "pieszo",
+      "_examplePl": "To jest pięć minut pieszo.",
+      "_itemType": "word"
+    },
+    "v_14_4_07": {
+      "back": "carrefour",
+      "exampleFr": "C'est un carrefour.",
+      "_front": "skrzyżowanie",
+      "_examplePl": "To jest skrzyżowanie.",
+      "_itemType": "word"
+    },
+    "v_14_5_01": {
+      "back": "aller (à pied)",
+      "exampleFr": "Je vais au centre.",
+      "_front": "iść",
+      "_examplePl": "Idę do centrum.",
+      "_itemType": "word"
+    },
+    "v_14_5_02": {
+      "back": "tout droit",
+      "exampleFr": "Allez tout droit.",
+      "endingNote": "« Proszę » + infinitif : une demande polie\nprosić → pros{zę} (je prie)",
+      "_front": "prosto",
+      "_examplePl": "Proszę iść prosto.",
+      "_itemType": "word"
+    },
+    "v_14_5_03": {
+      "back": "tourner",
+      "exampleFr": "Tourne ici.",
+      "endingNote": "L'impératif : une indication ou un ordre\nskręcić → skrę{ć}",
+      "_front": "skręcić",
+      "_examplePl": "Skręć tutaj.",
+      "_itemType": "word"
+    },
+    "v_14_5_04": {
+      "back": "à gauche",
+      "exampleFr": "Tournez à gauche.",
+      "_front": "w lewo",
+      "_examplePl": "Proszę skręcić w lewo.",
+      "_itemType": "word"
+    },
+    "v_14_5_05": {
+      "back": "à droite",
+      "exampleFr": "Tournez à droite.",
+      "_front": "w prawo",
+      "_examplePl": "Proszę skręcić w prawo.",
+      "_itemType": "word"
+    },
+    "v_14_5_06": {
+      "back": "à côté de",
+      "exampleFr": "La gare est à côté de la place.",
+      "_front": "obok",
+      "_examplePl": "Dworzec jest obok rynku.",
+      "_itemType": "word"
+    },
+    "v_14_5_07": {
+      "back": "en face de",
+      "exampleFr": "Le magasin est en face de la gare.",
+      "_front": "naprzeciwko",
+      "_examplePl": "Sklep jest naprzeciwko dworca.",
+      "_itemType": "word"
+    },
+    "v_14_5_08": {
+      "back": "au coin",
+      "exampleFr": "L'arrêt est au coin.",
+      "_front": "na rogu",
+      "_examplePl": "Przystanek jest na rogu.",
+      "_itemType": "word"
+    },
+    "v_14_6_01": {
+      "back": "restaurant",
+      "exampleFr": "Où est le restaurant ?",
+      "_front": "restauracja",
+      "_examplePl": "Gdzie jest restauracja?",
+      "_itemType": "word"
+    },
+    "v_14_6_02": {
+      "back": "café (le lieu)",
+      "exampleFr": "Je suis au café.",
+      "_front": "kawiarnia",
+      "_examplePl": "Jestem w kawiarni.",
+      "_itemType": "word"
+    },
+    "v_14_6_03": {
+      "back": "école",
+      "exampleFr": "Je vais à l'école.",
+      "endingNote": "Direction : do + génitif\nszkoła → szkoł{y}",
+      "_front": "szkoła",
+      "_examplePl": "Idę do szkoły.",
+      "_itemType": "word"
+    },
+    "v_14_6_04": {
+      "back": "parc",
+      "exampleFr": "Je vais au parc.",
+      "endingNote": "Direction : do + génitif\npark → park{u}",
+      "_front": "park",
+      "_examplePl": "Idę do parku.",
+      "_itemType": "word"
+    },
+    "v_14_6_05": {
+      "back": "église",
+      "exampleFr": "Je vais à l'église.",
+      "endingNote": "Direction : do + génitif\nkościół → kości{oła}",
+      "_front": "kościół",
+      "_examplePl": "Idę do kościoła.",
+      "_itemType": "word"
+    },
+    "v_14_6_06": {
+      "back": "musée",
+      "exampleFr": "Je vais au musée.",
+      "_front": "muzeum",
+      "_examplePl": "Idę do muzeum.",
+      "_itemType": "word"
+    },
+    "v_14_6_07": {
+      "back": "pharmacie",
+      "exampleFr": "Où est la pharmacie ?",
+      "_front": "apteka",
+      "_examplePl": "Gdzie jest apteka?",
+      "_itemType": "word"
+    },
+    "v_14_6_08": {
+      "back": "hôpital",
+      "exampleFr": "Où est l'hôpital ?",
+      "_front": "szpital",
+      "_examplePl": "Gdzie jest szpital?",
+      "_itemType": "word"
+    },
+    "v_14_7_01": {
+      "back": "Je vais… (à pied)",
+      "exampleFr": "Je vais au parc.",
+      "_front": "Idę…",
+      "_examplePl": "Idę do parku.",
+      "_itemType": "word"
+    },
+    "v_14_7_02": {
+      "back": "Je vais… (en véhicule)",
+      "exampleFr": "Je vais en train.",
+      "_front": "Jadę…",
+      "_examplePl": "Jadę pociągiem.",
+      "_itemType": "word"
+    },
+    "v_14_7_03": {
+      "back": "aller à pied (habitude)",
+      "exampleFr": "Je vais à l'école à pied (d'habitude).",
+      "endingNote": "La terminaison indique la personne\nchodzić → chodz{ę} (je)",
+      "_front": "chodzić",
+      "_examplePl": "Chodzę do szkoły.",
+      "_itemType": "word"
+    },
+    "v_14_7_04": {
+      "back": "aller en véhicule (habitude)",
+      "exampleFr": "Je prends le tram (d'habitude).",
+      "_front": "jeździć",
+      "_examplePl": "Jeżdżę tramwajem.",
+      "_itemType": "word"
+    },
+    "v_14_7_05": {
+      "back": "aller à pied (une fois)",
+      "exampleFr": "Demain, j'irai au parc.",
+      "endingNote": "Pour parler de demain : le futur\npójść → pój{dę} (j'irai)",
+      "_front": "pójść",
+      "_examplePl": "Jutro pójdę do parku.",
+      "_itemType": "word"
+    },
+    "v_14_7_06": {
+      "back": "aller en véhicule (une fois)",
+      "exampleFr": "Demain, j'irai en train.",
+      "_front": "pojechać",
+      "_examplePl": "Jutro pojadę pociągiem.",
+      "_itemType": "word"
+    },
+    "v_14_7_07": {
+      "back": "rentrer, revenir",
+      "exampleFr": "Je rentre à Paris.",
+      "endingNote": "La terminaison indique la personne\nwracać → wraca{m} (je)",
+      "_front": "wracać",
+      "_examplePl": "Wracam do Paryża.",
+      "_itemType": "word"
+    },
+    "v_14_8_01": {
+      "back": "avion",
+      "exampleFr": "C'est un avion.",
+      "_front": "samolot",
+      "_examplePl": "To jest samolot.",
+      "_itemType": "word"
+    },
+    "v_14_8_02": {
+      "back": "départs",
+      "exampleFr": "Où sont les départs ?",
+      "_front": "odloty",
+      "_examplePl": "Gdzie są odloty?",
+      "_itemType": "word"
+    },
+    "v_14_8_03": {
+      "back": "arrivées",
+      "exampleFr": "Où sont les arrivées ?",
+      "_front": "przyloty",
+      "_examplePl": "Gdzie są przyloty?",
+      "_itemType": "word"
+    },
+    "v_14_8_04": {
+      "back": "bagage",
+      "exampleFr": "Où est mon bagage ?",
+      "_front": "bagaż",
+      "_examplePl": "Gdzie jest mój bagaż?",
+      "_itemType": "word"
+    },
+    "v_14_8_05": {
+      "back": "enregistrement",
+      "exampleFr": "Où est l'enregistrement ?",
+      "_front": "odprawa",
+      "_examplePl": "Gdzie jest odprawa?",
+      "_itemType": "word"
+    },
+    "v_14_8_06": {
+      "back": "porte d'embarquement",
+      "exampleFr": "Porte d'embarquement numéro quinze.",
+      "_front": "bramka",
+      "_examplePl": "Bramka numer piętnaście.",
+      "_itemType": "word"
+    },
+    "v_14_8_07": {
+      "back": "vol",
+      "exampleFr": "Le vol est en retard.",
+      "_front": "lot",
+      "_examplePl": "Lot jest opóźniony.",
+      "_itemType": "word"
+    },
+    "v_14_9_01": {
+      "back": "adresse",
+      "exampleFr": "Quelle est votre adresse ?",
+      "_front": "adres",
+      "_examplePl": "Jaki jest pana adres?",
+      "_itemType": "word"
+    },
+    "v_14_9_02": {
+      "back": "numéro",
+      "exampleFr": "Numéro vingt, s'il vous plaît.",
+      "_front": "numer",
+      "_examplePl": "Numer dwadzieścia, proszę.",
+      "_itemType": "word"
+    },
+    "v_14_9_03": {
+      "back": "appartement",
+      "exampleFr": "Appartement numéro huit.",
+      "_front": "mieszkanie",
+      "_examplePl": "Mieszkanie numer osiem.",
+      "_itemType": "word"
+    },
+    "v_14_9_04": {
+      "back": "étage",
+      "exampleFr": "Premier étage, appartement numéro quatre.",
+      "_front": "piętro",
+      "_examplePl": "Pierwsze piętro, mieszkanie numer cztery.",
+      "_itemType": "word"
+    },
+    "v_14_9_05": {
+      "back": "code postal",
+      "exampleFr": "Quel est le code postal ?",
+      "_front": "kod pocztowy",
+      "_examplePl": "Jaki jest kod pocztowy?",
+      "_itemType": "word"
+    },
+    "v_14_9_06": {
+      "back": "ville",
+      "exampleFr": "J'habite en ville.",
+      "_front": "miasto",
+      "_examplePl": "Mieszkam w mieście.",
+      "_itemType": "word"
+    },
+    "v_14_9_07": {
+      "back": "entrée",
+      "exampleFr": "Où est l'entrée ?",
+      "_front": "wejście",
+      "_examplePl": "Gdzie jest wejście?",
+      "_itemType": "word"
+    }
+  },
+  "exercises": {
+    "ex_14_1_01": {
+      "question": "Que veut dire « przystanek » ?",
+      "options": [
+        "Est-ce que ça va au centre ?",
+        "arrêt",
+        "billet"
+      ],
+      "explanation": "przystanek = arrêt.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "arrêt"
+    },
+    "ex_14_1_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : autobus = bus ; tramwaj = tram ; bilet = billet ; Czy to jedzie do centrum? = Est-ce que ça va au centre ?",
+      "pairs": [
+        {
+          "right": "bus"
+        },
+        {
+          "right": "tram"
+        },
+        {
+          "right": "billet"
+        },
+        {
+          "right": "Est-ce que ça va au centre ?"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "autobus",
+        "tramwaj",
+        "bilet",
+        "Czy to jedzie do centrum?"
+      ]
+    },
+    "ex_14_1_03": {
+      "question": "Remets dans l'ordre : « Est-ce le tram numéro quatre ? »",
+      "explanation": "Czy to jest tramwaj numer cztery? = Est-ce le tram numéro quatre ?",
+      "_type": "word_order",
+      "_correctAnswer": "Czy to jest tramwaj numer cztery?"
+    },
+    "ex_14_1_04": {
+      "question": "Complète : Gdzie jest ___? (« Où est l'arrêt ? »)",
+      "options": [
+        "autobus",
+        "tramwaj",
+        "przystanek"
+      ],
+      "explanation": "przystanek = arrêt.",
+      "_type": "fill_blank",
+      "_correctAnswer": "przystanek"
+    },
+    "ex_14_1_05": {
+      "question": "Comment dit-on « billet » ?",
+      "options": [
+        "bilet",
+        "Czy to jedzie do centrum?",
+        "rozkład jazdy"
+      ],
+      "explanation": "bilet = billet.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "bilet"
+    },
+    "ex_14_1_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kiedy jest autobus? = Quand passe le bus ?",
+      "_type": "word_order",
+      "_correctAnswer": "Kiedy jest autobus?"
+    },
+    "ex_14_2_01": {
+      "question": "Que veut dire « peron » ?",
+      "options": [
+        "aller simple",
+        "quai",
+        "place"
+      ],
+      "explanation": "peron = quai.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "quai"
+    },
+    "ex_14_2_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : pociąg = train ; dworzec = gare ; w jedną stronę = aller simple ; bilet powrotny = billet aller-retour.",
+      "pairs": [
+        {
+          "right": "train"
+        },
+        {
+          "right": "gare"
+        },
+        {
+          "right": "aller simple"
+        },
+        {
+          "right": "billet aller-retour"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "pociąg",
+        "dworzec",
+        "w jedną stronę",
+        "bilet powrotny"
+      ]
+    },
+    "ex_14_2_03": {
+      "question": "Remets dans l'ordre : « Où est la gare ? »",
+      "explanation": "Gdzie jest dworzec? = Où est la gare ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest dworzec?"
+    },
+    "ex_14_2_04": {
+      "question": "Complète : Pociąg jest ___. (« Le train est en retard. »)",
+      "options": [
+        "pociąg",
+        "dworzec",
+        "opóźniony"
+      ],
+      "explanation": "opóźniony = en retard.",
+      "_type": "fill_blank",
+      "_correctAnswer": "opóźniony"
+    },
+    "ex_14_2_05": {
+      "question": "Comment dit-on « aller simple » ?",
+      "options": [
+        "w jedną stronę",
+        "miejsce",
+        "przesiadka"
+      ],
+      "explanation": "w jedną stronę = aller simple.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "w jedną stronę"
+    },
+    "ex_14_2_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Kiedy jest pociąg? = Quand est le train ?",
+      "_type": "word_order",
+      "_correctAnswer": "Kiedy jest pociąg?"
+    },
+    "ex_14_3_01": {
+      "question": "Que veut dire « Proszę do… » ?",
+      "options": [
+        "aéroport",
+        "À… s'il vous plaît",
+        "près"
+      ],
+      "explanation": "Proszę do… = À… s'il vous plaît.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "À… s'il vous plaît"
+    },
+    "ex_14_3_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : taksówka = taxi ; Proszę do… = À… s'il vous plaît ; lotnisko = aéroport ; daleko = loin.",
+      "pairs": [
+        {
+          "right": "taxi"
+        },
+        {
+          "right": "À… s'il vous plaît"
+        },
+        {
+          "right": "aéroport"
+        },
+        {
+          "right": "loin"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "taksówka",
+        "Proszę do…",
+        "lotnisko",
+        "daleko"
+      ]
+    },
+    "ex_14_3_03": {
+      "question": "Complète : Proszę na ___. (« À l'aéroport, s'il vous plaît. »)",
+      "options": [
+        "taksówka",
+        "daleko",
+        "lotnisko"
+      ],
+      "explanation": "lotnisko = aéroport.",
+      "_type": "fill_blank",
+      "_correctAnswer": "lotnisko"
+    },
+    "ex_14_3_04": {
+      "question": "Remets dans l'ordre : « À la gare, s'il vous plaît. »",
+      "explanation": "Proszę do dworca. = À la gare, s'il vous plaît.",
+      "_type": "word_order",
+      "_correctAnswer": "Proszę do dworca."
+    },
+    "ex_14_3_05": {
+      "question": "Comment dit-on « aéroport » ?",
+      "options": [
+        "lotnisko",
+        "blisko",
+        "samochód"
+      ],
+      "explanation": "lotnisko = aéroport.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "lotnisko"
+    },
+    "ex_14_3_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🚕 = taksówka ; 📏 = blisko ; 🛑 = zatrzymać się ; 🚗 = samochód.",
+      "pairs": [
+        {
+          "right": "taksówka"
+        },
+        {
+          "right": "blisko"
+        },
+        {
+          "right": "zatrzymać się"
+        },
+        {
+          "right": "samochód"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🚕",
+        "📏",
+        "🛑",
+        "🚗"
+      ]
+    },
+    "ex_14_3_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest taksówka? = Où est le taxi ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest taksówka?"
+    },
+    "ex_14_4_01": {
+      "question": "Que veut dire « rynek » ?",
+      "options": [
+        "d'ici",
+        "place du marché",
+        "à pied"
+      ],
+      "explanation": "rynek = place du marché.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "place du marché"
+    },
+    "ex_14_4_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Jak dojść do…? = Comment aller à pied à… ? ; rynek = place du marché ; stąd = d'ici ; Zgubiłem się / Zgubiłam się = Je suis perdu(e).",
+      "pairs": [
+        {
+          "right": "Comment aller à pied à… ?"
+        },
+        {
+          "right": "place du marché"
+        },
+        {
+          "right": "d'ici"
+        },
+        {
+          "right": "Je suis perdu(e)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Jak dojść do…?",
+        "rynek",
+        "stąd",
+        "Zgubiłem się / Zgubiłam się"
+      ]
+    },
+    "ex_14_4_03": {
+      "question": "Complète : To jest ___ Floriańska. (« C'est la rue Floriańska. »)",
+      "options": [
+        "dojść",
+        "rynek",
+        "ulica"
+      ],
+      "explanation": "ulica = rue.",
+      "_type": "fill_blank",
+      "_correctAnswer": "ulica"
+    },
+    "ex_14_4_04": {
+      "question": "Remets dans l'ordre : « Excusez-moi, je suis perdu. »",
+      "explanation": "Przepraszam, zgubiłem się. = Excusez-moi, je suis perdu.",
+      "_type": "word_order",
+      "_correctAnswer": "Przepraszam, zgubiłem się."
+    },
+    "ex_14_4_05": {
+      "question": "Comment dit-on « d'ici » ?",
+      "options": [
+        "stąd",
+        "pieszo",
+        "Jak dojść do…?"
+      ],
+      "explanation": "stąd = d'ici.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "stąd"
+    },
+    "ex_14_4_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🚶 = Jak dojść do…? ; 🛣️ = ulica ; 🦶 = pieszo ; 🚦 = skrzyżowanie.",
+      "pairs": [
+        {
+          "right": "Jak dojść do…?"
+        },
+        {
+          "right": "ulica"
+        },
+        {
+          "right": "pieszo"
+        },
+        {
+          "right": "skrzyżowanie"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🚶",
+        "🛣️",
+        "🦶",
+        "🚦"
+      ]
+    },
+    "ex_14_4_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jak dojść do dworca? = Comment aller à la gare ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jak dojść do dworca?"
+    },
+    "ex_14_5_01": {
+      "question": "Que veut dire « w lewo » ?",
+      "options": [
+        "en face de",
+        "à gauche",
+        "à droite"
+      ],
+      "explanation": "w lewo = à gauche.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "à gauche"
+    },
+    "ex_14_5_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : iść = aller (à pied) ; prosto = tout droit ; skręcić = tourner ; w prawo = à droite.",
+      "pairs": [
+        {
+          "right": "aller (à pied)"
+        },
+        {
+          "right": "tout droit"
+        },
+        {
+          "right": "tourner"
+        },
+        {
+          "right": "à droite"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "iść",
+        "prosto",
+        "skręcić",
+        "w prawo"
+      ]
+    },
+    "ex_14_5_03": {
+      "question": "Remets dans l'ordre : « Allez tout droit. »",
+      "explanation": "Proszę iść prosto. = Allez tout droit.",
+      "_type": "word_order",
+      "_correctAnswer": "Proszę iść prosto."
+    },
+    "ex_14_5_04": {
+      "question": "Complète : Proszę skręcić w ___. (« Tournez à gauche. »)",
+      "options": [
+        "Proszę",
+        "Skręć",
+        "lewo"
+      ],
+      "explanation": "w lewo = à gauche. Dans « Proszę skręcić w lewo. », la forme est « lewo ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "lewo"
+    },
+    "ex_14_5_05": {
+      "question": "Comment dit-on « à droite » ?",
+      "options": [
+        "w prawo",
+        "naprzeciwko",
+        "iść"
+      ],
+      "explanation": "w prawo = à droite.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "w prawo"
+    },
+    "ex_14_5_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Idę do centrum. = Je vais au centre.",
+      "_type": "word_order",
+      "_correctAnswer": "Idę do centrum."
+    },
+    "ex_14_6_01": {
+      "question": "Que veut dire « szkoła » ?",
+      "options": [
+        "musée",
+        "école",
+        "parc"
+      ],
+      "explanation": "szkoła = école.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "école"
+    },
+    "ex_14_6_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : restauracja = restaurant ; kawiarnia = café (le lieu) ; apteka = pharmacie ; szpital = hôpital.",
+      "pairs": [
+        {
+          "right": "restaurant"
+        },
+        {
+          "right": "café (le lieu)"
+        },
+        {
+          "right": "pharmacie"
+        },
+        {
+          "right": "hôpital"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "restauracja",
+        "kawiarnia",
+        "apteka",
+        "szpital"
+      ]
+    },
+    "ex_14_6_03": {
+      "question": "Remets dans l'ordre : « Je suis au café. »",
+      "explanation": "Jestem w kawiarni. = Je suis au café.",
+      "_type": "word_order",
+      "_correctAnswer": "Jestem w kawiarni."
+    },
+    "ex_14_6_04": {
+      "question": "Complète : Idę do ___. (« Je vais au musée. »)",
+      "options": [
+        "restauracja",
+        "kawiarni",
+        "muzeum"
+      ],
+      "explanation": "muzeum = musée.",
+      "_type": "fill_blank",
+      "_correctAnswer": "muzeum"
+    },
+    "ex_14_6_05": {
+      "question": "Comment dit-on « parc » ?",
+      "options": [
+        "park",
+        "muzeum",
+        "szpital"
+      ],
+      "explanation": "park = parc.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "park"
+    },
+    "ex_14_6_06": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Gdzie jest restauracja? = Où est le restaurant ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie jest restauracja?"
+    },
+    "ex_14_7_01": {
+      "question": "Que veut dire « Idę… » ?",
+      "options": [
+        "Je vais… (en véhicule)",
+        "Je vais… (à pied)",
+        "aller en véhicule (habitude)"
+      ],
+      "explanation": "Idę… = Je vais… (à pied).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Je vais… (à pied)"
+    },
+    "ex_14_7_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : Idę… = Je vais… (à pied) ; Jadę… = Je vais… (en véhicule) ; chodzić = aller à pied (habitude) ; jeździć = aller en véhicule (habitude).",
+      "pairs": [
+        {
+          "right": "Je vais… (à pied)"
+        },
+        {
+          "right": "Je vais… (en véhicule)"
+        },
+        {
+          "right": "aller à pied (habitude)"
+        },
+        {
+          "right": "aller en véhicule (habitude)"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "Idę…",
+        "Jadę…",
+        "chodzić",
+        "jeździć"
+      ]
+    },
+    "ex_14_7_03": {
+      "question": "Complète : ___ pociągiem. (« Je vais en train. »)",
+      "options": [
+        "Idę",
+        "Chodzę",
+        "Jadę"
+      ],
+      "explanation": "Jadę… = Je vais… (en véhicule). Dans « Jadę pociągiem. », la forme est « Jadę ».",
+      "_type": "fill_blank",
+      "_correctAnswer": "Jadę"
+    },
+    "ex_14_7_04": {
+      "question": "Remets dans l'ordre : « Je vais à l'école à pied (d'habitude). »",
+      "explanation": "Chodzę do szkoły. = Je vais à l'école à pied (d'habitude).",
+      "_type": "word_order",
+      "_correctAnswer": "Chodzę do szkoły."
+    },
+    "ex_14_7_05": {
+      "question": "Comment dit-on « Je vais… (en véhicule) » ?",
+      "options": [
+        "Jadę…",
+        "jeździć",
+        "pojechać"
+      ],
+      "explanation": "Jadę… = Je vais… (en véhicule).",
+      "_type": "multiple_choice",
+      "_correctAnswer": "Jadę…"
+    },
+    "ex_14_7_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🚋 = jeździć ; 🔜 = pójść ; 🚆 = pojechać ; 🏠 = wracać.",
+      "pairs": [
+        {
+          "right": "jeździć"
+        },
+        {
+          "right": "pójść"
+        },
+        {
+          "right": "pojechać"
+        },
+        {
+          "right": "wracać"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🚋",
+        "🔜",
+        "🚆",
+        "🏠"
+      ]
+    },
+    "ex_14_7_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Idę do parku. = Je vais au parc.",
+      "_type": "word_order",
+      "_correctAnswer": "Idę do parku."
+    },
+    "ex_14_8_01": {
+      "question": "Que veut dire « bramka » ?",
+      "options": [
+        "départs",
+        "porte d'embarquement",
+        "vol"
+      ],
+      "explanation": "bramka = porte d'embarquement.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "porte d'embarquement"
+    },
+    "ex_14_8_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : samolot = avion ; bagaż = bagage ; odprawa = enregistrement ; bramka = porte d'embarquement.",
+      "pairs": [
+        {
+          "right": "avion"
+        },
+        {
+          "right": "bagage"
+        },
+        {
+          "right": "enregistrement"
+        },
+        {
+          "right": "porte d'embarquement"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "samolot",
+        "bagaż",
+        "odprawa",
+        "bramka"
+      ]
+    },
+    "ex_14_8_03": {
+      "question": "Complète : Gdzie są ___? (« Où sont les arrivées ? »)",
+      "options": [
+        "samolot",
+        "odloty",
+        "przyloty"
+      ],
+      "explanation": "przyloty = arrivées.",
+      "_type": "fill_blank",
+      "_correctAnswer": "przyloty"
+    },
+    "ex_14_8_04": {
+      "question": "Remets dans l'ordre : « Où sont les départs ? »",
+      "explanation": "Gdzie są odloty? = Où sont les départs ?",
+      "_type": "word_order",
+      "_correctAnswer": "Gdzie są odloty?"
+    },
+    "ex_14_8_05": {
+      "question": "Comment dit-on « vol » ?",
+      "options": [
+        "lot",
+        "odloty",
+        "bagaż"
+      ],
+      "explanation": "lot = vol.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "lot"
+    },
+    "ex_14_8_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 🛫 = odloty ; 🛬 = przyloty ; 🧳 = bagaż ; 🛂 = odprawa.",
+      "pairs": [
+        {
+          "right": "odloty"
+        },
+        {
+          "right": "przyloty"
+        },
+        {
+          "right": "bagaż"
+        },
+        {
+          "right": "odprawa"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "🛫",
+        "🛬",
+        "🧳",
+        "🛂"
+      ]
+    },
+    "ex_14_8_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "To jest samolot. = C'est un avion.",
+      "_type": "word_order",
+      "_correctAnswer": "To jest samolot."
+    },
+    "ex_14_9_01": {
+      "question": "Que veut dire « mieszkanie » ?",
+      "options": [
+        "ville",
+        "appartement",
+        "étage"
+      ],
+      "explanation": "mieszkanie = appartement.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "appartement"
+    },
+    "ex_14_9_02": {
+      "question": "Associe chaque mot polonais à sa traduction.",
+      "explanation": "Bonnes associations : adres = adresse ; numer = numéro ; mieszkanie = appartement ; kod pocztowy = code postal.",
+      "pairs": [
+        {
+          "right": "adresse"
+        },
+        {
+          "right": "numéro"
+        },
+        {
+          "right": "appartement"
+        },
+        {
+          "right": "code postal"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "adres",
+        "numer",
+        "mieszkanie",
+        "kod pocztowy"
+      ]
+    },
+    "ex_14_9_03": {
+      "question": "Complète : Pierwsze ___, mieszkanie numer cztery. (« Premier étage, appartement numéro quatre. »)",
+      "options": [
+        "adres",
+        "Mieszkanie",
+        "piętro"
+      ],
+      "explanation": "piętro = étage.",
+      "_type": "fill_blank",
+      "_correctAnswer": "piętro"
+    },
+    "ex_14_9_04": {
+      "question": "Remets dans l'ordre : « Appartement numéro huit. »",
+      "explanation": "Mieszkanie numer osiem. = Appartement numéro huit.",
+      "_type": "word_order",
+      "_correctAnswer": "Mieszkanie numer osiem."
+    },
+    "ex_14_9_05": {
+      "question": "Comment dit-on « étage » ?",
+      "options": [
+        "piętro",
+        "miasto",
+        "adres"
+      ],
+      "explanation": "piętro = étage.",
+      "_type": "multiple_choice",
+      "_correctAnswer": "piętro"
+    },
+    "ex_14_9_06": {
+      "question": "Associe chaque emoji au mot polonais.",
+      "explanation": "Bonnes associations : 📮 = adres ; 🔢 = numer ; 🏙️ = miasto ; 🚪 = wejście.",
+      "pairs": [
+        {
+          "right": "adres"
+        },
+        {
+          "right": "numer"
+        },
+        {
+          "right": "miasto"
+        },
+        {
+          "right": "wejście"
+        }
+      ],
+      "_type": "matching",
+      "_correctAnswer": "correct",
+      "_pairsLeft": [
+        "📮",
+        "🔢",
+        "🏙️",
+        "🚪"
+      ]
+    },
+    "ex_14_9_07": {
+      "question": "Écoute la phrase puis remets les mots dans l'ordre.",
+      "explanation": "Jaki jest pana adres? = Quelle est votre adresse ?",
+      "_type": "word_order",
+      "_correctAnswer": "Jaki jest pana adres?"
+    }
+  }
+}
