@@ -8,6 +8,7 @@ import { useAuth } from '@/hooks/useAuth';
 import { syncService } from '@/services/firebase/syncService';
 import { setupNotifications } from '@/services/notifications';
 import { useUserStore } from '@/store/userStore';
+import i18n from '@/config/i18n';
 import '@/config/i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Stack } from 'expo-router';
@@ -18,9 +19,40 @@ import { useEffect, useState } from 'react';
 SplashScreen.preventAutoHideAsync();
 
 export default function RootLayout() {
-  const { setOnboarded, setLoading, user } = useUserStore();
+  const { setOnboarded, setLoading, user, _hasHydrated, isOnboarded } = useUserStore();
   const { signInSilently } = useAuth();
   const [appReady, setAppReady] = useState(false);
+  const [langReady, setLangReady] = useState(false);
+
+  useEffect(() => {
+    let timer: ReturnType<typeof setTimeout>;
+
+    async function syncLanguage() {
+      // Garde-fou 1.5s
+      timer = setTimeout(() => {
+        setLangReady(true);
+      }, 1500);
+
+      if (!_hasHydrated) return;
+
+      if (isOnboarded && user?.language && i18n.language !== user.language) {
+        try {
+          await i18n.changeLanguage(user.language);
+        } catch (e) {
+          console.warn('[i18n] Error syncing stored language:', e);
+        }
+      }
+
+      setLangReady(true);
+      clearTimeout(timer);
+    }
+
+    syncLanguage();
+
+    return () => {
+      if (timer) clearTimeout(timer);
+    };
+  }, [_hasHydrated, user?.language, isOnboarded]);
 
   useEffect(() => {
     async function prepare() {
@@ -45,19 +77,19 @@ export default function RootLayout() {
       } finally {
         setLoading(false);
         setAppReady(true);
-        await SplashScreen.hideAsync();
       }
     }
 
     prepare();
   }, []);
 
-  // Configurer les notifications : déplacé dans l'onboarding pour une meilleure UX
   useEffect(() => {
-    // Supprimé d'ici
-  }, []);
+    if (appReady && langReady) {
+      SplashScreen.hideAsync().catch(console.warn);
+    }
+  }, [appReady, langReady]);
 
-  if (!appReady) return null;
+  if (!appReady || !langReady) return null;
 
   return (
     <>

@@ -21,6 +21,7 @@ import {
   loadSettings, saveSettings, scheduleDailyReminder,
   cancelNotification,
 } from '@/services/notifications';
+import { setAppLanguage } from '@/utils/language';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { MONETIZATION_ENABLED } from '@/config/appConfig';
 
@@ -88,6 +89,18 @@ export default function ProfileScreen() {
             router.replace('/onboarding');
           },
         },
+      ]
+    );
+  };
+
+  const handleSelectLanguage = () => {
+    Alert.alert(
+      t('profile.menu.language'),
+      undefined,
+      [
+        { text: 'Français', onPress: () => setAppLanguage('fr') },
+        { text: 'English', onPress: () => setAppLanguage('en') },
+        { text: t('profile.logout.cancel'), style: 'cancel' },
       ]
     );
   };
@@ -233,7 +246,7 @@ export default function ProfileScreen() {
         <View style={s.menuCard}>
           {[
             MONETIZATION_ENABLED ? { emoji: '⭐', label: t('profile.menu.premium'), action: () => router.push('/(tabs)/premium') } : null,
-            { emoji: '🌍', label: t('profile.menu.language'), action: () => {} },
+            { emoji: '🌍', label: t('profile.menu.language'), action: handleSelectLanguage },
             { emoji: '❓', label: t('profile.menu.help'), action: () => {} },
             { emoji: '⭐', label: t('profile.menu.rate'), action: () => {} },
             { emoji: '📤', label: t('profile.menu.share'), action: () => {} },

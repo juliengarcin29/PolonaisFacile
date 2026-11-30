@@ -16,6 +16,7 @@ import { MONETIZATION_ENABLED } from '@/config/appConfig';
 import { setupNotifications } from '@/services/notifications';
 import { auth } from '@/services/firebase/config';
 import { COLORS, SPACING, BORDER_RADIUS, ONBOARDING_GOALS, DAILY_GOALS, LEVELS_LABELS, GAMIFICATION } from '@/constants';
+import { normalizeContentLang } from '@/utils/contentText';
 
 const { width } = Dimensions.get('window');
 
@@ -29,6 +30,7 @@ export default function OnboardingScreen() {
   const { t, i18n } = useTranslation();
   const [step, setStep] = useState(0);
   const [isFinishing, setIsFinishing] = useState(false);
+  const [selectedLang, setSelectedLang] = useState<'fr' | 'en'>(() => normalizeContentLang(i18n.language) as any);
   const [data, setData] = useState<OnboardingData>({
     goal: '',
     level: '',
@@ -61,7 +63,7 @@ export default function OnboardingScreen() {
       maxHearts: 5,
       premium: false,
       premiumExpiresAt: null,
-      language: i18n.language as any,
+      language: selectedLang,
       targetLanguage: 'pl' as const,
       dailyGoal: data.dailyMinutes,
       achievements: [],
@@ -98,6 +100,7 @@ export default function OnboardingScreen() {
 
   const changeLanguage = (lang: 'fr' | 'en') => {
     i18n.changeLanguage(lang);
+    setSelectedLang(lang);
     setLanguage(lang);
     handleNext();
   };
