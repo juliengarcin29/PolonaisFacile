@@ -151,6 +151,7 @@ export interface VocabItem {
   front: string;           // Mot ou phrase en polonais
   back: string;            // Traduction française
   phonetic: string;        // Transcription phonétique
+  ipa?: string;            // Transcription IPA optionnelle
   ttsText?: string;        // Texte alternatif à lire par la synthèse vocale pour les sons/lettres
   emoji?: string;          // Emoji d'illustration principal
   imageUrl?: string;       // URL image optionnelle (Firebase / local)

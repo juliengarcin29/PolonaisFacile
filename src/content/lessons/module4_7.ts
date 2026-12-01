@@ -530,7 +530,7 @@ export const MODULE_5_LESSONS: Lesson[] = [
         isAudioPrompt: true,
         audioText: 'Nie mam cukru.',
         audioKey: 'v_5_2_02_example',
-        explanation: 'Nie mam cukru. = Je ne veux pas de sucre.',
+        explanation: 'Nie mam cukru. = Je n\'ai pas de sucre.',
         xpReward: 15,
       },
     ],

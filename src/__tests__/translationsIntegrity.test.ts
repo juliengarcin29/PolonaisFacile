@@ -5,7 +5,7 @@
 
 import { describe, it, expect } from '@jest/globals';
 import { ALL_LOCAL_LESSONS } from '../content/lessons';
-import { EN_MODULE_BUNDLES, EN_PHONETICS } from '../content/translations/en';
+import { EN_MODULE_BUNDLES, EN_PHONETICS, EN_IPA } from '../content/translations/en';
 import type { Lesson, VocabItem, Exercise } from '../types';
 
 function extractBracedTokens(str: string): string[] {
@@ -50,22 +50,42 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
     expect(typeof EN_PHONETICS).toBe('object');
   });
 
+  it('chaque ID dans EN_PHONETICS existe dans ALL_LOCAL_LESSONS et n\'est pas de type sound', () => {
+    Object.keys(EN_PHONETICS).forEach(id => {
+      const vocab = vocabMap.get(id);
+      expect(vocab).toBeDefined();
+      expect(vocab?.itemType).not.toBe('sound');
+    });
+  });
+
+  it('EN_IPA est défini comme un objet et chaque ID existe dans ALL_LOCAL_LESSONS', () => {
+    expect(typeof EN_IPA).toBe('object');
+    Object.keys(EN_IPA).forEach(id => {
+      const vocab = vocabMap.get(id);
+      expect(vocab).toBeDefined();
+    });
+  });
+
   // Construction des maps via forEach
   const lessonsMap = new Map<string, Lesson>();
   const vocabMap = new Map<string, VocabItem>();
   const exercisesMap = new Map<string, Exercise>();
   const exerciseToLessonMap = new Map<string, string>();
   const lessonFrontsMap = new Map<string, Set<string>>();
+  const lessonBacksMap = new Map<string, Set<string>>();
 
   ALL_LOCAL_LESSONS.forEach(l => {
     lessonsMap.set(l.id, l);
 
     const fronts = new Set<string>();
+    const backs = new Set<string>();
     (l.discoveryItems ?? []).forEach(item => {
       vocabMap.set(item.id, item);
       if (item.front) fronts.add(normalizeForMatch(item.front));
+      if (item.back) backs.add(normalizeForMatch(item.back));
     });
     lessonFrontsMap.set(l.id, fronts);
+    lessonBacksMap.set(l.id, backs);
 
     (l.exercises ?? []).forEach(ex => {
       exercisesMap.set(ex.id, ex);
@@ -144,6 +164,7 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
 
             const lessonId = exerciseToLessonMap.get(sourceEx!.id);
             const lessonFronts = lessonId ? (lessonFrontsMap.get(lessonId) ?? new Set()) : new Set();
+            const lessonBacks = lessonId ? (lessonBacksMap.get(lessonId) ?? new Set()) : new Set();
 
             if (trans.options !== undefined) {
               expect(sourceEx?.options).toBeDefined();
@@ -160,9 +181,10 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
                 expect(trans.options.includes(derivedCorrect)).toBe(true);
               }
 
-              // Règle : Polonais intouchable
+              // Règle : Polonais intouchable sur options
               sourceEx!.options!.forEach((srcOpt, idx) => {
-                const isPolish = hasPolishDiacritics(srcOpt) || lessonFronts.has(normalizeForMatch(srcOpt));
+                const normOpt = normalizeForMatch(srcOpt);
+                const isPolish = hasPolishDiacritics(srcOpt) || (lessonFronts.has(normOpt) && !lessonBacks.has(normOpt));
                 if (isPolish) {
                   expect(trans.options![idx]).toBe(srcOpt);
                 }
@@ -181,8 +203,9 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
 
                   // Règle : Polonais intouchable sur pairs.right
                   const srcRight = sourceEx!.pairs![idx].right;
-                  const isPolish = hasPolishDiacritics(srcRight) || lessonFronts.has(normalizeForMatch(srcRight));
-                  if (isPolish) {
+                  const normRight = normalizeForMatch(srcRight);
+                  const isPolishRight = hasPolishDiacritics(srcRight) || (lessonFronts.has(normRight) && !lessonBacks.has(normRight));
+                  if (isPolishRight) {
                     expect(p.right).toBe(srcRight);
                   }
                 }

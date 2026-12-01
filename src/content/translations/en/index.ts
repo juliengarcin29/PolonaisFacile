@@ -4,6 +4,7 @@
 // ============================================================
 
 import phonetics from './phonetics.json';
+import ipa from './ipa.json';
 import module_1 from './module_1.json';
 import module_2 from './module_2.json';
 import module_3 from './module_3.json';
@@ -52,6 +53,7 @@ export interface ModuleBundle {
 }
 
 export const EN_PHONETICS: Record<string, string> = phonetics as Record<string, string>;
+export const EN_IPA: Record<string, string> = ipa as Record<string, string>;
 
 export const EN_MODULE_BUNDLES: Record<string, ModuleBundle> = {
   module_1: module_1 as ModuleBundle,

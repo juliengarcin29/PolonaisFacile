@@ -7,6 +7,7 @@ import type { VocabItem, Exercise, Lesson } from '@/types';
 import {
   EN_MODULE_BUNDLES,
   EN_PHONETICS,
+  EN_IPA,
   ModuleBundle,
   VocabTranslation,
   ExerciseTranslation,
@@ -58,7 +59,8 @@ export function resolveVocab(
   item: VocabItem,
   lang: string,
   bundle?: ModuleBundle,
-  phoneticsDict?: Record<string, string>
+  phoneticsDict?: Record<string, string>,
+  ipaDict?: Record<string, string>
 ): VocabItem {
   const normLang = normalizeContentLang(lang);
   if (normLang === 'fr') {
@@ -67,13 +69,15 @@ export function resolveVocab(
 
   const trans: VocabTranslation | undefined = bundle?.vocab?.[item.id];
   const enPhonetic = phoneticsDict?.[item.id] ?? trans?.phonetic;
+  const enIpa = ipaDict?.[item.id];
 
   return {
     ...item,
     back: trans?.back ?? item.back,
     exampleFr: trans?.exampleFr ?? item.exampleFr,
     endingNote: trans?.endingNote ?? item.endingNote,
-    phonetic: enPhonetic ? `[${enPhonetic}]` : '',
+    phonetic: enPhonetic ?? '',
+    ipa: enIpa ? `[${enIpa}]` : undefined,
   };
 }
 
@@ -164,7 +168,7 @@ export function getVocabText(item: VocabItem, lang: string): VocabItem {
   if (normLang === 'fr') return item;
   const moduleId = item.moduleId || getModuleIdFromId(item.id);
   const bundle = getModuleBundle(normLang, moduleId);
-  return resolveVocab(item, normLang, bundle, EN_PHONETICS);
+  return resolveVocab(item, normLang, bundle, EN_PHONETICS, EN_IPA);
 }
 
 export function getExerciseText(exercise: Exercise, lang: string): Exercise {

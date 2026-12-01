@@ -64,13 +64,20 @@ describe('resolveVocab & Phonétiques', () => {
 
   it('phonétique en : pas de fallback sur la phonétique française (chaîne vide \'\')', () => {
     const res = resolveVocab(item, 'en', {});
-    expect(res.phonetic).toBe(''); // chaîne vide au lieu de la phonétique française trompeuse
+    expect(res.phonetic).toBe('');
+    expect(res.ipa).toBeUndefined();
   });
 
-  it('phonétique en avec dictionnaire API -> affichée entre crochets', () => {
+  it('phonétique en avec dictionnaire lisible -> affichée sans crochets', () => {
     const phoneticsDict = { v_19_1_03: 'tsye-pwo' };
     const res = resolveVocab(item, 'en', {}, phoneticsDict);
-    expect(res.phonetic).toBe('[tsye-pwo]');
+    expect(res.phonetic).toBe('tsye-pwo');
+  });
+
+  it('phonétique en avec dictionnaire IPA -> ipa affichée entre crochets', () => {
+    const ipaDict = { v_19_1_03: 'dʑɛŋˈkujɛ' };
+    const res = resolveVocab(item, 'en', {}, {}, ipaDict);
+    expect(res.ipa).toBe('[dʑɛŋˈkujɛ]');
   });
 
   it('endingNote : la traduction conserve l\'équilibre des accolades', () => {

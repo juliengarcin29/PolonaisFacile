@@ -408,7 +408,7 @@
     },
     "ex_5_2_07": {
       "question": "Écoute la phrase puis remets les mots dans l'ordre.",
-      "explanation": "Nie mam cukru. = Je ne veux pas de sucre.",
+      "explanation": "Nie mam cukru. = Je n'ai pas de sucre.",
       "_type": "word_order",
       "_correctAnswer": "Nie mam cukru."
     },
