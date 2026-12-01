@@ -1,1 +1,341 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+    "lessons": {
+      "lesson_4_1": {
+        "title": "Ordering a coffee",
+        "description": "Ordering a hot drink."
+      },
+      "lesson_4_2": {
+        "title": "Eating and drinking",
+        "description": "Talking about what you drink and eat, and naming the meals."
+      },
+      "lesson_4_3": {
+        "title": "At the restaurant",
+        "description": "Asking for a table, a recommendation, the bill."
+      },
+      "lesson_4_4": {
+        "title": "At the restaurant: the service",
+        "description": "Understanding what the waiter says, and paying."
+      }
+    },
+    "vocab": {
+      "v_4_1_01": {
+        "back": "I'd like…",
+        "exampleFr": "I'd like some water."
+      },
+      "v_4_1_02": {
+        "back": "coffee",
+        "exampleFr": "I'd like a coffee.",
+        "endingNote": "What you order: the accusative\nkawa → kaw{ę}"
+      },
+      "v_4_1_03": {
+        "back": "tea",
+        "exampleFr": "I'd like a tea.",
+        "endingNote": "What you order: the accusative\nherbata → herbat{ę}"
+      },
+      "v_4_1_04": {
+        "back": "milk",
+        "exampleFr": "A coffee with milk, please.",
+        "endingNote": "“z” (with) + instrumental\nmleko → mlek{iem}"
+      },
+      "v_4_1_05": {
+        "back": "sugar",
+        "exampleFr": "Is there any sugar?"
+      },
+      "v_4_1_06": {
+        "back": "with",
+        "exampleFr": "I'd like a tea with sugar."
+      },
+      "v_4_1_07": {
+        "back": "without",
+        "exampleFr": "I'd like a coffee without sugar."
+      },
+      "v_4_1_08": {
+        "back": "and",
+        "exampleFr": "I'd like a coffee and a tea."
+      },
+      "v_4_2_01": {
+        "back": "to drink",
+        "exampleFr": "I drink coffee and tea."
+      },
+      "v_4_2_02": {
+        "back": "to eat",
+        "exampleFr": "What are you eating?"
+      },
+      "v_4_2_03": {
+        "back": "breakfast",
+        "exampleFr": "I'm having breakfast."
+      },
+      "v_4_2_04": {
+        "back": "lunch, main meal",
+        "exampleFr": "I'm having lunch."
+      },
+      "v_4_2_05": {
+        "back": "dinner",
+        "exampleFr": "I'm having dinner.",
+        "endingNote": "What you eat: the accusative\nkolacja → kolacj{ę}"
+      },
+      "v_4_2_06": {
+        "back": "bread",
+        "exampleFr": "I'd like some bread."
+      },
+      "v_4_2_07": {
+        "back": "soup",
+        "exampleFr": "I'd like a soup.",
+        "endingNote": "What you order: the accusative\nzupa → zup{ę}"
+      },
+      "v_4_2_08": {
+        "back": "beer",
+        "exampleFr": "A beer, please."
+      },
+      "v_4_3_01": {
+        "back": "table",
+        "exampleFr": "A table, please."
+      },
+      "v_4_3_02": {
+        "back": "menu",
+        "exampleFr": "The menu, please."
+      },
+      "v_4_3_03": {
+        "back": "What do you recommend?",
+        "exampleFr": "Excuse me, what do you recommend?"
+      },
+      "v_4_3_04": {
+        "back": "dish of the day",
+        "exampleFr": "I'd like the dish of the day."
+      },
+      "v_4_3_05": {
+        "back": "bill",
+        "exampleFr": "The bill, please."
+      },
+      "v_4_3_06": {
+        "back": "Enjoy your meal!",
+        "exampleFr": "Enjoy your meal! — Thank you!"
+      },
+      "v_4_3_07": {
+        "back": "Is this meat-free?"
+      },
+      "v_4_3_08": {
+        "back": "one more",
+        "exampleFr": "One more beer, please."
+      },
+      "v_4_4_01": {
+        "back": "waiter / waitress",
+        "exampleFr": "The waiter is here."
+      },
+      "v_4_4_02": {
+        "back": "Anything else?",
+        "exampleFr": "Anything else? — No, thank you."
+      },
+      "v_4_4_03": {
+        "back": "I'll bring it right away"
+      },
+      "v_4_4_04": {
+        "back": "to take away",
+        "exampleFr": "A coffee to take away, please."
+      },
+      "v_4_4_05": {
+        "back": "sparkling water",
+        "exampleFr": "I'd like some sparkling water.",
+        "endingNote": "What you order: the accusative\nwoda gazowana → wod{ę} gazowan{ą}"
+      },
+      "v_4_4_06": {
+        "back": "Cheers!"
+      },
+      "v_4_4_07": {
+        "back": "tip",
+        "exampleFr": "Here's the tip."
+      }
+    },
+    "exercises": {
+      "ex_4_1_01": {
+        "question": "What does “Poproszę…” mean?",
+        "options": [
+          "coffee",
+          "I'd like…",
+          "milk"
+        ],
+        "explanation": "Poproszę… = I'd like…"
+      },
+      "ex_4_1_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I'd like…"
+          },
+          {
+            "right": "coffee"
+          },
+          {
+            "right": "tea"
+          },
+          {
+            "right": "milk"
+          }
+        ],
+        "explanation": "Correct matches: Poproszę… = I'd like…; kawa = coffee; herbata = tea; mleko = milk."
+      },
+      "ex_4_1_03": {
+        "question": "Put in order: “I'd like a coffee without sugar.”",
+        "explanation": "Poproszę kawę bez cukru. = I'd like a coffee without sugar."
+      },
+      "ex_4_1_04": {
+        "question": "Complete: Poproszę ___. (“I'd like a coffee.”)",
+        "explanation": "kawa = coffee. In “Poproszę kawę.”, the form is “kawę”."
+      },
+      "ex_4_1_05": {
+        "question": "How do you say “tea”?",
+        "explanation": "herbata = tea."
+      },
+      "ex_4_1_06": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Poproszę herbatę z cukrem. = I'd like a tea with sugar."
+      },
+      "ex_4_2_01": {
+        "question": "What does “pić” mean?",
+        "options": [
+          "lunch, main meal",
+          "to drink",
+          "to eat"
+        ],
+        "explanation": "pić = to drink."
+      },
+      "ex_4_2_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "breakfast"
+          },
+          {
+            "right": "lunch, main meal"
+          },
+          {
+            "right": "dinner"
+          },
+          {
+            "right": "bread"
+          }
+        ],
+        "explanation": "Correct matches: śniadanie = breakfast; obiad = lunch, main meal; kolacja = dinner; chleb = bread."
+      },
+      "ex_4_2_03": {
+        "question": "Put in order: “A beer, please.”",
+        "explanation": "Jedno piwo, proszę. = A beer, please."
+      },
+      "ex_4_2_04": {
+        "question": "Complete: Co ___? (“What are you eating?”)",
+        "explanation": "jeść = to eat. In “Co jesz?”, the form is “jesz”."
+      },
+      "ex_4_2_05": {
+        "question": "How do you say “to eat”?",
+        "explanation": "jeść = to eat."
+      },
+      "ex_4_2_06": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Piję kawę i herbatę. = I drink coffee and tea."
+      },
+      "ex_4_3_01": {
+        "question": "What does “menu” mean?",
+        "options": [
+          "What do you recommend?",
+          "menu",
+          "bill"
+        ],
+        "explanation": "menu = menu."
+      },
+      "ex_4_3_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "table"
+          },
+          {
+            "right": "menu"
+          },
+          {
+            "right": "bill"
+          },
+          {
+            "right": "Enjoy your meal!"
+          }
+        ],
+        "explanation": "Correct matches: stolik = table; menu = menu; rachunek = bill; Smacznego! = Enjoy your meal!"
+      },
+      "ex_4_3_03": {
+        "question": "Put in order: “I'd like the dish of the day.”",
+        "explanation": "Poproszę danie dnia. = I'd like the dish of the day."
+      },
+      "ex_4_3_04": {
+        "question": "Complete: Poproszę ___. (“A table, please.”)",
+        "explanation": "stolik = table."
+      },
+      "ex_4_3_05": {
+        "question": "How do you say “bill”?",
+        "explanation": "rachunek = bill."
+      },
+      "ex_4_3_06": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Przepraszam, co pan poleca? = Excuse me, what do you recommend?"
+      },
+      "ex_4_4_01": {
+        "question": "What does “Coś jeszcze?” mean?",
+        "options": [
+          "I'll bring it right away",
+          "Anything else?",
+          "sparkling water"
+        ],
+        "explanation": "Coś jeszcze? = Anything else?"
+      },
+      "ex_4_4_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "Anything else?"
+          },
+          {
+            "right": "I'll bring it right away"
+          },
+          {
+            "right": "to take away"
+          },
+          {
+            "right": "sparkling water"
+          }
+        ],
+        "explanation": "Correct matches: Coś jeszcze? = Anything else?; Już podaję = I'll bring it right away; na wynos = to take away; woda gazowana = sparkling water."
+      },
+      "ex_4_4_03": {
+        "question": "How do you say “to take away”?",
+        "explanation": "na wynos = to take away."
+      },
+      "ex_4_4_04": {
+        "question": "Put in order: “The waiter is here.”",
+        "explanation": "Kelner jest tutaj. = The waiter is here."
+      },
+      "ex_4_4_05": {
+        "question": "How do you say “I'll bring it right away”?",
+        "explanation": "Już podaję = I'll bring it right away."
+      },
+      "ex_4_4_06": {
+        "question": "Match each emoji with the Polish word.",
+        "pairs": [
+          {
+            "right": "kelner / kelnerka"
+          },
+          {
+            "right": "Coś jeszcze?"
+          },
+          {
+            "right": "Już podaję"
+          },
+          {
+            "right": "Na zdrowie!"
+          }
+        ],
+        "explanation": "Correct matches: 🤵 = kelner / kelnerka; ❓ = Coś jeszcze?; 🏃 = Już podaję; 🥂 = Na zdrowie!"
+      },
+      "ex_4_4_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Kawa na wynos, proszę. = A coffee to take away, please."
+      }
+    }
+  }

@@ -1,1 +1,384 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+    "lessons": {
+      "lesson_5_1": {
+        "title": "Wanting, being able, having to",
+        "description": "We first learn the forms to use (Chcę…, Mogę…, Muszę…); the infinitives come afterwards. These verbs multiply the possible sentences."
+      },
+      "lesson_5_2": {
+        "title": "Having: mam, masz, ma…",
+        "description": "The forms of the verb “to have”, essential for talking about what you own and about your family."
+      },
+      "lesson_5_3": {
+        "title": "Liking and tastes",
+        "description": "Saying what you like and what you don't."
+      },
+      "lesson_5_4": {
+        "title": "Knowing, being familiar with, learning",
+        "description": "Talking about what you know, and learning Polish. Wiedzieć = to know (a fact), znać = to know (someone, a place)."
+      }
+    },
+    "vocab": {
+      "v_5_1_01": {
+        "back": "I want…",
+        "exampleFr": "I want a coffee."
+      },
+      "v_5_1_02": {
+        "back": "I don't want…",
+        "exampleFr": "I don't want any sugar."
+      },
+      "v_5_1_03": {
+        "back": "I can…",
+        "exampleFr": "I can drink water."
+      },
+      "v_5_1_04": {
+        "back": "I can't…",
+        "exampleFr": "Sorry, I can't."
+      },
+      "v_5_1_05": {
+        "back": "Can I…?",
+        "exampleFr": "Can I sit down?"
+      },
+      "v_5_1_06": {
+        "back": "I have to…",
+        "exampleFr": "I have to eat soup."
+      },
+      "v_5_1_07": {
+        "back": "I know how to…",
+        "exampleFr": "I get by a little in Polish."
+      },
+      "v_5_2_01": {
+        "back": "I have…",
+        "exampleFr": "I have some water."
+      },
+      "v_5_2_02": {
+        "back": "I don't have…",
+        "exampleFr": "I don't have any sugar."
+      },
+      "v_5_2_03": {
+        "back": "Do you have…? (informal)",
+        "exampleFr": "Do you have any tea?"
+      },
+      "v_5_2_04": {
+        "back": "Do you have…? (formal)",
+        "exampleFr": "Do you have any water?"
+      },
+      "v_5_2_05": {
+        "back": "He / she has…",
+        "exampleFr": "She has a coffee."
+      },
+      "v_5_2_06": {
+        "back": "We have…",
+        "exampleFr": "We have some water."
+      },
+      "v_5_2_07": {
+        "back": "They have…",
+        "exampleFr": "They have some coffee."
+      },
+      "v_5_3_01": {
+        "back": "I like…",
+        "exampleFr": "I like coffee."
+      },
+      "v_5_3_02": {
+        "back": "I don't like…",
+        "exampleFr": "I don't like beer."
+      },
+      "v_5_3_03": {
+        "back": "I love…",
+        "exampleFr": "I love Krakow."
+      },
+      "v_5_3_04": {
+        "back": "I like it",
+        "exampleFr": "I like this tea.",
+        "endingNote": "The dative: “to me”\nja → {mi} · Podoba mi się = “it pleases me”"
+      },
+      "v_5_3_05": {
+        "back": "I like the taste",
+        "exampleFr": "I really like the soup.",
+        "endingNote": "The dative: “to me”\nja → {mi} · Smakuje mi = “it tastes good to me”"
+      },
+      "v_5_3_06": {
+        "back": "favourite",
+        "exampleFr": "It's my favourite coffee.",
+        "endingNote": "The adjective agrees with the noun (kawa: feminine)\nulubiony → ulubion{a}"
+      },
+      "v_5_3_07": {
+        "back": "to love (romantic)",
+        "exampleFr": "I love Poland.",
+        "endingNote": "The ending shows the person\nkochać → kocha{m} (I)"
+      },
+      "v_5_4_01": {
+        "back": "to know (a fact)",
+        "exampleFr": "I know where the toilets are."
+      },
+      "v_5_4_02": {
+        "back": "I don't know",
+        "exampleFr": "Sorry, I don't know."
+      },
+      "v_5_4_03": {
+        "back": "to know (a person, a place)",
+        "exampleFr": "I know Krakow.",
+        "endingNote": "The ending shows the person\nznać → zna{m} (I)"
+      },
+      "v_5_4_04": {
+        "back": "to learn, to study",
+        "exampleFr": "I'm learning Polish.",
+        "endingNote": "The ending shows the person\nuczyć się → ucz{ę} się (I)"
+      },
+      "v_5_4_05": {
+        "back": "How do you say that in Polish?"
+      },
+      "v_5_4_06": {
+        "back": "How do you spell that?"
+      },
+      "v_5_4_07": {
+        "back": "language",
+        "exampleFr": "This is the Polish language."
+      }
+    },
+    "exercises": {
+      "ex_5_1_01": {
+        "question": "What does “Umiem…” mean?",
+        "options": [
+          "I can…",
+          "I know how to…",
+          "I want…"
+        ],
+        "explanation": "Umiem… = I know how to…"
+      },
+      "ex_5_1_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I want…"
+          },
+          {
+            "right": "I don't want…"
+          },
+          {
+            "right": "Can I…?"
+          },
+          {
+            "right": "I have to…"
+          }
+        ],
+        "explanation": "Correct matches: Chcę… = I want…; Nie chcę… = I don't want…; Czy mogę…? = Can I…?; Muszę… = I have to…"
+      },
+      "ex_5_1_03": {
+        "question": "Complete: ___ kawę. (“I want a coffee.”)",
+        "explanation": "Chcę… = I want… In “Chcę kawę.”, the form is “Chcę”."
+      },
+      "ex_5_1_04": {
+        "question": "Put in order: “I can drink water.”",
+        "explanation": "Mogę pić wodę. = I can drink water."
+      },
+      "ex_5_1_05": {
+        "question": "How do you say “I want…”?",
+        "explanation": "Chcę… = I want…"
+      },
+      "ex_5_1_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I can…"
+          },
+          {
+            "right": "I can't…"
+          },
+          {
+            "right": "Can I…?"
+          },
+          {
+            "right": "I have to…"
+          }
+        ],
+        "explanation": "Correct matches: Mogę… = I can…; Nie mogę… = I can't…; Czy mogę…? = Can I…?; Muszę… = I have to…"
+      },
+      "ex_5_1_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Nie chcę cukru. = I don't want any sugar."
+      },
+      "ex_5_2_01": {
+        "question": "What does “Mam…” mean?",
+        "options": [
+          "Do you have…? (formal)",
+          "I have…",
+          "I don't have…"
+        ],
+        "explanation": "Mam… = I have…"
+      },
+      "ex_5_2_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I have…"
+          },
+          {
+            "right": "I don't have…"
+          },
+          {
+            "right": "Do you have…? (informal)"
+          },
+          {
+            "right": "Do you have…? (formal)"
+          }
+        ],
+        "explanation": "Correct matches: Mam… = I have…; Nie mam… = I don't have…; Masz…? = Do you have…? (informal); Czy ma pan…? = Do you have…? (formal)"
+      },
+      "ex_5_2_03": {
+        "question": "Complete: ___ herbatę? (“Do you have any tea?”)",
+        "explanation": "Masz…? = Do you have…? (informal) In “Masz herbatę?”, the form is “Masz”."
+      },
+      "ex_5_2_04": {
+        "question": "Put in order: “Do you have any water?”",
+        "explanation": "Czy ma pan wodę? = Do you have any water?"
+      },
+      "ex_5_2_05": {
+        "question": "How do you say “I don't have…”?",
+        "explanation": "Nie mam… = I don't have…"
+      },
+      "ex_5_2_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I have…"
+          },
+          {
+            "right": "He / she has…"
+          },
+          {
+            "right": "We have…"
+          },
+          {
+            "right": "They have…"
+          }
+        ],
+        "explanation": "Correct matches: Mam… = I have…; Ma… = He / she has…; Mamy… = We have…; Mają… = They have…"
+      },
+      "ex_5_2_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Nie mam cukru. = I don't have any sugar."
+      },
+      "ex_5_3_01": {
+        "question": "What does “Nie lubię…” mean?",
+        "options": [
+          "I love…",
+          "I don't like…",
+          "I like the taste"
+        ],
+        "explanation": "Nie lubię… = I don't like…"
+      },
+      "ex_5_3_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I like…"
+          },
+          {
+            "right": "I don't like…"
+          },
+          {
+            "right": "I love…"
+          },
+          {
+            "right": "I like the taste"
+          }
+        ],
+        "explanation": "Correct matches: Lubię… = I like…; Nie lubię… = I don't like…; Uwielbiam… = I love…; Smakuje mi = I like the taste."
+      },
+      "ex_5_3_03": {
+        "question": "Complete: ___ kawę. (“I like coffee.”)",
+        "explanation": "Lubię… = I like… In “Lubię kawę.”, the form is “Lubię”."
+      },
+      "ex_5_3_04": {
+        "question": "Put in order: “I like this tea.”",
+        "explanation": "Podoba mi się ta herbata. = I like this tea."
+      },
+      "ex_5_3_05": {
+        "question": "How do you say “I love…”?",
+        "explanation": "Uwielbiam… = I love…"
+      },
+      "ex_5_3_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "I like…"
+          },
+          {
+            "right": "I love…"
+          },
+          {
+            "right": "favourite"
+          },
+          {
+            "right": "to love (romantic)"
+          }
+        ],
+        "explanation": "Correct matches: Lubię… = I like…; Uwielbiam… = I love…; ulubiony = favourite; kochać = to love (romantic)."
+      },
+      "ex_5_3_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Nie lubię piwa. = I don't like beer."
+      },
+      "ex_5_4_01": {
+        "question": "What does “wiedzieć” mean?",
+        "options": [
+          "to learn, to study",
+          "to know (a fact)",
+          "I don't know"
+        ],
+        "explanation": "wiedzieć = to know (a fact)."
+      },
+      "ex_5_4_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "to know (a fact)"
+          },
+          {
+            "right": "I don't know"
+          },
+          {
+            "right": "to learn, to study"
+          },
+          {
+            "right": "How do you say that in Polish?"
+          }
+        ],
+        "explanation": "Correct matches: wiedzieć = to know (a fact); nie wiem = I don't know; uczyć się = to learn, to study; Jak to jest po polsku? = How do you say that in Polish?"
+      },
+      "ex_5_4_03": {
+        "question": "Complete: ___ Kraków. (“I know Krakow.”)",
+        "explanation": "znać = to know (a person, a place). In “Znam Kraków.”, the form is “Znam”."
+      },
+      "ex_5_4_04": {
+        "question": "Put in order: “Sorry, I don't know.”",
+        "explanation": "Przepraszam, nie wiem. = Sorry, I don't know."
+      },
+      "ex_5_4_05": {
+        "question": "How do you say “I don't know”?",
+        "explanation": "nie wiem = I don't know."
+      },
+      "ex_5_4_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "to learn, to study"
+          },
+          {
+            "right": "How do you say that in Polish?"
+          },
+          {
+            "right": "How do you spell that?"
+          },
+          {
+            "right": "language"
+          }
+        ],
+        "explanation": "Correct matches: uczyć się = to learn, to study; Jak to jest po polsku? = How do you say that in Polish?; Jak to się pisze? = How do you spell that?; język = language."
+      },
+      "ex_5_4_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Wiem, gdzie jest toaleta. = I know where the toilets are."
+      }
+    }
+  }

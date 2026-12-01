@@ -1,1 +1,344 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+    "lessons": {
+      "lesson_3_1": {
+        "title": "Asking for something",
+        "description": "Making a polite request. “Poproszę…” is the central structure, reused throughout the course."
+      },
+      "lesson_3_2": {
+        "title": "Question words",
+        "description": "Asking basic questions. “Który / która” appears with the time, “dlaczego” with reasons (A2), “kiedy” with time."
+      },
+      "lesson_3_3": {
+        "title": "Common replies",
+        "description": "Reacting like a Pole in a conversation."
+      },
+      "lesson_3_4": {
+        "title": "Asking for help",
+        "description": "Calling for help, asking for help and making yourself understood."
+      }
+    },
+    "vocab": {
+      "v_3_1_01": {
+        "back": "water",
+        "exampleFr": "Is there any water?"
+      },
+      "v_3_1_02": {
+        "back": "I'd like…",
+        "exampleFr": "I'd like some water."
+      },
+      "v_3_1_03": {
+        "back": "toilets",
+        "exampleFr": "Where are the toilets?"
+      },
+      "v_3_1_04": {
+        "back": "Where is…?",
+        "exampleFr": "Where is the water?"
+      },
+      "v_3_1_05": {
+        "back": "Is it OK to sit down?"
+      },
+      "v_3_1_06": {
+        "back": "here",
+        "exampleFr": "Please sit down here."
+      },
+      "v_3_1_07": {
+        "back": "Is there…?",
+        "exampleFr": "Are there any toilets here?"
+      },
+      "v_3_1_08": {
+        "back": "I need…",
+        "exampleFr": "I need some water."
+      },
+      "v_3_2_01": {
+        "back": "what",
+        "exampleFr": "What is this?"
+      },
+      "v_3_2_02": {
+        "back": "where",
+        "exampleFr": "Where are the toilets?"
+      },
+      "v_3_2_03": {
+        "back": "How much does it cost?"
+      },
+      "v_3_2_04": {
+        "back": "how",
+        "exampleFr": "What's your name?"
+      },
+      "v_3_2_05": {
+        "back": "who",
+        "exampleFr": "Who is this?"
+      },
+      "v_3_2_06": {
+        "back": "(yes/no question)",
+        "exampleFr": "Is there any water?"
+      },
+      "v_3_2_07": {
+        "back": "which, what kind of",
+        "exampleFr": "What number is this?"
+      },
+      "v_3_3_01": {
+        "back": "Of course",
+        "exampleFr": "Is it OK to sit down? — Of course!"
+      },
+      "v_3_3_02": {
+        "back": "No problem",
+        "exampleFr": "No problem."
+      },
+      "v_3_3_03": {
+        "back": "All right, fine",
+        "exampleFr": "All right, thank you."
+      },
+      "v_3_3_04": {
+        "back": "Great",
+        "exampleFr": "Great, thank you!"
+      },
+      "v_3_3_05": {
+        "back": "Really?",
+        "exampleFr": "I live in Krakow. — Really?"
+      },
+      "v_3_3_06": {
+        "back": "What a pity",
+        "exampleFr": "There's no water. — What a pity."
+      },
+      "v_3_3_07": {
+        "back": "Maybe",
+        "exampleFr": "Maybe yes, maybe no."
+      },
+      "v_3_3_08": {
+        "back": "Agreed, it's a deal",
+        "exampleFr": "Agreed! See you soon!"
+      },
+      "v_3_4_01": {
+        "back": "Help!"
+      },
+      "v_3_4_02": {
+        "back": "Please help me!"
+      },
+      "v_3_4_03": {
+        "back": "Can you help me?"
+      },
+      "v_3_4_04": {
+        "back": "Do you speak English?"
+      },
+      "v_3_4_05": {
+        "back": "Could you write it down?"
+      },
+      "v_3_4_06": {
+        "back": "I don't speak Polish well"
+      },
+      "v_3_4_07": {
+        "back": "police",
+        "exampleFr": "Where are the police?"
+      }
+    },
+    "exercises": {
+      "ex_3_1_01": {
+        "question": "What does “Poproszę…” mean?",
+        "options": [
+          "Is it OK to sit down?",
+          "I'd like…",
+          "toilets"
+        ],
+        "explanation": "Poproszę… = I'd like…"
+      },
+      "ex_3_1_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "water"
+          },
+          {
+            "right": "I'd like…"
+          },
+          {
+            "right": "Where is…?"
+          },
+          {
+            "right": "Is there…?"
+          }
+        ],
+        "explanation": "Correct matches: woda = water; Poproszę… = I'd like…; Gdzie jest…? = Where is…?; Czy jest…? = Is there…?"
+      },
+      "ex_3_1_03": {
+        "question": "Put in order: “Where are the toilets?”",
+        "explanation": "Gdzie jest toaleta? = Where are the toilets?"
+      },
+      "ex_3_1_04": {
+        "question": "Complete: Proszę usiąść ___. (“Please sit down here.”)",
+        "explanation": "tutaj = here."
+      },
+      "ex_3_1_05": {
+        "question": "How do you say “toilets”?",
+        "explanation": "toaleta = toilets."
+      },
+      "ex_3_1_06": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Czy jest woda? = Is there any water?"
+      },
+      "ex_3_2_01": {
+        "question": "What does “jaki” mean?",
+        "options": [
+          "How much does it cost?",
+          "which, what kind of",
+          "what"
+        ],
+        "explanation": "jaki = which, what kind of."
+      },
+      "ex_3_2_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "what"
+          },
+          {
+            "right": "How much does it cost?"
+          },
+          {
+            "right": "how"
+          },
+          {
+            "right": "(yes/no question)"
+          }
+        ],
+        "explanation": "Correct matches: co = what; Ile to kosztuje? = How much does it cost?; jak = how; czy = (yes/no question)."
+      },
+      "ex_3_2_03": {
+        "question": "How do you say “where”?",
+        "explanation": "gdzie = where."
+      },
+      "ex_3_2_04": {
+        "question": "Put in order: “Where are the toilets?”",
+        "explanation": "Gdzie jest toaleta? = Where are the toilets?"
+      },
+      "ex_3_2_05": {
+        "question": "How do you say “what”?",
+        "explanation": "co = what."
+      },
+      "ex_3_2_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "where"
+          },
+          {
+            "right": "How much does it cost?"
+          },
+          {
+            "right": "how"
+          },
+          {
+            "right": "(yes/no question)"
+          }
+        ],
+        "explanation": "Correct matches: gdzie = where; Ile to kosztuje? = How much does it cost?; jak = how; czy = (yes/no question)."
+      },
+      "ex_3_2_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Co to jest? = What is this?"
+      },
+      "ex_3_3_01": {
+        "question": "What does “W porządku” mean?",
+        "options": [
+          "What a pity",
+          "All right, fine",
+          "Great"
+        ],
+        "explanation": "W porządku = All right, fine."
+      },
+      "ex_3_3_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "Of course"
+          },
+          {
+            "right": "No problem"
+          },
+          {
+            "right": "Great"
+          },
+          {
+            "right": "Maybe"
+          }
+        ],
+        "explanation": "Correct matches: Oczywiście = Of course; Nie ma problemu = No problem; Super = Great; Może = Maybe."
+      },
+      "ex_3_3_03": {
+        "question": "Put in order: “All right, thank you.”",
+        "explanation": "W porządku, dziękuję. = All right, thank you."
+      },
+      "ex_3_3_04": {
+        "question": "Complete: Czy można usiąść? — ___! (“Is it OK to sit down? — Of course!”)",
+        "explanation": "Oczywiście = Of course."
+      },
+      "ex_3_3_05": {
+        "question": "How do you say “Great”?",
+        "explanation": "Super = Great."
+      },
+      "ex_3_3_06": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Nie ma problemu. = No problem."
+      },
+      "ex_3_4_01": {
+        "question": "What does “policja” mean?",
+        "options": [
+          "Help!",
+          "police",
+          "Can you help me?"
+        ],
+        "explanation": "policja = police."
+      },
+      "ex_3_4_02": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "Help!"
+          },
+          {
+            "right": "Please help me!"
+          },
+          {
+            "right": "Can you help me?"
+          },
+          {
+            "right": "Do you speak English?"
+          }
+        ],
+        "explanation": "Correct matches: Pomocy! = Help!; Proszę mi pomóc! = Please help me!; Czy może mi pan pomóc? = Can you help me?; Czy mówi pan po angielsku? = Do you speak English?"
+      },
+      "ex_3_4_03": {
+        "question": "How do you say “Please help me!”?",
+        "explanation": "Proszę mi pomóc! = Please help me!"
+      },
+      "ex_3_4_04": {
+        "question": "Put in order: “Can you help me?”",
+        "explanation": "Czy może mi pan pomóc? = Can you help me?"
+      },
+      "ex_3_4_05": {
+        "question": "How do you say “Help!”?",
+        "explanation": "Pomocy! = Help!"
+      },
+      "ex_3_4_06": {
+        "question": "Match each Polish word with its translation.",
+        "pairs": [
+          {
+            "right": "Help!"
+          },
+          {
+            "right": "Do you speak English?"
+          },
+          {
+            "right": "Could you write it down?"
+          },
+          {
+            "right": "I don't speak Polish well"
+          }
+        ],
+        "explanation": "Correct matches: Pomocy! = Help!; Czy mówi pan po angielsku? = Do you speak English?; Może pan to napisać? = Could you write it down?; Nie mówię dobrze po polsku = I don't speak Polish well."
+      },
+      "ex_3_4_07": {
+        "question": "Listen to the sentence, then put the words in order.",
+        "explanation": "Proszę mi pomóc! = Please help me!"
+      }
+    }
+  }
