@@ -1,1 +1,475 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_9_1": {
+      "title": "Money and prices",
+      "description": "Understanding a price in zlotys. 1 = jeden złoty; 2, 3, 4 = złote; 5 and above = złotych. One zloty = 100 groszy."
+    },
+    "lesson_9_2": {
+      "title": "Numbers 13 to 19",
+      "description": "Understanding the numbers 13 to 19, with prices and table numbers."
+    },
+    "lesson_9_3": {
+      "title": "The tens from 20 to 80",
+      "description": "Understanding the tens in prices."
+    },
+    "lesson_9_4": {
+      "title": "90 to a thousand",
+      "description": "Finishing the tens, then the hundreds. Tip: 200 = -ście, 300 and 400 = -sta, 500 to 900 = -set."
+    },
+    "lesson_9_5": {
+      "title": "Building numbers",
+      "description": "Building 21 to 99 by putting tens and units side by side: dwadzieścia jeden. Watch the zloty: after 2, 3, 4 (except 12 to 14) you say “złote”."
+    }
+  },
+  "vocab": {
+    "v_9_1_01": {
+      "back": "How much do I owe?"
+    },
+    "v_9_1_02": {
+      "back": "zloty",
+      "exampleFr": "It costs five zlotys.",
+      "endingNote": "After 5 and above: the genitive plural\nzłoty → złoty{ch}"
+    },
+    "v_9_1_03": {
+      "back": "Polish penny",
+      "exampleFr": "It costs ten groszy.",
+      "endingNote": "After 5 and above: the genitive plural\ngrosz → grosz{y}"
+    },
+    "v_9_1_04": {
+      "back": "free",
+      "exampleFr": "It's free."
+    },
+    "v_9_1_05": {
+      "back": "small change",
+      "exampleFr": "I don't have any change.",
+      "endingNote": "After “nie mam / nie ma”: the genitive\ndrobne → drobn{ych}"
+    },
+    "v_9_1_06": {
+      "back": "a lot",
+      "exampleFr": "It costs a lot."
+    },
+    "v_9_1_07": {
+      "back": "not much",
+      "exampleFr": "It doesn't cost much."
+    },
+    "v_9_2_01": {
+      "back": "thirteen",
+      "exampleFr": "Table number thirteen."
+    },
+    "v_9_2_02": {
+      "back": "fourteen",
+      "exampleFr": "It costs fourteen zlotys."
+    },
+    "v_9_2_03": {
+      "back": "fifteen",
+      "exampleFr": "It costs fifteen zlotys."
+    },
+    "v_9_2_04": {
+      "back": "sixteen",
+      "exampleFr": "Table number sixteen."
+    },
+    "v_9_2_05": {
+      "back": "seventeen",
+      "exampleFr": "It costs seventeen zlotys."
+    },
+    "v_9_2_06": {
+      "back": "eighteen",
+      "exampleFr": "It costs eighteen zlotys."
+    },
+    "v_9_2_07": {
+      "back": "nineteen",
+      "exampleFr": "It costs nineteen zlotys."
+    },
+    "v_9_3_01": {
+      "back": "twenty",
+      "exampleFr": "It costs twenty zlotys."
+    },
+    "v_9_3_02": {
+      "back": "thirty",
+      "exampleFr": "How much does it cost? — Thirty zlotys."
+    },
+    "v_9_3_03": {
+      "back": "forty",
+      "exampleFr": "It costs forty zlotys."
+    },
+    "v_9_3_04": {
+      "back": "fifty",
+      "exampleFr": "How much does it cost? — Fifty zlotys."
+    },
+    "v_9_3_05": {
+      "back": "sixty",
+      "exampleFr": "It costs sixty zlotys."
+    },
+    "v_9_3_06": {
+      "back": "seventy",
+      "exampleFr": "How much does it cost? — Seventy zlotys."
+    },
+    "v_9_3_07": {
+      "back": "eighty",
+      "exampleFr": "It costs eighty zlotys."
+    },
+    "v_9_4_01": {
+      "back": "ninety",
+      "exampleFr": "It costs ninety zlotys."
+    },
+    "v_9_4_02": {
+      "back": "a hundred",
+      "exampleFr": "It costs a hundred zlotys."
+    },
+    "v_9_4_03": {
+      "back": "two hundred",
+      "exampleFr": "How much does it cost? — Two hundred zlotys."
+    },
+    "v_9_4_04": {
+      "back": "three hundred",
+      "exampleFr": "It costs three hundred zlotys."
+    },
+    "v_9_4_05": {
+      "back": "four hundred",
+      "exampleFr": "It costs four hundred zlotys."
+    },
+    "v_9_4_06": {
+      "back": "five hundred",
+      "exampleFr": "How much does it cost? — Five hundred zlotys."
+    },
+    "v_9_4_07": {
+      "back": "a thousand",
+      "exampleFr": "It costs a thousand zlotys."
+    },
+    "v_9_5_01": {
+      "back": "21",
+      "exampleFr": "It costs twenty-one zlotys."
+    },
+    "v_9_5_02": {
+      "back": "35",
+      "exampleFr": "It costs thirty-five zlotys."
+    },
+    "v_9_5_03": {
+      "back": "42",
+      "exampleFr": "It costs forty-two zlotys."
+    },
+    "v_9_5_04": {
+      "back": "58",
+      "exampleFr": "It costs fifty-eight zlotys."
+    },
+    "v_9_5_05": {
+      "back": "73",
+      "exampleFr": "It costs seventy-three zlotys."
+    },
+    "v_9_5_06": {
+      "back": "99",
+      "exampleFr": "It costs ninety-nine zlotys."
+    },
+    "v_9_5_07": {
+      "back": "120",
+      "exampleFr": "It costs a hundred and twenty zlotys."
+    }
+  },
+  "exercises": {
+    "ex_9_1_01": {
+      "question": "What does “Ile płacę?” mean?",
+      "options": [
+        "free",
+        "How much do I owe?",
+        "zloty"
+      ],
+      "explanation": "Ile płacę? = How much do I owe?"
+    },
+    "ex_9_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "How much do I owe?"
+        },
+        {
+          "right": "zloty"
+        },
+        {
+          "right": "free"
+        },
+        {
+          "right": "small change"
+        }
+      ],
+      "explanation": "Correct matches: Ile płacę? = How much do I owe?; złoty = zloty; za darmo = free; drobne = small change."
+    },
+    "ex_9_1_03": {
+      "question": "Complete: To kosztuje dziesięć ___. (“It costs ten groszy.”)",
+      "explanation": "grosz = Polish penny. In “To kosztuje dziesięć groszy.”, the form is “groszy”."
+    },
+    "ex_9_1_04": {
+      "question": "Put in order: “It costs a lot.”",
+      "explanation": "To kosztuje dużo. = It costs a lot."
+    },
+    "ex_9_1_05": {
+      "question": "How do you say “Polish penny”?",
+      "explanation": "grosz = Polish penny."
+    },
+    "ex_9_1_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "How much do I owe?"
+        },
+        {
+          "right": "zloty"
+        },
+        {
+          "right": "a lot"
+        },
+        {
+          "right": "not much"
+        }
+      ],
+      "explanation": "Correct matches: Ile płacę? = How much do I owe?; złoty = zloty; dużo = a lot; mało = not much."
+    },
+    "ex_9_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To kosztuje pięć złotych. = It costs five zlotys."
+    },
+    "ex_9_2_01": {
+      "question": "What does “szesnaście” mean?",
+      "options": [
+        "nineteen",
+        "sixteen",
+        "seventeen"
+      ],
+      "explanation": "szesnaście = sixteen."
+    },
+    "ex_9_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "fifteen"
+        },
+        {
+          "right": "sixteen"
+        },
+        {
+          "right": "seventeen"
+        },
+        {
+          "right": "eighteen"
+        }
+      ],
+      "explanation": "Correct matches: piętnaście = fifteen; szesnaście = sixteen; siedemnaście = seventeen; osiemnaście = eighteen."
+    },
+    "ex_9_2_03": {
+      "question": "Complete: To kosztuje ___ złotych. (“It costs fourteen zlotys.”)",
+      "explanation": "czternaście = fourteen."
+    },
+    "ex_9_2_04": {
+      "question": "Put in order: “Table number thirteen.”",
+      "explanation": "Stolik numer trzynaście. = Table number thirteen."
+    },
+    "ex_9_2_05": {
+      "question": "How do you say “seventeen”?",
+      "explanation": "siedemnaście = seventeen."
+    },
+    "ex_9_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "thirteen"
+        },
+        {
+          "right": "fourteen"
+        },
+        {
+          "right": "fifteen"
+        },
+        {
+          "right": "nineteen"
+        }
+      ],
+      "explanation": "Correct matches: trzynaście = thirteen; czternaście = fourteen; piętnaście = fifteen; dziewiętnaście = nineteen."
+    },
+    "ex_9_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To kosztuje piętnaście złotych. = It costs fifteen zlotys."
+    },
+    "ex_9_3_01": {
+      "question": "What does “dwadzieścia” mean?",
+      "options": [
+        "fifty",
+        "twenty",
+        "thirty"
+      ],
+      "explanation": "dwadzieścia = twenty."
+    },
+    "ex_9_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "twenty"
+        },
+        {
+          "right": "thirty"
+        },
+        {
+          "right": "forty"
+        },
+        {
+          "right": "fifty"
+        }
+      ],
+      "explanation": "Correct matches: dwadzieścia = twenty; trzydzieści = thirty; czterdzieści = forty; pięćdziesiąt = fifty."
+    },
+    "ex_9_3_03": {
+      "question": "Complete: Ile to kosztuje? — ___ złotych. (“How much does it cost? — Thirty zlotys.”)",
+      "explanation": "trzydzieści = thirty."
+    },
+    "ex_9_3_04": {
+      "question": "Put in order: “It costs forty zlotys.”",
+      "explanation": "To kosztuje czterdzieści złotych. = It costs forty zlotys."
+    },
+    "ex_9_3_05": {
+      "question": "How do you say “thirty”?",
+      "explanation": "trzydzieści = thirty."
+    },
+    "ex_9_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "fifty"
+        },
+        {
+          "right": "sixty"
+        },
+        {
+          "right": "seventy"
+        },
+        {
+          "right": "eighty"
+        }
+      ],
+      "explanation": "Correct matches: pięćdziesiąt = fifty; sześćdziesiąt = sixty; siedemdziesiąt = seventy; osiemdziesiąt = eighty."
+    },
+    "ex_9_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To kosztuje dwadzieścia złotych. = It costs twenty zlotys."
+    },
+    "ex_9_4_01": {
+      "question": "What does “sto” mean?",
+      "options": [
+        "two hundred",
+        "a hundred",
+        "four hundred"
+      ],
+      "explanation": "sto = a hundred."
+    },
+    "ex_9_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "ninety"
+        },
+        {
+          "right": "a hundred"
+        },
+        {
+          "right": "two hundred"
+        },
+        {
+          "right": "three hundred"
+        }
+      ],
+      "explanation": "Correct matches: dziewięćdziesiąt = ninety; sto = a hundred; dwieście = two hundred; trzysta = three hundred."
+    },
+    "ex_9_4_03": {
+      "question": "Complete: Ile to kosztuje? — ___ złotych. (“How much does it cost? — Two hundred zlotys.”)",
+      "explanation": "dwieście = two hundred."
+    },
+    "ex_9_4_04": {
+      "question": "Put in order: “It costs a thousand zlotys.”",
+      "explanation": "To kosztuje tysiąc złotych. = It costs a thousand zlotys."
+    },
+    "ex_9_4_05": {
+      "question": "How do you say “two hundred”?",
+      "explanation": "dwieście = two hundred."
+    },
+    "ex_9_4_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "ninety"
+        },
+        {
+          "right": "four hundred"
+        },
+        {
+          "right": "five hundred"
+        },
+        {
+          "right": "a thousand"
+        }
+      ],
+      "explanation": "Correct matches: dziewięćdziesiąt = ninety; czterysta = four hundred; pięćset = five hundred; tysiąc = a thousand."
+    },
+    "ex_9_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To kosztuje sto złotych. = It costs a hundred zlotys."
+    },
+    "ex_9_5_01": {
+      "question": "What does “sto dwadzieścia” mean?",
+      "options": [
+        "21",
+        "120",
+        "42"
+      ],
+      "explanation": "sto dwadzieścia = 120."
+    },
+    "ex_9_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "21"
+        },
+        {
+          "right": "35"
+        },
+        {
+          "right": "99"
+        },
+        {
+          "right": "120"
+        }
+      ],
+      "explanation": "Correct matches: dwadzieścia jeden = 21; trzydzieści pięć = 35; dziewięćdziesiąt dziewięć = 99; sto dwadzieścia = 120."
+    },
+    "ex_9_5_03": {
+      "question": "How do you say “35”?",
+      "explanation": "trzydzieści pięć = 35."
+    },
+    "ex_9_5_04": {
+      "question": "Put in order: “It costs thirty-five zlotys.”",
+      "explanation": "To kosztuje trzydzieści pięć złotych. = It costs thirty-five zlotys."
+    },
+    "ex_9_5_05": {
+      "question": "How do you say “21”?",
+      "explanation": "dwadzieścia jeden = 21."
+    },
+    "ex_9_5_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "42"
+        },
+        {
+          "right": "58"
+        },
+        {
+          "right": "73"
+        },
+        {
+          "right": "99"
+        }
+      ],
+      "explanation": "Correct matches: czterdzieści dwa = 42; pięćdziesiąt osiem = 58; siedemdziesiąt trzy = 73; dziewięćdziesiąt dziewięć = 99."
+    },
+    "ex_9_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To kosztuje dwadzieścia jeden złotych. = It costs twenty-one zlotys."
+    }
+  }
+}

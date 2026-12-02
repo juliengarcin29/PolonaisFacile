@@ -1,1 +1,546 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_8_1": {
+      "title": "Breakfast",
+      "description": "Ordering or talking about breakfast."
+    },
+    "lesson_8_2": {
+      "title": "Polish dishes",
+      "description": "Recognising and ordering the typical dishes."
+    },
+    "lesson_8_3": {
+      "title": "Basic foods",
+      "description": "Naming basic foods and saying what you eat."
+    },
+    "lesson_8_4": {
+      "title": "Fruit and vegetables",
+      "description": "Naming common fruit and vegetables."
+    },
+    "lesson_8_5": {
+      "title": "Tastes",
+      "description": "Describing the taste of a food."
+    },
+    "lesson_8_6": {
+      "title": "Shopping for food",
+      "description": "Buying everyday products in quantities."
+    }
+  },
+  "vocab": {
+    "v_8_1_01": {
+      "back": "butter",
+      "exampleFr": "I'd like some butter."
+    },
+    "v_8_1_02": {
+      "back": "yoghurt",
+      "exampleFr": "I'd like a yoghurt."
+    },
+    "v_8_1_03": {
+      "back": "honey",
+      "exampleFr": "A tea with honey."
+    },
+    "v_8_1_04": {
+      "back": "lemon",
+      "exampleFr": "A tea with lemon, please.",
+      "endingNote": "“z” (with) + instrumental\ncytryna → cytryn{ą}"
+    },
+    "v_8_1_05": {
+      "back": "sandwich",
+      "exampleFr": "I'd like a sandwich.",
+      "endingNote": "What you order: the accusative\nkanapka → kanapk{ę}"
+    },
+    "v_8_1_06": {
+      "back": "scrambled eggs",
+      "exampleFr": "I'd like some scrambled eggs.",
+      "endingNote": "What you order: the accusative\njajecznica → jajecznic{ę}"
+    },
+    "v_8_1_07": {
+      "back": "cake",
+      "exampleFr": "I'd like a coffee and a cake."
+    },
+    "v_8_1_08": {
+      "back": "Polish cheesecake",
+      "exampleFr": "I'd like a coffee and a cheesecake."
+    },
+    "v_8_2_01": {
+      "back": "Polish dumplings",
+      "exampleFr": "I'd like some pierogi."
+    },
+    "v_8_2_02": {
+      "back": "bigos (braised cabbage stew)",
+      "exampleFr": "Is there any bigos?"
+    },
+    "v_8_2_03": {
+      "back": "sour rye soup",
+      "exampleFr": "I'd like a żurek."
+    },
+    "v_8_2_04": {
+      "back": "beetroot soup",
+      "exampleFr": "I'd like a barszcz."
+    },
+    "v_8_2_05": {
+      "back": "breaded pork cutlet",
+      "exampleFr": "I'd like a breaded pork cutlet."
+    },
+    "v_8_2_06": {
+      "back": "potatoes",
+      "exampleFr": "I'm eating potatoes."
+    },
+    "v_8_2_07": {
+      "back": "sausage",
+      "exampleFr": "I'd like a sausage.",
+      "endingNote": "What you order: the accusative\nkiełbasa → kiełbas{ę}"
+    },
+    "v_8_2_08": {
+      "back": "fish",
+      "exampleFr": "I'm eating fish and potatoes.",
+      "endingNote": "What you eat: the accusative\nryba → ryb{ę}"
+    },
+    "v_8_3_01": {
+      "back": "meat",
+      "exampleFr": "Is there any meat?"
+    },
+    "v_8_3_02": {
+      "back": "chicken",
+      "exampleFr": "I'd like some chicken.",
+      "endingNote": "What you order: the accusative (-a for an animate masculine)\nkurczak → kurczak{a}"
+    },
+    "v_8_3_03": {
+      "back": "rice",
+      "exampleFr": "I'm eating rice."
+    },
+    "v_8_3_04": {
+      "back": "pasta",
+      "exampleFr": "Is there any pasta?"
+    },
+    "v_8_3_05": {
+      "back": "salt",
+      "exampleFr": "I'd like some salt."
+    },
+    "v_8_3_06": {
+      "back": "pepper",
+      "exampleFr": "I'd like some pepper."
+    },
+    "v_8_3_07": {
+      "back": "vegetarian",
+      "exampleFr": "I'm a vegetarian.",
+      "endingNote": "After “to be” + job or status: the instrumental\nwegetarianka → wegetariank{ą}"
+    },
+    "v_8_4_01": {
+      "back": "fruit",
+      "exampleFr": "I'm eating fruit."
+    },
+    "v_8_4_02": {
+      "back": "vegetables",
+      "exampleFr": "I'm eating vegetables."
+    },
+    "v_8_4_03": {
+      "back": "strawberry",
+      "exampleFr": "Are there any strawberries?",
+      "endingNote": "In the plural: the ending changes\ntruskawka → truskawk{i}"
+    },
+    "v_8_4_04": {
+      "back": "banana",
+      "exampleFr": "Is there a banana?"
+    },
+    "v_8_4_05": {
+      "back": "tomato",
+      "exampleFr": "I'd like a tomato."
+    },
+    "v_8_4_06": {
+      "back": "cucumber",
+      "exampleFr": "I'd like a cucumber."
+    },
+    "v_8_4_07": {
+      "back": "carrot",
+      "exampleFr": "I'd like a carrot.",
+      "endingNote": "What you order: the accusative\nmarchewka → marchewk{ę}"
+    },
+    "v_8_4_08": {
+      "back": "onion",
+      "exampleFr": "I'd like an onion.",
+      "endingNote": "What you order: the accusative\ncebula → cebul{ę}"
+    },
+    "v_8_5_01": {
+      "back": "sweet",
+      "exampleFr": "It's very sweet.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\nsłodki → słodki{e}"
+    },
+    "v_8_5_02": {
+      "back": "salty",
+      "exampleFr": "It's salty.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\nsłony → słon{e}"
+    },
+    "v_8_5_03": {
+      "back": "sour",
+      "exampleFr": "It's sour.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\nkwaśny → kwaśn{e}"
+    },
+    "v_8_5_04": {
+      "back": "spicy, hot",
+      "exampleFr": "It's spicy.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\nostry → ostr{e}"
+    },
+    "v_8_5_05": {
+      "back": "delicious",
+      "exampleFr": "It's delicious!",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\npyszny → pyszn{e}"
+    },
+    "v_8_5_06": {
+      "back": "fresh",
+      "exampleFr": "It's fresh.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\nświeży → śwież{e}"
+    },
+    "v_8_5_07": {
+      "back": "bitter",
+      "exampleFr": "The coffee is bitter.",
+      "endingNote": "The adjective agrees with the noun (kawa: feminine)\ngorzki → gorzk{a}"
+    },
+    "v_8_6_01": {
+      "back": "bread roll",
+      "exampleFr": "I'd like two bread rolls.",
+      "endingNote": "After 2, 3, 4: the plural\nbułka → bułk{i}"
+    },
+    "v_8_6_02": {
+      "back": "cheese",
+      "exampleFr": "I'd like some cheese."
+    },
+    "v_8_6_03": {
+      "back": "ham",
+      "exampleFr": "I'd like some ham.",
+      "endingNote": "What you order: the accusative\nszynka → szynk{ę}"
+    },
+    "v_8_6_04": {
+      "back": "egg",
+      "exampleFr": "I'd like ten eggs.",
+      "endingNote": "After 5 and above: the genitive plural\njajko → jaj{ek}"
+    },
+    "v_8_6_05": {
+      "back": "kilo",
+      "exampleFr": "I'd like a kilo."
+    },
+    "v_8_6_06": {
+      "back": "apple",
+      "exampleFr": "I'd like a kilo of apples.",
+      "endingNote": "After a quantity: the genitive plural\njabłko → jabł{ek}"
+    },
+    "v_8_6_07": {
+      "back": "bottle",
+      "exampleFr": "I'd like a bottle of water.",
+      "endingNote": "What you order: the accusative\nbutelka → butelk{ę}"
+    }
+  },
+  "exercises": {
+    "ex_8_1_01": {
+      "question": "What does “ciasto” mean?",
+      "options": [
+        "Polish cheesecake",
+        "cake",
+        "yoghurt"
+      ],
+      "explanation": "ciasto = cake."
+    },
+    "ex_8_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "yoghurt"
+        },
+        {
+          "right": "lemon"
+        },
+        {
+          "right": "sandwich"
+        },
+        {
+          "right": "scrambled eggs"
+        }
+      ],
+      "explanation": "Correct matches: jogurt = yoghurt; cytryna = lemon; kanapka = sandwich; jajecznica = scrambled eggs."
+    },
+    "ex_8_1_03": {
+      "question": "Put in order: “A tea with honey.”",
+      "explanation": "Herbata z miodem. = A tea with honey."
+    },
+    "ex_8_1_04": {
+      "question": "Complete: Poproszę ___. (“I'd like some butter.”)",
+      "explanation": "masło = butter."
+    },
+    "ex_8_1_05": {
+      "question": "How do you say “Polish cheesecake”?",
+      "explanation": "sernik = Polish cheesecake."
+    },
+    "ex_8_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Poproszę kawę i ciasto. = I'd like a coffee and a cake."
+    },
+    "ex_8_2_01": {
+      "question": "What does “żurek” mean?",
+      "options": [
+        "potatoes",
+        "sour rye soup",
+        "beetroot soup"
+      ],
+      "explanation": "żurek = sour rye soup."
+    },
+    "ex_8_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Polish dumplings"
+        },
+        {
+          "right": "sour rye soup"
+        },
+        {
+          "right": "beetroot soup"
+        },
+        {
+          "right": "potatoes"
+        }
+      ],
+      "explanation": "Correct matches: pierogi = Polish dumplings; żurek = sour rye soup; barszcz = beetroot soup; ziemniaki = potatoes."
+    },
+    "ex_8_2_03": {
+      "question": "Put in order: “I'd like a breaded pork cutlet.”",
+      "explanation": "Poproszę kotlet schabowy. = I'd like a breaded pork cutlet."
+    },
+    "ex_8_2_04": {
+      "question": "Complete: Poproszę ___. (“I'd like some pierogi.”)",
+      "explanation": "pierogi = Polish dumplings."
+    },
+    "ex_8_2_05": {
+      "question": "How do you say “beetroot soup”?",
+      "explanation": "barszcz = beetroot soup."
+    },
+    "ex_8_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Czy jest bigos? = Is there any bigos?"
+    },
+    "ex_8_3_01": {
+      "question": "What does “ryż” mean?",
+      "options": [
+        "pepper",
+        "rice",
+        "pasta"
+      ],
+      "explanation": "ryż = rice."
+    },
+    "ex_8_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "meat"
+        },
+        {
+          "right": "chicken"
+        },
+        {
+          "right": "rice"
+        },
+        {
+          "right": "salt"
+        }
+      ],
+      "explanation": "Correct matches: mięso = meat; kurczak = chicken; ryż = rice; sól = salt."
+    },
+    "ex_8_3_03": {
+      "question": "Complete: Jem ___. (“I'm eating rice.”)",
+      "explanation": "ryż = rice."
+    },
+    "ex_8_3_04": {
+      "question": "Put in order: “Is there any pasta?”",
+      "explanation": "Czy jest makaron? = Is there any pasta?"
+    },
+    "ex_8_3_05": {
+      "question": "How do you say “pasta”?",
+      "explanation": "makaron = pasta."
+    },
+    "ex_8_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "mięso"
+        },
+        {
+          "right": "kurczak"
+        },
+        {
+          "right": "pieprz"
+        },
+        {
+          "right": "wegetarianin / wegetarianka"
+        }
+      ],
+      "explanation": "Correct matches: 🥩 = mięso; 🍗 = kurczak; 🌶️ = pieprz; 🥗 = wegetarianin / wegetarianka."
+    },
+    "ex_8_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Czy jest mięso? = Is there any meat?"
+    },
+    "ex_8_4_01": {
+      "question": "What does “warzywa” mean?",
+      "options": [
+        "strawberry",
+        "vegetables",
+        "tomato"
+      ],
+      "explanation": "warzywa = vegetables."
+    },
+    "ex_8_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "fruit"
+        },
+        {
+          "right": "vegetables"
+        },
+        {
+          "right": "tomato"
+        },
+        {
+          "right": "cucumber"
+        }
+      ],
+      "explanation": "Correct matches: owoce = fruit; warzywa = vegetables; pomidor = tomato; ogórek = cucumber."
+    },
+    "ex_8_4_03": {
+      "question": "Put in order: “Is there a banana?”",
+      "explanation": "Czy jest banan? = Is there a banana?"
+    },
+    "ex_8_4_04": {
+      "question": "Complete: Jem ___. (“I'm eating fruit.”)",
+      "explanation": "owoce = fruit."
+    },
+    "ex_8_4_05": {
+      "question": "How do you say “tomato”?",
+      "explanation": "pomidor = tomato."
+    },
+    "ex_8_4_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Czy są truskawki? = Are there any strawberries?"
+    },
+    "ex_8_5_01": {
+      "question": "What does “słodki” mean?",
+      "options": [
+        "salty",
+        "sweet",
+        "spicy, hot"
+      ],
+      "explanation": "słodki = sweet."
+    },
+    "ex_8_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "sweet"
+        },
+        {
+          "right": "salty"
+        },
+        {
+          "right": "sour"
+        },
+        {
+          "right": "fresh"
+        }
+      ],
+      "explanation": "Correct matches: słodki = sweet; słony = salty; kwaśny = sour; świeży = fresh."
+    },
+    "ex_8_5_03": {
+      "question": "Complete: To jest ___! (“It's delicious!”)",
+      "explanation": "pyszny = delicious. In “To jest pyszne!”, the form is “pyszne”."
+    },
+    "ex_8_5_04": {
+      "question": "Put in order: “It's salty.”",
+      "explanation": "To jest słone. = It's salty."
+    },
+    "ex_8_5_05": {
+      "question": "How do you say “salty”?",
+      "explanation": "słony = salty."
+    },
+    "ex_8_5_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "ostry"
+        },
+        {
+          "right": "pyszny"
+        },
+        {
+          "right": "świeży"
+        },
+        {
+          "right": "gorzki"
+        }
+      ],
+      "explanation": "Correct matches: 🌶️ = ostry; 😋 = pyszny; 🌿 = świeży; ☕ = gorzki."
+    },
+    "ex_8_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To jest bardzo słodkie. = It's very sweet."
+    },
+    "ex_8_6_01": {
+      "question": "What does “ser” mean?",
+      "options": [
+        "ham",
+        "cheese",
+        "kilo"
+      ],
+      "explanation": "ser = cheese."
+    },
+    "ex_8_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "bread roll"
+        },
+        {
+          "right": "cheese"
+        },
+        {
+          "right": "ham"
+        },
+        {
+          "right": "egg"
+        }
+      ],
+      "explanation": "Correct matches: bułka = bread roll; ser = cheese; szynka = ham; jajko = egg."
+    },
+    "ex_8_6_03": {
+      "question": "Complete: Poproszę ___. (“I'd like some cheese.”)",
+      "explanation": "ser = cheese."
+    },
+    "ex_8_6_04": {
+      "question": "Put in order: “I'd like a kilo.”",
+      "explanation": "Poproszę jedno kilo. = I'd like a kilo."
+    },
+    "ex_8_6_05": {
+      "question": "How do you say “ham”?",
+      "explanation": "szynka = ham."
+    },
+    "ex_8_6_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "bułka"
+        },
+        {
+          "right": "kilo"
+        },
+        {
+          "right": "jabłko"
+        },
+        {
+          "right": "butelka"
+        }
+      ],
+      "explanation": "Correct matches: 🥐 = bułka; ⚖️ = kilo; 🍎 = jabłko; 🍾 = butelka."
+    },
+    "ex_8_6_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Poproszę dziesięć jajek. = I'd like ten eggs."
+    }
+  }
+}

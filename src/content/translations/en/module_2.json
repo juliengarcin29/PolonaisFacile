@@ -1,655 +1,655 @@
 {
-    "lessons": {
-      "lesson_2_1": {
-        "title": "Greetings",
-        "description": "Saying hello and goodbye. Dzień dobry is polite and works all day. Cześć is informal and also means goodbye."
-      },
-      "lesson_2_2": {
-        "title": "Thanking, apologizing, politeness",
-        "description": "Be polite from the very first minute."
-      },
-      "lesson_2_3": {
-        "title": "Introducing yourself",
-        "description": "Giving your first name and asking for the other person's. Mam na imię… (first name) is the simplest form; Nazywam się… is used with a full name and is more formal."
-      },
-      "lesson_2_4": {
-        "title": "Where I'm from, where I live",
-        "description": "Saying your country, city and nationality. The form changes in the sentence: Francuz → Jestem Francuzem."
-      },
-      "lesson_2_5": {
-        "title": "To be: jestem, jesteś, jest…",
-        "description": "The forms of the verb “to be”. Polish often drops the pronoun (Jestem… is enough); we keep on / ona / oni for the third person."
-      },
-      "lesson_2_6": {
-        "title": "Yes, no, I understand",
-        "description": "Getting by when you don't understand: understanding, asking someone to repeat, asking what a word means."
-      },
-      "lesson_2_7": {
-        "title": "Asking how someone is",
-        "description": "Asking and answering how things are. Each expression is learned as a whole (no separate example sentence)."
-      }
+  "lessons": {
+    "lesson_2_1": {
+      "title": "Greetings",
+      "description": "Saying hello and goodbye. Dzień dobry is polite and works all day. Cześć is informal and also means goodbye."
     },
-    "vocab": {
-      "v_2_1_01": {
-        "back": "Hello (formal)",
-        "exampleFr": "Hello, Ms Anna.",
-        "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
-      },
-      "v_2_1_02": {
-        "back": "Hi",
-        "exampleFr": "Hi, Kasia!",
-        "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
-      },
-      "v_2_1_03": {
-        "back": "Good evening",
-        "exampleFr": "Good evening, Mr Piotr.",
-        "endingNote": "Addressing someone: the vocative\npan → pan{ie} · Piotr → Piotrz{e}"
-      },
-      "v_2_1_04": {
-        "back": "Goodbye",
-        "exampleFr": "Goodbye, Ms Anna.",
-        "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
-      },
-      "v_2_1_05": {
-        "back": "See you later",
-        "exampleFr": "Bye, see you later!"
-      },
-      "v_2_1_06": {
-        "back": "See you soon",
-        "exampleFr": "See you soon, Kasia!",
-        "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
-      },
-      "v_2_1_07": {
-        "back": "Good night",
-        "exampleFr": "Good night, Kasia!",
-        "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
-      },
-      "v_2_2_01": {
-        "back": "Thank you",
-        "exampleFr": "Thank you, Ms Anna.",
-        "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
-      },
-      "v_2_2_02": {
-        "back": "very, a lot",
-        "exampleFr": "Thank you very much!"
-      },
-      "v_2_2_03": {
-        "back": "Please / Here you are",
-        "exampleFr": "You're welcome. / Here you are."
-      },
-      "v_2_2_04": {
-        "back": "Sorry, excuse me",
-        "exampleFr": "Excuse me, Mr Piotr.",
-        "endingNote": "Addressing someone: the vocative\npan → pan{ie} · Piotr → Piotrz{e}"
-      },
-      "v_2_2_05": {
-        "back": "Don't mention it",
-        "exampleFr": "Thank you! — Don't mention it."
-      },
-      "v_2_2_06": {
-        "back": "It's okay",
-        "exampleFr": "Sorry! — It's okay."
-      },
-      "v_2_2_07": {
-        "back": "I'm sorry",
-        "exampleFr": "I'm sorry, Mr Piotr.",
-        "endingNote": "The dative: “to me”\nja → {mi} · Przykro mi = “sad to me”"
-      },
-      "v_2_3_01": {
-        "back": "I am",
-        "exampleFr": "I'm Marc."
-      },
-      "v_2_3_02": {
-        "back": "My name is… (first name)",
-        "exampleFr": "My name is Marc."
-      },
-      "v_2_3_03": {
-        "back": "What's your name?",
-        "exampleFr": "Hi! What's your name?"
-      },
-      "v_2_3_04": {
-        "back": "Nice to meet you",
-        "exampleFr": "Hi, I'm Marc. Nice to meet you!",
-        "endingNote": "The dative: “to me”\nja → {mi} · Miło mi = “pleasant to me”"
-      },
-      "v_2_3_05": {
-        "back": "And you? (informal)",
-        "exampleFr": "I'm Marc. And you?"
-      },
-      "v_2_3_06": {
-        "back": "And you? (formal)",
-        "exampleFr": "I'm Marc. And you?"
-      },
-      "v_2_3_07": {
-        "back": "My name is… (full name)",
-        "exampleFr": "My name is Marc Dupont."
-      },
-      "v_2_4_01": {
-        "back": "Where are you from?",
-        "exampleFr": "Hi! Where are you from?"
-      },
-      "v_2_4_02": {
-        "back": "I'm from…",
-        "exampleFr": "I'm from Paris."
-      },
-      "v_2_4_03": {
-        "back": "France",
-        "exampleFr": "I'm from France.",
-        "endingNote": "Origin: z + genitive\nFrancja → Francj{i}"
-      },
-      "v_2_4_04": {
-        "back": "Poland",
-        "exampleFr": "Are you from Poland?",
-        "endingNote": "Origin: z + genitive\nPolska → Polsk{i}"
-      },
-      "v_2_4_05": {
-        "back": "I live in…",
-        "exampleFr": "I live in Krakow."
-      },
-      "v_2_4_06": {
-        "back": "Where do you live?",
-        "exampleFr": "Where do you live? — I live in Paris.",
-        "endingNote": "The ending shows the person\nmieszkasz (you) → mieszka{m} (I)"
-      },
-      "v_2_4_07": {
-        "back": "Frenchman / Frenchwoman",
-        "exampleFr": "I'm a Frenchman.",
-        "endingNote": "After “to be” + nationality: the instrumental\nFrancuz → Francuz{em} · Francuzka → Francuzk{ą}"
-      },
-      "v_2_5_01": {
-        "back": "This is…",
-        "exampleFr": "This is Kasia."
-      },
-      "v_2_5_02": {
-        "back": "I am",
-        "exampleFr": "I'm in Krakow."
-      },
-      "v_2_5_03": {
-        "back": "you are (singular)",
-        "exampleFr": "Are you from Poland?"
-      },
-      "v_2_5_04": {
-        "back": "he is",
-        "exampleFr": "He is from France."
-      },
-      "v_2_5_05": {
-        "back": "she is",
-        "exampleFr": "She is from Poland."
-      },
-      "v_2_5_06": {
-        "back": "we are",
-        "exampleFr": "We are in Paris."
-      },
-      "v_2_5_07": {
-        "back": "you are (plural)",
-        "exampleFr": "You (plural) are from Warsaw."
-      },
-      "v_2_5_08": {
-        "back": "they are",
-        "exampleFr": "They are from France."
-      },
-      "v_2_6_01": {
-        "back": "yes",
-        "exampleFr": "Yes, thank you."
-      },
-      "v_2_6_02": {
-        "back": "no",
-        "exampleFr": "No, thank you."
-      },
-      "v_2_6_03": {
-        "back": "I understand",
-        "exampleFr": "Yes, I understand."
-      },
-      "v_2_6_04": {
-        "back": "I don't understand",
-        "exampleFr": "Sorry, I don't understand."
-      },
-      "v_2_6_05": {
-        "back": "Please repeat",
-        "exampleFr": "Sorry, please repeat."
-      },
-      "v_2_6_06": {
-        "back": "Please speak more slowly",
-        "exampleFr": "Excuse me, please speak more slowly."
-      },
-      "v_2_6_07": {
-        "back": "What does that mean?",
-        "exampleFr": "Excuse me, what does that mean?"
-      },
-      "v_2_6_08": {
-        "back": "I speak a little Polish",
-        "exampleFr": "I speak a little Polish."
-      },
-      "v_2_7_01": {
-        "back": "How are you?"
-      },
-      "v_2_7_02": {
-        "back": "What's up?"
-      },
-      "v_2_7_03": {
-        "back": "Fine, thank you"
-      },
-      "v_2_7_04": {
-        "back": "Not bad"
-      },
-      "v_2_7_05": {
-        "back": "So-so"
-      },
-      "v_2_7_06": {
-        "back": "Is everything okay?"
-      },
-      "v_2_7_07": {
-        "back": "And you, how are you? (formal)"
-      },
-      "v_2_7_08": {
-        "back": "Nothing new"
-      }
+    "lesson_2_2": {
+      "title": "Thanking, apologising, politeness",
+      "description": "Be polite from the very first minute."
     },
-    "exercises": {
-      "ex_2_1_01": {
-        "question": "What does “Dobranoc” mean?",
-        "options": [
-          "Hello (formal)",
-          "Good night",
-          "Good evening"
-        ],
-        "explanation": "Dobranoc = Good night. Said in the evening, before going to bed."
-      },
-      "ex_2_1_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "Hello (formal)"
-          },
-          {
-            "right": "Hi"
-          },
-          {
-            "right": "Goodbye"
-          },
-          {
-            "right": "Good night"
-          }
-        ],
-        "explanation": "Dzień dobry is polite (all day). Cześć is informal (friends, family)."
-      },
-      "ex_2_1_03": {
-        "question": "Complete: ___, Kasiu! (“Hi, Kasia!”)",
-        "explanation": "Cześć = Hi. Informal: with friends or family."
-      },
-      "ex_2_1_04": {
-        "question": "Put in order: “Good evening, Mr Piotr.”",
-        "explanation": "Dobry wieczór = Good evening; “panie Piotrze” = Mr Piotr."
-      },
-      "ex_2_1_05": {
-        "question": "How do you say “Hello (formal)”?",
-        "explanation": "Dzień dobry = Hello (formal). Polite and works all day."
-      },
-      "ex_2_1_06": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "Good evening"
-          },
-          {
-            "right": "Goodbye"
-          },
-          {
-            "right": "See you later"
-          },
-          {
-            "right": "See you soon"
-          }
-        ],
-        "explanation": "Na razie = See you later (informal). Do zobaczenia = See you soon."
-      },
-      "ex_2_1_07": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Dzień dobry, pani Anno. = Hello, Ms Anna."
-      },
-      "ex_2_2_01": {
-        "question": "What does “Dziękuję” mean?",
-        "options": [
-          "Sorry, excuse me",
-          "Thank you",
-          "very, a lot"
-        ],
-        "explanation": "Dziękuję = Thank you."
-      },
-      "ex_2_2_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "Thank you"
-          },
-          {
-            "right": "very, a lot"
-          },
-          {
-            "right": "Please / Here you are"
-          },
-          {
-            "right": "Sorry, excuse me"
-          }
-        ],
-        "explanation": "Correct matches: Dziękuję = Thank you; bardzo = very, a lot; Proszę = Please / Here you are; Przepraszam = Sorry, excuse me."
-      },
-      "ex_2_2_03": {
-        "question": "Complete: Dziękuję ___! (“Thank you very much!”)",
-        "explanation": "bardzo = very, a lot."
-      },
-      "ex_2_2_04": {
-        "question": "Put in order: “Excuse me, Mr Piotr.”",
-        "explanation": "Przepraszam, panie Piotrze. = Excuse me, Mr Piotr."
-      },
-      "ex_2_2_05": {
-        "question": "How do you say “very, a lot”?",
-        "explanation": "bardzo = very, a lot."
-      },
-      "ex_2_2_06": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "Please / Here you are"
-          },
-          {
-            "right": "Don't mention it"
-          },
-          {
-            "right": "It's okay"
-          },
-          {
-            "right": "I'm sorry"
-          }
-        ],
-        "explanation": "Correct matches: Proszę = Please / Here you are; Nie ma za co = Don't mention it; Nic nie szkodzi = It's okay; Przykro mi = I'm sorry."
-      },
-      "ex_2_2_07": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Dziękuję, pani Anno. = Thank you, Ms Anna."
-      },
-      "ex_2_3_01": {
-        "question": "What does “Nazywam się…” mean?",
-        "options": [
-          "What's your name?",
-          "My name is… (full name)",
-          "I am"
-        ],
-        "explanation": "Nazywam się… = My name is… (full name)"
-      },
-      "ex_2_3_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "I am"
-          },
-          {
-            "right": "My name is… (first name)"
-          },
-          {
-            "right": "What's your name?"
-          },
-          {
-            "right": "And you? (informal)"
-          }
-        ],
-        "explanation": "Correct matches: Jestem = I am; Mam na imię… = My name is… (first name); Jak masz na imię? = What's your name?; A ty? = And you? (informal)."
-      },
-      "ex_2_3_03": {
-        "question": "How do you say “My name is… (first name)”?",
-        "explanation": "Mam na imię… = My name is… (first name)"
-      },
-      "ex_2_3_04": {
-        "question": "Put in order: “Hi! What's your name?”",
-        "explanation": "Cześć! Jak masz na imię? = Hi! What's your name?"
-      },
-      "ex_2_3_05": {
-        "question": "How do you say “I am”?",
-        "explanation": "Jestem = I am."
-      },
-      "ex_2_3_06": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "I am"
-          },
-          {
-            "right": "Nice to meet you"
-          },
-          {
-            "right": "And you? (informal)"
-          },
-          {
-            "right": "And you? (formal)"
-          }
-        ],
-        "explanation": "Correct matches: Jestem = I am; Miło mi = Nice to meet you; A ty? = And you? (informal); A pan? / A pani? = And you? (formal)."
-      },
-      "ex_2_3_07": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Mam na imię Marc. = My name is Marc."
-      },
-      "ex_2_4_01": {
-        "question": "What does “Francuz / Francuzka” mean?",
-        "options": [
-          "Where are you from?",
-          "Frenchman / Frenchwoman",
-          "France"
-        ],
-        "explanation": "Francuz / Francuzka = Frenchman / Frenchwoman."
-      },
-      "ex_2_4_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "Where are you from?"
-          },
-          {
-            "right": "I'm from…"
-          },
-          {
-            "right": "I live in…"
-          },
-          {
-            "right": "Where do you live?"
-          }
-        ],
-        "explanation": "Correct matches: Skąd jesteś? = Where are you from?; Jestem z… = I'm from…; Mieszkam w… = I live in…; Gdzie mieszkasz? = Where do you live?"
-      },
-      "ex_2_4_03": {
-        "question": "Complete: Jestem z ___. (“I'm from France.”)",
-        "explanation": "Francja = France. In “Jestem z Francji.”, the form is “Francji”."
-      },
-      "ex_2_4_04": {
-        "question": "Put in order: “I'm from Paris.”",
-        "explanation": "Jestem z Paryża. = I'm from Paris."
-      },
-      "ex_2_4_05": {
-        "question": "How do you say “Where are you from?”?",
-        "explanation": "Skąd jesteś? = Where are you from?"
-      },
-      "ex_2_4_06": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "France"
-          },
-          {
-            "right": "Poland"
-          },
-          {
-            "right": "I live in…"
-          },
-          {
-            "right": "Where do you live?"
-          }
-        ],
-        "explanation": "Correct matches: Francja = France; Polska = Poland; Mieszkam w… = I live in…; Gdzie mieszkasz? = Where do you live?"
-      },
-      "ex_2_4_07": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Cześć! Skąd jesteś? = Hi! Where are you from?"
-      },
-      "ex_2_5_01": {
-        "question": "What does “jestem” mean?",
-        "options": [
-          "she is",
-          "I am",
-          "you are (singular)"
-        ],
-        "explanation": "jestem = I am."
-      },
-      "ex_2_5_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "This is…"
-          },
-          {
-            "right": "I am"
-          },
-          {
-            "right": "you are (singular)"
-          },
-          {
-            "right": "he is"
-          }
-        ],
-        "explanation": "Correct matches: To jest… = This is…; jestem = I am; jesteś = you are (singular); on jest = he is."
-      },
-      "ex_2_5_03": {
-        "question": "Complete: ___ z Polski? (“Are you from Poland?”)",
-        "explanation": "jesteś = you are (singular)"
-      },
-      "ex_2_5_04": {
-        "question": "Put in order: “I'm in Krakow.”",
-        "explanation": "Jestem w Krakowie. = I'm in Krakow."
-      },
-      "ex_2_5_05": {
-        "question": "How do you say “you are (singular)”?",
-        "explanation": "jesteś = you are (singular)"
-      },
-      "ex_2_5_06": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "you are (plural)"
-          },
-          {
-            "right": "she is"
-          },
-          {
-            "right": "we are"
-          },
-          {
-            "right": "they are"
-          }
-        ],
-        "explanation": "Correct matches: jesteście = you are (plural); ona jest = she is; jesteśmy = we are; oni są = they are."
-      },
-      "ex_2_5_07": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "To jest Kasia. = This is Kasia."
-      },
-      "ex_2_6_01": {
-        "question": "What does “tak” mean?",
-        "options": [
-          "I don't understand",
-          "yes",
-          "no"
-        ],
-        "explanation": "tak = yes."
-      },
-      "ex_2_6_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "yes"
-          },
-          {
-            "right": "no"
-          },
-          {
-            "right": "Please speak more slowly"
-          },
-          {
-            "right": "What does that mean?"
-          }
-        ],
-        "explanation": "Correct matches: tak = yes; nie = no; Proszę mówić wolniej = Please speak more slowly; Co to znaczy? = What does that mean?"
-      },
-      "ex_2_6_03": {
-        "question": "Put in order: “Sorry, please repeat.”",
-        "explanation": "Przepraszam, proszę powtórzyć. = Sorry, please repeat."
-      },
-      "ex_2_6_04": {
-        "question": "Complete: Tak, ___. (“Yes, I understand.”)",
-        "explanation": "Rozumiem = I understand."
-      },
-      "ex_2_6_05": {
-        "question": "How do you say “no”?",
-        "explanation": "nie = no."
-      },
-      "ex_2_6_06": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Przepraszam, nie rozumiem. = Sorry, I don't understand."
-      },
-      "ex_2_7_01": {
-        "question": "What does “Co słychać?” mean?",
-        "options": [
-          "Fine, thank you",
-          "What's up?",
-          "So-so"
-        ],
-        "explanation": "Co słychać? = What's up?"
-      },
-      "ex_2_7_02": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "How are you?"
-          },
-          {
-            "right": "What's up?"
-          },
-          {
-            "right": "Fine, thank you"
-          },
-          {
-            "right": "Not bad"
-          }
-        ],
-        "explanation": "Correct matches: Jak się masz? = How are you?; Co słychać? = What's up?; Dobrze, dziękuję = Fine, thank you; Nieźle = Not bad."
-      },
-      "ex_2_7_03": {
-        "question": "Put in order: “Is everything okay?”",
-        "explanation": "Wszystko w porządku? = Is everything okay?"
-      },
-      "ex_2_7_04": {
-        "question": "Match each Polish word with its translation.",
-        "pairs": [
-          {
-            "right": "How are you?"
-          },
-          {
-            "right": "So-so"
-          },
-          {
-            "right": "And you, how are you? (formal)"
-          },
-          {
-            "right": "Nothing new"
-          }
-        ],
-        "explanation": "Correct matches: Jak się masz? = How are you?; Tak sobie = So-so; A u pana? / A u pani? = And you, how are you? (formal); Nic nowego = Nothing new."
-      },
-      "ex_2_7_05": {
-        "question": "How do you say “Fine, thank you”?",
-        "explanation": "Dobrze, dziękuję = Fine, thank you."
-      },
-      "ex_2_7_06": {
-        "question": "Listen to the sentence, then put the words in order.",
-        "explanation": "Jak się masz? = How are you?"
-      }
+    "lesson_2_3": {
+      "title": "Introducing yourself",
+      "description": "Giving your first name and asking for the other person's. Mam na imię… (first name) is the simplest form; Nazywam się… is used with a full name and is more formal."
+    },
+    "lesson_2_4": {
+      "title": "Where I'm from, where I live",
+      "description": "Saying your country, city and nationality. The form changes in the sentence: Francuz → Jestem Francuzem."
+    },
+    "lesson_2_5": {
+      "title": "To be: jestem, jesteś, jest…",
+      "description": "The forms of the verb “to be”. Polish often drops the pronoun (Jestem… is enough); we keep on / ona / oni for the third person."
+    },
+    "lesson_2_6": {
+      "title": "Yes, no, I understand",
+      "description": "Getting by when you don't understand: understanding, asking someone to repeat, asking what a word means."
+    },
+    "lesson_2_7": {
+      "title": "Asking how someone is",
+      "description": "Asking and answering how things are. Each expression is learned as a whole (no separate example sentence)."
+    }
+  },
+  "vocab": {
+    "v_2_1_01": {
+      "back": "Hello (formal)",
+      "exampleFr": "Hello, Ms Anna.",
+      "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
+    },
+    "v_2_1_02": {
+      "back": "Hi",
+      "exampleFr": "Hi, Kasia!",
+      "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
+    },
+    "v_2_1_03": {
+      "back": "Good evening",
+      "exampleFr": "Good evening, Mr Piotr.",
+      "endingNote": "Addressing someone: the vocative\npan → pan{ie} · Piotr → Piotrz{e}"
+    },
+    "v_2_1_04": {
+      "back": "Goodbye",
+      "exampleFr": "Goodbye, Ms Anna.",
+      "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
+    },
+    "v_2_1_05": {
+      "back": "See you later",
+      "exampleFr": "Bye, see you later!"
+    },
+    "v_2_1_06": {
+      "back": "See you soon",
+      "exampleFr": "See you soon, Kasia!",
+      "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
+    },
+    "v_2_1_07": {
+      "back": "Good night",
+      "exampleFr": "Good night, Kasia!",
+      "endingNote": "Addressing someone: the vocative\nKasia → Kasi{u}"
+    },
+    "v_2_2_01": {
+      "back": "Thank you",
+      "exampleFr": "Thank you, Ms Anna.",
+      "endingNote": "Addressing someone: the vocative\nAnna → Ann{o}"
+    },
+    "v_2_2_02": {
+      "back": "very, a lot",
+      "exampleFr": "Thank you very much!"
+    },
+    "v_2_2_03": {
+      "back": "Please / Here you are",
+      "exampleFr": "You're welcome. / Here you are."
+    },
+    "v_2_2_04": {
+      "back": "Sorry, excuse me",
+      "exampleFr": "Excuse me, Mr Piotr.",
+      "endingNote": "Addressing someone: the vocative\npan → pan{ie} · Piotr → Piotrz{e}"
+    },
+    "v_2_2_05": {
+      "back": "Don't mention it",
+      "exampleFr": "Thank you! — Don't mention it."
+    },
+    "v_2_2_06": {
+      "back": "It's okay",
+      "exampleFr": "Sorry! — It's okay."
+    },
+    "v_2_2_07": {
+      "back": "I'm sorry",
+      "exampleFr": "I'm sorry, Mr Piotr.",
+      "endingNote": "The dative: “to me”\nja → {mi} · Przykro mi = “sad to me”"
+    },
+    "v_2_3_01": {
+      "back": "I am",
+      "exampleFr": "I'm Marc."
+    },
+    "v_2_3_02": {
+      "back": "My name is… (first name)",
+      "exampleFr": "My name is Marc."
+    },
+    "v_2_3_03": {
+      "back": "What's your name?",
+      "exampleFr": "Hi! What's your name?"
+    },
+    "v_2_3_04": {
+      "back": "Nice to meet you",
+      "exampleFr": "Hi, I'm Marc. Nice to meet you!",
+      "endingNote": "The dative: “to me”\nja → {mi} · Miło mi = “pleasant to me”"
+    },
+    "v_2_3_05": {
+      "back": "And you? (informal)",
+      "exampleFr": "I'm Marc. And you?"
+    },
+    "v_2_3_06": {
+      "back": "And you? (formal)",
+      "exampleFr": "I'm Marc. And you?"
+    },
+    "v_2_3_07": {
+      "back": "My name is… (full name)",
+      "exampleFr": "My name is Marc Dupont."
+    },
+    "v_2_4_01": {
+      "back": "Where are you from?",
+      "exampleFr": "Hi! Where are you from?"
+    },
+    "v_2_4_02": {
+      "back": "I'm from…",
+      "exampleFr": "I'm from Paris."
+    },
+    "v_2_4_03": {
+      "back": "France",
+      "exampleFr": "I'm from France.",
+      "endingNote": "Origin: z + genitive\nFrancja → Francj{i}"
+    },
+    "v_2_4_04": {
+      "back": "Poland",
+      "exampleFr": "Are you from Poland?",
+      "endingNote": "Origin: z + genitive\nPolska → Polsk{i}"
+    },
+    "v_2_4_05": {
+      "back": "I live in…",
+      "exampleFr": "I live in Krakow."
+    },
+    "v_2_4_06": {
+      "back": "Where do you live?",
+      "exampleFr": "Where do you live? — I live in Paris.",
+      "endingNote": "The ending shows the person\nmieszkasz (you) → mieszka{m} (I)"
+    },
+    "v_2_4_07": {
+      "back": "Frenchman / Frenchwoman",
+      "exampleFr": "I'm a Frenchman.",
+      "endingNote": "After “to be” + nationality: the instrumental\nFrancuz → Francuz{em} · Francuzka → Francuzk{ą}"
+    },
+    "v_2_5_01": {
+      "back": "This is…",
+      "exampleFr": "This is Kasia."
+    },
+    "v_2_5_02": {
+      "back": "I am",
+      "exampleFr": "I'm in Krakow."
+    },
+    "v_2_5_03": {
+      "back": "you are (singular)",
+      "exampleFr": "Are you from Poland?"
+    },
+    "v_2_5_04": {
+      "back": "he is",
+      "exampleFr": "He is from France."
+    },
+    "v_2_5_05": {
+      "back": "she is",
+      "exampleFr": "She is from Poland."
+    },
+    "v_2_5_06": {
+      "back": "we are",
+      "exampleFr": "We are in Paris."
+    },
+    "v_2_5_07": {
+      "back": "you are (plural)",
+      "exampleFr": "You (plural) are from Warsaw."
+    },
+    "v_2_5_08": {
+      "back": "they are",
+      "exampleFr": "They are from France."
+    },
+    "v_2_6_01": {
+      "back": "yes",
+      "exampleFr": "Yes, thank you."
+    },
+    "v_2_6_02": {
+      "back": "no",
+      "exampleFr": "No, thank you."
+    },
+    "v_2_6_03": {
+      "back": "I understand",
+      "exampleFr": "Yes, I understand."
+    },
+    "v_2_6_04": {
+      "back": "I don't understand",
+      "exampleFr": "Sorry, I don't understand."
+    },
+    "v_2_6_05": {
+      "back": "Please repeat",
+      "exampleFr": "Sorry, please repeat."
+    },
+    "v_2_6_06": {
+      "back": "Please speak more slowly",
+      "exampleFr": "Excuse me, please speak more slowly."
+    },
+    "v_2_6_07": {
+      "back": "What does that mean?",
+      "exampleFr": "Excuse me, what does that mean?"
+    },
+    "v_2_6_08": {
+      "back": "I speak a little Polish",
+      "exampleFr": "I speak a little Polish."
+    },
+    "v_2_7_01": {
+      "back": "How are you?"
+    },
+    "v_2_7_02": {
+      "back": "What's up?"
+    },
+    "v_2_7_03": {
+      "back": "Fine, thank you"
+    },
+    "v_2_7_04": {
+      "back": "Not bad"
+    },
+    "v_2_7_05": {
+      "back": "So-so"
+    },
+    "v_2_7_06": {
+      "back": "Is everything okay?"
+    },
+    "v_2_7_07": {
+      "back": "And you, how are you? (formal)"
+    },
+    "v_2_7_08": {
+      "back": "Nothing new"
+    }
+  },
+  "exercises": {
+    "ex_2_1_01": {
+      "question": "What does “Dobranoc” mean?",
+      "options": [
+        "Hello (formal)",
+        "Good night",
+        "Good evening"
+      ],
+      "explanation": "Dobranoc = Good night. Said in the evening, before going to bed."
+    },
+    "ex_2_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Hello (formal)"
+        },
+        {
+          "right": "Hi"
+        },
+        {
+          "right": "Goodbye"
+        },
+        {
+          "right": "Good night"
+        }
+      ],
+      "explanation": "Dzień dobry is polite (all day). Cześć is informal (friends, family)."
+    },
+    "ex_2_1_03": {
+      "question": "Complete: ___, Kasiu! (“Hi, Kasia!”)",
+      "explanation": "Cześć = Hi. Informal: with friends or family."
+    },
+    "ex_2_1_04": {
+      "question": "Put in order: “Good evening, Mr Piotr.”",
+      "explanation": "Dobry wieczór = Good evening; “panie Piotrze” = Mr Piotr."
+    },
+    "ex_2_1_05": {
+      "question": "How do you say “Hello (formal)”?",
+      "explanation": "Dzień dobry = Hello (formal). Polite and works all day."
+    },
+    "ex_2_1_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Good evening"
+        },
+        {
+          "right": "Goodbye"
+        },
+        {
+          "right": "See you later"
+        },
+        {
+          "right": "See you soon"
+        }
+      ],
+      "explanation": "Na razie = See you later (informal). Do zobaczenia = See you soon."
+    },
+    "ex_2_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Dzień dobry, pani Anno. = Hello, Ms Anna."
+    },
+    "ex_2_2_01": {
+      "question": "What does “Dziękuję” mean?",
+      "options": [
+        "Sorry, excuse me",
+        "Thank you",
+        "very, a lot"
+      ],
+      "explanation": "Dziękuję = Thank you."
+    },
+    "ex_2_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Thank you"
+        },
+        {
+          "right": "very, a lot"
+        },
+        {
+          "right": "Please / Here you are"
+        },
+        {
+          "right": "Sorry, excuse me"
+        }
+      ],
+      "explanation": "Correct matches: Dziękuję = Thank you; bardzo = very, a lot; Proszę = Please / Here you are; Przepraszam = Sorry, excuse me."
+    },
+    "ex_2_2_03": {
+      "question": "Complete: Dziękuję ___! (“Thank you very much!”)",
+      "explanation": "bardzo = very, a lot."
+    },
+    "ex_2_2_04": {
+      "question": "Put in order: “Excuse me, Mr Piotr.”",
+      "explanation": "Przepraszam, panie Piotrze. = Excuse me, Mr Piotr."
+    },
+    "ex_2_2_05": {
+      "question": "How do you say “very, a lot”?",
+      "explanation": "bardzo = very, a lot."
+    },
+    "ex_2_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Please / Here you are"
+        },
+        {
+          "right": "Don't mention it"
+        },
+        {
+          "right": "It's okay"
+        },
+        {
+          "right": "I'm sorry"
+        }
+      ],
+      "explanation": "Correct matches: Proszę = Please / Here you are; Nie ma za co = Don't mention it; Nic nie szkodzi = It's okay; Przykro mi = I'm sorry."
+    },
+    "ex_2_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Dziękuję, pani Anno. = Thank you, Ms Anna."
+    },
+    "ex_2_3_01": {
+      "question": "What does “Nazywam się…” mean?",
+      "options": [
+        "What's your name?",
+        "My name is… (full name)",
+        "I am"
+      ],
+      "explanation": "Nazywam się… = My name is… (full name)"
+    },
+    "ex_2_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I am"
+        },
+        {
+          "right": "My name is… (first name)"
+        },
+        {
+          "right": "What's your name?"
+        },
+        {
+          "right": "And you? (informal)"
+        }
+      ],
+      "explanation": "Correct matches: Jestem = I am; Mam na imię… = My name is… (first name); Jak masz na imię? = What's your name?; A ty? = And you? (informal)."
+    },
+    "ex_2_3_03": {
+      "question": "How do you say “My name is… (first name)”?",
+      "explanation": "Mam na imię… = My name is… (first name)"
+    },
+    "ex_2_3_04": {
+      "question": "Put in order: “Hi! What's your name?”",
+      "explanation": "Cześć! Jak masz na imię? = Hi! What's your name?"
+    },
+    "ex_2_3_05": {
+      "question": "How do you say “I am”?",
+      "explanation": "Jestem = I am."
+    },
+    "ex_2_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I am"
+        },
+        {
+          "right": "Nice to meet you"
+        },
+        {
+          "right": "And you? (informal)"
+        },
+        {
+          "right": "And you? (formal)"
+        }
+      ],
+      "explanation": "Correct matches: Jestem = I am; Miło mi = Nice to meet you; A ty? = And you? (informal); A pan? / A pani? = And you? (formal)."
+    },
+    "ex_2_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mam na imię Marc. = My name is Marc."
+    },
+    "ex_2_4_01": {
+      "question": "What does “Francuz / Francuzka” mean?",
+      "options": [
+        "Where are you from?",
+        "Frenchman / Frenchwoman",
+        "France"
+      ],
+      "explanation": "Francuz / Francuzka = Frenchman / Frenchwoman."
+    },
+    "ex_2_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Where are you from?"
+        },
+        {
+          "right": "I'm from…"
+        },
+        {
+          "right": "I live in…"
+        },
+        {
+          "right": "Where do you live?"
+        }
+      ],
+      "explanation": "Correct matches: Skąd jesteś? = Where are you from?; Jestem z… = I'm from…; Mieszkam w… = I live in…; Gdzie mieszkasz? = Where do you live?"
+    },
+    "ex_2_4_03": {
+      "question": "Complete: Jestem z ___. (“I'm from France.”)",
+      "explanation": "Francja = France. In “Jestem z Francji.”, the form is “Francji”."
+    },
+    "ex_2_4_04": {
+      "question": "Put in order: “I'm from Paris.”",
+      "explanation": "Jestem z Paryża. = I'm from Paris."
+    },
+    "ex_2_4_05": {
+      "question": "How do you say “Where are you from?”?",
+      "explanation": "Skąd jesteś? = Where are you from?"
+    },
+    "ex_2_4_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "France"
+        },
+        {
+          "right": "Poland"
+        },
+        {
+          "right": "I live in…"
+        },
+        {
+          "right": "Where do you live?"
+        }
+      ],
+      "explanation": "Correct matches: Francja = France; Polska = Poland; Mieszkam w… = I live in…; Gdzie mieszkasz? = Where do you live?"
+    },
+    "ex_2_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Cześć! Skąd jesteś? = Hi! Where are you from?"
+    },
+    "ex_2_5_01": {
+      "question": "What does “jestem” mean?",
+      "options": [
+        "she is",
+        "I am",
+        "you are (singular)"
+      ],
+      "explanation": "jestem = I am."
+    },
+    "ex_2_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "This is…"
+        },
+        {
+          "right": "I am"
+        },
+        {
+          "right": "you are (singular)"
+        },
+        {
+          "right": "he is"
+        }
+      ],
+      "explanation": "Correct matches: To jest… = This is…; jestem = I am; jesteś = you are (singular); on jest = he is."
+    },
+    "ex_2_5_03": {
+      "question": "Complete: ___ z Polski? (“Are you from Poland?”)",
+      "explanation": "jesteś = you are (singular)"
+    },
+    "ex_2_5_04": {
+      "question": "Put in order: “I'm in Krakow.”",
+      "explanation": "Jestem w Krakowie. = I'm in Krakow."
+    },
+    "ex_2_5_05": {
+      "question": "How do you say “you are (singular)”?",
+      "explanation": "jesteś = you are (singular)"
+    },
+    "ex_2_5_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "you are (plural)"
+        },
+        {
+          "right": "she is"
+        },
+        {
+          "right": "we are"
+        },
+        {
+          "right": "they are"
+        }
+      ],
+      "explanation": "Correct matches: jesteście = you are (plural); ona jest = she is; jesteśmy = we are; oni są = they are."
+    },
+    "ex_2_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To jest Kasia. = This is Kasia."
+    },
+    "ex_2_6_01": {
+      "question": "What does “tak” mean?",
+      "options": [
+        "I don't understand",
+        "yes",
+        "no"
+      ],
+      "explanation": "tak = yes."
+    },
+    "ex_2_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "yes"
+        },
+        {
+          "right": "no"
+        },
+        {
+          "right": "Please speak more slowly"
+        },
+        {
+          "right": "What does that mean?"
+        }
+      ],
+      "explanation": "Correct matches: tak = yes; nie = no; Proszę mówić wolniej = Please speak more slowly; Co to znaczy? = What does that mean?"
+    },
+    "ex_2_6_03": {
+      "question": "Put in order: “Sorry, please repeat.”",
+      "explanation": "Przepraszam, proszę powtórzyć. = Sorry, please repeat."
+    },
+    "ex_2_6_04": {
+      "question": "Complete: Tak, ___. (“Yes, I understand.”)",
+      "explanation": "Rozumiem = I understand."
+    },
+    "ex_2_6_05": {
+      "question": "How do you say “no”?",
+      "explanation": "nie = no."
+    },
+    "ex_2_6_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Przepraszam, nie rozumiem. = Sorry, I don't understand."
+    },
+    "ex_2_7_01": {
+      "question": "What does “Co słychać?” mean?",
+      "options": [
+        "Fine, thank you",
+        "What's up?",
+        "So-so"
+      ],
+      "explanation": "Co słychać? = What's up?"
+    },
+    "ex_2_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "How are you?"
+        },
+        {
+          "right": "What's up?"
+        },
+        {
+          "right": "Fine, thank you"
+        },
+        {
+          "right": "Not bad"
+        }
+      ],
+      "explanation": "Correct matches: Jak się masz? = How are you?; Co słychać? = What's up?; Dobrze, dziękuję = Fine, thank you; Nieźle = Not bad."
+    },
+    "ex_2_7_03": {
+      "question": "Put in order: “Is everything okay?”",
+      "explanation": "Wszystko w porządku? = Is everything okay?"
+    },
+    "ex_2_7_04": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "How are you?"
+        },
+        {
+          "right": "So-so"
+        },
+        {
+          "right": "And you, how are you? (formal)"
+        },
+        {
+          "right": "Nothing new"
+        }
+      ],
+      "explanation": "Correct matches: Jak się masz? = How are you?; Tak sobie = So-so; A u pana? / A u pani? = And you, how are you? (formal); Nic nowego = Nothing new."
+    },
+    "ex_2_7_05": {
+      "question": "How do you say “Fine, thank you”?",
+      "explanation": "Dobrze, dziękuję = Fine, thank you."
+    },
+    "ex_2_7_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jak się masz? = How are you?"
     }
   }
+}

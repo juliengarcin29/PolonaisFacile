@@ -1,1 +1,379 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_7_1": {
+      "title": "Close family",
+      "description": "Naming your close relatives. “Mam brata / siostrę”: the word changes form after “mam”."
+    },
+    "lesson_7_2": {
+      "title": "Partner and children",
+      "description": "Talking about your partner and your children."
+    },
+    "lesson_7_3": {
+      "title": "Extended family and friends",
+      "description": "Naming grandparents, uncles, aunts, cousins, friends and neighbours."
+    },
+    "lesson_7_4": {
+      "title": "My family in practice",
+      "description": "Introducing your family with ready-made sentences."
+    }
+  },
+  "vocab": {
+    "v_7_1_01": {
+      "back": "family",
+      "exampleFr": "This is my family."
+    },
+    "v_7_1_02": {
+      "back": "mum",
+      "exampleFr": "This is my mum."
+    },
+    "v_7_1_03": {
+      "back": "dad",
+      "exampleFr": "This is my dad."
+    },
+    "v_7_1_04": {
+      "back": "parents",
+      "exampleFr": "These are my parents."
+    },
+    "v_7_1_05": {
+      "back": "brother",
+      "exampleFr": "I have a brother.",
+      "endingNote": "What you have: the accusative (-a for an animate masculine)\nbrat → brat{a}"
+    },
+    "v_7_1_06": {
+      "back": "sister",
+      "exampleFr": "I have a sister.",
+      "endingNote": "What you have: the accusative\nsiostra → siostr{ę}"
+    },
+    "v_7_1_07": {
+      "back": "child",
+      "exampleFr": "I have one child."
+    },
+    "v_7_2_01": {
+      "back": "husband",
+      "exampleFr": "My husband lives in Paris."
+    },
+    "v_7_2_02": {
+      "back": "wife",
+      "exampleFr": "My wife is from Poland."
+    },
+    "v_7_2_03": {
+      "back": "son",
+      "exampleFr": "I have a son.",
+      "endingNote": "What you have: the accusative (-a for an animate masculine)\nsyn → syn{a}"
+    },
+    "v_7_2_04": {
+      "back": "daughter",
+      "exampleFr": "I have a daughter.",
+      "endingNote": "What you have: the accusative\ncórka → córk{ę}"
+    },
+    "v_7_2_05": {
+      "back": "boyfriend",
+      "exampleFr": "This is my boyfriend."
+    },
+    "v_7_2_06": {
+      "back": "girlfriend",
+      "exampleFr": "This is my girlfriend."
+    },
+    "v_7_2_07": {
+      "back": "fiancé / fiancée",
+      "exampleFr": "This is my fiancé.",
+      "endingNote": "Masculine / feminine: the ending changes\nnarzeczona (f) → narzeczon{y} (m)"
+    },
+    "v_7_3_01": {
+      "back": "grandfather",
+      "exampleFr": "My grandfather lives in Poland."
+    },
+    "v_7_3_02": {
+      "back": "grandmother",
+      "exampleFr": "My grandmother lives in Krakow."
+    },
+    "v_7_3_03": {
+      "back": "uncle",
+      "exampleFr": "My uncle lives in Paris."
+    },
+    "v_7_3_04": {
+      "back": "aunt",
+      "exampleFr": "This is my aunt."
+    },
+    "v_7_3_05": {
+      "back": "cousin",
+      "exampleFr": "This is my cousin."
+    },
+    "v_7_3_06": {
+      "back": "friend",
+      "exampleFr": "This is my friend.",
+      "endingNote": "Masculine / feminine: the ending changes\nprzyjaciółka (f) → przyjaci{el} (m)"
+    },
+    "v_7_3_07": {
+      "back": "neighbour",
+      "exampleFr": "This is my neighbour."
+    },
+    "v_7_4_01": {
+      "back": "I have a brother and a sister."
+    },
+    "v_7_4_02": {
+      "back": "I have two children."
+    },
+    "v_7_4_03": {
+      "back": "I don't have any brothers or sisters."
+    },
+    "v_7_4_04": {
+      "back": "My family lives in France."
+    },
+    "v_7_4_05": {
+      "back": "I'm married."
+    },
+    "v_7_4_06": {
+      "back": "This is my family."
+    },
+    "v_7_4_07": {
+      "back": "I live with my family."
+    }
+  },
+  "exercises": {
+    "ex_7_1_01": {
+      "question": "What does “siostra” mean?",
+      "options": [
+        "child",
+        "sister",
+        "mum"
+      ],
+      "explanation": "siostra = sister."
+    },
+    "ex_7_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "family"
+        },
+        {
+          "right": "parents"
+        },
+        {
+          "right": "brother"
+        },
+        {
+          "right": "sister"
+        }
+      ],
+      "explanation": "Correct matches: rodzina = family; rodzice = parents; brat = brother; siostra = sister."
+    },
+    "ex_7_1_03": {
+      "question": "Complete: To jest mój ___. (“This is my dad.”)",
+      "explanation": "tata = dad."
+    },
+    "ex_7_1_04": {
+      "question": "Put in order: “This is my mum.”",
+      "explanation": "To jest moja mama. = This is my mum."
+    },
+    "ex_7_1_05": {
+      "question": "How do you say “child”?",
+      "explanation": "dziecko = child."
+    },
+    "ex_7_1_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "mama"
+        },
+        {
+          "right": "tata"
+        },
+        {
+          "right": "rodzice"
+        },
+        {
+          "right": "brat"
+        }
+      ],
+      "explanation": "Correct matches: 👩 = mama; 👨 = tata; 👫 = rodzice; 👦 = brat."
+    },
+    "ex_7_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To jest moja rodzina. = This is my family."
+    },
+    "ex_7_2_01": {
+      "question": "What does “żona” mean?",
+      "options": [
+        "son",
+        "wife",
+        "boyfriend"
+      ],
+      "explanation": "żona = wife."
+    },
+    "ex_7_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "husband"
+        },
+        {
+          "right": "wife"
+        },
+        {
+          "right": "son"
+        },
+        {
+          "right": "daughter"
+        }
+      ],
+      "explanation": "Correct matches: mąż = husband; żona = wife; syn = son; córka = daughter."
+    },
+    "ex_7_2_03": {
+      "question": "Complete: Mam ___. (“I have a son.”)",
+      "explanation": "syn = son. In “Mam syna.”, the form is “syna”."
+    },
+    "ex_7_2_04": {
+      "question": "Put in order: “My wife is from Poland.”",
+      "explanation": "Moja żona jest z Polski. = My wife is from Poland."
+    },
+    "ex_7_2_05": {
+      "question": "How do you say “son”?",
+      "explanation": "syn = son."
+    },
+    "ex_7_2_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "mąż"
+        },
+        {
+          "right": "córka"
+        },
+        {
+          "right": "chłopak"
+        },
+        {
+          "right": "dziewczyna"
+        }
+      ],
+      "explanation": "Correct matches: 🤵 = mąż; 👧 = córka; 👨 = chłopak; 👩 = dziewczyna."
+    },
+    "ex_7_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mój mąż mieszka w Paryżu. = My husband lives in Paris."
+    },
+    "ex_7_3_01": {
+      "question": "What does “wujek” mean?",
+      "options": [
+        "friend",
+        "uncle",
+        "aunt"
+      ],
+      "explanation": "wujek = uncle."
+    },
+    "ex_7_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "grandfather"
+        },
+        {
+          "right": "grandmother"
+        },
+        {
+          "right": "aunt"
+        },
+        {
+          "right": "cousin"
+        }
+      ],
+      "explanation": "Correct matches: dziadek = grandfather; babcia = grandmother; ciocia = aunt; kuzyn / kuzynka = cousin."
+    },
+    "ex_7_3_03": {
+      "question": "Complete: Mój ___ mieszka w Paryżu. (“My uncle lives in Paris.”)",
+      "explanation": "wujek = uncle."
+    },
+    "ex_7_3_04": {
+      "question": "Put in order: “My grandmother lives in Krakow.”",
+      "explanation": "Moja babcia mieszka w Krakowie. = My grandmother lives in Krakow."
+    },
+    "ex_7_3_05": {
+      "question": "How do you say “aunt”?",
+      "explanation": "ciocia = aunt."
+    },
+    "ex_7_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "dziadek"
+        },
+        {
+          "right": "babcia"
+        },
+        {
+          "right": "przyjaciel / przyjaciółka"
+        },
+        {
+          "right": "sąsiad / sąsiadka"
+        }
+      ],
+      "explanation": "Correct matches: 👴 = dziadek; 👵 = babcia; 🫂 = przyjaciel / przyjaciółka; 🏘️ = sąsiad / sąsiadka."
+    },
+    "ex_7_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mój dziadek mieszka w Polsce. = My grandfather lives in Poland."
+    },
+    "ex_7_4_01": {
+      "question": "What does “Mam brata i siostrę.” mean?",
+      "options": [
+        "I have two children.",
+        "I have a brother and a sister.",
+        "My family lives in France."
+      ],
+      "explanation": "Mam brata i siostrę. = I have a brother and a sister."
+    },
+    "ex_7_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I have a brother and a sister."
+        },
+        {
+          "right": "I have two children."
+        },
+        {
+          "right": "I don't have any brothers or sisters."
+        },
+        {
+          "right": "My family lives in France."
+        }
+      ],
+      "explanation": "Correct matches: Mam brata i siostrę. = I have a brother and a sister.; Mam dwoje dzieci. = I have two children.; Nie mam rodzeństwa. = I don't have any brothers or sisters.; Moja rodzina mieszka we Francji. = Ma famille habite en France."
+    },
+    "ex_7_4_03": {
+      "question": "How do you say “I don't have any brothers or sisters.”?",
+      "explanation": "Nie mam rodzeństwa. = I don't have any brothers or sisters."
+    },
+    "ex_7_4_04": {
+      "question": "Put in order: “I have two children.”",
+      "explanation": "Mam dwoje dzieci. = I have two children."
+    },
+    "ex_7_4_05": {
+      "question": "How do you say “I have two children.”?",
+      "explanation": "Mam dwoje dzieci. = I have two children."
+    },
+    "ex_7_4_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "Nie mam rodzeństwa."
+        },
+        {
+          "right": "Jestem żonaty. / Jestem mężatką."
+        },
+        {
+          "right": "To jest moja rodzina."
+        },
+        {
+          "right": "Mieszkam z rodziną."
+        }
+      ],
+      "explanation": "Correct matches: 🙅 = Nie mam rodzeństwa.; 💑 = Jestem żonaty. / Jestem mężatką.; 👨‍👩‍👧 = To jest moja rodzina.; 🏠 = Mieszkam z rodziną."
+    },
+    "ex_7_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mam brata i siostrę. = I have a brother and a sister."
+    }
+  }
+}

@@ -1,1 +1,195 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_6_1": {
+      "title": "Numbers 0 to 5",
+      "description": "Counting up to five, in an ordering situation."
+    },
+    "lesson_6_2": {
+      "title": "Numbers 6 to 12",
+      "description": "Counting up to twelve."
+    }
+  },
+  "vocab": {
+    "v_6_1_01": {
+      "back": "number",
+      "exampleFr": "What number is this?"
+    },
+    "v_6_1_02": {
+      "back": "zero",
+      "exampleFr": "Number zero, please."
+    },
+    "v_6_1_03": {
+      "back": "one",
+      "exampleFr": "I'd like one coffee.",
+      "endingNote": "“One” agrees with the noun (kawę: feminine)\njeden → jed{ną}"
+    },
+    "v_6_1_04": {
+      "back": "two",
+      "exampleFr": "I'd like two teas."
+    },
+    "v_6_1_05": {
+      "back": "three",
+      "exampleFr": "I'd like three bottles of water."
+    },
+    "v_6_1_06": {
+      "back": "four",
+      "exampleFr": "I'd like four coffees."
+    },
+    "v_6_1_07": {
+      "back": "five",
+      "exampleFr": "I'd like five teas."
+    },
+    "v_6_2_01": {
+      "back": "six",
+      "exampleFr": "Table number six."
+    },
+    "v_6_2_02": {
+      "back": "seven",
+      "exampleFr": "Number seven, please."
+    },
+    "v_6_2_03": {
+      "back": "eight",
+      "exampleFr": "Table number eight."
+    },
+    "v_6_2_04": {
+      "back": "nine",
+      "exampleFr": "Table number nine."
+    },
+    "v_6_2_05": {
+      "back": "ten",
+      "exampleFr": "Table number ten."
+    },
+    "v_6_2_06": {
+      "back": "eleven",
+      "exampleFr": "Table number eleven."
+    },
+    "v_6_2_07": {
+      "back": "twelve",
+      "exampleFr": "Number twelve, please."
+    }
+  },
+  "exercises": {
+    "ex_6_1_01": {
+      "question": "What does “trzy” mean?",
+      "options": [
+        "number",
+        "three",
+        "four"
+      ],
+      "explanation": "trzy = three."
+    },
+    "ex_6_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "one"
+        },
+        {
+          "right": "two"
+        },
+        {
+          "right": "four"
+        },
+        {
+          "right": "five"
+        }
+      ],
+      "explanation": "Correct matches: jeden = one; dwa = two; cztery = four; pięć = five."
+    },
+    "ex_6_1_03": {
+      "question": "Complete: Poproszę ___ wody. (“I'd like three waters.”)",
+      "explanation": "trzy = three."
+    },
+    "ex_6_1_04": {
+      "question": "Put in order: “Number zero, please.”",
+      "explanation": "Numer zero, proszę. = Number zero, please."
+    },
+    "ex_6_1_05": {
+      "question": "How do you say “four”?",
+      "explanation": "cztery = four."
+    },
+    "ex_6_1_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "number"
+        },
+        {
+          "right": "zero"
+        },
+        {
+          "right": "one"
+        },
+        {
+          "right": "two"
+        }
+      ],
+      "explanation": "Correct matches: numer = number; zero = zero; jeden = one; dwa = two."
+    },
+    "ex_6_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaki to numer? = What number is this?"
+    },
+    "ex_6_2_01": {
+      "question": "What does “jedenaście” mean?",
+      "options": [
+        "twelve",
+        "eleven",
+        "seven"
+      ],
+      "explanation": "jedenaście = eleven."
+    },
+    "ex_6_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "six"
+        },
+        {
+          "right": "nine"
+        },
+        {
+          "right": "ten"
+        },
+        {
+          "right": "twelve"
+        }
+      ],
+      "explanation": "Correct matches: sześć = six; dziewięć = nine; dziesięć = ten; dwanaście = twelve."
+    },
+    "ex_6_2_03": {
+      "question": "Complete: Stolik numer ___. (“Table number eight.”)",
+      "explanation": "osiem = eight."
+    },
+    "ex_6_2_04": {
+      "question": "Put in order: “Number seven, please.”",
+      "explanation": "Numer siedem, proszę. = Number seven, please."
+    },
+    "ex_6_2_05": {
+      "question": "How do you say “twelve”?",
+      "explanation": "dwanaście = twelve."
+    },
+    "ex_6_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "seven"
+        },
+        {
+          "right": "eight"
+        },
+        {
+          "right": "nine"
+        },
+        {
+          "right": "ten"
+        }
+      ],
+      "explanation": "Correct matches: siedem = seven; osiem = eight; dziewięć = nine; dziesięć = ten."
+    },
+    "ex_6_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Stolik numer sześć. = Table number six."
+    }
+  }
+}
