@@ -1,1 +1,365 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_16_1": {
+      "title": "Work",
+      "description": "Talking about your job and your workplace."
+    },
+    "lesson_16_2": {
+      "title": "My day",
+      "description": "Describing your routine with common verbs (frequency adverbs come afterwards)."
+    },
+    "lesson_16_3": {
+      "title": "Frequency",
+      "description": "Saying how often you do something, with the verbs already learned."
+    },
+    "lesson_16_4": {
+      "title": "Hobbies",
+      "description": "Talking about what you do in your free time."
+    }
+  },
+  "vocab": {
+    "v_16_1_01": {
+      "back": "work",
+      "exampleFr": "I'm going to work.",
+      "endingNote": "Direction: do + genitive\npraca → prac{y}"
+    },
+    "v_16_1_02": {
+      "back": "to work",
+      "exampleFr": "I work in Paris."
+    },
+    "v_16_1_03": {
+      "back": "company",
+      "exampleFr": "I work in a company.",
+      "endingNote": "Where you are: w + locative\nfirma → firm{ie}"
+    },
+    "v_16_1_04": {
+      "back": "office",
+      "exampleFr": "I'm at the office.",
+      "endingNote": "Where you are: w + locative (r becomes rz)\nbiuro → biur{ze}"
+    },
+    "v_16_1_05": {
+      "back": "boss",
+      "exampleFr": "My boss is from France."
+    },
+    "v_16_1_06": {
+      "back": "meeting",
+      "exampleFr": "I have a meeting."
+    },
+    "v_16_1_07": {
+      "back": "student",
+      "exampleFr": "I'm a student.",
+      "endingNote": "After “to be” + job or status: the instrumental\nstudent → student{em} · studentka → studentk{ą}"
+    },
+    "v_16_1_08": {
+      "back": "What do you do for a living?",
+      "exampleFr": "What do you do? — I work in an office."
+    },
+    "v_16_2_01": {
+      "back": "to get up",
+      "exampleFr": "I get up at seven.",
+      "endingNote": "The ending shows the person\nwstawać → wsta{ję} (I)"
+    },
+    "v_16_2_02": {
+      "back": "to wash",
+      "exampleFr": "I wash in the morning."
+    },
+    "v_16_2_03": {
+      "back": "to get dressed",
+      "exampleFr": "I get dressed in the morning.",
+      "endingNote": "The ending shows the person\nubierać się → ubiera{m} się (I)"
+    },
+    "v_16_2_04": {
+      "back": "to cook",
+      "exampleFr": "In the evening I cook."
+    },
+    "v_16_2_05": {
+      "back": "to sleep",
+      "exampleFr": "I sleep eight hours."
+    },
+    "v_16_2_06": {
+      "back": "to do",
+      "exampleFr": "What do you do in the morning?",
+      "endingNote": "The ending shows the person\nrobić → robi{sz} (you)"
+    },
+    "v_16_2_07": {
+      "back": "to rest",
+      "exampleFr": "I rest in bed.",
+      "endingNote": "The ending shows the person\nodpoczywać → odpoczywa{m} (I)"
+    },
+    "v_16_3_01": {
+      "back": "always",
+      "exampleFr": "In the morning I always drink coffee."
+    },
+    "v_16_3_02": {
+      "back": "often",
+      "exampleFr": "I often eat soup."
+    },
+    "v_16_3_03": {
+      "back": "never",
+      "exampleFr": "I never drink beer."
+    },
+    "v_16_3_04": {
+      "back": "sometimes",
+      "exampleFr": "Sometimes I eat soup."
+    },
+    "v_16_3_05": {
+      "back": "rarely",
+      "exampleFr": "I rarely drink beer."
+    },
+    "v_16_3_06": {
+      "back": "every day",
+      "exampleFr": "I drink coffee every day."
+    },
+    "v_16_3_07": {
+      "back": "usually",
+      "exampleFr": "I usually have breakfast."
+    },
+    "v_16_4_01": {
+      "back": "walk",
+      "exampleFr": "I'm going for a walk."
+    },
+    "v_16_4_02": {
+      "back": "cinema",
+      "exampleFr": "I'm going to the cinema.",
+      "endingNote": "Direction: do + genitive\nkino → kin{a}"
+    },
+    "v_16_4_03": {
+      "back": "film",
+      "exampleFr": "I like films.",
+      "endingNote": "A general liking: the plural\nfilm → film{y}"
+    },
+    "v_16_4_04": {
+      "back": "to read",
+      "exampleFr": "I like reading."
+    },
+    "v_16_4_05": {
+      "back": "book",
+      "exampleFr": "I'm reading a book.",
+      "endingNote": "What you read: the accusative\nksiążka → książk{ę}"
+    },
+    "v_16_4_06": {
+      "back": "music",
+      "exampleFr": "I'm listening to music.",
+      "endingNote": "After “słuchać”: the genitive\nmuzyka → muzyk{i}"
+    },
+    "v_16_4_07": {
+      "back": "sport",
+      "exampleFr": "I like sport."
+    },
+    "v_16_4_08": {
+      "back": "trip",
+      "exampleFr": "I'm going on a trip.",
+      "endingNote": "Direction: na + accusative\nwycieczka → wycieczk{ę}"
+    }
+  },
+  "exercises": {
+    "ex_16_1_01": {
+      "question": "What does “biuro” mean?",
+      "options": [
+        "boss",
+        "office",
+        "student"
+      ],
+      "explanation": "biuro = office."
+    },
+    "ex_16_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "work"
+        },
+        {
+          "right": "to work"
+        },
+        {
+          "right": "company"
+        },
+        {
+          "right": "What do you do for a living?"
+        }
+      ],
+      "explanation": "Correct matches: praca = work; pracować = to work; firma = company; Czym się zajmujesz? = What do you do for a living?"
+    },
+    "ex_16_1_03": {
+      "question": "Put in order: “I work in Paris.”",
+      "explanation": "Pracuję w Paryżu. = I work in Paris."
+    },
+    "ex_16_1_04": {
+      "question": "Complete: Mam ___. (“I have a meeting.”)",
+      "explanation": "spotkanie = meeting."
+    },
+    "ex_16_1_05": {
+      "question": "How do you say “boss”?",
+      "explanation": "szef = boss."
+    },
+    "ex_16_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Idę do pracy. = I'm going to work."
+    },
+    "ex_16_2_01": {
+      "question": "What does “ubierać się” mean?",
+      "options": [
+        "to cook",
+        "to get dressed",
+        "to do"
+      ],
+      "explanation": "ubierać się = to get dressed."
+    },
+    "ex_16_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to wash"
+        },
+        {
+          "right": "to get dressed"
+        },
+        {
+          "right": "to cook"
+        },
+        {
+          "right": "to sleep"
+        }
+      ],
+      "explanation": "Correct matches: myć się = to wash; ubierać się = to get dressed; gotować = to cook; spać = to sleep."
+    },
+    "ex_16_2_03": {
+      "question": "Complete: ___ o siódmej. (“I get up at seven.”)",
+      "explanation": "wstawać = to get up. In “Wstaję o siódmej.”, the form is “Wstaję”."
+    },
+    "ex_16_2_04": {
+      "question": "Put in order: “What do you do in the morning?”",
+      "explanation": "Co robisz rano? = What do you do in the morning?"
+    },
+    "ex_16_2_05": {
+      "question": "How do you say “to cook”?",
+      "explanation": "gotować = to cook."
+    },
+    "ex_16_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to get up"
+        },
+        {
+          "right": "to wash"
+        },
+        {
+          "right": "to do"
+        },
+        {
+          "right": "to rest"
+        }
+      ],
+      "explanation": "Correct matches: wstawać = to get up; myć się = to wash; robić = to do; odpoczywać = to rest."
+    },
+    "ex_16_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Śpię osiem godzin. = I sleep eight hours."
+    },
+    "ex_16_3_01": {
+      "question": "What does “zawsze” mean?",
+      "options": [
+        "sometimes",
+        "always",
+        "often"
+      ],
+      "explanation": "zawsze = always."
+    },
+    "ex_16_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "always"
+        },
+        {
+          "right": "often"
+        },
+        {
+          "right": "never"
+        },
+        {
+          "right": "every day"
+        }
+      ],
+      "explanation": "Correct matches: zawsze = always; często = often; nigdy = never; codziennie = every day."
+    },
+    "ex_16_3_03": {
+      "question": "Complete: ___ nie piję piwa. (“I never drink beer.”)",
+      "explanation": "nigdy = never."
+    },
+    "ex_16_3_04": {
+      "question": "Put in order: “I often eat soup.”",
+      "explanation": "Często jem zupę. = I often eat soup."
+    },
+    "ex_16_3_05": {
+      "question": "How do you say “often”?",
+      "explanation": "często = often."
+    },
+    "ex_16_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "sometimes"
+        },
+        {
+          "right": "rarely"
+        },
+        {
+          "right": "every day"
+        },
+        {
+          "right": "usually"
+        }
+      ],
+      "explanation": "Correct matches: czasami = sometimes; rzadko = rarely; codziennie = every day; zwykle = usually."
+    },
+    "ex_16_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Rano zawsze piję kawę. = In the morning I always drink coffee."
+    },
+    "ex_16_4_01": {
+      "question": "What does “muzyka” mean?",
+      "options": [
+        "walk",
+        "music",
+        "sport"
+      ],
+      "explanation": "muzyka = music."
+    },
+    "ex_16_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "cinema"
+        },
+        {
+          "right": "film"
+        },
+        {
+          "right": "to read"
+        },
+        {
+          "right": "book"
+        }
+      ],
+      "explanation": "Correct matches: kino = cinema; film = film; czytać = to read; książka = book."
+    },
+    "ex_16_4_03": {
+      "question": "Put in order: “I'm going for a walk.”",
+      "explanation": "Idę na spacer. = I'm going for a walk."
+    },
+    "ex_16_4_04": {
+      "question": "Complete: Lubię ___. (“I like films.”)",
+      "explanation": "film = film. In “Lubię filmy.”, the form is “filmy”."
+    },
+    "ex_16_4_05": {
+      "question": "How do you say “sport”?",
+      "explanation": "sport = sport."
+    },
+    "ex_16_4_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Idę do kina. = I'm going to the cinema."
+    }
+  }
+}

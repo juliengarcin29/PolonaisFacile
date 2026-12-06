@@ -50,22 +50,6 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
     expect(typeof EN_PHONETICS).toBe('object');
   });
 
-  it('chaque ID dans EN_PHONETICS existe dans ALL_LOCAL_LESSONS et n\'est pas de type sound', () => {
-    Object.keys(EN_PHONETICS).forEach(id => {
-      const vocab = vocabMap.get(id);
-      expect(vocab).toBeDefined();
-      expect(vocab?.itemType).not.toBe('sound');
-    });
-  });
-
-  it('EN_IPA est défini comme un objet et chaque ID existe dans ALL_LOCAL_LESSONS', () => {
-    expect(typeof EN_IPA).toBe('object');
-    Object.keys(EN_IPA).forEach(id => {
-      const vocab = vocabMap.get(id);
-      expect(vocab).toBeDefined();
-    });
-  });
-
   // Construction des maps via forEach
   const lessonsMap = new Map<string, Lesson>();
   const vocabMap = new Map<string, VocabItem>();
@@ -91,6 +75,48 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
       exercisesMap.set(ex.id, ex);
       exerciseToLessonMap.set(ex.id, l.id);
     });
+  });
+
+  it('chaque ID dans EN_PHONETICS existe dans ALL_LOCAL_LESSONS et n\'est pas de type sound', () => {
+    Object.keys(EN_PHONETICS).forEach(id => {
+      const vocab = vocabMap.get(id);
+      expect(vocab).toBeDefined();
+      expect(vocab?.itemType).not.toBe('sound');
+    });
+  });
+
+  it('chaque item hors sound de ALL_LOCAL_LESSONS a une entrée dans EN_PHONETICS', () => {
+    const missingPhonetics: string[] = [];
+    vocabMap.forEach((vocab, id) => {
+      if (vocab.itemType !== 'sound' && !EN_PHONETICS[id]) {
+        missingPhonetics.push(id);
+      }
+    });
+    if (missingPhonetics.length > 0) {
+      console.log(`[Phonetics completeness check] ${missingPhonetics.length} ID(s) manquant(s) dans EN_PHONETICS:`, missingPhonetics);
+    }
+    expect(missingPhonetics).toEqual([]);
+  });
+
+  it('EN_IPA est défini comme un objet et chaque ID existe dans ALL_LOCAL_LESSONS', () => {
+    expect(typeof EN_IPA).toBe('object');
+    Object.keys(EN_IPA).forEach(id => {
+      const vocab = vocabMap.get(id);
+      expect(vocab).toBeDefined();
+    });
+  });
+
+  it('chaque item de ALL_LOCAL_LESSONS (sons compris) a une entrée dans EN_IPA', () => {
+    const missingIpa: string[] = [];
+    vocabMap.forEach((vocab, id) => {
+      if (!EN_IPA[id]) {
+        missingIpa.push(id);
+      }
+    });
+    if (missingIpa.length > 0) {
+      console.log(`[IPA completeness check] ${missingIpa.length} ID(s) manquant(s) dans EN_IPA:`, missingIpa);
+    }
+    expect(missingIpa).toEqual([]);
   });
 
   Object.entries(EN_MODULE_BUNDLES).forEach(([modId, bundle]) => {

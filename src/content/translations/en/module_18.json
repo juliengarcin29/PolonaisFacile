@@ -1,1 +1,655 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_18_1": {
+      "title": "Making an appointment",
+      "description": "Arranging, moving or cancelling an appointment."
+    },
+    "lesson_18_2": {
+      "title": "The body: where does it hurt?",
+      "description": "Saying where it hurts. We learn “Boli mnie głowa.” directly, then replace the word."
+    },
+    "lesson_18_3": {
+      "title": "At the pharmacy",
+      "description": "Asking for medicine and describing a minor health problem."
+    },
+    "lesson_18_4": {
+      "title": "Common illnesses",
+      "description": "Saying you're ill or tired."
+    },
+    "lesson_18_5": {
+      "title": "At the doctor's",
+      "description": "Saying you feel unwell and understanding basic questions. Have it checked by a native speaker."
+    },
+    "lesson_18_6": {
+      "title": "Explaining a problem",
+      "description": "Saying that something is broken, lost or doesn't work."
+    },
+    "lesson_18_7": {
+      "title": "Emergencies",
+      "description": "Understanding the key words in an emergency. The European emergency number is 112."
+    }
+  },
+  "vocab": {
+    "v_18_1_01": {
+      "back": "appointment",
+      "exampleFr": "I have an appointment tomorrow.",
+      "endingNote": "What you have: the accusative\nwizyta → wizyt{ę}"
+    },
+    "v_18_1_02": {
+      "back": "I'd like to make an appointment",
+      "exampleFr": "I'd like to make an appointment."
+    },
+    "v_18_1_03": {
+      "back": "slot, date",
+      "exampleFr": "Is there a free slot?"
+    },
+    "v_18_1_04": {
+      "back": "Could it be…?",
+      "exampleFr": "Could tomorrow morning work?"
+    },
+    "v_18_1_05": {
+      "back": "That suits me",
+      "exampleFr": "Monday suits me.",
+      "endingNote": "The dative: “to me”\nja → {mi} · Pasuje mi = “that suits me”"
+    },
+    "v_18_1_06": {
+      "back": "to postpone",
+      "exampleFr": "I have to reschedule the appointment."
+    },
+    "v_18_1_07": {
+      "back": "to cancel",
+      "exampleFr": "I have to cancel the meeting."
+    },
+    "v_18_2_01": {
+      "back": "I have a headache."
+    },
+    "v_18_2_02": {
+      "back": "hand, arm",
+      "exampleFr": "My hand hurts."
+    },
+    "v_18_2_03": {
+      "back": "leg, foot",
+      "exampleFr": "My leg hurts."
+    },
+    "v_18_2_04": {
+      "back": "tooth",
+      "exampleFr": "My tooth hurts."
+    },
+    "v_18_2_05": {
+      "back": "stomach",
+      "exampleFr": "My stomach hurts."
+    },
+    "v_18_2_06": {
+      "back": "back",
+      "exampleFr": "My back hurts."
+    },
+    "v_18_2_07": {
+      "back": "throat",
+      "exampleFr": "My throat hurts."
+    },
+    "v_18_2_08": {
+      "back": "heart",
+      "exampleFr": "I have a pain in my heart."
+    },
+    "v_18_3_01": {
+      "back": "medicine",
+      "exampleFr": "I need some medicine.",
+      "endingNote": "After “potrzebować”: the genitive\nlekarstwo → lekarstw{a}"
+    },
+    "v_18_3_02": {
+      "back": "prescription",
+      "exampleFr": "Is it on prescription?",
+      "endingNote": "“na” + accusative: what it is meant for\nrecepta → recept{ę}"
+    },
+    "v_18_3_03": {
+      "back": "pain",
+      "exampleFr": "I have a headache."
+    },
+    "v_18_3_04": {
+      "back": "tablets",
+      "exampleFr": "I'd like some tablets for a headache."
+    },
+    "v_18_3_05": {
+      "back": "cold",
+      "exampleFr": "I have a cold."
+    },
+    "v_18_3_06": {
+      "back": "fever",
+      "exampleFr": "I have a fever.",
+      "endingNote": "What you have: the accusative\ngorączka → gorączk{ę}"
+    },
+    "v_18_3_07": {
+      "back": "vitamins",
+      "exampleFr": "I'd like some vitamins."
+    },
+    "v_18_4_01": {
+      "back": "healthy",
+      "exampleFr": "Today I'm healthy."
+    },
+    "v_18_4_02": {
+      "back": "cough",
+      "exampleFr": "I have a cough."
+    },
+    "v_18_4_03": {
+      "back": "runny nose",
+      "exampleFr": "I have a runny nose."
+    },
+    "v_18_4_04": {
+      "back": "flu",
+      "exampleFr": "I have the flu.",
+      "endingNote": "What you have: the accusative\ngrypa → gryp{ę}"
+    },
+    "v_18_4_05": {
+      "back": "tired",
+      "exampleFr": "I'm very tired."
+    },
+    "v_18_4_06": {
+      "back": "syrup",
+      "exampleFr": "I'd like some syrup."
+    },
+    "v_18_4_07": {
+      "back": "sick note",
+      "exampleFr": "I need a sick note.",
+      "endingNote": "After “potrzebować”: the genitive\nzwolnienie → zwolnieni{a}"
+    },
+    "v_18_5_01": {
+      "back": "doctor",
+      "exampleFr": "I need a doctor.",
+      "endingNote": "After “potrzebować”: the genitive\nlekarz → lekarz{a}"
+    },
+    "v_18_5_02": {
+      "back": "emergency services, ambulance",
+      "exampleFr": "Please call the emergency services."
+    },
+    "v_18_5_03": {
+      "back": "I feel ill"
+    },
+    "v_18_5_04": {
+      "back": "ill",
+      "exampleFr": "I'm ill.",
+      "endingNote": "The adjective follows the person's gender\nchora (f) → chor{y} (m)"
+    },
+    "v_18_5_05": {
+      "back": "insurance",
+      "exampleFr": "I have insurance."
+    },
+    "v_18_5_06": {
+      "back": "I'm allergic to…"
+    },
+    "v_18_5_07": {
+      "back": "Where does it hurt?",
+      "exampleFr": "Where does it hurt, sir?"
+    },
+    "v_18_6_01": {
+      "back": "problem",
+      "exampleFr": "I have a problem."
+    },
+    "v_18_6_02": {
+      "back": "doesn't work",
+      "exampleFr": "The Wi-Fi doesn't work."
+    },
+    "v_18_6_03": {
+      "back": "broken",
+      "exampleFr": "The phone is broken."
+    },
+    "v_18_6_04": {
+      "back": "wallet",
+      "exampleFr": "Where is my wallet?"
+    },
+    "v_18_6_05": {
+      "back": "to lose",
+      "exampleFr": "I've lost my wallet.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nzgubić → zgubi{łem} (m) · zgubi{łam} (f)"
+    },
+    "v_18_6_06": {
+      "back": "passport",
+      "exampleFr": "I don't have my passport.",
+      "endingNote": "After “nie mam / nie ma”: the genitive\npaszport → paszport{u}"
+    },
+    "v_18_6_07": {
+      "back": "What happened?",
+      "exampleFr": "What happened?"
+    },
+    "v_18_7_01": {
+      "back": "accident",
+      "exampleFr": "There's been an accident."
+    },
+    "v_18_7_02": {
+      "back": "fire brigade",
+      "exampleFr": "Please call the fire brigade.",
+      "endingNote": "After “zadzwonić po”: the accusative\nstraż pożarna → pożarn{ą}"
+    },
+    "v_18_7_03": {
+      "back": "emergency number",
+      "exampleFr": "112 is the emergency number."
+    },
+    "v_18_7_04": {
+      "back": "to steal",
+      "exampleFr": "Someone stole my wallet.",
+      "endingNote": "“Someone stole from me”: plural verb + dative\nukraść → ukra{dli} · ja → {mi} (to me)"
+    },
+    "v_18_7_05": {
+      "back": "Watch out!",
+      "exampleFr": "Watch out!"
+    },
+    "v_18_7_06": {
+      "back": "to call (emergency services)",
+      "exampleFr": "Please call the police."
+    },
+    "v_18_7_07": {
+      "back": "fire",
+      "exampleFr": "There's a fire."
+    }
+  },
+  "exercises": {
+    "ex_18_1_01": {
+      "question": "What does “Czy może być…?” mean?",
+      "options": [
+        "to cancel",
+        "Could it be…?",
+        "That suits me"
+      ],
+      "explanation": "Czy może być…? = Could it be…?"
+    },
+    "ex_18_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I'd like to make an appointment"
+        },
+        {
+          "right": "Could it be…?"
+        },
+        {
+          "right": "That suits me"
+        },
+        {
+          "right": "to postpone"
+        }
+      ],
+      "explanation": "Correct matches: Chciałbym się umówić = I'd like to make an appointment; Czy może być…? = Could it be…?; Pasuje mi = That suits me; przełożyć = to postpone."
+    },
+    "ex_18_1_03": {
+      "question": "Complete: Czy jest wolny ___? (“Is there a free slot?”)",
+      "explanation": "termin = slot, date."
+    },
+    "ex_18_1_04": {
+      "question": "Put in order: “I have an appointment tomorrow.”",
+      "explanation": "Mam wizytę jutro. = I have an appointment tomorrow."
+    },
+    "ex_18_1_05": {
+      "question": "How do you say “That suits me”?",
+      "explanation": "Pasuje mi = That suits me."
+    },
+    "ex_18_1_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "wizyta"
+        },
+        {
+          "right": "Chciałbym się umówić"
+        },
+        {
+          "right": "termin"
+        },
+        {
+          "right": "odwołać"
+        }
+      ],
+      "explanation": "Correct matches: 🩺 = wizyta; 📅 = Chciałbym się umówić; 🗓️ = termin; ❌ = odwołać."
+    },
+    "ex_18_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Chciałbym się umówić na wizytę. = I'd like to make an appointment."
+    },
+    "ex_18_2_01": {
+      "question": "What does “brzuch” mean?",
+      "options": [
+        "heart",
+        "stomach",
+        "back"
+      ],
+      "explanation": "brzuch = stomach."
+    },
+    "ex_18_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I have a headache."
+        },
+        {
+          "right": "hand, arm"
+        },
+        {
+          "right": "leg, foot"
+        },
+        {
+          "right": "tooth"
+        }
+      ],
+      "explanation": "Correct matches: Boli mnie głowa. = I have a headache.; ręka = hand, arm; noga = leg, foot; ząb = tooth."
+    },
+    "ex_18_2_03": {
+      "question": "Put in order: “My tooth hurts.”",
+      "explanation": "Boli mnie ząb. = My tooth hurts."
+    },
+    "ex_18_2_04": {
+      "question": "Complete: Boli mnie ___. (“My stomach hurts.”)",
+      "explanation": "brzuch = stomach."
+    },
+    "ex_18_2_05": {
+      "question": "How do you say “back”?",
+      "explanation": "plecy = back."
+    },
+    "ex_18_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Boli mnie głowa. = I have a headache."
+    },
+    "ex_18_3_01": {
+      "question": "What does “ból” mean?",
+      "options": [
+        "tablets",
+        "pain",
+        "fever"
+      ],
+      "explanation": "ból = pain."
+    },
+    "ex_18_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "medicine"
+        },
+        {
+          "right": "pain"
+        },
+        {
+          "right": "tablets"
+        },
+        {
+          "right": "cold"
+        }
+      ],
+      "explanation": "Correct matches: lekarstwo = medicine; ból = pain; tabletki = tablets; przeziębienie = cold."
+    },
+    "ex_18_3_03": {
+      "question": "Complete: Potrzebuję ___. (“I need some medicine.”)",
+      "explanation": "lekarstwo = medicine. In “Potrzebuję lekarstwa.”, the form is “lekarstwa”."
+    },
+    "ex_18_3_04": {
+      "question": "Put in order: “Is it on prescription?”",
+      "explanation": "Czy to jest na receptę? = Is it on prescription?"
+    },
+    "ex_18_3_05": {
+      "question": "How do you say “tablets”?",
+      "explanation": "tabletki = tablets."
+    },
+    "ex_18_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "lekarstwo"
+        },
+        {
+          "right": "recepta"
+        },
+        {
+          "right": "gorączka"
+        },
+        {
+          "right": "witaminy"
+        }
+      ],
+      "explanation": "Correct matches: 🧴 = lekarstwo; 📄 = recepta; 🌡️ = gorączka; 🍊 = witaminy."
+    },
+    "ex_18_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mam ból głowy. = I have a headache."
+    },
+    "ex_18_4_01": {
+      "question": "What does “grypa” mean?",
+      "options": [
+        "sick note",
+        "flu",
+        "tired"
+      ],
+      "explanation": "grypa = flu."
+    },
+    "ex_18_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "runny nose"
+        },
+        {
+          "right": "flu"
+        },
+        {
+          "right": "tired"
+        },
+        {
+          "right": "syrup"
+        }
+      ],
+      "explanation": "Correct matches: katar = runny nose; grypa = flu; zmęczony = tired; syrop = syrup."
+    },
+    "ex_18_4_03": {
+      "question": "Complete: Mam ___. (“I have a cough.”)",
+      "explanation": "kaszel = cough."
+    },
+    "ex_18_4_04": {
+      "question": "Put in order: “Today I'm healthy.”",
+      "explanation": "Dzisiaj jestem zdrowy. = Today I'm healthy."
+    },
+    "ex_18_4_05": {
+      "question": "How do you say “tired”?",
+      "explanation": "zmęczony = tired."
+    },
+    "ex_18_4_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "zdrowy"
+        },
+        {
+          "right": "kaszel"
+        },
+        {
+          "right": "katar"
+        },
+        {
+          "right": "zwolnienie"
+        }
+      ],
+      "explanation": "Correct matches: 💪 = zdrowy; 😷 = kaszel; 🤧 = katar; 📝 = zwolnienie."
+    },
+    "ex_18_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jestem bardzo zmęczony. = I'm very tired."
+    },
+    "ex_18_5_01": {
+      "question": "What does “Gdzie boli?” mean?",
+      "options": [
+        "I feel ill",
+        "Where does it hurt?",
+        "doctor"
+      ],
+      "explanation": "Gdzie boli? = Where does it hurt?"
+    },
+    "ex_18_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "doctor"
+        },
+        {
+          "right": "emergency services, ambulance"
+        },
+        {
+          "right": "ill"
+        },
+        {
+          "right": "I'm allergic to…"
+        }
+      ],
+      "explanation": "Correct matches: lekarz = doctor; pogotowie = emergency services, ambulance; chory / chora = ill; Jestem uczulony / uczulona na… = I'm allergic to…"
+    },
+    "ex_18_5_03": {
+      "question": "Complete: Potrzebuję ___. (“I need a doctor.”)",
+      "explanation": "lekarz = doctor. In “Potrzebuję lekarza.”, the form is “lekarza”."
+    },
+    "ex_18_5_04": {
+      "question": "Put in order: “I feel ill”",
+      "explanation": "Źle się czuję = I feel ill."
+    },
+    "ex_18_5_05": {
+      "question": "How do you say “doctor”?",
+      "explanation": "lekarz = doctor."
+    },
+    "ex_18_5_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "Źle się czuję"
+        },
+        {
+          "right": "chory / chora"
+        },
+        {
+          "right": "ubezpieczenie"
+        },
+        {
+          "right": "Jestem uczulony / uczulona na…"
+        }
+      ],
+      "explanation": "Correct matches: 🤒 = Źle się czuję; 😷 = chory / chora; 🪪 = ubezpieczenie; 🌼 = Jestem uczulony / uczulona na…"
+    },
+    "ex_18_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Proszę zadzwonić po pogotowie. = Please call the emergency services."
+    },
+    "ex_18_6_01": {
+      "question": "What does “problem” mean?",
+      "options": [
+        "doesn't work",
+        "problem",
+        "wallet"
+      ],
+      "explanation": "problem = problem."
+    },
+    "ex_18_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "problem"
+        },
+        {
+          "right": "doesn't work"
+        },
+        {
+          "right": "broken"
+        },
+        {
+          "right": "to lose"
+        }
+      ],
+      "explanation": "Correct matches: problem = problem; nie działa = doesn't work; zepsuty = broken; zgubić = to lose."
+    },
+    "ex_18_6_03": {
+      "question": "Complete: Mam ___. (“I have a problem.”)",
+      "explanation": "problem = problem."
+    },
+    "ex_18_6_04": {
+      "question": "Put in order: “What happened?”",
+      "explanation": "Co się stało? = What happened?"
+    },
+    "ex_18_6_05": {
+      "question": "How do you say “doesn't work”?",
+      "explanation": "nie działa = doesn't work."
+    },
+    "ex_18_6_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "portfel"
+        },
+        {
+          "right": "zgubić"
+        },
+        {
+          "right": "paszport"
+        },
+        {
+          "right": "Co się stało?"
+        }
+      ],
+      "explanation": "Correct matches: 👛 = portfel; 😟 = zgubić; 🛂 = paszport; ❓ = Co się stało?"
+    },
+    "ex_18_6_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wi-Fi nie działa. = The Wi-Fi doesn't work."
+    },
+    "ex_18_7_01": {
+      "question": "What does “wezwać” mean?",
+      "options": [
+        "fire",
+        "to call (emergency services)",
+        "fire brigade"
+      ],
+      "explanation": "wezwać = to call (emergency services)."
+    },
+    "ex_18_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "accident"
+        },
+        {
+          "right": "Watch out!"
+        },
+        {
+          "right": "to call (emergency services)"
+        },
+        {
+          "right": "fire"
+        }
+      ],
+      "explanation": "Correct matches: wypadek = accident; Uwaga! = Watch out!; wezwać = to call (emergency services); pożar = fire."
+    },
+    "ex_18_7_03": {
+      "question": "Complete: Jest ___. (“There's been an accident.”)",
+      "explanation": "wypadek = accident."
+    },
+    "ex_18_7_04": {
+      "question": "Put in order: “112 is the emergency number.”",
+      "explanation": "Sto dwanaście to numer alarmowy. = 112 is the emergency number."
+    },
+    "ex_18_7_05": {
+      "question": "How do you say “fire”?",
+      "explanation": "pożar = fire."
+    },
+    "ex_18_7_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "straż pożarna"
+        },
+        {
+          "right": "numer alarmowy"
+        },
+        {
+          "right": "ukraść"
+        },
+        {
+          "right": "Uwaga!"
+        }
+      ],
+      "explanation": "Correct matches: 🚒 = straż pożarna; 📞 = numer alarmowy; 🦹 = ukraść; ⚠️ = Uwaga!"
+    },
+    "ex_18_7_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Proszę zadzwonić po straż pożarną. = Please call the fire brigade."
+    }
+  }
+}

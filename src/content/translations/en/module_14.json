@@ -1,1 +1,797 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_14_1": {
+      "title": "Bus and tram",
+      "description": "Getting by on public transport."
+    },
+    "lesson_14_2": {
+      "title": "The train",
+      "description": "Buying a train ticket, finding your platform and your seat."
+    },
+    "lesson_14_3": {
+      "title": "Taxi and car",
+      "description": "Getting taken somewhere: destination, distance, stopping."
+    },
+    "lesson_14_4": {
+      "title": "Asking the way",
+      "description": "Finding your way on foot and saying you're lost."
+    },
+    "lesson_14_5": {
+      "title": "Directions",
+      "description": "Understanding and giving simple directions."
+    },
+    "lesson_14_6": {
+      "title": "Places in town",
+      "description": "Naming useful places in town."
+    },
+    "lesson_14_7": {
+      "title": "Verbs of movement",
+      "description": "Going on foot / by vehicle, once / habitually. We start with concrete sentences (Idę…, Jadę…) before contrasting the four verbs."
+    },
+    "lesson_14_8": {
+      "title": "At the airport",
+      "description": "Finding your way around an airport."
+    },
+    "lesson_14_9": {
+      "title": "Understanding an address",
+      "description": "Reading and saying a Polish address."
+    }
+  },
+  "vocab": {
+    "v_14_1_01": {
+      "back": "bus",
+      "exampleFr": "When does the bus come?"
+    },
+    "v_14_1_02": {
+      "back": "tram",
+      "exampleFr": "Is this tram number four?"
+    },
+    "v_14_1_03": {
+      "back": "stop",
+      "exampleFr": "Where is the stop?"
+    },
+    "v_14_1_04": {
+      "back": "ticket",
+      "exampleFr": "One ticket, please."
+    },
+    "v_14_1_05": {
+      "back": "to validate",
+      "exampleFr": "How do I validate the ticket?"
+    },
+    "v_14_1_06": {
+      "back": "Does this go to the centre?"
+    },
+    "v_14_1_07": {
+      "back": "Where do I get off?"
+    },
+    "v_14_1_08": {
+      "back": "timetable",
+      "exampleFr": "Where is the timetable?"
+    },
+    "v_14_2_01": {
+      "back": "train",
+      "exampleFr": "When is the train?"
+    },
+    "v_14_2_02": {
+      "back": "station",
+      "exampleFr": "Where is the station?"
+    },
+    "v_14_2_03": {
+      "back": "platform",
+      "exampleFr": "Which platform is it?"
+    },
+    "v_14_2_04": {
+      "back": "single (one-way)",
+      "exampleFr": "A single ticket, please."
+    },
+    "v_14_2_05": {
+      "back": "return ticket",
+      "exampleFr": "A return ticket, please."
+    },
+    "v_14_2_06": {
+      "back": "seat",
+      "exampleFr": "Where is my seat?"
+    },
+    "v_14_2_07": {
+      "back": "delayed",
+      "exampleFr": "The train is delayed."
+    },
+    "v_14_2_08": {
+      "back": "connection",
+      "exampleFr": "Where is the connection?"
+    },
+    "v_14_3_01": {
+      "back": "taxi",
+      "exampleFr": "Where is the taxi?"
+    },
+    "v_14_3_02": {
+      "back": "To…, please",
+      "exampleFr": "To the station, please."
+    },
+    "v_14_3_03": {
+      "back": "airport",
+      "exampleFr": "To the airport, please."
+    },
+    "v_14_3_04": {
+      "back": "far",
+      "exampleFr": "Is it far?"
+    },
+    "v_14_3_05": {
+      "back": "near",
+      "exampleFr": "It's near."
+    },
+    "v_14_3_06": {
+      "back": "to stop",
+      "exampleFr": "Please stop here."
+    },
+    "v_14_3_07": {
+      "back": "car",
+      "exampleFr": "I'm going by car.",
+      "endingNote": "The means of transport: the instrumental\nsamochód → samoch{odem}"
+    },
+    "v_14_4_01": {
+      "back": "How do I walk to…?",
+      "exampleFr": "How do I get to the station?"
+    },
+    "v_14_4_02": {
+      "back": "street",
+      "exampleFr": "It's Floriańska Street."
+    },
+    "v_14_4_03": {
+      "back": "market square",
+      "exampleFr": "Where is the market square?"
+    },
+    "v_14_4_04": {
+      "back": "from here",
+      "exampleFr": "Is it far from here?"
+    },
+    "v_14_4_05": {
+      "back": "I'm lost",
+      "exampleFr": "Excuse me, I'm lost.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nzgubić → zgubił{em} (m) · zgubił{am} (f)"
+    },
+    "v_14_4_06": {
+      "back": "on foot",
+      "exampleFr": "It's five minutes on foot."
+    },
+    "v_14_4_07": {
+      "back": "crossroads",
+      "exampleFr": "It's a crossroads."
+    },
+    "v_14_5_01": {
+      "back": "to go (on foot)",
+      "exampleFr": "I'm going to the centre."
+    },
+    "v_14_5_02": {
+      "back": "straight on",
+      "exampleFr": "Go straight on.",
+      "endingNote": "“Proszę” + infinitive: a polite request\nprosić → pros{zę} (I ask)"
+    },
+    "v_14_5_03": {
+      "back": "to turn",
+      "exampleFr": "Turn here.",
+      "endingNote": "The imperative: a direction or an order\nskręcić → skrę{ć}"
+    },
+    "v_14_5_04": {
+      "back": "to the left",
+      "exampleFr": "Turn left."
+    },
+    "v_14_5_05": {
+      "back": "to the right",
+      "exampleFr": "Turn right."
+    },
+    "v_14_5_06": {
+      "back": "next to",
+      "exampleFr": "The station is next to the square."
+    },
+    "v_14_5_07": {
+      "back": "opposite",
+      "exampleFr": "The shop is opposite the station."
+    },
+    "v_14_5_08": {
+      "back": "on the corner",
+      "exampleFr": "The stop is on the corner."
+    },
+    "v_14_6_01": {
+      "back": "restaurant",
+      "exampleFr": "Where is the restaurant?"
+    },
+    "v_14_6_02": {
+      "back": "café",
+      "exampleFr": "I'm at the café."
+    },
+    "v_14_6_03": {
+      "back": "school",
+      "exampleFr": "I'm going to school.",
+      "endingNote": "Direction: do + genitive\nszkoła → szkoł{y}"
+    },
+    "v_14_6_04": {
+      "back": "park",
+      "exampleFr": "I'm going to the park.",
+      "endingNote": "Direction: do + genitive\npark → park{u}"
+    },
+    "v_14_6_05": {
+      "back": "church",
+      "exampleFr": "I'm going to church.",
+      "endingNote": "Direction: do + genitive\nkościół → kości{oła}"
+    },
+    "v_14_6_06": {
+      "back": "museum",
+      "exampleFr": "I'm going to the museum."
+    },
+    "v_14_6_07": {
+      "back": "pharmacy",
+      "exampleFr": "Where is the pharmacy?"
+    },
+    "v_14_6_08": {
+      "back": "hospital",
+      "exampleFr": "Where is the hospital?"
+    },
+    "v_14_7_01": {
+      "back": "I'm going… (on foot)",
+      "exampleFr": "I'm going to the park."
+    },
+    "v_14_7_02": {
+      "back": "I'm going… (by vehicle)",
+      "exampleFr": "I'm going by train."
+    },
+    "v_14_7_03": {
+      "back": "to go on foot (habitually)",
+      "exampleFr": "I walk to school (usually).",
+      "endingNote": "The ending shows the person\nchodzić → chodz{ę} (I)"
+    },
+    "v_14_7_04": {
+      "back": "to go by vehicle (habitually)",
+      "exampleFr": "I take the tram (usually)."
+    },
+    "v_14_7_05": {
+      "back": "to go on foot (one time)",
+      "exampleFr": "Tomorrow I'll go to the park.",
+      "endingNote": "To talk about tomorrow: the future\npójść → pój{dę} (I'll go)"
+    },
+    "v_14_7_06": {
+      "back": "to go by vehicle (one time)",
+      "exampleFr": "Tomorrow I'll go by train."
+    },
+    "v_14_7_07": {
+      "back": "to go back, to return",
+      "exampleFr": "I'm going back to Paris.",
+      "endingNote": "The ending shows the person\nwracać → wraca{m} (I)"
+    },
+    "v_14_8_01": {
+      "back": "plane",
+      "exampleFr": "It's a plane."
+    },
+    "v_14_8_02": {
+      "back": "departures",
+      "exampleFr": "Where are the departures?"
+    },
+    "v_14_8_03": {
+      "back": "arrivals",
+      "exampleFr": "Where are the arrivals?"
+    },
+    "v_14_8_04": {
+      "back": "luggage",
+      "exampleFr": "Where is my luggage?"
+    },
+    "v_14_8_05": {
+      "back": "check-in",
+      "exampleFr": "Where is check-in?"
+    },
+    "v_14_8_06": {
+      "back": "gate",
+      "exampleFr": "Gate number fifteen."
+    },
+    "v_14_8_07": {
+      "back": "flight",
+      "exampleFr": "The flight is delayed."
+    },
+    "v_14_9_01": {
+      "back": "address",
+      "exampleFr": "What is your address?"
+    },
+    "v_14_9_02": {
+      "back": "number",
+      "exampleFr": "Number twenty, please."
+    },
+    "v_14_9_03": {
+      "back": "flat",
+      "exampleFr": "Flat number eight."
+    },
+    "v_14_9_04": {
+      "back": "floor",
+      "exampleFr": "First floor, flat number four."
+    },
+    "v_14_9_05": {
+      "back": "postcode",
+      "exampleFr": "What is the postcode?"
+    },
+    "v_14_9_06": {
+      "back": "town",
+      "exampleFr": "I live in town."
+    },
+    "v_14_9_07": {
+      "back": "entrance",
+      "exampleFr": "Where is the entrance?"
+    }
+  },
+  "exercises": {
+    "ex_14_1_01": {
+      "question": "What does “przystanek” mean?",
+      "options": [
+        "Does this go to the centre?",
+        "stop",
+        "ticket"
+      ],
+      "explanation": "przystanek = stop."
+    },
+    "ex_14_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "bus"
+        },
+        {
+          "right": "tram"
+        },
+        {
+          "right": "ticket"
+        },
+        {
+          "right": "Does this go to the centre?"
+        }
+      ],
+      "explanation": "Correct matches: autobus = bus; tramwaj = tram; bilet = ticket; Czy to jedzie do centrum? = Does this go to the centre?"
+    },
+    "ex_14_1_03": {
+      "question": "Put in order: “Is this tram number four?”",
+      "explanation": "Czy to jest tramwaj numer cztery? = Is this tram number four?"
+    },
+    "ex_14_1_04": {
+      "question": "Complete: Gdzie jest ___? (“Where is the stop?”)",
+      "explanation": "przystanek = stop."
+    },
+    "ex_14_1_05": {
+      "question": "How do you say “ticket”?",
+      "explanation": "bilet = ticket."
+    },
+    "ex_14_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Kiedy jest autobus? = When does the bus come?"
+    },
+    "ex_14_2_01": {
+      "question": "What does “peron” mean?",
+      "options": [
+        "single (one-way)",
+        "platform",
+        "seat"
+      ],
+      "explanation": "peron = platform."
+    },
+    "ex_14_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "train"
+        },
+        {
+          "right": "station"
+        },
+        {
+          "right": "single (one-way)"
+        },
+        {
+          "right": "return ticket"
+        }
+      ],
+      "explanation": "Correct matches: pociąg = train; dworzec = station; w jedną stronę = single (one-way); bilet powrotny = return ticket."
+    },
+    "ex_14_2_03": {
+      "question": "Put in order: “Where is the station?”",
+      "explanation": "Gdzie jest dworzec? = Where is the station?"
+    },
+    "ex_14_2_04": {
+      "question": "Complete: Pociąg jest ___. (“The train is delayed.”)",
+      "explanation": "opóźniony = delayed."
+    },
+    "ex_14_2_05": {
+      "question": "How do you say “single (one-way)”?",
+      "explanation": "w jedną stronę = single (one-way)."
+    },
+    "ex_14_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Kiedy jest pociąg? = When is the train?"
+    },
+    "ex_14_3_01": {
+      "question": "What does “Proszę do…” mean?",
+      "options": [
+        "airport",
+        "To…, please",
+        "near"
+      ],
+      "explanation": "Proszę do… = To…, please."
+    },
+    "ex_14_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "taxi"
+        },
+        {
+          "right": "To…, please"
+        },
+        {
+          "right": "airport"
+        },
+        {
+          "right": "far"
+        }
+      ],
+      "explanation": "Correct matches: taksówka = taxi; Proszę do… = To…, please; lotnisko = airport; daleko = far."
+    },
+    "ex_14_3_03": {
+      "question": "Complete: Proszę na ___. (“To the airport, please.”)",
+      "explanation": "lotnisko = airport."
+    },
+    "ex_14_3_04": {
+      "question": "Put in order: “To the station, please.”",
+      "explanation": "Proszę do dworca. = To the station, please."
+    },
+    "ex_14_3_05": {
+      "question": "How do you say “airport”?",
+      "explanation": "lotnisko = airport."
+    },
+    "ex_14_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "taksówka"
+        },
+        {
+          "right": "blisko"
+        },
+        {
+          "right": "zatrzymać się"
+        },
+        {
+          "right": "samochód"
+        }
+      ],
+      "explanation": "Correct matches: 🚕 = taksówka; 📏 = blisko; 🛑 = zatrzymać się; 🚗 = samochód."
+    },
+    "ex_14_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest taksówka? = Where is the taxi?"
+    },
+    "ex_14_4_01": {
+      "question": "What does “rynek” mean?",
+      "options": [
+        "from here",
+        "market square",
+        "on foot"
+      ],
+      "explanation": "rynek = market square."
+    },
+    "ex_14_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "How do I walk to…?"
+        },
+        {
+          "right": "market square"
+        },
+        {
+          "right": "from here"
+        },
+        {
+          "right": "I'm lost"
+        }
+      ],
+      "explanation": "Correct matches: Jak dojść do…? = How do I walk to…?; rynek = market square; stąd = from here; Zgubiłem się / Zgubiłam się = I'm lost."
+    },
+    "ex_14_4_03": {
+      "question": "Complete: To jest ___ Floriańska. (“It's Floriańska Street.”)",
+      "explanation": "ulica = street."
+    },
+    "ex_14_4_04": {
+      "question": "Put in order: “Excuse me, I'm lost.”",
+      "explanation": "Przepraszam, zgubiłem się. = Excuse me, I'm lost."
+    },
+    "ex_14_4_05": {
+      "question": "How do you say “from here”?",
+      "explanation": "stąd = from here."
+    },
+    "ex_14_4_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "Jak dojść do…?"
+        },
+        {
+          "right": "ulica"
+        },
+        {
+          "right": "pieszo"
+        },
+        {
+          "right": "skrzyżowanie"
+        }
+      ],
+      "explanation": "Correct matches: 🚶 = Jak dojść do…?; 🛣️ = ulica; 🦶 = pieszo; 🚦 = skrzyżowanie."
+    },
+    "ex_14_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jak dojść do dworca? = How do I get to the station?"
+    },
+    "ex_14_5_01": {
+      "question": "What does “w lewo” mean?",
+      "options": [
+        "opposite",
+        "to the left",
+        "to the right"
+      ],
+      "explanation": "w lewo = to the left."
+    },
+    "ex_14_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to go (on foot)"
+        },
+        {
+          "right": "straight on"
+        },
+        {
+          "right": "to turn"
+        },
+        {
+          "right": "to the right"
+        }
+      ],
+      "explanation": "Correct matches: iść = to go (on foot); prosto = straight on; skręcić = to turn; w prawo = to the right."
+    },
+    "ex_14_5_03": {
+      "question": "Put in order: “Go straight on.”",
+      "explanation": "Proszę iść prosto. = Go straight on."
+    },
+    "ex_14_5_04": {
+      "question": "Complete: Proszę skręcić w ___. (“Turn left.”)",
+      "explanation": "w lewo = to the left. In “Proszę skręcić w lewo.”, the form is “lewo”."
+    },
+    "ex_14_5_05": {
+      "question": "How do you say “to the right”?",
+      "explanation": "w prawo = to the right."
+    },
+    "ex_14_5_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Idę do centrum. = I'm going to the centre."
+    },
+    "ex_14_6_01": {
+      "question": "What does “szkoła” mean?",
+      "options": [
+        "museum",
+        "school",
+        "park"
+      ],
+      "explanation": "szkoła = school."
+    },
+    "ex_14_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "restaurant"
+        },
+        {
+          "right": "café"
+        },
+        {
+          "right": "pharmacy"
+        },
+        {
+          "right": "hospital"
+        }
+      ],
+      "explanation": "Correct matches: restauracja = restaurant; kawiarnia = café; apteka = pharmacy; szpital = hospital."
+    },
+    "ex_14_6_03": {
+      "question": "Put in order: “I'm at the café.”",
+      "explanation": "Jestem w kawiarni. = I'm at the café."
+    },
+    "ex_14_6_04": {
+      "question": "Complete: Idę do ___. (“I'm going to the museum.”)",
+      "explanation": "muzeum = museum."
+    },
+    "ex_14_6_05": {
+      "question": "How do you say “park”?",
+      "explanation": "park = park."
+    },
+    "ex_14_6_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest restauracja? = Where is the restaurant?"
+    },
+    "ex_14_7_01": {
+      "question": "What does “Idę…” mean?",
+      "options": [
+        "I'm going… (by vehicle)",
+        "I'm going… (on foot)",
+        "to go by vehicle (habitually)"
+      ],
+      "explanation": "Idę… = I'm going… (on foot)."
+    },
+    "ex_14_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I'm going… (on foot)"
+        },
+        {
+          "right": "I'm going… (by vehicle)"
+        },
+        {
+          "right": "to go on foot (habitually)"
+        },
+        {
+          "right": "to go by vehicle (habitually)"
+        }
+      ],
+      "explanation": "Correct matches: Idę… = I'm going… (on foot); Jadę… = I'm going… (by vehicle); chodzić = to go on foot (habitually); jeździć = to go by vehicle (habitually)."
+    },
+    "ex_14_7_03": {
+      "question": "Complete: ___ pociągiem. (“I'm going by train.”)",
+      "explanation": "Jadę… = I'm going… (by vehicle). In “Jadę pociągiem.”, the form is “Jadę”."
+    },
+    "ex_14_7_04": {
+      "question": "Put in order: “I walk to school (usually).”",
+      "explanation": "Chodzę do szkoły. = I walk to school (usually)."
+    },
+    "ex_14_7_05": {
+      "question": "How do you say “I'm going… (by vehicle)”?",
+      "explanation": "Jadę… = I'm going… (by vehicle)."
+    },
+    "ex_14_7_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "jeździć"
+        },
+        {
+          "right": "pójść"
+        },
+        {
+          "right": "pojechać"
+        },
+        {
+          "right": "wracać"
+        }
+      ],
+      "explanation": "Correct matches: 🚋 = jeździć; 🔜 = pójść; 🚆 = pojechać; 🏠 = wracać."
+    },
+    "ex_14_7_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Idę do parku. = I'm going to the park."
+    },
+    "ex_14_8_01": {
+      "question": "What does “bramka” mean?",
+      "options": [
+        "departures",
+        "gate",
+        "flight"
+      ],
+      "explanation": "bramka = gate."
+    },
+    "ex_14_8_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "plane"
+        },
+        {
+          "right": "luggage"
+        },
+        {
+          "right": "check-in"
+        },
+        {
+          "right": "gate"
+        }
+      ],
+      "explanation": "Correct matches: samolot = plane; bagaż = luggage; odprawa = check-in; bramka = gate."
+    },
+    "ex_14_8_03": {
+      "question": "Complete: Gdzie są ___? (“Where are the arrivals?”)",
+      "explanation": "przyloty = arrivals."
+    },
+    "ex_14_8_04": {
+      "question": "Put in order: “Where are the departures?”",
+      "explanation": "Gdzie są odloty? = Where are the departures?"
+    },
+    "ex_14_8_05": {
+      "question": "How do you say “flight”?",
+      "explanation": "lot = flight."
+    },
+    "ex_14_8_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "odloty"
+        },
+        {
+          "right": "przyloty"
+        },
+        {
+          "right": "bagaż"
+        },
+        {
+          "right": "odprawa"
+        }
+      ],
+      "explanation": "Correct matches: 🛫 = odloty; 🛬 = przyloty; 🧳 = bagaż; 🛂 = odprawa."
+    },
+    "ex_14_8_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To jest samolot. = It's a plane."
+    },
+    "ex_14_9_01": {
+      "question": "What does “mieszkanie” mean?",
+      "options": [
+        "town",
+        "flat",
+        "floor"
+      ],
+      "explanation": "mieszkanie = flat."
+    },
+    "ex_14_9_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "address"
+        },
+        {
+          "right": "number"
+        },
+        {
+          "right": "flat"
+        },
+        {
+          "right": "postcode"
+        }
+      ],
+      "explanation": "Correct matches: adres = address; numer = number; mieszkanie = flat; kod pocztowy = postcode."
+    },
+    "ex_14_9_03": {
+      "question": "Complete: Pierwsze ___, mieszkanie numer cztery. (“First floor, flat number four.”)",
+      "explanation": "piętro = floor."
+    },
+    "ex_14_9_04": {
+      "question": "Put in order: “Flat number eight.”",
+      "explanation": "Mieszkanie numer osiem. = Flat number eight."
+    },
+    "ex_14_9_05": {
+      "question": "How do you say “floor”?",
+      "explanation": "piętro = floor."
+    },
+    "ex_14_9_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "adres"
+        },
+        {
+          "right": "numer"
+        },
+        {
+          "right": "miasto"
+        },
+        {
+          "right": "wejście"
+        }
+      ],
+      "explanation": "Correct matches: 📮 = adres; 🔢 = numer; 🏙️ = miasto; 🚪 = wejście."
+    },
+    "ex_14_9_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaki jest pana adres? = What is your address?"
+    }
+  }
+}

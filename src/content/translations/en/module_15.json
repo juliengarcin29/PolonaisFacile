@@ -1,1 +1,750 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_15_1": {
+      "title": "Booking a hotel room",
+      "description": "Booking, asking for a free room and the key."
+    },
+    "lesson_15_2": {
+      "title": "The rooms of the house",
+      "description": "Naming the rooms and the openings."
+    },
+    "lesson_15_3": {
+      "title": "Renting accommodation",
+      "description": "Useful vocabulary for renting and managing a home when you move in."
+    },
+    "lesson_15_4": {
+      "title": "Furniture",
+      "description": "Naming the main pieces of furniture."
+    },
+    "lesson_15_5": {
+      "title": "Appliances and objects",
+      "description": "Naming the common equipment in a home."
+    },
+    "lesson_15_6": {
+      "title": "Everyday objects",
+      "description": "Naming common objects."
+    },
+    "lesson_15_7": {
+      "title": "Where is…? Prepositions of place",
+      "description": "Locating an object: on, under, behind, between, above, over there."
+    },
+    "lesson_15_8": {
+      "title": "Household chores",
+      "description": "Saying what you do at home."
+    }
+  },
+  "vocab": {
+    "v_15_1_01": {
+      "back": "hotel",
+      "exampleFr": "Is this hotel near?"
+    },
+    "v_15_1_02": {
+      "back": "free",
+      "exampleFr": "Is this seat free?",
+      "endingNote": "The adjective agrees with the noun (miejsce: neuter)\nwolny → woln{e}"
+    },
+    "v_15_1_03": {
+      "back": "room",
+      "exampleFr": "Is there a free room?"
+    },
+    "v_15_1_04": {
+      "back": "booking",
+      "exampleFr": "I have a booking.",
+      "endingNote": "What you have: the accusative\nrezerwacja → rezerwacj{ę}"
+    },
+    "v_15_1_05": {
+      "back": "night",
+      "exampleFr": "For two nights, please.",
+      "endingNote": "After 2, 3, 4: the plural\nnoc → noc{e}"
+    },
+    "v_15_1_06": {
+      "back": "key",
+      "exampleFr": "The key, please."
+    },
+    "v_15_1_07": {
+      "back": "double room",
+      "exampleFr": "I'd like a double room."
+    },
+    "v_15_2_01": {
+      "back": "house",
+      "exampleFr": "I live in a house.",
+      "endingNote": "Where you are: w + locative\ndom → dom{u}"
+    },
+    "v_15_2_02": {
+      "back": "kitchen",
+      "exampleFr": "Where is the kitchen?"
+    },
+    "v_15_2_03": {
+      "back": "bathroom",
+      "exampleFr": "Where is the bathroom?"
+    },
+    "v_15_2_04": {
+      "back": "bedroom",
+      "exampleFr": "It's the bedroom."
+    },
+    "v_15_2_05": {
+      "back": "living room",
+      "exampleFr": "Where is the living room?"
+    },
+    "v_15_2_06": {
+      "back": "door",
+      "exampleFr": "The door is closed."
+    },
+    "v_15_2_07": {
+      "back": "window",
+      "exampleFr": "The window is big."
+    },
+    "v_15_2_08": {
+      "back": "balcony",
+      "exampleFr": "The balcony is small."
+    },
+    "v_15_3_01": {
+      "back": "to rent",
+      "exampleFr": "I'm renting a flat in Krakow."
+    },
+    "v_15_3_02": {
+      "back": "rent",
+      "exampleFr": "The rent is expensive."
+    },
+    "v_15_3_03": {
+      "back": "bills",
+      "exampleFr": "The bills are expensive."
+    },
+    "v_15_3_04": {
+      "back": "tenancy agreement",
+      "exampleFr": "Where is the tenancy agreement?"
+    },
+    "v_15_3_05": {
+      "back": "owner / landlord",
+      "exampleFr": "This is the owner of the flat."
+    },
+    "v_15_3_06": {
+      "back": "deposit",
+      "exampleFr": "Is there a deposit?"
+    },
+    "v_15_3_07": {
+      "back": "lift",
+      "exampleFr": "Is there a lift here?"
+    },
+    "v_15_4_01": {
+      "back": "table",
+      "exampleFr": "The coffee is on the table."
+    },
+    "v_15_4_02": {
+      "back": "chair",
+      "exampleFr": "Is there a chair?"
+    },
+    "v_15_4_03": {
+      "back": "sofa",
+      "exampleFr": "The sofa is red."
+    },
+    "v_15_4_04": {
+      "back": "desk",
+      "exampleFr": "The coffee is on the desk.",
+      "endingNote": "Where you are: na + locative\nbiurko → biurk{u}"
+    },
+    "v_15_4_05": {
+      "back": "armchair",
+      "exampleFr": "The armchair is grey."
+    },
+    "v_15_4_06": {
+      "back": "shelf",
+      "exampleFr": "The bread is on the shelf.",
+      "endingNote": "Where you are: na + locative (k becomes c)\npółka → pół{ce}"
+    },
+    "v_15_4_07": {
+      "back": "bed",
+      "exampleFr": "The bed is big."
+    },
+    "v_15_5_01": {
+      "back": "fridge",
+      "exampleFr": "The milk is in the fridge.",
+      "endingNote": "Where you are: w + locative (k becomes c)\nlodówka → lodów{ce}"
+    },
+    "v_15_5_02": {
+      "back": "wardrobe",
+      "exampleFr": "The shirt is in the wardrobe.",
+      "endingNote": "Where you are: w + locative\nszafa → szaf{ie}"
+    },
+    "v_15_5_03": {
+      "back": "washing machine",
+      "exampleFr": "The washing machine is over there."
+    },
+    "v_15_5_04": {
+      "back": "kettle",
+      "exampleFr": "The kettle is black."
+    },
+    "v_15_5_05": {
+      "back": "television",
+      "exampleFr": "The television is big."
+    },
+    "v_15_5_06": {
+      "back": "lamp",
+      "exampleFr": "The lamp is black."
+    },
+    "v_15_5_07": {
+      "back": "mug, cup",
+      "exampleFr": "It's my mug."
+    },
+    "v_15_6_01": {
+      "back": "glasses",
+      "exampleFr": "Where are my glasses?"
+    },
+    "v_15_6_02": {
+      "back": "computer",
+      "exampleFr": "The computer is here."
+    },
+    "v_15_6_03": {
+      "back": "pen",
+      "exampleFr": "I'd like a pen."
+    },
+    "v_15_6_04": {
+      "back": "umbrella",
+      "exampleFr": "It's a black umbrella."
+    },
+    "v_15_6_05": {
+      "back": "rucksack",
+      "exampleFr": "It's a green rucksack."
+    },
+    "v_15_6_06": {
+      "back": "headphones",
+      "exampleFr": "Where are my headphones?"
+    },
+    "v_15_6_07": {
+      "back": "toothbrush",
+      "exampleFr": "Where is the toothbrush?"
+    },
+    "v_15_7_01": {
+      "back": "on",
+      "exampleFr": "The key is on the table."
+    },
+    "v_15_7_02": {
+      "back": "under",
+      "exampleFr": "The key is under the chair."
+    },
+    "v_15_7_03": {
+      "back": "behind",
+      "exampleFr": "The key is behind the fridge."
+    },
+    "v_15_7_04": {
+      "back": "between",
+      "exampleFr": "The lamp is between the sofa and the armchair."
+    },
+    "v_15_7_05": {
+      "back": "above",
+      "exampleFr": "The lamp is above the sofa."
+    },
+    "v_15_7_06": {
+      "back": "over there",
+      "exampleFr": "The fridge is over there."
+    },
+    "v_15_7_07": {
+      "back": "in front of",
+      "exampleFr": "The key is in front of the fridge."
+    },
+    "v_15_8_01": {
+      "back": "to tidy, to clean",
+      "exampleFr": "I'm tidying the living room.",
+      "endingNote": "The ending shows the person\nsprzątać → sprząta{m} (I)"
+    },
+    "v_15_8_02": {
+      "back": "to wash up",
+      "exampleFr": "I'm washing up in the kitchen.",
+      "endingNote": "The ending shows the person\nzmywać → zmywa{m} (I)"
+    },
+    "v_15_8_03": {
+      "back": "to do the washing",
+      "exampleFr": "I'm washing the shirt."
+    },
+    "v_15_8_04": {
+      "back": "to iron",
+      "exampleFr": "I'm ironing the shirt."
+    },
+    "v_15_8_05": {
+      "back": "to vacuum",
+      "exampleFr": "I'm vacuuming the living room.",
+      "endingNote": "The ending shows the person\nodkurzać → odkurza{m} (I)"
+    },
+    "v_15_8_06": {
+      "back": "to take out the rubbish",
+      "exampleFr": "I'm taking out the rubbish.",
+      "endingNote": "The ending shows the person\nwyrzucać → wyrzuca{m} (I)"
+    },
+    "v_15_8_07": {
+      "back": "shopping",
+      "exampleFr": "I'm going shopping."
+    }
+  },
+  "exercises": {
+    "ex_15_1_01": {
+      "question": "What does “hotel” mean?",
+      "options": [
+        "free",
+        "hotel",
+        "booking"
+      ],
+      "explanation": "hotel = hotel."
+    },
+    "ex_15_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "hotel"
+        },
+        {
+          "right": "free"
+        },
+        {
+          "right": "room"
+        },
+        {
+          "right": "double room"
+        }
+      ],
+      "explanation": "Correct matches: hotel = hotel; wolny = free; pokój = room; pokój dwuosobowy = double room."
+    },
+    "ex_15_1_03": {
+      "question": "Complete: Mam ___. (“I have a booking.”)",
+      "explanation": "rezerwacja = booking. In “Mam rezerwację.”, the form is “rezerwację”."
+    },
+    "ex_15_1_04": {
+      "question": "Put in order: “Is there a free room?”",
+      "explanation": "Czy jest wolny pokój? = Is there a free room?"
+    },
+    "ex_15_1_05": {
+      "question": "How do you say “free”?",
+      "explanation": "wolny = free."
+    },
+    "ex_15_1_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "rezerwacja"
+        },
+        {
+          "right": "noc"
+        },
+        {
+          "right": "klucz"
+        },
+        {
+          "right": "pokój dwuosobowy"
+        }
+      ],
+      "explanation": "Correct matches: 📝 = rezerwacja; 🌙 = noc; 🔑 = klucz; 👫 = pokój dwuosobowy."
+    },
+    "ex_15_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Czy ten hotel jest blisko? = Is this hotel near?"
+    },
+    "ex_15_2_01": {
+      "question": "What does “salon” mean?",
+      "options": [
+        "balcony",
+        "living room",
+        "door"
+      ],
+      "explanation": "salon = living room."
+    },
+    "ex_15_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "house"
+        },
+        {
+          "right": "kitchen"
+        },
+        {
+          "right": "bathroom"
+        },
+        {
+          "right": "bedroom"
+        }
+      ],
+      "explanation": "Correct matches: dom = house; kuchnia = kitchen; łazienka = bathroom; sypialnia = bedroom."
+    },
+    "ex_15_2_03": {
+      "question": "Put in order: “Where is the bathroom?”",
+      "explanation": "Gdzie jest łazienka? = Where is the bathroom?"
+    },
+    "ex_15_2_04": {
+      "question": "Complete: ___ są zamknięte. (“The door is closed.”)",
+      "explanation": "drzwi = door."
+    },
+    "ex_15_2_05": {
+      "question": "How do you say “door”?",
+      "explanation": "drzwi = door."
+    },
+    "ex_15_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mieszkam w domu. = I live in a house."
+    },
+    "ex_15_3_01": {
+      "question": "What does “wynajmować” mean?",
+      "options": [
+        "tenancy agreement",
+        "to rent",
+        "rent"
+      ],
+      "explanation": "wynajmować = to rent."
+    },
+    "ex_15_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to rent"
+        },
+        {
+          "right": "rent"
+        },
+        {
+          "right": "bills"
+        },
+        {
+          "right": "tenancy agreement"
+        }
+      ],
+      "explanation": "Correct matches: wynajmować = to rent; czynsz = rent; rachunki = bills; umowa najmu = tenancy agreement."
+    },
+    "ex_15_3_03": {
+      "question": "Complete: ___ są drogie. (“The bills are expensive.”)",
+      "explanation": "rachunki = bills."
+    },
+    "ex_15_3_04": {
+      "question": "Put in order: “The rent is expensive.”",
+      "explanation": "Czynsz jest drogi. = The rent is expensive."
+    },
+    "ex_15_3_05": {
+      "question": "How do you say “rent”?",
+      "explanation": "czynsz = rent."
+    },
+    "ex_15_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "umowa najmu"
+        },
+        {
+          "right": "właściciel / właścicielka"
+        },
+        {
+          "right": "kaucja"
+        },
+        {
+          "right": "winda"
+        }
+      ],
+      "explanation": "Correct matches: 📃 = umowa najmu; 🧑‍💼 = właściciel / właścicielka; 💰 = kaucja; 🛗 = winda."
+    },
+    "ex_15_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wynajmuję mieszkanie w Krakowie. = I'm renting a flat in Krakow."
+    },
+    "ex_15_4_01": {
+      "question": "What does “kanapa” mean?",
+      "options": [
+        "desk",
+        "sofa",
+        "shelf"
+      ],
+      "explanation": "kanapa = sofa."
+    },
+    "ex_15_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "table"
+        },
+        {
+          "right": "chair"
+        },
+        {
+          "right": "desk"
+        },
+        {
+          "right": "armchair"
+        }
+      ],
+      "explanation": "Correct matches: stół = table; krzesło = chair; biurko = desk; fotel = armchair."
+    },
+    "ex_15_4_03": {
+      "question": "Complete: ___ jest czerwona. (“The sofa is red.”)",
+      "explanation": "kanapa = sofa."
+    },
+    "ex_15_4_04": {
+      "question": "Put in order: “Is there a chair?”",
+      "explanation": "Czy jest krzesło? = Is there a chair?"
+    },
+    "ex_15_4_05": {
+      "question": "How do you say “desk”?",
+      "explanation": "biurko = desk."
+    },
+    "ex_15_4_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "stół"
+        },
+        {
+          "right": "krzesło"
+        },
+        {
+          "right": "półka"
+        },
+        {
+          "right": "łóżko"
+        }
+      ],
+      "explanation": "Correct matches: 🪵 = stół; 🪑 = krzesło; 📚 = półka; 🛏️ = łóżko."
+    },
+    "ex_15_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Kawa jest na stole. = The coffee is on the table."
+    },
+    "ex_15_5_01": {
+      "question": "What does “pralka” mean?",
+      "options": [
+        "kettle",
+        "washing machine",
+        "lamp"
+      ],
+      "explanation": "pralka = washing machine."
+    },
+    "ex_15_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "fridge"
+        },
+        {
+          "right": "washing machine"
+        },
+        {
+          "right": "kettle"
+        },
+        {
+          "right": "television"
+        }
+      ],
+      "explanation": "Correct matches: lodówka = fridge; pralka = washing machine; czajnik = kettle; telewizor = television."
+    },
+    "ex_15_5_03": {
+      "question": "Complete: Koszula jest w ___. (“The shirt is in the wardrobe.”)",
+      "explanation": "szafa = wardrobe. In “Koszula jest w szafie.”, the form is “szafie”."
+    },
+    "ex_15_5_04": {
+      "question": "Put in order: “The washing machine is over there.”",
+      "explanation": "Pralka jest tam. = The washing machine is over there."
+    },
+    "ex_15_5_05": {
+      "question": "How do you say “kettle”?",
+      "explanation": "czajnik = kettle."
+    },
+    "ex_15_5_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "lodówka"
+        },
+        {
+          "right": "szafa"
+        },
+        {
+          "right": "lampa"
+        },
+        {
+          "right": "kubek"
+        }
+      ],
+      "explanation": "Correct matches: 🧊 = lodówka; 🗄️ = szafa; 💡 = lampa; ☕ = kubek."
+    },
+    "ex_15_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Mleko jest w lodówce. = The milk is in the fridge."
+    },
+    "ex_15_6_01": {
+      "question": "What does “plecak” mean?",
+      "options": [
+        "glasses",
+        "rucksack",
+        "headphones"
+      ],
+      "explanation": "plecak = rucksack."
+    },
+    "ex_15_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "umbrella"
+        },
+        {
+          "right": "rucksack"
+        },
+        {
+          "right": "headphones"
+        },
+        {
+          "right": "toothbrush"
+        }
+      ],
+      "explanation": "Correct matches: parasol = umbrella; plecak = rucksack; słuchawki = headphones; szczoteczka = toothbrush."
+    },
+    "ex_15_6_03": {
+      "question": "Complete: Poproszę ___. (“I'd like a pen.”)",
+      "explanation": "długopis = pen."
+    },
+    "ex_15_6_04": {
+      "question": "Put in order: “The computer is here.”",
+      "explanation": "Komputer jest tutaj. = The computer is here."
+    },
+    "ex_15_6_05": {
+      "question": "How do you say “headphones”?",
+      "explanation": "słuchawki = headphones."
+    },
+    "ex_15_6_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "okulary"
+        },
+        {
+          "right": "komputer"
+        },
+        {
+          "right": "długopis"
+        },
+        {
+          "right": "parasol"
+        }
+      ],
+      "explanation": "Correct matches: 👓 = okulary; 💻 = komputer; 🖊️ = długopis; ☂️ = parasol."
+    },
+    "ex_15_6_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie są moje okulary? = Where are my glasses?"
+    },
+    "ex_15_7_01": {
+      "question": "What does “na” mean?",
+      "options": [
+        "between",
+        "on",
+        "under"
+      ],
+      "explanation": "na = on."
+    },
+    "ex_15_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "on"
+        },
+        {
+          "right": "under"
+        },
+        {
+          "right": "behind"
+        },
+        {
+          "right": "between"
+        }
+      ],
+      "explanation": "Correct matches: na = on; pod = under; za = behind; między = between."
+    },
+    "ex_15_7_03": {
+      "question": "Complete: Lodówka jest ___. (“The fridge is over there.”)",
+      "explanation": "tam = over there."
+    },
+    "ex_15_7_04": {
+      "question": "Put in order: “The key is under the chair.”",
+      "explanation": "Klucz jest pod krzesłem. = The key is under the chair."
+    },
+    "ex_15_7_05": {
+      "question": "How do you say “under”?",
+      "explanation": "pod = under."
+    },
+    "ex_15_7_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "za"
+        },
+        {
+          "right": "nad"
+        },
+        {
+          "right": "tam"
+        },
+        {
+          "right": "przed"
+        }
+      ],
+      "explanation": "Correct matches: 🔙 = za; ⏫ = nad; 👉 = tam; ⏪ = przed."
+    },
+    "ex_15_7_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Klucz jest na stole. = The key is on the table."
+    },
+    "ex_15_8_01": {
+      "question": "What does “wyrzucać śmieci” mean?",
+      "options": [
+        "shopping",
+        "to take out the rubbish",
+        "to wash up"
+      ],
+      "explanation": "wyrzucać śmieci = to take out the rubbish."
+    },
+    "ex_15_8_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to tidy, to clean"
+        },
+        {
+          "right": "to do the washing"
+        },
+        {
+          "right": "to vacuum"
+        },
+        {
+          "right": "to take out the rubbish"
+        }
+      ],
+      "explanation": "Correct matches: sprzątać = to tidy, to clean; prać = to do the washing; odkurzać = to vacuum; wyrzucać śmieci = to take out the rubbish."
+    },
+    "ex_15_8_03": {
+      "question": "Complete: ___ salon. (“I'm tidying the living room.”)",
+      "explanation": "sprzątać = to tidy, to clean. In “Sprzątam salon.”, the form is “Sprzątam”."
+    },
+    "ex_15_8_04": {
+      "question": "Put in order: “I'm going shopping.”",
+      "explanation": "Idę na zakupy. = I'm going shopping."
+    },
+    "ex_15_8_05": {
+      "question": "How do you say “shopping”?",
+      "explanation": "zakupy = shopping."
+    },
+    "ex_15_8_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "zmywać"
+        },
+        {
+          "right": "prać"
+        },
+        {
+          "right": "prasować"
+        },
+        {
+          "right": "odkurzać"
+        }
+      ],
+      "explanation": "Correct matches: 🍽️ = zmywać; 🧺 = prać; 👔 = prasować; 🌫️ = odkurzać."
+    },
+    "ex_15_8_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Zmywam w kuchni. = I'm washing up in the kitchen."
+    }
+  }
+}

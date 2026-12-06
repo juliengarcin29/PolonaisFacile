@@ -228,7 +228,7 @@ export const VOCAB_1_3: VocabItem[] = [
     itemType: 'sound',
     order: 3,
     front: 'rz',
-    back: 'même son que ż (« j ») ; devient « ch » après p, t, k, ch',
+    back: 'même son que ż (« j ») ; devient « ch » après p, t, k',
     phonetic: 'j / ch',
     ttsText: 'morze',
     emoji: '🌊',

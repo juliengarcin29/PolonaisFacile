@@ -1,1 +1,673 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_11_1": {
+      "title": "Colours (1)",
+      "description": "Naming the basic colours. The adjective agrees: czerwony, czerwona, czerwone."
+    },
+    "lesson_11_2": {
+      "title": "Clothes (1)",
+      "description": "Naming basic clothes."
+    },
+    "lesson_11_3": {
+      "title": "Clothes (2)",
+      "description": "More clothes, and size."
+    },
+    "lesson_11_4": {
+      "title": "Colours (2)",
+      "description": "More colours and shades."
+    },
+    "lesson_11_5": {
+      "title": "Sizes and adjectives",
+      "description": "Saying that a piece of clothing is too big or too small."
+    },
+    "lesson_11_6": {
+      "title": "Describing: good, bad, new, old",
+      "description": "The most frequent adjectives. The adjective agrees: nowy, nowa, nowe."
+    },
+    "lesson_11_7": {
+      "title": "Buying clothes",
+      "description": "Making a real purchase: looking, trying on, asking for another size, deciding."
+    }
+  },
+  "vocab": {
+    "v_11_1_01": {
+      "back": "colour",
+      "exampleFr": "What colour is it?"
+    },
+    "v_11_1_02": {
+      "back": "red",
+      "exampleFr": "The tomato is red."
+    },
+    "v_11_1_03": {
+      "back": "blue",
+      "exampleFr": "The water is blue.",
+      "endingNote": "The adjective agrees with the noun (woda: feminine)\nniebieski → niebiesk{a}"
+    },
+    "v_11_1_04": {
+      "back": "black",
+      "exampleFr": "The coffee is black.",
+      "endingNote": "The adjective agrees with the noun (kawa: feminine)\nczarny → czarn{a}"
+    },
+    "v_11_1_05": {
+      "back": "white",
+      "exampleFr": "The milk is white.",
+      "endingNote": "The adjective agrees with the noun (mleko: neuter)\nbiały → biał{e}"
+    },
+    "v_11_1_06": {
+      "back": "green",
+      "exampleFr": "The cucumber is green."
+    },
+    "v_11_1_07": {
+      "back": "yellow",
+      "exampleFr": "The lemon is yellow.",
+      "endingNote": "The adjective agrees with the noun (cytryna: feminine)\nżółty → żółt{a}"
+    },
+    "v_11_2_01": {
+      "back": "shirt",
+      "exampleFr": "It's a white shirt."
+    },
+    "v_11_2_02": {
+      "back": "trousers",
+      "exampleFr": "I'd like black trousers."
+    },
+    "v_11_2_03": {
+      "back": "shoes",
+      "exampleFr": "I'm buying blue shoes."
+    },
+    "v_11_2_04": {
+      "back": "jumper",
+      "exampleFr": "It's a green jumper."
+    },
+    "v_11_2_05": {
+      "back": "jacket",
+      "exampleFr": "It's a red jacket."
+    },
+    "v_11_2_06": {
+      "back": "coat",
+      "exampleFr": "It's a black coat."
+    },
+    "v_11_2_07": {
+      "back": "suit",
+      "exampleFr": "It's a black suit."
+    },
+    "v_11_3_01": {
+      "back": "dress",
+      "exampleFr": "It's a red dress."
+    },
+    "v_11_3_02": {
+      "back": "skirt",
+      "exampleFr": "It's a green skirt."
+    },
+    "v_11_3_03": {
+      "back": "socks",
+      "exampleFr": "They're yellow socks."
+    },
+    "v_11_3_04": {
+      "back": "T-shirt",
+      "exampleFr": "It's a blue T-shirt."
+    },
+    "v_11_3_05": {
+      "back": "cap, woolly hat",
+      "exampleFr": "It's a black cap."
+    },
+    "v_11_3_06": {
+      "back": "size",
+      "exampleFr": "What size is it?"
+    },
+    "v_11_3_07": {
+      "back": "scarf",
+      "exampleFr": "It's a red scarf."
+    },
+    "v_11_4_01": {
+      "back": "grey",
+      "exampleFr": "This coat is grey."
+    },
+    "v_11_4_02": {
+      "back": "brown",
+      "exampleFr": "The bread is brown."
+    },
+    "v_11_4_03": {
+      "back": "pink",
+      "exampleFr": "The dress is pink.",
+      "endingNote": "The adjective agrees with the noun (sukienka: feminine)\nróżowy → różow{a}"
+    },
+    "v_11_4_04": {
+      "back": "orange",
+      "exampleFr": "The carrot is orange.",
+      "endingNote": "The adjective agrees with the noun (marchewka: feminine)\npomarańczowy → pomarańczow{a}"
+    },
+    "v_11_4_05": {
+      "back": "light",
+      "exampleFr": "The beer is light.",
+      "endingNote": "The adjective agrees with the noun (piwo: neuter)\njasny → jasn{e}"
+    },
+    "v_11_4_06": {
+      "back": "dark",
+      "exampleFr": "The beer is dark.",
+      "endingNote": "The adjective agrees with the noun (piwo: neuter)\nciemny → ciemn{e}"
+    },
+    "v_11_4_07": {
+      "back": "purple",
+      "exampleFr": "The scarf is purple."
+    },
+    "v_11_5_01": {
+      "back": "big",
+      "exampleFr": "The jacket is big.",
+      "endingNote": "The adjective agrees with the noun (kurtka: feminine)\nduży → duż{a}"
+    },
+    "v_11_5_02": {
+      "back": "small",
+      "exampleFr": "A small coffee, please.",
+      "endingNote": "The adjective agrees with the noun (kawę: feminine)\nmały → mał{ą}"
+    },
+    "v_11_5_03": {
+      "back": "pretty",
+      "exampleFr": "The jumper is pretty."
+    },
+    "v_11_5_04": {
+      "back": "ugly",
+      "exampleFr": "The coat is ugly."
+    },
+    "v_11_5_05": {
+      "back": "too small",
+      "exampleFr": "The trousers are too small.",
+      "endingNote": "In the plural: the adjective takes -e\nmały → mał{e}"
+    },
+    "v_11_5_06": {
+      "back": "too big",
+      "exampleFr": "The shirt is too big.",
+      "endingNote": "The adjective agrees with the noun (koszula: feminine)\nduży → duż{a}"
+    },
+    "v_11_5_07": {
+      "back": "comfortable",
+      "exampleFr": "The jumper is comfortable."
+    },
+    "v_11_6_01": {
+      "back": "good",
+      "exampleFr": "The soup is good.",
+      "endingNote": "The adjective agrees with the noun (zupa: feminine)\ndobry → dobr{a}"
+    },
+    "v_11_6_02": {
+      "back": "bad",
+      "exampleFr": "This coffee is bad."
+    },
+    "v_11_6_03": {
+      "back": "new",
+      "exampleFr": "The coat is new."
+    },
+    "v_11_6_04": {
+      "back": "old",
+      "exampleFr": "The jumper is old."
+    },
+    "v_11_6_05": {
+      "back": "young",
+      "exampleFr": "My son is young."
+    },
+    "v_11_6_06": {
+      "back": "long",
+      "exampleFr": "The skirt is long.",
+      "endingNote": "The adjective agrees with the noun (spódnica: feminine)\ndługi → dług{a}"
+    },
+    "v_11_6_07": {
+      "back": "short",
+      "exampleFr": "The jacket is short.",
+      "endingNote": "The adjective agrees with the noun (kurtka: feminine)\nkrótki → krótk{a}"
+    },
+    "v_11_7_01": {
+      "back": "I'm looking for…",
+      "exampleFr": "I'm looking for black trousers."
+    },
+    "v_11_7_02": {
+      "back": "Can I try it on?",
+      "exampleFr": "Can I try on the jumper?"
+    },
+    "v_11_7_03": {
+      "back": "fitting room",
+      "exampleFr": "Where is the fitting room?"
+    },
+    "v_11_7_04": {
+      "back": "Is there another size?"
+    },
+    "v_11_7_05": {
+      "back": "I'll take it",
+      "exampleFr": "I'll take it, thank you."
+    },
+    "v_11_7_06": {
+      "back": "Is there one in another colour?"
+    },
+    "v_11_7_07": {
+      "back": "sale",
+      "exampleFr": "The jumper is in the sale.",
+      "endingNote": "Where you are: na + locative\nwyprzedaż → wyprzedaż{y}"
+    }
+  },
+  "exercises": {
+    "ex_11_1_01": {
+      "question": "What does “zielony” mean?",
+      "options": [
+        "yellow",
+        "green",
+        "red"
+      ],
+      "explanation": "zielony = green."
+    },
+    "ex_11_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "colour"
+        },
+        {
+          "right": "black"
+        },
+        {
+          "right": "white"
+        },
+        {
+          "right": "green"
+        }
+      ],
+      "explanation": "Correct matches: kolor = colour; czarny = black; biały = white; zielony = green."
+    },
+    "ex_11_1_03": {
+      "question": "Complete: Woda jest ___. (“The water is blue.”)",
+      "explanation": "niebieski = blue. In “Woda jest niebieska.”, the form is “niebieska”."
+    },
+    "ex_11_1_04": {
+      "question": "Put in order: “The tomato is red.”",
+      "explanation": "Pomidor jest czerwony. = The tomato is red."
+    },
+    "ex_11_1_05": {
+      "question": "How do you say “yellow”?",
+      "explanation": "żółty = yellow."
+    },
+    "ex_11_1_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "red"
+        },
+        {
+          "right": "blue"
+        },
+        {
+          "right": "black"
+        },
+        {
+          "right": "white"
+        }
+      ],
+      "explanation": "Correct matches: czerwony = red; niebieski = blue; czarny = black; biały = white."
+    },
+    "ex_11_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaki to kolor? = What colour is it?"
+    },
+    "ex_11_2_01": {
+      "question": "What does “spodnie” mean?",
+      "options": [
+        "shoes",
+        "trousers",
+        "jacket"
+      ],
+      "explanation": "spodnie = trousers."
+    },
+    "ex_11_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "shirt"
+        },
+        {
+          "right": "trousers"
+        },
+        {
+          "right": "shoes"
+        },
+        {
+          "right": "jumper"
+        }
+      ],
+      "explanation": "Correct matches: koszula = shirt; spodnie = trousers; buty = shoes; sweter = jumper."
+    },
+    "ex_11_2_03": {
+      "question": "Complete: To jest czerwona ___. (“It's a red jacket.”)",
+      "explanation": "kurtka = jacket."
+    },
+    "ex_11_2_04": {
+      "question": "Put in order: “I'm buying blue shoes.”",
+      "explanation": "Kupuję niebieskie buty. = I'm buying blue shoes."
+    },
+    "ex_11_2_05": {
+      "question": "How do you say “shoes”?",
+      "explanation": "buty = shoes."
+    },
+    "ex_11_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "shirt"
+        },
+        {
+          "right": "jacket"
+        },
+        {
+          "right": "coat"
+        },
+        {
+          "right": "suit"
+        }
+      ],
+      "explanation": "Correct matches: koszula = shirt; kurtka = jacket; płaszcz = coat; garnitur = suit."
+    },
+    "ex_11_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Poproszę czarne spodnie. = I'd like black trousers."
+    },
+    "ex_11_3_01": {
+      "question": "What does “skarpetki” mean?",
+      "options": [
+        "T-shirt",
+        "socks",
+        "size"
+      ],
+      "explanation": "skarpetki = socks."
+    },
+    "ex_11_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "skirt"
+        },
+        {
+          "right": "socks"
+        },
+        {
+          "right": "T-shirt"
+        },
+        {
+          "right": "cap, woolly hat"
+        }
+      ],
+      "explanation": "Correct matches: spódnica = skirt; skarpetki = socks; koszulka = T-shirt; czapka = cap, woolly hat."
+    },
+    "ex_11_3_03": {
+      "question": "Complete: To jest czerwona ___. (“It's a red dress.”)",
+      "explanation": "sukienka = dress."
+    },
+    "ex_11_3_04": {
+      "question": "Put in order: “What size is it?”",
+      "explanation": "Jaki to rozmiar? = What size is it?"
+    },
+    "ex_11_3_05": {
+      "question": "How do you say “T-shirt”?",
+      "explanation": "koszulka = T-shirt."
+    },
+    "ex_11_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "dress"
+        },
+        {
+          "right": "skirt"
+        },
+        {
+          "right": "size"
+        },
+        {
+          "right": "scarf"
+        }
+      ],
+      "explanation": "Correct matches: sukienka = dress; spódnica = skirt; rozmiar = size; szalik = scarf."
+    },
+    "ex_11_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "To jest niebieska koszulka. = It's a blue T-shirt."
+    },
+    "ex_11_4_01": {
+      "question": "What does “jasny” mean?",
+      "options": [
+        "dark",
+        "light",
+        "grey"
+      ],
+      "explanation": "jasny = light."
+    },
+    "ex_11_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "orange"
+        },
+        {
+          "right": "light"
+        },
+        {
+          "right": "dark"
+        },
+        {
+          "right": "purple"
+        }
+      ],
+      "explanation": "Correct matches: pomarańczowy = orange; jasny = light; ciemny = dark; fioletowy = purple."
+    },
+    "ex_11_4_03": {
+      "question": "Complete: Sukienka jest ___. (“The dress is pink.”)",
+      "explanation": "różowy = pink. In “Sukienka jest różowa.”, the form is “różowa”."
+    },
+    "ex_11_4_04": {
+      "question": "Put in order: “The bread is brown.”",
+      "explanation": "Chleb jest brązowy. = The bread is brown."
+    },
+    "ex_11_4_05": {
+      "question": "How do you say “dark”?",
+      "explanation": "ciemny = dark."
+    },
+    "ex_11_4_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "grey"
+        },
+        {
+          "right": "brown"
+        },
+        {
+          "right": "pink"
+        },
+        {
+          "right": "orange"
+        }
+      ],
+      "explanation": "Correct matches: szary = grey; brązowy = brown; różowy = pink; pomarańczowy = orange."
+    },
+    "ex_11_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Ten płaszcz jest szary. = This coat is grey."
+    },
+    "ex_11_5_01": {
+      "question": "What does “wygodny” mean?",
+      "options": [
+        "big",
+        "comfortable",
+        "pretty"
+      ],
+      "explanation": "wygodny = comfortable."
+    },
+    "ex_11_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "big"
+        },
+        {
+          "right": "small"
+        },
+        {
+          "right": "too small"
+        },
+        {
+          "right": "too big"
+        }
+      ],
+      "explanation": "Correct matches: duży = big; mały = small; za mały = too small; za duży = too big."
+    },
+    "ex_11_5_03": {
+      "question": "Complete: Sweter jest ___. (“The jumper is pretty.”)",
+      "explanation": "ładny = pretty."
+    },
+    "ex_11_5_04": {
+      "question": "Put in order: “A small coffee, please.”",
+      "explanation": "Poproszę małą kawę. = A small coffee, please."
+    },
+    "ex_11_5_05": {
+      "question": "How do you say “big”?",
+      "explanation": "duży = big."
+    },
+    "ex_11_5_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "pretty"
+        },
+        {
+          "right": "ugly"
+        },
+        {
+          "right": "too small"
+        },
+        {
+          "right": "too big"
+        }
+      ],
+      "explanation": "Correct matches: ładny = pretty; brzydki = ugly; za mały = too small; za duży = too big."
+    },
+    "ex_11_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Kurtka jest duża. = The jacket is big."
+    },
+    "ex_11_6_01": {
+      "question": "What does “dobry” mean?",
+      "options": [
+        "bad",
+        "good",
+        "old"
+      ],
+      "explanation": "dobry = good."
+    },
+    "ex_11_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "good"
+        },
+        {
+          "right": "bad"
+        },
+        {
+          "right": "new"
+        },
+        {
+          "right": "old"
+        }
+      ],
+      "explanation": "Correct matches: dobry = good; zły = bad; nowy = new; stary = old."
+    },
+    "ex_11_6_03": {
+      "question": "Complete: Płaszcz jest ___. (“The coat is new.”)",
+      "explanation": "nowy = new."
+    },
+    "ex_11_6_04": {
+      "question": "Put in order: “This coffee is bad.”",
+      "explanation": "Ta kawa jest zła. = This coffee is bad."
+    },
+    "ex_11_6_05": {
+      "question": "How do you say “bad”?",
+      "explanation": "zły = bad."
+    },
+    "ex_11_6_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "old"
+        },
+        {
+          "right": "young"
+        },
+        {
+          "right": "long"
+        },
+        {
+          "right": "short"
+        }
+      ],
+      "explanation": "Correct matches: stary = old; młody = young; długi = long; krótki = short."
+    },
+    "ex_11_6_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Zupa jest dobra. = The soup is good."
+    },
+    "ex_11_7_01": {
+      "question": "What does “Szukam…” mean?",
+      "options": [
+        "Can I try it on?",
+        "I'm looking for…",
+        "Is there another size?"
+      ],
+      "explanation": "Szukam… = I'm looking for…"
+    },
+    "ex_11_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I'm looking for…"
+        },
+        {
+          "right": "Can I try it on?"
+        },
+        {
+          "right": "fitting room"
+        },
+        {
+          "right": "Is there another size?"
+        }
+      ],
+      "explanation": "Correct matches: Szukam… = I'm looking for…; Czy mogę przymierzyć? = Can I try it on?; przymierzalnia = fitting room; Czy jest inny rozmiar? = Is there another size?"
+    },
+    "ex_11_7_03": {
+      "question": "Complete: ___ to, dziękuję. (“I'll take it, thank you.”)",
+      "explanation": "Biorę to = I'll take it. In “Biorę to, dziękuję.”, the form is “Biorę”."
+    },
+    "ex_11_7_04": {
+      "question": "Put in order: “Can I try on the jumper?”",
+      "explanation": "Czy mogę przymierzyć sweter? = Can I try on the jumper?"
+    },
+    "ex_11_7_05": {
+      "question": "How do you say “Can I try it on?”?",
+      "explanation": "Czy mogę przymierzyć? = Can I try it on?"
+    },
+    "ex_11_7_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Is there another size?"
+        },
+        {
+          "right": "I'll take it"
+        },
+        {
+          "right": "Is there one in another colour?"
+        },
+        {
+          "right": "sale"
+        }
+      ],
+      "explanation": "Correct matches: Czy jest inny rozmiar? = Is there another size?; Biorę to = I'll take it; Czy jest w innym kolorze? = Is there one in another colour?; wyprzedaż = sale."
+    },
+    "ex_11_7_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Szukam czarnych spodni. = I'm looking for black trousers."
+    }
+  }
+}

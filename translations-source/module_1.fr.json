@@ -370,7 +370,7 @@
     },
     "ex_1_3_03": {
       "question": "Associe chaque lettre à sa prononciation.",
-      "explanation": "Repères : cz = tch, sz = ch, rz = j (ou ch après p, t, k, ch), ch / h = (r)h.",
+      "explanation": "Repères : cz = tch, sz = ch, rz = j (ou ch après p, t, k), ch / h = (r)h.",
       "pairs": [
         {
           "right": "tch"

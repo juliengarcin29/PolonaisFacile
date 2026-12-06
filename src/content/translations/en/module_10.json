@@ -1,1 +1,251 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_10_1": {
+      "title": "At the shop: prices",
+      "description": "Asking for a price, commenting, saying you're just looking."
+    },
+    "lesson_10_2": {
+      "title": "Paying",
+      "description": "Choosing how to pay. In Poland people mostly pay by card, contactless, or with BLIK (payment by phone)."
+    },
+    "lesson_10_3": {
+      "title": "At the supermarket",
+      "description": "Doing your shopping in a large shop."
+    }
+  },
+  "vocab": {
+    "v_10_1_01": {
+      "back": "this, that",
+      "exampleFr": "I'll take this, please."
+    },
+    "v_10_1_02": {
+      "back": "to cost",
+      "exampleFr": "Excuse me, how much does it cost?"
+    },
+    "v_10_1_03": {
+      "back": "expensive",
+      "exampleFr": "It's expensive.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\ndrogi → drogi{e}"
+    },
+    "v_10_1_04": {
+      "back": "cheap",
+      "exampleFr": "It's very cheap.",
+      "endingNote": "After “To jest”: the adjective takes -e (neuter)\ntani → tani{e}"
+    },
+    "v_10_1_05": {
+      "back": "only",
+      "exampleFr": "I'm just looking, thank you."
+    },
+    "v_10_1_06": {
+      "back": "in total",
+      "exampleFr": "How much in total?"
+    },
+    "v_10_1_07": {
+      "back": "shop",
+      "exampleFr": "Where is the shop?"
+    },
+    "v_10_1_08": {
+      "back": "open / closed",
+      "exampleFr": "Is the shop open?"
+    },
+    "v_10_2_01": {
+      "back": "to pay",
+      "exampleFr": "I'm paying, thank you.",
+      "endingNote": "The ending shows the person\npłacić → płac{ę} (I)"
+    },
+    "v_10_2_02": {
+      "back": "card",
+      "exampleFr": "Can I pay by card?",
+      "endingNote": "The means of payment: the instrumental\nkarta → kart{ą}"
+    },
+    "v_10_2_03": {
+      "back": "cash",
+      "exampleFr": "I'm paying cash.",
+      "endingNote": "The means of payment: the instrumental\ngotówka → gotówk{ą}"
+    },
+    "v_10_2_04": {
+      "back": "Card or cash?"
+    },
+    "v_10_2_05": {
+      "back": "receipt",
+      "exampleFr": "The receipt, please."
+    },
+    "v_10_2_06": {
+      "back": "cash machine",
+      "exampleFr": "Where is the cash machine?"
+    },
+    "v_10_2_07": {
+      "back": "BLIK (Polish mobile payment)",
+      "exampleFr": "I'm paying with BLIK."
+    },
+    "v_10_2_08": {
+      "back": "contactless",
+      "exampleFr": "I'm paying contactless."
+    },
+    "v_10_3_01": {
+      "back": "to buy",
+      "exampleFr": "I'm buying bread."
+    },
+    "v_10_3_02": {
+      "back": "basket",
+      "exampleFr": "Where is the basket?"
+    },
+    "v_10_3_03": {
+      "back": "checkout",
+      "exampleFr": "Where is the checkout?"
+    },
+    "v_10_3_04": {
+      "back": "bag",
+      "exampleFr": "Do you need a bag?",
+      "endingNote": "After “potrzebować”: the genitive\ntorba → torb{y}"
+    },
+    "v_10_3_05": {
+      "back": "price",
+      "exampleFr": "What is the price?"
+    },
+    "v_10_3_06": {
+      "back": "special offer",
+      "exampleFr": "It's on special offer.",
+      "endingNote": "Where you are: w + locative\npromocja → promocj{i}"
+    },
+    "v_10_3_07": {
+      "back": "queue",
+      "exampleFr": "Where is the queue?"
+    },
+    "v_10_3_08": {
+      "back": "self-service checkout",
+      "exampleFr": "Where is the self-service checkout?"
+    }
+  },
+  "exercises": {
+    "ex_10_1_01": {
+      "question": "What does “to” mean?",
+      "options": [
+        "cheap",
+        "this, that",
+        "to cost"
+      ],
+      "explanation": "to = this, that."
+    },
+    "ex_10_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "this, that"
+        },
+        {
+          "right": "to cost"
+        },
+        {
+          "right": "expensive"
+        },
+        {
+          "right": "cheap"
+        }
+      ],
+      "explanation": "Correct matches: to = this, that; kosztować = to cost; drogi = expensive; tani = cheap."
+    },
+    "ex_10_1_03": {
+      "question": "Put in order: “It's expensive.”",
+      "explanation": "To jest drogie. = It's expensive."
+    },
+    "ex_10_1_04": {
+      "question": "Complete: Gdzie jest ___. (“Where is the shop?”)",
+      "explanation": "sklep = shop."
+    },
+    "ex_10_1_05": {
+      "question": "How do you say “only”?",
+      "explanation": "tylko = only."
+    },
+    "ex_10_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Przepraszam, ile to kosztuje? = Excuse me, how much does it cost?"
+    },
+    "ex_10_2_01": {
+      "question": "What does “gotówka” mean?",
+      "options": [
+        "Card or cash?",
+        "cash",
+        "cash machine"
+      ],
+      "explanation": "gotówka = cash."
+    },
+    "ex_10_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to pay"
+        },
+        {
+          "right": "card"
+        },
+        {
+          "right": "cash"
+        },
+        {
+          "right": "cash machine"
+        }
+      ],
+      "explanation": "Correct matches: płacić = to pay; karta = card; gotówka = cash; bankomat = cash machine."
+    },
+    "ex_10_2_03": {
+      "question": "Put in order: “Card or cash?”",
+      "explanation": "Karta czy gotówka? = Card or cash?"
+    },
+    "ex_10_2_04": {
+      "question": "Complete: ___, dziękuję. (“I'm paying, thank you.”)",
+      "explanation": "płacić = to pay. In “Płacę, dziękuję.”, the form is “Płacę”."
+    },
+    "ex_10_2_05": {
+      "question": "How do you say “Card or cash?”?",
+      "explanation": "Karta czy gotówka? = Card or cash?"
+    },
+    "ex_10_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Czy można płacić kartą? = Can I pay by card?"
+    },
+    "ex_10_3_01": {
+      "question": "What does “kupować” mean?",
+      "options": [
+        "basket",
+        "to buy",
+        "bag"
+      ],
+      "explanation": "kupować = to buy."
+    },
+    "ex_10_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to buy"
+        },
+        {
+          "right": "basket"
+        },
+        {
+          "right": "checkout"
+        },
+        {
+          "right": "bag"
+        }
+      ],
+      "explanation": "Correct matches: kupować = to buy; koszyk = basket; kasa = checkout; torba = bag."
+    },
+    "ex_10_3_03": {
+      "question": "Put in order: “Do you need a bag?”",
+      "explanation": "Czy potrzebuje pan torby? = Do you need a bag?"
+    },
+    "ex_10_3_04": {
+      "question": "Complete: Jaka jest ___? (“What is the price?”)",
+      "explanation": "cena = price."
+    },
+    "ex_10_3_05": {
+      "question": "How do you say “price”?",
+      "explanation": "cena = price."
+    },
+    "ex_10_3_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest kasa? = Where is the checkout?"
+    }
+  }
+}

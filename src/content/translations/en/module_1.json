@@ -1,5 +1,230 @@
 {
-  "lessons": {},
-  "vocab": {},
-  "exercises": {}
+  "lessons": {
+    "lesson_1_1": {
+      "title": "Sounds 1: ą, ę, ó/u, ł, y, j",
+      "description": "Recognising the sounds specific to Polish. The sound, with an approximate English guide, then 3 simple words that contain it. Kasia's native audio is the reference."
+    },
+    "lesson_1_2": {
+      "title": "Sounds 2: ś, ć, ń, ź, ż, c",
+      "description": "Hearing the “soft” sounds and telling them apart from the hard ones. Kasia's native audio is the reference."
+    },
+    "lesson_1_3": {
+      "title": "Sounds 3: cz, sz, rz, ch/h, dzi, dź, dż",
+      "description": "Reading the most frequent letter groups. Kasia's native audio is the reference."
+    }
+  },
+  "vocab": {
+    "v_1_1_01": {
+      "back": "a nasal vowel: like “oh” said through the nose, with a faint “n” (as in French “bon”); it shifts a little with context",
+      "exampleFr": "they are, flour, angle"
+    },
+    "v_1_1_02": {
+      "back": "a nasal vowel: like “eh” said through the nose, with a faint “n” (as in French “vin”, but more open); at the end of a word, a plain “eh”",
+      "exampleFr": "hand, meat, first name"
+    },
+    "v_1_1_03": {
+      "back": "like “oo” in “boot”",
+      "exampleFr": "my, shoes, street"
+    },
+    "v_1_1_04": {
+      "back": "like “w” in “water”",
+      "exampleFr": "bed, small, pretty"
+    },
+    "v_1_1_05": {
+      "back": "neither “ee” nor “oo”: a vowel specific to Polish, to listen for; the closest English sound is the “i” of “bit”, said further back",
+      "exampleFr": "son, fish, we"
+    },
+    "v_1_1_06": {
+      "back": "like “y” in “yes”",
+      "exampleFr": "I, how, egg"
+    },
+    "v_1_2_01": {
+      "back": "a soft “sh”, like “sh” in “sheep”, with the tongue pressed towards the palate",
+      "exampleFr": "Wednesday, seven, snow"
+    },
+    "v_1_2_02": {
+      "back": "a soft, light, short “ch”, like “ch” in “cheap”",
+      "exampleFr": "five, warm (weather), cake"
+    },
+    "v_1_2_03": {
+      "back": "like “ny” in “canyon”",
+      "exampleFr": "day, no, sky"
+    },
+    "v_1_2_04": {
+      "back": "a soft “zh”, like the “s” in “vision”, with the tongue further forward",
+      "exampleFr": "badly, winter, green"
+    },
+    "v_1_2_05": {
+      "back": "a harder “zh”, like the “s” in “pleasure”",
+      "exampleFr": "wife, already, joke"
+    },
+    "v_1_2_06": {
+      "back": "like “ts” in “cats”",
+      "exampleFr": "night, price, street"
+    },
+    "v_1_3_01": {
+      "back": "like “ch” in “church”, a little harder",
+      "exampleFr": "time, (yes/no question word), black"
+    },
+    "v_1_3_02": {
+      "back": "like “sh” in “ship”",
+      "exampleFr": "wardrobe, school, boss"
+    },
+    "v_1_3_03": {
+      "back": "same sound as ż (“zh”); becomes “sh” after p, t, k",
+      "exampleFr": "sea, river, well"
+    },
+    "v_1_3_04": {
+      "back": "a rough “h” made at the back of the throat, like “ch” in Scottish “loch”",
+      "exampleFr": "bread, tea, hotel"
+    },
+    "v_1_3_05": {
+      "back": "like “j” in “jeep”, but softer, with the tongue further forward",
+      "exampleFr": "grandfather, wild boar, sound"
+    },
+    "v_1_3_06": {
+      "back": "like “j” in “jam”",
+      "exampleFr": "jam, jeans, earthworm"
+    }
+  },
+  "exercises": {
+    "ex_1_1_01": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“są” (they are) contains the sound ą: a nasal vowel, like “ohn”."
+    },
+    "ex_1_1_02": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“ręka” (hand) contains the sound ę: like “ehn”."
+    },
+    "ex_1_1_03": {
+      "question": "Match each letter with its pronunciation.",
+      "pairs": [
+        {
+          "right": "ohn"
+        },
+        {
+          "right": "ehn / eh"
+        },
+        {
+          "right": "oo"
+        },
+        {
+          "right": "w"
+        }
+      ],
+      "explanation": "Guide: ą = ohn, ę = ehn (or eh at the end of a word), ó / u = oo, ł = w."
+    },
+    "ex_1_1_04": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“buty” (shoes): the u is pronounced “oo”."
+    },
+    "ex_1_1_05": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“mały” (small): ł is pronounced like a “w”."
+    },
+    "ex_1_1_06": {
+      "question": "Listen: which word do you hear?",
+      "explanation": "“kąt” (angle) contains the nasal ą; “kot” (cat) has a plain “o”."
+    },
+    "ex_1_1_07": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“my” (we) contains y, a vowel specific to Polish: think of a short “ih”."
+    },
+    "ex_1_1_08": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“jajko” (egg) starts with j, pronounced “y”."
+    },
+    "ex_1_2_01": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“środa” (Wednesday) starts with ś: a soft “sh”, with the tongue towards the palate."
+    },
+    "ex_1_2_02": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“pięć” (five) ends with ć: a soft, short “ch”."
+    },
+    "ex_1_2_03": {
+      "question": "Match each letter with its pronunciation.",
+      "pairs": [
+        {
+          "right": "soft sh"
+        },
+        {
+          "right": "soft ch"
+        },
+        {
+          "right": "ny"
+        },
+        {
+          "right": "soft zh"
+        }
+      ],
+      "explanation": "Guide: ś = soft sh, ć = soft ch, ń = ny, ź = soft zh."
+    },
+    "ex_1_2_04": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“nie” (no) contains ń: like “ny” in “canyon”."
+    },
+    "ex_1_2_05": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“zima” (winter) contains zi: a soft “zh”."
+    },
+    "ex_1_2_06": {
+      "question": "Listen: which word do you hear?",
+      "explanation": "“ci” is pronounced as a soft “ch”; “czy” as a harder “ch”."
+    },
+    "ex_1_2_07": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“żart” (joke) starts with ż: a harder “zh”, like the “s” in “pleasure”."
+    },
+    "ex_1_2_08": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“ulica” (street) contains c: like “ts” in “cats”."
+    },
+    "ex_1_3_01": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“czas” (time) starts with cz: like “ch” in “church”."
+    },
+    "ex_1_3_02": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“szafa” (wardrobe) starts with sz: like “sh” in “ship”."
+    },
+    "ex_1_3_03": {
+      "question": "Match each letter with its pronunciation.",
+      "pairs": [
+        {
+          "right": "ch"
+        },
+        {
+          "right": "sh"
+        },
+        {
+          "right": "zh / sh"
+        },
+        {
+          "right": "kh"
+        }
+      ],
+      "explanation": "Guide: cz = ch, sz = sh, rz = zh (or sh after p, t, k, ch), ch / h = kh."
+    },
+    "ex_1_3_04": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“rzeka” (river) starts with rz: same sound as ż, a “zh”."
+    },
+    "ex_1_3_05": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“herbata” (tea) starts with h: a rough “h” at the back of the throat, like “ch” in “loch”."
+    },
+    "ex_1_3_06": {
+      "question": "Listen: which word do you hear?",
+      "explanation": "“kasza” contains sz (“sh”); “kasa” has a plain “s”."
+    },
+    "ex_1_3_07": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“niedźwiedź” (bear) contains dź: a “d” fused with a soft “ź”, giving a short, quick “j” sound."
+    },
+    "ex_1_3_08": {
+      "question": "Listen to the word: which sound do you hear?",
+      "explanation": "“dżem” (jam) starts with dż: like “j” in “jam”."
+    }
+  }
 }

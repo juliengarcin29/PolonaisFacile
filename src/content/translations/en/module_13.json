@@ -1,1 +1,373 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_13_1": {
+      "title": "Day, night, week, month, year",
+      "description": "The basic units of time and the question “At what time?”."
+    },
+    "lesson_13_2": {
+      "title": "The days of the week",
+      "description": "Naming the days. After “w”, some days take a different form: w środę, w sobotę."
+    },
+    "lesson_13_3": {
+      "title": "The months: January to June",
+      "description": "Naming the months. After “w”: w styczniu, w marcu, w maju..."
+    },
+    "lesson_13_4": {
+      "title": "The months: July to December",
+      "description": "Naming the months, continued."
+    }
+  },
+  "vocab": {
+    "v_13_1_01": {
+      "back": "day",
+      "exampleFr": "What day is it?"
+    },
+    "v_13_1_02": {
+      "back": "night",
+      "exampleFr": "The night is dark."
+    },
+    "v_13_1_03": {
+      "back": "week",
+      "exampleFr": "A week has seven days."
+    },
+    "v_13_1_04": {
+      "back": "month",
+      "exampleFr": "What month is it?"
+    },
+    "v_13_1_05": {
+      "back": "year",
+      "exampleFr": "A year has twelve months."
+    },
+    "v_13_1_06": {
+      "back": "weekend",
+      "exampleFr": "This weekend I'm in Krakow."
+    },
+    "v_13_1_07": {
+      "back": "At what time?",
+      "exampleFr": "At what time?"
+    },
+    "v_13_2_01": {
+      "back": "Monday",
+      "exampleFr": "Today is Monday."
+    },
+    "v_13_2_02": {
+      "back": "Tuesday",
+      "exampleFr": "Tomorrow is Tuesday."
+    },
+    "v_13_2_03": {
+      "back": "Wednesday",
+      "exampleFr": "See you on Wednesday!",
+      "endingNote": "Day of the week: w + accusative\nśroda → środ{ę}"
+    },
+    "v_13_2_04": {
+      "back": "Thursday",
+      "exampleFr": "See you on Thursday!"
+    },
+    "v_13_2_05": {
+      "back": "Friday",
+      "exampleFr": "Friday evening, see you soon!"
+    },
+    "v_13_2_06": {
+      "back": "Saturday",
+      "exampleFr": "See you on Saturday morning!",
+      "endingNote": "Day of the week: w + accusative\nsobota → sobot{ę}"
+    },
+    "v_13_2_07": {
+      "back": "Sunday",
+      "exampleFr": "Today is Sunday."
+    },
+    "v_13_3_01": {
+      "back": "date",
+      "exampleFr": "What's the date?"
+    },
+    "v_13_3_02": {
+      "back": "January",
+      "exampleFr": "See you in January!",
+      "endingNote": "Month: w + locative\nstyczeń → stycz{niu}"
+    },
+    "v_13_3_03": {
+      "back": "February",
+      "exampleFr": "It's February now."
+    },
+    "v_13_3_04": {
+      "back": "March",
+      "exampleFr": "See you in March!",
+      "endingNote": "Month: w + locative\nmarzec → mar{cu}"
+    },
+    "v_13_3_05": {
+      "back": "April",
+      "exampleFr": "It's April now."
+    },
+    "v_13_3_06": {
+      "back": "May",
+      "exampleFr": "See you in May!",
+      "endingNote": "Month: w + locative\nmaj → maj{u}"
+    },
+    "v_13_3_07": {
+      "back": "June",
+      "exampleFr": "It's June now."
+    },
+    "v_13_4_01": {
+      "back": "July",
+      "exampleFr": "See you in July!",
+      "endingNote": "Month: w + locative\nlipiec → lip{cu}"
+    },
+    "v_13_4_02": {
+      "back": "August",
+      "exampleFr": "It's August now."
+    },
+    "v_13_4_03": {
+      "back": "September",
+      "exampleFr": "It's September now."
+    },
+    "v_13_4_04": {
+      "back": "October",
+      "exampleFr": "See you in October!",
+      "endingNote": "Month: w + locative\npaździernik → październik{u}"
+    },
+    "v_13_4_05": {
+      "back": "November",
+      "exampleFr": "It's November now."
+    },
+    "v_13_4_06": {
+      "back": "December",
+      "exampleFr": "See you in December!"
+    },
+    "v_13_4_07": {
+      "back": "Christmas",
+      "exampleFr": "Christmas is in December."
+    },
+    "v_13_4_08": {
+      "back": "New Year",
+      "exampleFr": "New Year is in January."
+    }
+  },
+  "exercises": {
+    "ex_13_1_01": {
+      "question": "What does “rok” mean?",
+      "options": [
+        "day",
+        "year",
+        "weekend"
+      ],
+      "explanation": "rok = year."
+    },
+    "ex_13_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "month"
+        },
+        {
+          "right": "year"
+        },
+        {
+          "right": "weekend"
+        },
+        {
+          "right": "At what time?"
+        }
+      ],
+      "explanation": "Correct matches: miesiąc = month; rok = year; weekend = weekend; O której? = At what time?"
+    },
+    "ex_13_1_03": {
+      "question": "Complete: ___ ma siedem dni. (“A week has seven days.”)",
+      "explanation": "tydzień = week."
+    },
+    "ex_13_1_04": {
+      "question": "Put in order: “The night is dark.”",
+      "explanation": "Noc jest ciemna. = The night is dark."
+    },
+    "ex_13_1_05": {
+      "question": "How do you say “weekend”?",
+      "explanation": "weekend = weekend."
+    },
+    "ex_13_1_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "day"
+        },
+        {
+          "right": "night"
+        },
+        {
+          "right": "week"
+        },
+        {
+          "right": "month"
+        }
+      ],
+      "explanation": "Correct matches: dzień = day; noc = night; tydzień = week; miesiąc = month."
+    },
+    "ex_13_1_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaki to dzień? = What day is it?"
+    },
+    "ex_13_2_01": {
+      "question": "What does “piątek” mean?",
+      "options": [
+        "Monday",
+        "Friday",
+        "Saturday"
+      ],
+      "explanation": "piątek = Friday."
+    },
+    "ex_13_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Thursday"
+        },
+        {
+          "right": "Friday"
+        },
+        {
+          "right": "Saturday"
+        },
+        {
+          "right": "Sunday"
+        }
+      ],
+      "explanation": "Correct matches: czwartek = Thursday; piątek = Friday; sobota = Saturday; niedziela = Sunday."
+    },
+    "ex_13_2_03": {
+      "question": "Complete: Do zobaczenia w ___! (“See you on Wednesday!”)",
+      "explanation": "środa = Wednesday. In “Do zobaczenia w środę!”, the form is “środę”."
+    },
+    "ex_13_2_04": {
+      "question": "Put in order: “Tomorrow is Tuesday.”",
+      "explanation": "Jutro jest wtorek. = Tomorrow is Tuesday."
+    },
+    "ex_13_2_05": {
+      "question": "How do you say “Saturday”?",
+      "explanation": "sobota = Saturday."
+    },
+    "ex_13_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Monday"
+        },
+        {
+          "right": "Tuesday"
+        },
+        {
+          "right": "Wednesday"
+        },
+        {
+          "right": "Thursday"
+        }
+      ],
+      "explanation": "Correct matches: poniedziałek = Monday; wtorek = Tuesday; środa = Wednesday; czwartek = Thursday."
+    },
+    "ex_13_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Dzisiaj jest poniedziałek. = Today is Monday."
+    },
+    "ex_13_3_01": {
+      "question": "What does “marzec” mean?",
+      "options": [
+        "April",
+        "March",
+        "June"
+      ],
+      "explanation": "marzec = March."
+    },
+    "ex_13_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "date"
+        },
+        {
+          "right": "March"
+        },
+        {
+          "right": "April"
+        },
+        {
+          "right": "May"
+        }
+      ],
+      "explanation": "Correct matches: data = date; marzec = March; kwiecień = April; maj = May."
+    },
+    "ex_13_3_03": {
+      "question": "Complete: Teraz mamy ___. (“It's February now.”)",
+      "explanation": "luty = February."
+    },
+    "ex_13_3_04": {
+      "question": "Put in order: “See you in January!”",
+      "explanation": "Do zobaczenia w styczniu! = See you in January!"
+    },
+    "ex_13_3_05": {
+      "question": "How do you say “April”?",
+      "explanation": "kwiecień = April."
+    },
+    "ex_13_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "date"
+        },
+        {
+          "right": "January"
+        },
+        {
+          "right": "February"
+        },
+        {
+          "right": "June"
+        }
+      ],
+      "explanation": "Correct matches: data = date; styczeń = January; luty = February; czerwiec = June."
+    },
+    "ex_13_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaka jest data? = What's the date?"
+    },
+    "ex_13_4_01": {
+      "question": "What does “Nowy Rok” mean?",
+      "options": [
+        "July",
+        "New Year",
+        "September"
+      ],
+      "explanation": "Nowy Rok = New Year."
+    },
+    "ex_13_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "October"
+        },
+        {
+          "right": "November"
+        },
+        {
+          "right": "December"
+        },
+        {
+          "right": "Christmas"
+        }
+      ],
+      "explanation": "Correct matches: październik = October; listopad = November; grudzień = December; Boże Narodzenie = Christmas."
+    },
+    "ex_13_4_03": {
+      "question": "Put in order: “It's August now.”",
+      "explanation": "Teraz mamy sierpień. = It's August now."
+    },
+    "ex_13_4_04": {
+      "question": "Complete: Teraz mamy ___. (“It's September now.”)",
+      "explanation": "wrzesień = September."
+    },
+    "ex_13_4_05": {
+      "question": "How do you say “July”?",
+      "explanation": "lipiec = July."
+    },
+    "ex_13_4_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Do zobaczenia w lipcu! = See you in July!"
+    }
+  }
+}

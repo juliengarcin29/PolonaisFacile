@@ -1,1 +1,346 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_17_1": {
+      "title": "Phone and internet",
+      "description": "Managing your phone, Wi-Fi and charging."
+    },
+    "lesson_17_2": {
+      "title": "Bank and post office",
+      "description": "Managing money and sending a parcel."
+    },
+    "lesson_17_3": {
+      "title": "Basic administration",
+      "description": "Getting by in an administrative office."
+    },
+    "lesson_17_4": {
+      "title": "Writing a simple message",
+      "description": "Sending short useful messages."
+    }
+  },
+  "vocab": {
+    "v_17_1_01": {
+      "back": "phone",
+      "exampleFr": "Where is my phone?"
+    },
+    "v_17_1_02": {
+      "back": "phone number",
+      "exampleFr": "What is your phone number?"
+    },
+    "v_17_1_03": {
+      "back": "Wi-Fi",
+      "exampleFr": "Is there Wi-Fi here?"
+    },
+    "v_17_1_04": {
+      "back": "password",
+      "exampleFr": "What is the Wi-Fi password?"
+    },
+    "v_17_1_05": {
+      "back": "to call",
+      "exampleFr": "I'll call tomorrow.",
+      "endingNote": "To talk about tomorrow: the future\nzadzwonić → zadzwoni{ę} (I will call)"
+    },
+    "v_17_1_06": {
+      "back": "charger",
+      "exampleFr": "Do you have a charger?",
+      "endingNote": "What you have: the accusative\nładowarka → ładowark{ę}"
+    },
+    "v_17_1_07": {
+      "back": "internet",
+      "exampleFr": "There's no internet.",
+      "endingNote": "After “nie mam / nie ma”: the genitive\ninternet → internet{u}"
+    },
+    "v_17_1_08": {
+      "back": "email",
+      "exampleFr": "What is your email address?"
+    },
+    "v_17_2_01": {
+      "back": "bank",
+      "exampleFr": "Where is the bank?"
+    },
+    "v_17_2_02": {
+      "back": "account",
+      "exampleFr": "I have a bank account."
+    },
+    "v_17_2_03": {
+      "back": "money",
+      "exampleFr": "I don't have any money."
+    },
+    "v_17_2_04": {
+      "back": "to withdraw",
+      "exampleFr": "I want to withdraw money."
+    },
+    "v_17_2_05": {
+      "back": "transfer",
+      "exampleFr": "I'm making a transfer."
+    },
+    "v_17_2_06": {
+      "back": "post office",
+      "exampleFr": "Where is the post office?"
+    },
+    "v_17_2_07": {
+      "back": "parcel",
+      "exampleFr": "I have a parcel.",
+      "endingNote": "What you have: the accusative\npaczka → paczk{ę}"
+    },
+    "v_17_2_08": {
+      "back": "parcel locker (InPost)",
+      "exampleFr": "The parcel is in the parcel locker.",
+      "endingNote": "Where you are: w + locative (t becomes ci)\npaczkomat → paczkoma{cie}"
+    },
+    "v_17_3_01": {
+      "back": "administrative office",
+      "exampleFr": "Where is the administrative office?"
+    },
+    "v_17_3_02": {
+      "back": "document",
+      "exampleFr": "I need a document.",
+      "endingNote": "After “potrzebować”: the genitive\ndokument → dokument{u}"
+    },
+    "v_17_3_03": {
+      "back": "ID card",
+      "exampleFr": "Your ID card, please."
+    },
+    "v_17_3_04": {
+      "back": "form",
+      "exampleFr": "Where is the form?"
+    },
+    "v_17_3_05": {
+      "back": "to sign",
+      "exampleFr": "Where do I sign?"
+    },
+    "v_17_3_06": {
+      "back": "contract",
+      "exampleFr": "I'm signing the contract.",
+      "endingNote": "What you sign: the accusative\numowa → umow{ę}"
+    },
+    "v_17_3_07": {
+      "back": "Polish ID number",
+      "exampleFr": "I don't have a PESEL number yet."
+    },
+    "v_17_4_01": {
+      "back": "message",
+      "exampleFr": "I have a message from Anna."
+    },
+    "v_17_4_02": {
+      "back": "Thanks! (informal)",
+      "exampleFr": "Thanks, see you tomorrow!"
+    },
+    "v_17_4_03": {
+      "back": "I've arrived",
+      "exampleFr": "I'm already here."
+    },
+    "v_17_4_04": {
+      "back": "late (person)",
+      "exampleFr": "I'm late.",
+      "endingNote": "The adjective follows the person's gender\nspóźniona (f) → spóźnion{y} (m)"
+    },
+    "v_17_4_05": {
+      "back": "on the way",
+      "exampleFr": "I'm on my way."
+    },
+    "v_17_4_06": {
+      "back": "Kind regards",
+      "exampleFr": "Kind regards, and see you soon!"
+    },
+    "v_17_4_07": {
+      "back": "Let me know",
+      "exampleFr": "Let me know!"
+    },
+    "v_17_4_08": {
+      "back": "OK",
+      "exampleFr": "OK, thanks!"
+    }
+  },
+  "exercises": {
+    "ex_17_1_01": {
+      "question": "What does “zadzwonić” mean?",
+      "options": [
+        "charger",
+        "to call",
+        "email"
+      ],
+      "explanation": "zadzwonić = to call."
+    },
+    "ex_17_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "phone"
+        },
+        {
+          "right": "phone number"
+        },
+        {
+          "right": "Wi-Fi"
+        },
+        {
+          "right": "password"
+        }
+      ],
+      "explanation": "Correct matches: telefon = phone; numer telefonu = phone number; Wi-Fi = Wi-Fi; hasło = password."
+    },
+    "ex_17_1_03": {
+      "question": "Put in order: “Is there Wi-Fi here?”",
+      "explanation": "Czy jest tutaj Wi-Fi? = Is there Wi-Fi here?"
+    },
+    "ex_17_1_04": {
+      "question": "Complete: ___ jutro. (“I'll call tomorrow.”)",
+      "explanation": "zadzwonić = to call. In “Zadzwonię jutro.”, the form is “Zadzwonię”."
+    },
+    "ex_17_1_05": {
+      "question": "How do you say “charger”?",
+      "explanation": "ładowarka = charger."
+    },
+    "ex_17_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest mój telefon? = Where is my phone?"
+    },
+    "ex_17_2_01": {
+      "question": "What does “przelew” mean?",
+      "options": [
+        "parcel locker (InPost)",
+        "transfer",
+        "post office"
+      ],
+      "explanation": "przelew = transfer."
+    },
+    "ex_17_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "bank"
+        },
+        {
+          "right": "account"
+        },
+        {
+          "right": "money"
+        },
+        {
+          "right": "to withdraw"
+        }
+      ],
+      "explanation": "Correct matches: bank = bank; konto = account; pieniądze = money; wypłacić = to withdraw."
+    },
+    "ex_17_2_03": {
+      "question": "Put in order: “I don't have any money.”",
+      "explanation": "Nie mam pieniędzy. = I don't have any money."
+    },
+    "ex_17_2_04": {
+      "question": "Complete: Paczka jest w ___. (“The parcel is in the parcel locker.”)",
+      "explanation": "paczkomat = parcel locker (InPost). In “Paczka jest w paczkomacie.”, the form is “paczkomacie”."
+    },
+    "ex_17_2_05": {
+      "question": "How do you say “post office”?",
+      "explanation": "poczta = post office."
+    },
+    "ex_17_2_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest bank? = Where is the bank?"
+    },
+    "ex_17_3_01": {
+      "question": "What does “dowód osobisty” mean?",
+      "options": [
+        "contract",
+        "ID card",
+        "form"
+      ],
+      "explanation": "dowód osobisty = ID card."
+    },
+    "ex_17_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "administrative office"
+        },
+        {
+          "right": "ID card"
+        },
+        {
+          "right": "form"
+        },
+        {
+          "right": "to sign"
+        }
+      ],
+      "explanation": "Correct matches: urząd = administrative office; dowód osobisty = ID card; formularz = form; podpisać = to sign."
+    },
+    "ex_17_3_03": {
+      "question": "Complete: Potrzebuję ___. (“I need a document.”)",
+      "explanation": "dokument = document. In “Potrzebuję dokumentu.”, the form is “dokumentu”."
+    },
+    "ex_17_3_04": {
+      "question": "Put in order: “Your ID card, please.”",
+      "explanation": "Poproszę dowód osobisty. = Your ID card, please."
+    },
+    "ex_17_3_05": {
+      "question": "How do you say “form”?",
+      "explanation": "formularz = form."
+    },
+    "ex_17_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "administrative office"
+        },
+        {
+          "right": "document"
+        },
+        {
+          "right": "contract"
+        },
+        {
+          "right": "Polish ID number"
+        }
+      ],
+      "explanation": "Correct matches: urząd = administrative office; dokument = document; umowa = contract; PESEL = Polish ID number."
+    },
+    "ex_17_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Gdzie jest urząd? = Where is the administrative office?"
+    },
+    "ex_17_4_01": {
+      "question": "What does “Pozdrawiam” mean?",
+      "options": [
+        "Let me know",
+        "Kind regards",
+        "message"
+      ],
+      "explanation": "Pozdrawiam = Kind regards."
+    },
+    "ex_17_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "Thanks! (informal)"
+        },
+        {
+          "right": "I've arrived"
+        },
+        {
+          "right": "late (person)"
+        },
+        {
+          "right": "on the way"
+        }
+      ],
+      "explanation": "Correct matches: Dzięki! = Thanks! (informal); Już jestem = I've arrived; spóźniony / spóźniona = late (person); w drodze = on the way."
+    },
+    "ex_17_4_03": {
+      "question": "Put in order: “I have a message from Anna.”",
+      "explanation": "Mam wiadomość od Anny. = I have a message from Anna."
+    },
+    "ex_17_4_04": {
+      "question": "Complete: ___, dzięki! (“OK, thanks!”)",
+      "explanation": "okej = OK."
+    },
+    "ex_17_4_05": {
+      "question": "How do you say “Let me know”?",
+      "explanation": "Daj znać = Let me know."
+    },
+    "ex_17_4_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Dzięki, do jutra! = Thanks, see you tomorrow!"
+    }
+  }
+}

@@ -1,1 +1,892 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_20_1": {
+      "title": "The simple past",
+      "description": "Saying what you did. The masculine past ends in -łem, the feminine in -łam (byłem / byłam). The app can show only the form for the learner's profile."
+    },
+    "lesson_20_2": {
+      "title": "Telling about yesterday",
+      "description": "Linking actions in the past with simple connectors."
+    },
+    "lesson_20_3": {
+      "title": "The past of common verbs",
+      "description": "Past of to have, to want, to be able, to have to, to eat, to drink, to go (masculine / feminine form)."
+    },
+    "lesson_20_4": {
+      "title": "The future with “być”",
+      "description": "Saying where you will be and what will happen."
+    },
+    "lesson_20_5": {
+      "title": "Future actions",
+      "description": "Announcing a future action with a perfective verb: zrobię, kupię… (present form, future meaning)."
+    },
+    "lesson_20_6": {
+      "title": "Plans and intentions",
+      "description": "Talking about your plans and qualifying your certainty."
+    },
+    "lesson_20_7": {
+      "title": "Preferences and comparisons",
+      "description": "Choosing, comparing, saying what you prefer."
+    },
+    "lesson_20_8": {
+      "title": "Giving a reason",
+      "description": "Linking ideas. Each word has a different role: bo = because, dlatego = that's why, więc = so, ale = but."
+    },
+    "lesson_20_9": {
+      "title": "Organising an outing",
+      "description": "Suggesting, arranging and booking an outing."
+    },
+    "lesson_20_10": {
+      "title": "Dealing with the unexpected",
+      "description": "Reacting when a plan changes: delay, cancellation, forgetting."
+    }
+  },
+  "vocab": {
+    "v_20_1_01": {
+      "back": "I was, I have been",
+      "exampleFr": "I was at work.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nbyć → był{em} (m) · był{am} (f)"
+    },
+    "v_20_1_02": {
+      "back": "yesterday",
+      "exampleFr": "Yesterday I was in Krakow."
+    },
+    "v_20_1_03": {
+      "back": "I did, I made",
+      "exampleFr": "I made a booking.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nzrobić → zrobił{em} (m) · zrobił{am} (f)"
+    },
+    "v_20_1_04": {
+      "back": "I went",
+      "exampleFr": "I went to the cinema."
+    },
+    "v_20_1_05": {
+      "back": "I bought",
+      "exampleFr": "I bought a ticket.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nkupić → kupił{em} (m) · kupił{am} (f)"
+    },
+    "v_20_1_06": {
+      "back": "I saw",
+      "exampleFr": "I saw Anna yesterday.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nwidzieć → widział{em} (m) · widział{am} (f)"
+    },
+    "v_20_1_07": {
+      "back": "already",
+      "exampleFr": "I've already been to Krakow."
+    },
+    "v_20_1_08": {
+      "back": "not yet",
+      "exampleFr": "I haven't been to Warsaw yet."
+    },
+    "v_20_2_01": {
+      "back": "first",
+      "exampleFr": "First I went to work."
+    },
+    "v_20_2_02": {
+      "back": "then",
+      "exampleFr": "Then I was in a meeting."
+    },
+    "v_20_2_03": {
+      "back": "I worked",
+      "exampleFr": "I worked until six.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\npracować → pracował{em} (m) · pracował{am} (f)"
+    },
+    "v_20_2_04": {
+      "back": "I met",
+      "exampleFr": "I met a colleague.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nspotkać → spotkał{em} (m) · spotkał{am} (f)"
+    },
+    "v_20_2_05": {
+      "back": "I got home",
+      "exampleFr": "I got home at seven.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nwrócić → wrócił{em} (m) · wrócił{am} (f)"
+    },
+    "v_20_2_06": {
+      "back": "I watched",
+      "exampleFr": "In the evening I watched a film.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\noglądać → oglądał{em} (m) · oglądał{am} (f)"
+    },
+    "v_20_2_07": {
+      "back": "I slept",
+      "exampleFr": "I slept for eight hours.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nspać → spał{em} (m) · spał{am} (f)"
+    },
+    "v_20_3_01": {
+      "back": "I had",
+      "exampleFr": "Yesterday I had a meeting.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nmieć → miał{em} (m) · miał{am} (f)"
+    },
+    "v_20_3_02": {
+      "back": "I wanted",
+      "exampleFr": "I wanted a coffee.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nchcieć → chciał{em} (m) · chciał{am} (f)"
+    },
+    "v_20_3_03": {
+      "back": "I could",
+      "exampleFr": "I couldn't sleep.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nmóc → mogł{em} (m) · mogł{am} (f)"
+    },
+    "v_20_3_04": {
+      "back": "I had to",
+      "exampleFr": "I had to go to work.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nmusieć → musiał{em} (m) · musiał{am} (f)"
+    },
+    "v_20_3_05": {
+      "back": "I ate",
+      "exampleFr": "I had lunch.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\njeść → jadł{em} (m) · jadł{am} (f)"
+    },
+    "v_20_3_06": {
+      "back": "I drank",
+      "exampleFr": "I drank a coffee.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\npić → pił{em} (m) · pił{am} (f)"
+    },
+    "v_20_3_07": {
+      "back": "I went (by vehicle)",
+      "exampleFr": "I went by train.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\njechać → jechał{em} (m) · jechał{am} (f)"
+    },
+    "v_20_4_01": {
+      "back": "I will be",
+      "exampleFr": "Tomorrow I'll be at work."
+    },
+    "v_20_4_02": {
+      "back": "you will be",
+      "exampleFr": "Will you be at home tomorrow?"
+    },
+    "v_20_4_03": {
+      "back": "he / she will be, there will be",
+      "exampleFr": "Tomorrow it will be cold."
+    },
+    "v_20_4_04": {
+      "back": "we will be",
+      "exampleFr": "We'll be in Krakow."
+    },
+    "v_20_4_05": {
+      "back": "you (plural) will be",
+      "exampleFr": "You will be rich."
+    },
+    "v_20_4_06": {
+      "back": "they will be",
+      "exampleFr": "They'll be in Paris."
+    },
+    "v_20_4_07": {
+      "back": "in (time)",
+      "exampleFr": "I'll be there in ten minutes."
+    },
+    "v_20_4_08": {
+      "back": "next week",
+      "exampleFr": "Next week I'll be in Krakow."
+    },
+    "v_20_5_01": {
+      "back": "I will do",
+      "exampleFr": "I'll make a booking."
+    },
+    "v_20_5_02": {
+      "back": "I will buy",
+      "exampleFr": "I'll buy a ticket tomorrow."
+    },
+    "v_20_5_03": {
+      "back": "I will go (on foot)",
+      "exampleFr": "I'll go to the doctor."
+    },
+    "v_20_5_04": {
+      "back": "I will go (by vehicle)",
+      "exampleFr": "I'll go by train."
+    },
+    "v_20_5_05": {
+      "back": "I will call",
+      "exampleFr": "I'll call tomorrow."
+    },
+    "v_20_5_06": {
+      "back": "I will pay",
+      "exampleFr": "I'll pay by card."
+    },
+    "v_20_5_07": {
+      "back": "I will meet",
+      "exampleFr": "I'll meet a colleague."
+    },
+    "v_20_6_01": {
+      "back": "to plan",
+      "exampleFr": "I'm planning to be in Krakow this weekend."
+    },
+    "v_20_6_02": {
+      "back": "I intend to",
+      "exampleFr": "I intend to take the train."
+    },
+    "v_20_6_03": {
+      "back": "I hope",
+      "exampleFr": "I hope it'll be mild."
+    },
+    "v_20_6_04": {
+      "back": "that",
+      "exampleFr": "I know that tomorrow it will be cold."
+    },
+    "v_20_6_05": {
+      "back": "to think",
+      "exampleFr": "I think it's expensive.",
+      "endingNote": "The ending shows the person\nmyśleć → myśl{ę} (I)"
+    },
+    "v_20_6_06": {
+      "back": "definitely",
+      "exampleFr": "I'll definitely be there tomorrow."
+    },
+    "v_20_6_07": {
+      "back": "probably, I think",
+      "exampleFr": "I think I'll go to the cinema."
+    },
+    "v_20_6_08": {
+      "back": "we'll see",
+      "exampleFr": "We'll see on Monday."
+    },
+    "v_20_7_01": {
+      "back": "I prefer",
+      "exampleFr": "I prefer tea."
+    },
+    "v_20_7_02": {
+      "back": "than",
+      "exampleFr": "I prefer tea to coffee."
+    },
+    "v_20_7_03": {
+      "back": "better / better (adverb)",
+      "exampleFr": "It's better to take the train."
+    },
+    "v_20_7_04": {
+      "back": "worse / less well",
+      "exampleFr": "The weather is worse today.",
+      "endingNote": "The adjective agrees with the noun (pogoda: feminine)\ngorszy → gorsz{a}"
+    },
+    "v_20_7_05": {
+      "back": "bigger / smaller",
+      "exampleFr": "This room is bigger."
+    },
+    "v_20_7_06": {
+      "back": "cheaper",
+      "exampleFr": "This hotel is cheaper."
+    },
+    "v_20_7_07": {
+      "back": "which one",
+      "exampleFr": "Which one do you prefer?"
+    },
+    "v_20_7_08": {
+      "back": "this",
+      "exampleFr": "I prefer this hotel."
+    },
+    "v_20_8_01": {
+      "back": "why",
+      "exampleFr": "Why not?"
+    },
+    "v_20_8_02": {
+      "back": "because",
+      "exampleFr": "I can't, because I have a meeting."
+    },
+    "v_20_8_03": {
+      "back": "that's why",
+      "exampleFr": "I have a meeting, that's why I can't."
+    },
+    "v_20_8_04": {
+      "back": "time",
+      "exampleFr": "I don't have time.",
+      "endingNote": "After “nie mam / nie ma”: the genitive\nczas → czas{u}"
+    },
+    "v_20_8_05": {
+      "back": "but",
+      "exampleFr": "I want to go, but I don't have time."
+    },
+    "v_20_8_06": {
+      "back": "or",
+      "exampleFr": "Coffee or tea?"
+    },
+    "v_20_8_07": {
+      "back": "so",
+      "exampleFr": "It's cold, so I'm going home."
+    },
+    "v_20_8_08": {
+      "back": "in order to",
+      "exampleFr": "I'm going to the pharmacy to buy some medicine."
+    },
+    "v_20_9_01": {
+      "back": "What are you doing this weekend?",
+      "exampleFr": "Hi! What are you doing this weekend?"
+    },
+    "v_20_9_02": {
+      "back": "How about…?",
+      "exampleFr": "How about going to the cinema?"
+    },
+    "v_20_9_03": {
+      "back": "Shall we go…?",
+      "exampleFr": "Shall we go to the cinema?"
+    },
+    "v_20_9_04": {
+      "back": "for dinner",
+      "exampleFr": "A table for dinner, please."
+    },
+    "v_20_9_05": {
+      "back": "to book",
+      "exampleFr": "I can book a table."
+    },
+    "v_20_9_06": {
+      "back": "Let's meet",
+      "exampleFr": "Let's meet at seven o'clock."
+    },
+    "v_20_9_07": {
+      "back": "tickets",
+      "exampleFr": "I'll buy the cinema tickets."
+    },
+    "v_20_10_01": {
+      "back": "cancelled",
+      "exampleFr": "The train is cancelled."
+    },
+    "v_20_10_02": {
+      "back": "to change",
+      "exampleFr": "I want to change my booking."
+    },
+    "v_20_10_03": {
+      "back": "change",
+      "exampleFr": "There's a platform change."
+    },
+    "v_20_10_04": {
+      "back": "delay",
+      "exampleFr": "Sorry for the delay."
+    },
+    "v_20_10_05": {
+      "back": "What should I do?",
+      "exampleFr": "The train is cancelled. What should I do?"
+    },
+    "v_20_10_06": {
+      "back": "to forget",
+      "exampleFr": "I forgot the password.",
+      "endingNote": "Past tense: -łem (man) / -łam (woman)\nzapomnieć → zapomni{ałem} (m) · zapomni{ałam} (f)"
+    },
+    "v_20_10_07": {
+      "back": "No harm done",
+      "exampleFr": "Sorry for the delay. — No harm done."
+    },
+    "v_20_10_08": {
+      "back": "I'll manage",
+      "exampleFr": "Thank you, I'll manage."
+    }
+  },
+  "exercises": {
+    "ex_20_1_01": {
+      "question": "What does “zrobiłem / zrobiłam” mean?",
+      "options": [
+        "I saw",
+        "I did, I made",
+        "I went"
+      ],
+      "explanation": "zrobiłem / zrobiłam = I did, I made."
+    },
+    "ex_20_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I was, I have been"
+        },
+        {
+          "right": "yesterday"
+        },
+        {
+          "right": "I did, I made"
+        },
+        {
+          "right": "I went"
+        }
+      ],
+      "explanation": "Correct matches: byłem / byłam = I was, I have been; wczoraj = yesterday; zrobiłem / zrobiłam = I did, I made; poszedłem / poszłam = I went."
+    },
+    "ex_20_1_03": {
+      "question": "Put in order: “Yesterday I was in Krakow.”",
+      "explanation": "Wczoraj byłem w Krakowie. = Yesterday I was in Krakow."
+    },
+    "ex_20_1_04": {
+      "question": "Complete: ___ byłem w Krakowie. (“I've already been to Krakow.”)",
+      "explanation": "już = already."
+    },
+    "ex_20_1_05": {
+      "question": "How do you say “I bought”?",
+      "explanation": "kupiłem / kupiłam = I bought."
+    },
+    "ex_20_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Byłem w pracy. = I was at work."
+    },
+    "ex_20_2_01": {
+      "question": "What does “pracowałem / pracowałam” mean?",
+      "options": [
+        "I watched",
+        "I worked",
+        "I met"
+      ],
+      "explanation": "pracowałem / pracowałam = I worked."
+    },
+    "ex_20_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "then"
+        },
+        {
+          "right": "I worked"
+        },
+        {
+          "right": "I met"
+        },
+        {
+          "right": "I got home"
+        }
+      ],
+      "explanation": "Correct matches: potem = then; pracowałem / pracowałam = I worked; spotkałem / spotkałam = I met; wróciłem / wróciłam = I got home."
+    },
+    "ex_20_2_03": {
+      "question": "How do you say “I got home”?",
+      "explanation": "wróciłem / wróciłam = I got home."
+    },
+    "ex_20_2_04": {
+      "question": "Put in order: “Then I was in a meeting.”",
+      "explanation": "Potem byłem na spotkaniu. = Then I was in a meeting."
+    },
+    "ex_20_2_05": {
+      "question": "How do you say “I met”?",
+      "explanation": "spotkałem / spotkałam = I met."
+    },
+    "ex_20_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "first"
+        },
+        {
+          "right": "then"
+        },
+        {
+          "right": "I watched"
+        },
+        {
+          "right": "I slept"
+        }
+      ],
+      "explanation": "Correct matches: najpierw = first; potem = then; oglądałem / oglądałam = I watched; spałem / spałam = I slept."
+    },
+    "ex_20_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Najpierw poszedłem do pracy. = First I went to work."
+    },
+    "ex_20_3_01": {
+      "question": "What does “jechałem / jechałam” mean?",
+      "options": [
+        "I had",
+        "I went (by vehicle)",
+        "I could"
+      ],
+      "explanation": "jechałem / jechałam = I went (by vehicle)."
+    },
+    "ex_20_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I had"
+        },
+        {
+          "right": "I wanted"
+        },
+        {
+          "right": "I ate"
+        },
+        {
+          "right": "I drank"
+        }
+      ],
+      "explanation": "Correct matches: miałem / miałam = I had; chciałem / chciałam = I wanted; jadłem / jadłam = I ate; piłem / piłam = I drank."
+    },
+    "ex_20_3_03": {
+      "question": "How do you say “I wanted”?",
+      "explanation": "chciałem / chciałam = I wanted."
+    },
+    "ex_20_3_04": {
+      "question": "Put in order: “I had to go to work.”",
+      "explanation": "Musiałem iść do pracy. = I had to go to work."
+    },
+    "ex_20_3_05": {
+      "question": "How do you say “I had”?",
+      "explanation": "miałem / miałam = I had."
+    },
+    "ex_20_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I could"
+        },
+        {
+          "right": "I had to"
+        },
+        {
+          "right": "I ate"
+        },
+        {
+          "right": "I drank"
+        }
+      ],
+      "explanation": "Correct matches: mogłem / mogłam = I could; musiałem / musiałam = I had to; jadłem / jadłam = I ate; piłem / piłam = I drank."
+    },
+    "ex_20_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wczoraj miałem spotkanie. = Yesterday I had a meeting."
+    },
+    "ex_20_4_01": {
+      "question": "What does “będę” mean?",
+      "options": [
+        "we will be",
+        "I will be",
+        "you will be"
+      ],
+      "explanation": "będę = I will be."
+    },
+    "ex_20_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I will be"
+        },
+        {
+          "right": "he / she will be, there will be"
+        },
+        {
+          "right": "in (time)"
+        },
+        {
+          "right": "next week"
+        }
+      ],
+      "explanation": "Correct matches: będę = I will be; będzie = he / she will be, there will be; za = in (time); w przyszłym tygodniu = next week."
+    },
+    "ex_20_4_03": {
+      "question": "Complete: ___ jutro w domu? (“Will you be at home tomorrow?”)",
+      "explanation": "będziesz = you will be."
+    },
+    "ex_20_4_04": {
+      "question": "Put in order: “Tomorrow it will be cold.”",
+      "explanation": "Jutro będzie zimno. = Tomorrow it will be cold."
+    },
+    "ex_20_4_05": {
+      "question": "How do you say “you will be”?",
+      "explanation": "będziesz = you will be."
+    },
+    "ex_20_4_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "we will be"
+        },
+        {
+          "right": "they will be"
+        },
+        {
+          "right": "you (plural) will be"
+        },
+        {
+          "right": "next week"
+        }
+      ],
+      "explanation": "Correct matches: będziemy = we will be; będą = they will be; będziecie = you (plural) will be; w przyszłym tygodniu = next week."
+    },
+    "ex_20_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jutro będę w pracy. = Tomorrow I'll be at work."
+    },
+    "ex_20_5_01": {
+      "question": "What does “zrobię” mean?",
+      "options": [
+        "I will buy",
+        "I will do",
+        "I will go (by vehicle)"
+      ],
+      "explanation": "zrobię = I will do."
+    },
+    "ex_20_5_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I will do"
+        },
+        {
+          "right": "I will buy"
+        },
+        {
+          "right": "I will go (on foot)"
+        },
+        {
+          "right": "I will go (by vehicle)"
+        }
+      ],
+      "explanation": "Correct matches: zrobię = I will do; kupię = I will buy; pójdę = I will go (on foot); pojadę = I will go (by vehicle)."
+    },
+    "ex_20_5_03": {
+      "question": "Complete: ___ rezerwację. (“I'll make a booking.”)",
+      "explanation": "zrobię = I will do."
+    },
+    "ex_20_5_04": {
+      "question": "Put in order: “I'll go to the doctor.”",
+      "explanation": "Pójdę do lekarza. = I'll go to the doctor."
+    },
+    "ex_20_5_05": {
+      "question": "How do you say “I will buy”?",
+      "explanation": "kupię = I will buy."
+    },
+    "ex_20_5_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I will go (by vehicle)"
+        },
+        {
+          "right": "I will call"
+        },
+        {
+          "right": "I will pay"
+        },
+        {
+          "right": "I will meet"
+        }
+      ],
+      "explanation": "Correct matches: pojadę = I will go (by vehicle); zadzwonię = I will call; zapłacę = I will pay; spotkam się = I will meet."
+    },
+    "ex_20_5_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Kupię bilet jutro. = I'll buy a ticket tomorrow."
+    },
+    "ex_20_6_01": {
+      "question": "What does “myśleć” mean?",
+      "options": [
+        "definitely",
+        "to think",
+        "we'll see"
+      ],
+      "explanation": "myśleć = to think."
+    },
+    "ex_20_6_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to plan"
+        },
+        {
+          "right": "I intend to"
+        },
+        {
+          "right": "I hope"
+        },
+        {
+          "right": "that"
+        }
+      ],
+      "explanation": "Correct matches: planować = to plan; mam zamiar = I intend to; mam nadzieję = I hope; że = that."
+    },
+    "ex_20_6_03": {
+      "question": "Put in order: “I think it's expensive.”",
+      "explanation": "Myślę, że to jest drogie. = I think it's expensive."
+    },
+    "ex_20_6_04": {
+      "question": "Complete: Na ___ będę jutro. (“I'll definitely be there tomorrow.”)",
+      "explanation": "na pewno = definitely. In “Na pewno będę jutro.”, the form is “pewno”."
+    },
+    "ex_20_6_05": {
+      "question": "How do you say “definitely”?",
+      "explanation": "na pewno = definitely."
+    },
+    "ex_20_6_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wiem, że jutro będzie zimno. = I know that tomorrow it will be cold."
+    },
+    "ex_20_7_01": {
+      "question": "What does “lepszy / najlepiej” mean?",
+      "options": [
+        "cheaper",
+        "better / better (adverb)",
+        "worse / less well"
+      ],
+      "explanation": "lepszy / najlepiej = better / better (adverb)."
+    },
+    "ex_20_7_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "I prefer"
+        },
+        {
+          "right": "than"
+        },
+        {
+          "right": "which one"
+        },
+        {
+          "right": "this"
+        }
+      ],
+      "explanation": "Correct matches: wolę = I prefer; niż = than; który = which one; ten / ta / to = this."
+    },
+    "ex_20_7_03": {
+      "question": "Put in order: “It's better to take the train.”",
+      "explanation": "Lepiej jechać pociągiem. = It's better to take the train."
+    },
+    "ex_20_7_04": {
+      "question": "Complete: ___ herbatę. (“I prefer tea.”)",
+      "explanation": "wolę = I prefer."
+    },
+    "ex_20_7_05": {
+      "question": "How do you say “worse / less well”?",
+      "explanation": "gorszy / gorzej = worse / less well."
+    },
+    "ex_20_7_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wolę herbatę niż kawę. = I prefer tea to coffee."
+    },
+    "ex_20_8_01": {
+      "question": "What does “dlatego” mean?",
+      "options": [
+        "or",
+        "that's why",
+        "time"
+      ],
+      "explanation": "dlatego = that's why."
+    },
+    "ex_20_8_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "why"
+        },
+        {
+          "right": "because"
+        },
+        {
+          "right": "time"
+        },
+        {
+          "right": "but"
+        }
+      ],
+      "explanation": "Correct matches: dlaczego = why; bo = because; czas = time; ale = but."
+    },
+    "ex_20_8_03": {
+      "question": "Put in order: “I have a meeting, that's why I can't.”",
+      "explanation": "Mam spotkanie, dlatego nie mogę. = I have a meeting, that's why I can't."
+    },
+    "ex_20_8_04": {
+      "question": "Complete: ___ nie? (“Why not?”)",
+      "explanation": "dlaczego = why."
+    },
+    "ex_20_8_05": {
+      "question": "How do you say “time”?",
+      "explanation": "czas = time."
+    },
+    "ex_20_8_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Nie mogę, bo mam spotkanie. = I can't, because I have a meeting."
+    },
+    "ex_20_9_01": {
+      "question": "What does “Może pójdziemy…?” mean?",
+      "options": [
+        "Let's meet",
+        "Shall we go…?",
+        "for dinner"
+      ],
+      "explanation": "Może pójdziemy…? = Shall we go…?"
+    },
+    "ex_20_9_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "What are you doing this weekend?"
+        },
+        {
+          "right": "Shall we go…?"
+        },
+        {
+          "right": "for dinner"
+        },
+        {
+          "right": "to book"
+        }
+      ],
+      "explanation": "Correct matches: Co robisz w weekend? = What are you doing this weekend?; Może pójdziemy…? = Shall we go…?; na kolację = for dinner; zarezerwować = to book."
+    },
+    "ex_20_9_03": {
+      "question": "Complete: Co ___ na kino? (“How about going to the cinema?”)",
+      "explanation": "Co powiesz na…? = How about…? In “Co powiesz na kino?”, the form is “powiesz”."
+    },
+    "ex_20_9_04": {
+      "question": "Put in order: “Let's meet at seven o'clock.”",
+      "explanation": "Spotkajmy się o siódmej. = Let's meet at seven o'clock."
+    },
+    "ex_20_9_05": {
+      "question": "How do you say “for dinner”?",
+      "explanation": "na kolację = for dinner."
+    },
+    "ex_20_9_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "What are you doing this weekend?"
+        },
+        {
+          "right": "How about…?"
+        },
+        {
+          "right": "Let's meet"
+        },
+        {
+          "right": "tickets"
+        }
+      ],
+      "explanation": "Correct matches: Co robisz w weekend? = What are you doing this weekend?; Co powiesz na…? = How about…?; Spotkajmy się = Let's meet; bilety = tickets."
+    },
+    "ex_20_9_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Cześć! Co robisz w weekend? = Hi! What are you doing this weekend?"
+    },
+    "ex_20_10_01": {
+      "question": "What does “Co mam zrobić?” mean?",
+      "options": [
+        "I'll manage",
+        "What should I do?",
+        "to forget"
+      ],
+      "explanation": "Co mam zrobić? = What should I do?"
+    },
+    "ex_20_10_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "cancelled"
+        },
+        {
+          "right": "change"
+        },
+        {
+          "right": "delay"
+        },
+        {
+          "right": "No harm done"
+        }
+      ],
+      "explanation": "Correct matches: odwołany = cancelled; zmiana = change; spóźnienie = delay; Nic się nie stało = No harm done."
+    },
+    "ex_20_10_03": {
+      "question": "Put in order: “The train is cancelled. What should I do?”",
+      "explanation": "Pociąg jest odwołany. Co mam zrobić? = The train is cancelled. What should I do?"
+    },
+    "ex_20_10_04": {
+      "question": "Complete: Chcę ___ rezerwację. (“I want to change my booking.”)",
+      "explanation": "zmienić = to change."
+    },
+    "ex_20_10_05": {
+      "question": "How do you say “to forget”?",
+      "explanation": "zapomnieć = to forget."
+    },
+    "ex_20_10_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Pociąg jest odwołany. = The train is cancelled."
+    }
+  }
+}

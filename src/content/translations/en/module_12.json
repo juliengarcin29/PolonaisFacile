@@ -1,1 +1,352 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_12_1": {
+      "title": "Now, today, tomorrow",
+      "description": "Placing a moment in time simply. “Która jest godzina?”: the form “która” is learned here as it stands."
+    },
+    "lesson_12_2": {
+      "title": "Time: 1 to 7 o'clock",
+      "description": "Telling the time on the hour. A feminine ordinal is used: Jest pierwsza."
+    },
+    "lesson_12_3": {
+      "title": "Time: 8 to 12 o'clock",
+      "description": "Telling the time on the hour, continued."
+    },
+    "lesson_12_4": {
+      "title": "Half, quarter, minutes",
+      "description": "Telling the time with minutes. “wpół do czwartej” = 3:30 (you aim at the 4th hour)."
+    }
+  },
+  "vocab": {
+    "v_12_1_01": {
+      "back": "What time is it?"
+    },
+    "v_12_1_02": {
+      "back": "now",
+      "exampleFr": "Not now, thank you."
+    },
+    "v_12_1_03": {
+      "back": "when",
+      "exampleFr": "When will we meet?"
+    },
+    "v_12_1_04": {
+      "back": "today",
+      "exampleFr": "Not today, thank you."
+    },
+    "v_12_1_05": {
+      "back": "tomorrow",
+      "exampleFr": "See you tomorrow!"
+    },
+    "v_12_1_06": {
+      "back": "yesterday",
+      "exampleFr": "Yesterday, today, tomorrow."
+    },
+    "v_12_1_07": {
+      "back": "in the morning",
+      "exampleFr": "See you tomorrow morning!"
+    },
+    "v_12_1_08": {
+      "back": "in the evening",
+      "exampleFr": "See you this evening!"
+    },
+    "v_12_2_01": {
+      "back": "one o'clock",
+      "exampleFr": "It's one o'clock."
+    },
+    "v_12_2_02": {
+      "back": "two o'clock",
+      "exampleFr": "It's two o'clock."
+    },
+    "v_12_2_03": {
+      "back": "three o'clock",
+      "exampleFr": "It's three o'clock."
+    },
+    "v_12_2_04": {
+      "back": "four o'clock",
+      "exampleFr": "It's four o'clock."
+    },
+    "v_12_2_05": {
+      "back": "five o'clock",
+      "exampleFr": "It's five o'clock."
+    },
+    "v_12_2_06": {
+      "back": "six o'clock",
+      "exampleFr": "It's six o'clock."
+    },
+    "v_12_2_07": {
+      "back": "seven o'clock",
+      "exampleFr": "It's seven o'clock."
+    },
+    "v_12_3_01": {
+      "back": "eight o'clock",
+      "exampleFr": "It's eight o'clock."
+    },
+    "v_12_3_02": {
+      "back": "nine o'clock",
+      "exampleFr": "It's nine o'clock."
+    },
+    "v_12_3_03": {
+      "back": "ten o'clock",
+      "exampleFr": "It's ten o'clock."
+    },
+    "v_12_3_04": {
+      "back": "eleven o'clock",
+      "exampleFr": "It's eleven o'clock."
+    },
+    "v_12_3_05": {
+      "back": "twelve o'clock",
+      "exampleFr": "It's twelve o'clock."
+    },
+    "v_12_3_06": {
+      "back": "hour (duration)",
+      "exampleFr": "It's one hour."
+    },
+    "v_12_3_07": {
+      "back": "already",
+      "exampleFr": "It's already eight o'clock."
+    },
+    "v_12_4_01": {
+      "back": "half past",
+      "exampleFr": "It's half past three."
+    },
+    "v_12_4_02": {
+      "back": "quarter of an hour",
+      "exampleFr": "It's a quarter to five."
+    },
+    "v_12_4_03": {
+      "back": "past",
+      "exampleFr": "It's five past two."
+    },
+    "v_12_4_04": {
+      "back": "to, in",
+      "exampleFr": "It's ten to six."
+    },
+    "v_12_4_05": {
+      "back": "midday",
+      "exampleFr": "It's midday."
+    },
+    "v_12_4_06": {
+      "back": "midnight",
+      "exampleFr": "It's midnight."
+    },
+    "v_12_4_07": {
+      "back": "minute",
+      "exampleFr": "In two minutes.",
+      "endingNote": "After 2, 3, 4: the plural\nminuta → minut{y}"
+    },
+    "v_12_4_08": {
+      "back": "in the afternoon",
+      "exampleFr": "See you this afternoon!"
+    }
+  },
+  "exercises": {
+    "ex_12_1_01": {
+      "question": "What does “teraz” mean?",
+      "options": [
+        "tomorrow",
+        "now",
+        "when"
+      ],
+      "explanation": "teraz = now."
+    },
+    "ex_12_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "What time is it?"
+        },
+        {
+          "right": "when"
+        },
+        {
+          "right": "tomorrow"
+        },
+        {
+          "right": "yesterday"
+        }
+      ],
+      "explanation": "Correct matches: Która jest godzina? = What time is it?; kiedy = when; jutro = tomorrow; wczoraj = yesterday."
+    },
+    "ex_12_1_03": {
+      "question": "Put in order: “Not now, thank you.”",
+      "explanation": "Teraz nie, dziękuję. = Not now, thank you."
+    },
+    "ex_12_1_04": {
+      "question": "Complete: ___ nie, dziękuję. (“Not today, thank you.”)",
+      "explanation": "dzisiaj = today."
+    },
+    "ex_12_1_05": {
+      "question": "How do you say “when”?",
+      "explanation": "kiedy = when."
+    },
+    "ex_12_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Która jest godzina? = What time is it?"
+    },
+    "ex_12_2_01": {
+      "question": "What does “piąta” mean?",
+      "options": [
+        "six o'clock",
+        "five o'clock",
+        "one o'clock"
+      ],
+      "explanation": "piąta = five o'clock."
+    },
+    "ex_12_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "four o'clock"
+        },
+        {
+          "right": "five o'clock"
+        },
+        {
+          "right": "six o'clock"
+        },
+        {
+          "right": "seven o'clock"
+        }
+      ],
+      "explanation": "Correct matches: czwarta = four o'clock; piąta = five o'clock; szósta = six o'clock; siódma = seven o'clock."
+    },
+    "ex_12_2_03": {
+      "question": "Complete: Teraz jest ___. (“It's three o'clock.”)",
+      "explanation": "trzecia = three o'clock."
+    },
+    "ex_12_2_04": {
+      "question": "Put in order: “It's two o'clock.”",
+      "explanation": "Teraz jest druga. = It's two o'clock."
+    },
+    "ex_12_2_05": {
+      "question": "How do you say “six o'clock”?",
+      "explanation": "szósta = six o'clock."
+    },
+    "ex_12_2_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "one o'clock"
+        },
+        {
+          "right": "two o'clock"
+        },
+        {
+          "right": "three o'clock"
+        },
+        {
+          "right": "four o'clock"
+        }
+      ],
+      "explanation": "Correct matches: pierwsza = one o'clock; druga = two o'clock; trzecia = three o'clock; czwarta = four o'clock."
+    },
+    "ex_12_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Teraz jest pierwsza. = It's one o'clock."
+    },
+    "ex_12_3_01": {
+      "question": "What does “godzina” mean?",
+      "options": [
+        "already",
+        "hour (duration)",
+        "nine o'clock"
+      ],
+      "explanation": "godzina = hour (duration)."
+    },
+    "ex_12_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "eight o'clock"
+        },
+        {
+          "right": "eleven o'clock"
+        },
+        {
+          "right": "twelve o'clock"
+        },
+        {
+          "right": "hour (duration)"
+        }
+      ],
+      "explanation": "Correct matches: ósma = eight o'clock; jedenasta = eleven o'clock; dwunasta = twelve o'clock; godzina = hour (duration)."
+    },
+    "ex_12_3_03": {
+      "question": "Complete: Teraz jest ___. (“It's ten o'clock.”)",
+      "explanation": "dziesiąta = ten o'clock."
+    },
+    "ex_12_3_04": {
+      "question": "Put in order: “It's nine o'clock.”",
+      "explanation": "Teraz jest dziewiąta. = It's nine o'clock."
+    },
+    "ex_12_3_05": {
+      "question": "How do you say “already”?",
+      "explanation": "już = already."
+    },
+    "ex_12_3_06": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "nine o'clock"
+        },
+        {
+          "right": "ten o'clock"
+        },
+        {
+          "right": "eleven o'clock"
+        },
+        {
+          "right": "twelve o'clock"
+        }
+      ],
+      "explanation": "Correct matches: dziewiąta = nine o'clock; dziesiąta = ten o'clock; jedenasta = eleven o'clock; dwunasta = twelve o'clock."
+    },
+    "ex_12_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Teraz jest ósma. = It's eight o'clock."
+    },
+    "ex_12_4_01": {
+      "question": "What does “południe” mean?",
+      "options": [
+        "in the afternoon",
+        "midday",
+        "midnight"
+      ],
+      "explanation": "południe = midday."
+    },
+    "ex_12_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "half past"
+        },
+        {
+          "right": "quarter of an hour"
+        },
+        {
+          "right": "past"
+        },
+        {
+          "right": "to, in"
+        }
+      ],
+      "explanation": "Correct matches: wpół do = half past; kwadrans = quarter of an hour; po = past; za = to, in."
+    },
+    "ex_12_4_03": {
+      "question": "Put in order: “It's ten to six.”",
+      "explanation": "Jest za dziesięć szósta. = It's ten to six."
+    },
+    "ex_12_4_04": {
+      "question": "Complete: Za dwie ___. (“In two minutes.”)",
+      "explanation": "minuta = minute. In “Za dwie minuty.”, the form is “minuty”."
+    },
+    "ex_12_4_05": {
+      "question": "How do you say “midnight”?",
+      "explanation": "północ = midnight."
+    },
+    "ex_12_4_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jest pięć po drugiej. = It's five past two."
+    }
+  }
+}

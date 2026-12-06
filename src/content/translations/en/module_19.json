@@ -1,1 +1,371 @@
-{ "lessons": {}, "vocab": {}, "exercises": {} }
+{
+  "lessons": {
+    "lesson_19_1": {
+      "title": "The weather",
+      "description": "Talking about the weather."
+    },
+    "lesson_19_2": {
+      "title": "The seasons",
+      "description": "Talking about the seasons with the weather."
+    },
+    "lesson_19_3": {
+      "title": "Holidays and travel",
+      "description": "Talking about your holidays."
+    },
+    "lesson_19_4": {
+      "title": "Inviting, accepting, declining",
+      "description": "Organising a simple meeting."
+    }
+  },
+  "vocab": {
+    "v_19_1_01": {
+      "back": "weather",
+      "exampleFr": "What's the weather like today?"
+    },
+    "v_19_1_02": {
+      "back": "cold",
+      "exampleFr": "It's cold today."
+    },
+    "v_19_1_03": {
+      "back": "warm, mild",
+      "exampleFr": "It's mild."
+    },
+    "v_19_1_04": {
+      "back": "hot",
+      "exampleFr": "It's very hot."
+    },
+    "v_19_1_05": {
+      "back": "it's raining",
+      "exampleFr": "It's raining today."
+    },
+    "v_19_1_06": {
+      "back": "it's snowing",
+      "exampleFr": "In the morning it snows."
+    },
+    "v_19_1_07": {
+      "back": "it's sunny",
+      "exampleFr": "It's sunny."
+    },
+    "v_19_1_08": {
+      "back": "degrees",
+      "exampleFr": "It's ten degrees."
+    },
+    "v_19_2_01": {
+      "back": "spring",
+      "exampleFr": "In spring it's mild.",
+      "endingNote": "Season: the instrumental alone\nwiosna → wiosn{ą}"
+    },
+    "v_19_2_02": {
+      "back": "summer",
+      "exampleFr": "In summer it's hot.",
+      "endingNote": "Season: the instrumental alone\nlato → lat{em}"
+    },
+    "v_19_2_03": {
+      "back": "autumn",
+      "exampleFr": "In autumn it rains.",
+      "endingNote": "Season: the instrumental alone\njesień → jesie{nią}"
+    },
+    "v_19_2_04": {
+      "back": "winter",
+      "exampleFr": "In winter it's cold.",
+      "endingNote": "Season: the instrumental alone\nzima → zim{ą} · “it's cold” : zim{no}"
+    },
+    "v_19_2_05": {
+      "back": "season",
+      "exampleFr": "What season is it?"
+    },
+    "v_19_2_06": {
+      "back": "Happy holidays!"
+    },
+    "v_19_2_07": {
+      "back": "Easter",
+      "exampleFr": "Easter is in spring."
+    },
+    "v_19_3_01": {
+      "back": "holiday",
+      "exampleFr": "I'm going on holiday."
+    },
+    "v_19_3_02": {
+      "back": "leave",
+      "exampleFr": "I have leave in July."
+    },
+    "v_19_3_03": {
+      "back": "beach",
+      "exampleFr": "I'm going to the beach.",
+      "endingNote": "Direction: na + accusative\nplaża → plaż{ę}"
+    },
+    "v_19_3_04": {
+      "back": "mountains",
+      "exampleFr": "I'm going to the mountains."
+    },
+    "v_19_3_05": {
+      "back": "It's windy."
+    },
+    "v_19_3_06": {
+      "back": "journey",
+      "exampleFr": "Have a good trip!",
+      "endingNote": "In a wish: the genitive\npodróż → podróż{y}"
+    },
+    "v_19_3_07": {
+      "back": "map",
+      "exampleFr": "Where is the map?"
+    },
+    "v_19_4_01": {
+      "back": "to invite",
+      "exampleFr": "I'm inviting you for a coffee."
+    },
+    "v_19_4_02": {
+      "back": "Do you fancy…?",
+      "exampleFr": "Do you fancy a coffee?"
+    },
+    "v_19_4_03": {
+      "back": "Gladly!",
+      "exampleFr": "Gladly!"
+    },
+    "v_19_4_04": {
+      "back": "Unfortunately I can't",
+      "exampleFr": "Unfortunately I can't, I have to work."
+    },
+    "v_19_4_05": {
+      "back": "Maybe another time",
+      "exampleFr": "Maybe another time."
+    },
+    "v_19_4_06": {
+      "back": "to meet up",
+      "exampleFr": "Where shall we meet?",
+      "endingNote": "The ending shows the person (we)\nspotkać się → spotka{my} (we)"
+    },
+    "v_19_4_07": {
+      "back": "At what time?",
+      "exampleFr": "At what time shall we meet?"
+    }
+  },
+  "exercises": {
+    "ex_19_1_01": {
+      "question": "What does “ciepło” mean?",
+      "options": [
+        "hot",
+        "warm, mild",
+        "it's snowing"
+      ],
+      "explanation": "ciepło = warm, mild."
+    },
+    "ex_19_1_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "weather"
+        },
+        {
+          "right": "cold"
+        },
+        {
+          "right": "hot"
+        },
+        {
+          "right": "it's raining"
+        }
+      ],
+      "explanation": "Correct matches: pogoda = weather; zimno = cold; gorąco = hot; pada deszcz = it's raining."
+    },
+    "ex_19_1_03": {
+      "question": "Put in order: “It's cold today.”",
+      "explanation": "Dzisiaj jest zimno. = It's cold today."
+    },
+    "ex_19_1_04": {
+      "question": "Complete: Jest ___. (“It's mild.”)",
+      "explanation": "ciepło = warm, mild."
+    },
+    "ex_19_1_05": {
+      "question": "How do you say “hot”?",
+      "explanation": "gorąco = hot."
+    },
+    "ex_19_1_06": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jaka jest dzisiaj pogoda? = What's the weather like today?"
+    },
+    "ex_19_2_01": {
+      "question": "What does “wiosna” mean?",
+      "options": [
+        "winter",
+        "spring",
+        "summer"
+      ],
+      "explanation": "wiosna = spring."
+    },
+    "ex_19_2_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "spring"
+        },
+        {
+          "right": "summer"
+        },
+        {
+          "right": "autumn"
+        },
+        {
+          "right": "winter"
+        }
+      ],
+      "explanation": "Correct matches: wiosna = spring; lato = summer; jesień = autumn; zima = winter."
+    },
+    "ex_19_2_03": {
+      "question": "Complete: ___ pada deszcz. (“In autumn it rains.”)",
+      "explanation": "jesień = autumn. In “Jesienią pada deszcz.”, the form is “Jesienią”."
+    },
+    "ex_19_2_04": {
+      "question": "Put in order: “In summer it's hot.”",
+      "explanation": "Latem jest gorąco. = In summer it's hot."
+    },
+    "ex_19_2_05": {
+      "question": "How do you say “summer”?",
+      "explanation": "lato = summer."
+    },
+    "ex_19_2_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "zima"
+        },
+        {
+          "right": "pora roku"
+        },
+        {
+          "right": "Wesołych Świąt!"
+        },
+        {
+          "right": "Wielkanoc"
+        }
+      ],
+      "explanation": "Correct matches: ⛄ = zima; 🗓️ = pora roku; 🎄 = Wesołych Świąt!; 🐣 = Wielkanoc."
+    },
+    "ex_19_2_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Wiosną jest ciepło. = In spring it's mild."
+    },
+    "ex_19_3_01": {
+      "question": "What does “urlop” mean?",
+      "options": [
+        "It's windy.",
+        "leave",
+        "beach"
+      ],
+      "explanation": "urlop = leave."
+    },
+    "ex_19_3_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "holiday"
+        },
+        {
+          "right": "leave"
+        },
+        {
+          "right": "beach"
+        },
+        {
+          "right": "mountains"
+        }
+      ],
+      "explanation": "Correct matches: wakacje = holiday; urlop = leave; plaża = beach; góry = mountains."
+    },
+    "ex_19_3_03": {
+      "question": "Complete: Dobrej ___! (“Have a good trip!”)",
+      "explanation": "podróż = journey. In “Dobrej podróży!”, the form is “podróży”."
+    },
+    "ex_19_3_04": {
+      "question": "Put in order: “I have leave in July.”",
+      "explanation": "Mam urlop w lipcu. = I have leave in July."
+    },
+    "ex_19_3_05": {
+      "question": "How do you say “beach”?",
+      "explanation": "plaża = beach."
+    },
+    "ex_19_3_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "wakacje"
+        },
+        {
+          "right": "Wieje wiatr."
+        },
+        {
+          "right": "podróż"
+        },
+        {
+          "right": "mapa"
+        }
+      ],
+      "explanation": "Correct matches: 🏖️ = wakacje; 💨 = Wieje wiatr.; 🧭 = podróż; 🗺️ = mapa."
+    },
+    "ex_19_3_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Jadę na wakacje. = I'm going on holiday."
+    },
+    "ex_19_4_01": {
+      "question": "What does “Masz ochotę…?” mean?",
+      "options": [
+        "Gladly!",
+        "Do you fancy…?",
+        "Maybe another time"
+      ],
+      "explanation": "Masz ochotę…? = Do you fancy…?"
+    },
+    "ex_19_4_02": {
+      "question": "Match each Polish word with its translation.",
+      "pairs": [
+        {
+          "right": "to invite"
+        },
+        {
+          "right": "Do you fancy…?"
+        },
+        {
+          "right": "Gladly!"
+        },
+        {
+          "right": "Unfortunately I can't"
+        }
+      ],
+      "explanation": "Correct matches: zaprosić = to invite; Masz ochotę…? = Do you fancy…?; Chętnie! = Gladly!; Niestety nie mogę = Unfortunately I can't."
+    },
+    "ex_19_4_03": {
+      "question": "How do you say “Unfortunately I can't”?",
+      "explanation": "Niestety nie mogę = Unfortunately I can't."
+    },
+    "ex_19_4_04": {
+      "question": "Put in order: “At what time shall we meet?”",
+      "explanation": "O której się spotkamy? = At what time shall we meet?"
+    },
+    "ex_19_4_05": {
+      "question": "How do you say “Gladly!”?",
+      "explanation": "Chętnie! = Gladly!"
+    },
+    "ex_19_4_06": {
+      "question": "Match each emoji with the Polish word.",
+      "pairs": [
+        {
+          "right": "zaprosić"
+        },
+        {
+          "right": "Chętnie!"
+        },
+        {
+          "right": "Może innym razem"
+        },
+        {
+          "right": "spotkać się"
+        }
+      ],
+      "explanation": "Correct matches: 💌 = zaprosić; 😄 = Chętnie!; 🔜 = Może innym razem; 🤝 = spotkać się."
+    },
+    "ex_19_4_07": {
+      "question": "Listen to the sentence, then put the words in order.",
+      "explanation": "Niestety nie mogę, muszę pracować. = Unfortunately I can't, I have to work."
+    }
+  }
+}
