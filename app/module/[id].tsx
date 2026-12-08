@@ -6,7 +6,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import {
   ScrollView, View, Text, StyleSheet, TouchableOpacity,
-  ActivityIndicator,
+  ActivityIndicator, Alert,
 } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -15,8 +15,10 @@ import { useUserStore } from '@/store/userStore';
 import { contentService } from '@/services/firebase/contentService';
 import { usePremiumGate } from '@/hooks/usePremiumGate';
 import { COLORS, SPACING, BORDER_RADIUS, GAMIFICATION } from '@/constants';
+import { MODULE_DICTATION_ENABLED } from '@/config/appConfig';
 import { useContentLang } from '@/hooks/useContentLang';
 import { getLessonText } from '@/utils/contentText';
+import { buildModuleDictation } from '@/utils/dictationBuilder';
 import type { Module, Lesson } from '@/types';
 
 export default function ModuleScreen() {
@@ -41,14 +43,18 @@ export default function ModuleScreen() {
     });
   }, [id]);
 
-  const localizedLessons = useMemo(() => {
-    return lessons.map(l => getLessonText(l, lang));
-  }, [lessons, lang]);
+  const allModuleLessons = useMemo(() => {
+    const localized = lessons.map(l => getLessonText(l, lang));
+    if (!MODULE_DICTATION_ENABLED || !id) return localized;
+    const dictation = buildModuleDictation(id, lang);
+    if (!dictation) return localized;
+    return [...localized, dictation];
+  }, [lessons, lang, id]);
 
   const completedIds = user?.progress.completedLessons ?? [];
-  const completedCount = lessons.filter(l => completedIds.includes(l.id)).length;
-  const progress = lessons.length > 0
-    ? Math.round((completedCount / lessons.length) * 100)
+  const completedCount = allModuleLessons.filter(l => completedIds.includes(l.id)).length;
+  const progress = allModuleLessons.length > 0
+    ? Math.round((completedCount / allModuleLessons.length) * 100)
     : 0;
 
   if (isLoading) {
@@ -77,16 +83,31 @@ export default function ModuleScreen() {
             <View style={m.progressTrack}>
               <View style={[m.progressFill, { width: `${progress}%` }]} />
             </View>
-            <Text style={m.progressSub}>{completedCount}/{lessons.length} leçons</Text>
+            <Text style={m.progressSub}>{completedCount}/{allModuleLessons.length} leçons</Text>
           </View>
         </View>
 
         {/* Liste des leçons */}
         <View style={m.lessonsList}>
-          {localizedLessons.map((lesson, idx) => {
+          {allModuleLessons.map((lesson, idx) => {
             const isCompleted = completedIds.includes(lesson.id);
-            const isLocked = lesson.isPremium && !isPremium;
-            const isNext = !isCompleted && idx === completedCount;
+            const isDictation = lesson.id.startsWith('dictation_module_');
+
+            // Déverrouillage :
+            // Si MODULE_DICTATION_ENABLED est false : comportement STRICTEMENT identique à aujourd'hui (isNext sur leçons ordinaires)
+            // Si MODULE_DICTATION_ENABLED est true :
+            // - Leçons ordinaires : déverrouillage séquentiel habituel (isNext calculé sur la liste ordinaire)
+            // - Dictée de module : déverrouillée SEULEMENT si TOUTES les leçons ordinaires du module sont terminées
+            const regularLessons = lessons;
+            const allRegularCompleted = regularLessons.every(l => completedIds.includes(l.id));
+
+            const isLocked = isDictation
+              ? !allRegularCompleted
+              : (lesson.isPremium && !isPremium);
+
+            const isNext = isDictation
+              ? (!isCompleted && allRegularCompleted)
+              : (!isCompleted && idx === regularLessons.filter(l => completedIds.includes(l.id)).length);
 
             return (
               <TouchableOpacity
@@ -98,14 +119,22 @@ export default function ModuleScreen() {
                   isLocked && m.lessonRowLocked,
                 ]}
                 onPress={() => {
-                  if (isLocked) router.push('/paywall?reason=lesson');
-                  else router.push(`/lesson/${lesson.id}`);
+                  if (isDictation && isLocked) {
+                    Alert.alert(
+                      t('module_screen.dictation_locked_title'),
+                      t('module_screen.dictation_locked_desc')
+                    );
+                  } else if (isLocked) {
+                    router.push('/paywall?reason=lesson');
+                  } else {
+                    router.push(`/lesson/${lesson.id}`);
+                  }
                 }}
                 activeOpacity={0.8}
               >
                 <View style={[m.lessonNum, isCompleted && m.lessonNumCompleted]}>
                   <Text style={[m.lessonNumTxt, isCompleted && m.lessonNumTxtCompleted]}>
-                    {isCompleted ? '✓' : String(idx + 1)}
+                    {isCompleted ? '✓' : isDictation ? '🎧' : String(idx + 1)}
                   </Text>
                 </View>
                 <View style={m.lessonBody}>
@@ -113,7 +142,9 @@ export default function ModuleScreen() {
                     {lesson.title}
                   </Text>
                   <Text style={m.lessonMeta}>
-                    ⏱ {lesson.estimatedMinutes} min · ⭐ {GAMIFICATION.XP_PER_LESSON}-{GAMIFICATION.XP_PER_LESSON + GAMIFICATION.XP_PER_PERFECT} XP · {lesson.difficulty}
+                    {isDictation
+                      ? t('module_screen.dictation_subtitle', { count: lesson.exercises.length })
+                      : `⏱ ${lesson.estimatedMinutes} min · ⭐ ${GAMIFICATION.XP_PER_LESSON}-${GAMIFICATION.XP_PER_LESSON + GAMIFICATION.XP_PER_PERFECT} XP · ${lesson.difficulty}`}
                   </Text>
                 </View>
                 {isLocked

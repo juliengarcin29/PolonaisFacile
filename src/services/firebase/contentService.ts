@@ -56,8 +56,8 @@ export const contentService = {
   },
 
   // ── Une leçon spécifique (Source locale) ──────────────────
-  getLesson: async (lessonId: string): Promise<Lesson | null> => {
-    return getLessonById(lessonId) ?? null;
+  getLesson: async (lessonId: string, lang: string = 'fr'): Promise<Lesson | null> => {
+    return getLessonById(lessonId, lang) ?? null;
   },
 
   // ── Flashcards d'un module ────────────────────────────────

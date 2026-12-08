@@ -115,6 +115,7 @@ export interface Exercise {
   correctAnswer: string;
   options?: string[];      // pour QCM
   words?: string[];        // pour word_order et drag_drop
+  distractors?: string[];  // mots intrus pour word_order en mode dictée
   pairs?: Array<{ left: string; right: string }>; // pour matching
   audioUrl?: string;       // URL Firebase Storage
   isAudioPrompt?: boolean; // indique que l'exercice est en mode écoute (audio seul)

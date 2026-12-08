@@ -161,6 +161,11 @@
       "duration": "{{count}} min"
     }
   },
+  "module_screen": {
+    "dictation_subtitle": "{{count}} sentences to put in order",
+    "dictation_locked_title": "Dictation locked",
+    "dictation_locked_desc": "Finish all the lessons in this chapter to unlock the dictation."
+  },
   "modules": {
     "module_1": "Polish Sounds",
     "module_2": "Greetings & Introductions",

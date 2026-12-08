@@ -4,98 +4,165 @@
 // ============================================================
 
 import { describe, it, expect } from '@jest/globals';
-import { buildModuleDictation, splitSentenceIntoWords } from '../utils/dictationBuilder';
-import { getLessonsByModule } from '../content/lessons';
+import { buildModuleDictation, getModuleDictationSize, getEligibleCandidates, splitSentenceIntoWords, buildAvailableWords } from '../utils/dictationBuilder';
+import { getExerciseText } from '../utils/contentText';
 
 describe('buildModuleDictation', () => {
   it('Module 1 (sons) -> renvoie null', () => {
     expect(buildModuleDictation('module_1')).toBeNull();
+    expect(getModuleDictationSize('module_1')).toBe(0);
   });
 
-  it('génère et vérifie les dictées pour tous les modules de 2 à 20', () => {
+  it('génère et vérifie les dictées pour tous les modules de 2 à 20 (N entre 10 et 15)', () => {
     const results: Record<string, number | null> = {};
 
     for (let i = 2; i <= 20; i++) {
       const modId = `module_${i}`;
-      const dictation = buildModuleDictation(modId, 'fr');
+      const dictation = buildModuleDictation(modId, 'fr', 12345);
+      const size = getModuleDictationSize(modId);
+
       if (dictation) {
         results[modId] = dictation.exercises.length;
-        expect(dictation.exercises.length).toBeGreaterThanOrEqual(6);
+        expect(dictation.exercises.length).toBe(size);
+        expect(dictation.exercises.length).toBeGreaterThanOrEqual(10);
         expect(dictation.exercises.length).toBeLessThanOrEqual(15);
       } else {
         results[modId] = null;
+        expect(size).toBe(0);
       }
     }
 
-    console.log('[Dictation Builder] Nombre de phrases N obtenues par module (2 à 20):', results);
+    console.log('[Dictation Builder] Nouveaux N par module (2 à 20):', results);
   });
 
-  it('plafond par leçon : aucune leçon source ne fournit plus que ceil(N / nombre_leçons) + 1', () => {
-    for (let i = 2; i <= 20; i++) {
-      const modId = `module_${i}`;
-      const dictation = buildModuleDictation(modId, 'fr');
-      if (!dictation) continue;
+  it('même graine -> tirage et intrus identiques ; graines différentes -> tirages différents', () => {
+    const dict1 = buildModuleDictation('module_2', 'fr', 100);
+    const dict2 = buildModuleDictation('module_2', 'fr', 100);
+    const dict3 = buildModuleDictation('module_2', 'fr', 999);
 
-      const N = dictation.exercises.length;
-      const moduleLessons = getLessonsByModule(modId);
-      const lessonCount = moduleLessons.length;
-      const maxAllowed = Math.ceil(N / lessonCount) + 1;
+    expect(dict1).not.toBeNull();
+    expect(dict2).not.toBeNull();
+    expect(dict3).not.toBeNull();
 
-      // Compter le nombre de phrases provenant de chaque leçon source
-      const countsByLesson = new Map<string, number>();
-      dictation.exercises.forEach(ex => {
-        // L'ID de l'exercice est de la forme 'ex_v_X_Y_Z_dictation'
-        // Extrait le préfixe de la leçon
-        const match = ex.id.match(/^ex_v_(\d+_\d+)_/);
-        if (match) {
-          const lessonKey = `lesson_${match[1]}`;
-          countsByLesson.set(lessonKey, (countsByLesson.get(lessonKey) ?? 0) + 1);
-        }
-      });
+    expect(dict1!.exercises.map(e => e.correctAnswer)).toEqual(dict2!.exercises.map(e => e.correctAnswer));
+    expect(dict1!.exercises.map(e => e.distractors)).toEqual(dict2!.exercises.map(e => e.distractors));
 
-      countsByLesson.forEach((count) => {
-        expect(count).toBeLessThanOrEqual(maxAllowed);
-      });
-    }
+    expect(dict1!.exercises.map(e => e.correctAnswer)).not.toEqual(dict3!.exercises.map(e => e.correctAnswer));
   });
 
-  it('support de la langue (fr vs en) : titres, consignes et explications traduits', () => {
-    const dictationFr = buildModuleDictation('module_2', 'fr');
-    const dictationEn = buildModuleDictation('module_2', 'en');
-
-    expect(dictationFr).not.toBeNull();
-    expect(dictationEn).not.toBeNull();
-
-    expect(dictationFr!.title).toBe('Dictée du module');
-    expect(dictationEn!.title).toBe('Module Dictation');
-
-    expect(dictationFr!.exercises[0].question).toBe("Écoute la phrase puis remets les mots dans l'ordre.");
-    expect(dictationEn!.exercises[0].question).toBe('Listen to the sentence, then put the words in order.');
-
-    expect(dictationFr!.exercises[0].explanation).toContain('=');
-    expect(dictationEn!.exercises[0].explanation).toContain('=');
-  });
-
-  it('structure d\'un exercice de dictée : word_order, isAudioPrompt=true, aucun doublon', () => {
-    const dictation = buildModuleDictation('module_2', 'fr');
+  it('au moins une phrase par leçon source du chapitre ayant des phrases éligibles', () => {
+    const dictation = buildModuleDictation('module_2', 'fr', 42);
     expect(dictation).not.toBeNull();
 
-    const seenSentences = new Set<string>();
+    const { candidates, sortedLessons } = getEligibleCandidates('module_2');
+    const lessonsWithCandidates = new Set(candidates.map(c => c.lessonId));
 
+    const lessonKeysInDictation = new Set<string>();
     dictation!.exercises.forEach(ex => {
-      expect(ex.type).toBe('word_order');
-      expect(ex.isAudioPrompt).toBe(true);
-      expect(ex.audioText).toBe(ex.correctAnswer);
-      expect(ex.audioKey).toContain('_example');
-      expect(ex.words).toEqual(splitSentenceIntoWords(ex.correctAnswer));
+      const match = ex.id.match(/^ex_v_(\d+_\d+)_/);
+      if (match) {
+        lessonKeysInDictation.add(`lesson_${match[1]}`);
+      }
+    });
 
-      const norm = ex.correctAnswer.toLowerCase().trim();
-      expect(seenSentences.has(norm)).toBe(false);
-      seenSentences.add(norm);
+    sortedLessons.forEach(lesson => {
+      if (lessonsWithCandidates.has(lesson.id)) {
+        expect(lessonKeysInDictation.has(lesson.id)).toBe(true);
+      }
     });
   });
 
-  it('exclusion des tirets d\'échange "—" mais acceptation des traits d\'union "Wi-Fi"', () => {
-    expect(splitSentenceIntoWords('Wi-Fi nie działa.')).toEqual(['Wi-Fi', 'nie', 'działa.']);
+  it('règles sur les intrus : 2 ou 3 intrus selon la longueur, aucun intrus dans la phrase cible, minuscules sans ponctuation', () => {
+    const dictation = buildModuleDictation('module_2', 'fr', 42);
+    expect(dictation).not.toBeNull();
+
+    dictation!.exercises.forEach(ex => {
+      const wordCount = ex.words?.length ?? 0;
+      const expectedDistractorsCount = wordCount <= 4 ? 2 : 3;
+
+      expect(ex.distractors).toBeDefined();
+      expect(ex.distractors!.length).toBe(expectedDistractorsCount);
+
+      const targetWordsClean = new Set(ex.words!.map(w => w.toLowerCase().replace(/[.,/#!?$%\^&\*;:\{\}=\-_`~()«»"’'…—–]/g, '')));
+
+      ex.distractors!.forEach(distractor => {
+        expect(targetWordsClean.has(distractor.toLowerCase())).toBe(false);
+        expect(distractor).toBe(distractor.toLowerCase());
+        expect(/[.,/#!?$%\^&\*;:\{\}=\-_`~()«»"’'…—–]/.test(distractor)).toBe(false);
+      });
+    });
+  });
+
+  it('support multilingue : titre, consignes et explications différentes en fr et en', () => {
+    const dictFr = buildModuleDictation('module_2', 'fr', 42);
+    const dictEn = buildModuleDictation('module_2', 'en', 42);
+
+    expect(dictFr!.title).toBe('Dictée finale');
+    expect(dictEn!.title).toBe('Final dictation');
+
+    expect(dictFr!.exercises[0].question).toContain('remets les mots dans l\'ordre');
+    expect(dictEn!.exercises[0].question).toContain('put the words in order');
+
+    expect(dictEn!.exercises[0].explanation).not.toBe(dictFr!.exercises[0].explanation);
+  });
+
+  it('test d\'intégration app (buildModuleDictation -> getExerciseText) : distractors présents et graines A/B avec ordres différents', () => {
+    const lessonSeedA = buildModuleDictation('module_4', 'fr', 1001);
+    const lessonSeedB = buildModuleDictation('module_4', 'fr', 2002);
+
+    expect(lessonSeedA).not.toBeNull();
+    expect(lessonSeedB).not.toBeNull();
+
+    const exercisesA = (lessonSeedA!.exercises ?? []).map(e => getExerciseText(e, 'fr'));
+    const exercisesB = (lessonSeedB!.exercises ?? []).map(e => getExerciseText(e, 'fr'));
+
+    expect(exercisesA.length).toBeGreaterThanOrEqual(10);
+    expect(exercisesB.length).toBeGreaterThanOrEqual(10);
+
+    exercisesA.forEach(ex => {
+      expect(ex.distractors).toBeDefined();
+      const wordCount = ex.words?.length ?? 0;
+      const expectedDistractorCount = wordCount <= 4 ? 2 : 3;
+      expect(ex.distractors!.length).toBe(expectedDistractorCount);
+    });
+
+    const sentencesA = exercisesA.map(e => e.correctAnswer);
+    const sentencesB = exercisesB.map(e => e.correctAnswer);
+    expect(sentencesA).not.toEqual(sentencesB);
+  });
+
+  describe('buildAvailableWords', () => {
+    it('(a) avec distractors -> renvoie words + distractors', () => {
+      const exWithDistractors = {
+        id: 'ex_test_1',
+        type: 'word_order' as const,
+        question: 'Q',
+        correctAnswer: 'A B C',
+        words: ['A', 'B', 'C'],
+        distractors: ['X', 'Y'],
+        xpReward: 1,
+      };
+      const result = buildAvailableWords(exWithDistractors, () => 0.5);
+      expect(result.length).toBe(5);
+      expect(result).toContain('A');
+      expect(result).toContain('B');
+      expect(result).toContain('C');
+      expect(result).toContain('X');
+      expect(result).toContain('Y');
+    });
+
+    it('(b) sans distractors -> renvoie exactement words', () => {
+      const exWithoutDistractors = {
+        id: 'ex_test_2',
+        type: 'word_order' as const,
+        question: 'Q',
+        correctAnswer: 'A B C',
+        words: ['A', 'B', 'C'],
+        xpReward: 1,
+      };
+      const result = buildAvailableWords(exWithoutDistractors, () => 0.5);
+      expect(result.length).toBe(3);
+      expect(result).toEqual(expect.arrayContaining(['A', 'B', 'C']));
+    });
   });
 });

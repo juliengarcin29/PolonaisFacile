@@ -19,6 +19,7 @@ import { useTranslation } from 'react-i18next';
 import { useEffect, useRef, useState, useMemo } from 'react';
 import { useContentLang } from '@/hooks/useContentLang';
 import { getExerciseText, getVocabText } from '@/utils/contentText';
+import { buildAvailableWords } from '@/utils/dictationBuilder';
 import {
   Animated,
   Dimensions,
@@ -50,6 +51,7 @@ export default function LessonScreen() {
   const lang = useContentLang();
   const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
+  const [dictationSeed] = useState(() => Math.floor(Math.random() * 1000000));
   const { user } = useUserStore();
   const { completeLesson } = useGamification();
 
@@ -75,7 +77,7 @@ export default function LessonScreen() {
   // ── Charger la leçon ──────────────────────────────────────
   useEffect(() => {
     if (id) {
-      const data = getLessonById(id);
+      const data = getLessonById(id, lang, dictationSeed);
       if (data) {
         setLesson(data);
         if (data.discoveryItems && data.discoveryItems.length > 0) {
@@ -87,7 +89,7 @@ export default function LessonScreen() {
         setPhase('error');
       }
     }
-  }, [id]);
+  }, [id, lang, dictationSeed]);
 
   const localizedData = useMemo(() => {
     if (!lesson) return { exercises: [], discoveryItems: [] };
@@ -111,7 +113,7 @@ export default function LessonScreen() {
 
   useEffect(() => {
     if (current?.type === 'word_order' && current.words) {
-      setAvailableWords([...current.words].sort(() => Math.random() - 0.5));
+      setAvailableWords(buildAvailableWords(current));
       setWordOrderAnswer([]);
     }
     if (current?.type === 'matching') {

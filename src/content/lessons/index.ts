@@ -47,11 +47,22 @@ export const ALL_LOCAL_LESSONS: Lesson[] = [
   ...MODULE_20_LESSONS,
 ];
 
+import { MODULE_DICTATION_ENABLED } from '@/config/appConfig';
+import { buildModuleDictation } from '@/utils/dictationBuilder';
+
 /**
- * Récupère une leçon par son ID unique.
- * @param id L'identifiant de la leçon (ex: 'lesson_1_1')
+ * Récupère une leçon par son ID unique (y compris les dictées synthétiques de module si activées).
+ * @param id L'identifiant de la leçon (ex: 'lesson_1_1' ou 'dictation_module_2')
+ * @param lang La langue d'affichage pour les leçons synthétiques (default 'fr')
+ * @param seed La graine PRNG optionnelle pour la dictée
  */
-export function getLessonById(id: string): Lesson | undefined {
+export function getLessonById(id: string, lang: string = 'fr', seed: number = 42): Lesson | undefined {
+  if (id.startsWith('dictation_module_')) {
+    if (!MODULE_DICTATION_ENABLED) return undefined;
+    const modNum = id.replace('dictation_module_', '');
+    const dictation = buildModuleDictation(`module_${modNum}`, lang, seed);
+    return dictation ?? undefined;
+  }
   return ALL_LOCAL_LESSONS.find(lesson => lesson.id === id);
 }
 
@@ -61,4 +72,23 @@ export function getLessonById(id: string): Lesson | undefined {
  */
 export function getLessonsByModule(moduleId: string): Lesson[] {
   return ALL_LOCAL_LESSONS.filter(lesson => lesson.moduleId === moduleId);
+}
+
+/**
+ * Récupère la liste de toutes les leçons (y compris les dictées synthétiques de module si activées).
+ */
+export function getAllLessonsWithSynthetic(lang: string = 'fr'): Lesson[] {
+  if (!MODULE_DICTATION_ENABLED) return ALL_LOCAL_LESSONS;
+
+  const result: Lesson[] = [];
+  for (let i = 1; i <= 20; i++) {
+    const modId = `module_${i}`;
+    const lessons = getLessonsByModule(modId);
+    result.push(...lessons);
+    const dictation = buildModuleDictation(modId, lang);
+    if (dictation) {
+      result.push(dictation);
+    }
+  }
+  return result;
 }

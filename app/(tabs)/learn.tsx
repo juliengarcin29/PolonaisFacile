@@ -17,6 +17,7 @@ import { getLessonsByModule, ALL_LOCAL_LESSONS } from '@/content/lessons';
 import { DIALOGUES as DIALOGUE_DATA } from '@/content/dialogues/dialogues';
 import { DICTATIONS as DICTATION_DATA } from '@/content/dictations/dictations';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
+import { SHOW_STANDALONE_DIALOGUES_DICTATIONS } from '@/config/appConfig';
 import type { DifficultyLevel } from '@/types';
 
 // ── Types ────────────────────────────────────────────────────
@@ -153,24 +154,26 @@ export default function LearnScreen() {
       </View>
 
       {/* Tabs Navigation */}
-      <View style={s.tabs}>
-        {TABS.map((tab) => (
-          <TouchableOpacity
-            key={tab.id}
-            style={[s.tab, activeTab === tab.id && s.tabActive]}
-            onPress={() => setActiveTab(tab.id)}
-          >
-            <Text style={[s.tabLabel, activeTab === tab.id && s.tabLabelActive]}>
-              {tab.label}
-            </Text>
-          </TouchableOpacity>
-        ))}
-      </View>
+      {SHOW_STANDALONE_DIALOGUES_DICTATIONS && (
+        <View style={s.tabs}>
+          {TABS.map((tab) => (
+            <TouchableOpacity
+              key={tab.id}
+              style={[s.tab, activeTab === tab.id && s.tabActive]}
+              onPress={() => setActiveTab(tab.id)}
+            >
+              <Text style={[s.tabLabel, activeTab === tab.id && s.tabLabelActive]}>
+                {tab.label}
+              </Text>
+            </TouchableOpacity>
+          ))}
+        </View>
+      )}
 
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={s.scrollContent}>
 
         {/* ── MODULES PATH ── */}
-        {activeTab === 'modules' && (
+        {(activeTab === 'modules' || !SHOW_STANDALONE_DIALOGUES_DICTATIONS) && (
           <View style={s.content}>
             {/* Progression globale */}
             <View style={s.progressCard}>
@@ -234,7 +237,7 @@ export default function LearnScreen() {
         )}
 
         {/* ── DIALOGUES ── */}
-        {activeTab === 'dialogues' && (
+        {SHOW_STANDALONE_DIALOGUES_DICTATIONS && activeTab === 'dialogues' && (
           <View style={s.content}>
             {availableDialogues.map((dlg) => (
               <TouchableOpacity
@@ -262,7 +265,7 @@ export default function LearnScreen() {
         )}
 
         {/* ── DICTÉES ── */}
-        {activeTab === 'dictees' && (
+        {SHOW_STANDALONE_DIALOGUES_DICTATIONS && activeTab === 'dictees' && (
           <View style={s.content}>
             {availableDictations.map((dict) => (
               <TouchableOpacity

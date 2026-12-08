@@ -161,6 +161,11 @@
       "duration": "{{count}} min"
     }
   },
+  "module_screen": {
+    "dictation_subtitle": "{{count}} phrases à remettre en ordre",
+    "dictation_locked_title": "Dictée verrouillée",
+    "dictation_locked_desc": "Termine toutes les leçons du chapitre pour débloquer la dictée."
+  },
   "modules": {
     "module_1": "Sons du polonais",
     "module_2": "Salutations et présentation",

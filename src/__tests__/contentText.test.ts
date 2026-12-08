@@ -171,6 +171,28 @@ describe('resolveExercise & Garantie d\'index sur correctAnswer', () => {
     expect(res.pairs?.[1].left).toBe('zimno');
     expect(res.pairs?.[1].right).toBe('cold');
   });
+
+  it('dictation exercise -> conserve les champs distractors, isAudioPrompt, audioText et audioKey', () => {
+    const dictationEx: Exercise = {
+      id: 'ex_v_2_1_01_dictation',
+      type: 'word_order',
+      question: 'Écoute, puis remets les mots dans l\'ordre (attention aux intrus !)',
+      correctAnswer: 'Dzień dobry.',
+      words: ['Dzień', 'dobry.'],
+      distractors: ['woda', 'kawa'],
+      isAudioPrompt: true,
+      audioText: 'Dzień dobry.',
+      audioKey: 'v_2_1_01_example',
+      explanation: 'Dzień dobry. = Good morning.',
+      xpReward: 1,
+    };
+    const res = resolveExercise(dictationEx, 'en');
+    expect(res.distractors).toEqual(['woda', 'kawa']);
+    expect(res.isAudioPrompt).toBe(true);
+    expect(res.audioText).toBe('Dzień dobry.');
+    expect(res.audioKey).toBe('v_2_1_01_example');
+    expect(res.explanation).toBe('Dzień dobry. = Good morning.');
+  });
 });
 
 describe('resolveLesson', () => {
