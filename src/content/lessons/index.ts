@@ -74,21 +74,32 @@ export function getLessonsByModule(moduleId: string): Lesson[] {
   return ALL_LOCAL_LESSONS.filter(lesson => lesson.moduleId === moduleId);
 }
 
+// Cache en mémoire par langue pour éviter de re-générer les dictées à chaque appel
+const syntheticLessonsCache = new Map<string, Lesson[]>();
+
 /**
  * Récupère la liste de toutes les leçons (y compris les dictées synthétiques de module si activées).
+ * Cache le résultat par langue pour éviter de re-générer les dictées à chaque appel.
  */
 export function getAllLessonsWithSynthetic(lang: string = 'fr'): Lesson[] {
   if (!MODULE_DICTATION_ENABLED) return ALL_LOCAL_LESSONS;
+
+  const normLang = lang.toLowerCase().startsWith('en') ? 'en' : 'fr';
+  if (syntheticLessonsCache.has(normLang)) {
+    return syntheticLessonsCache.get(normLang)!;
+  }
 
   const result: Lesson[] = [];
   for (let i = 1; i <= 20; i++) {
     const modId = `module_${i}`;
     const lessons = getLessonsByModule(modId);
     result.push(...lessons);
-    const dictation = buildModuleDictation(modId, lang);
+    const dictation = buildModuleDictation(modId, normLang);
     if (dictation) {
       result.push(dictation);
     }
   }
+
+  syntheticLessonsCache.set(normLang, result);
   return result;
 }

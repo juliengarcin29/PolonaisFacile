@@ -13,11 +13,13 @@ import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { useUserStore } from '@/store/userStore';
 import { usePremiumGate } from '@/hooks/usePremiumGate';
-import { getLessonsByModule, ALL_LOCAL_LESSONS } from '@/content/lessons';
+import { getLessonsByModule, getAllLessonsWithSynthetic } from '@/content/lessons';
 import { DIALOGUES as DIALOGUE_DATA } from '@/content/dialogues/dialogues';
 import { DICTATIONS as DICTATION_DATA } from '@/content/dictations/dictations';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
-import { SHOW_STANDALONE_DIALOGUES_DICTATIONS } from '@/config/appConfig';
+import { MODULE_DICTATION_ENABLED, SHOW_STANDALONE_DIALOGUES_DICTATIONS } from '@/config/appConfig';
+import { getModuleDictationSize } from '@/utils/dictationBuilder';
+import { useContentLang } from '@/hooks/useContentLang';
 import type { DifficultyLevel } from '@/types';
 
 // ── Types ────────────────────────────────────────────────────
@@ -101,6 +103,7 @@ function AnimatedProgressBar({
 
 export default function LearnScreen() {
   const { t } = useTranslation();
+  const lang = useContentLang();
   const [activeTab, setActiveTab] = useState<LearnTab>('modules');
   const { user } = useUserStore();
   const { isPremium } = usePremiumGate();
@@ -108,22 +111,41 @@ export default function LearnScreen() {
   // Dériver les modules avec leurs stats réelles (un module sans aucune leçon n'est PAS affiché)
   const modules = useMemo(() => {
     return MODULE_METADATA.map(meta => {
-      const lessons = getLessonsByModule(meta.id);
-      const completedCount = lessons.filter(l => user?.progress.completedLessons.includes(l.id)).length;
-      const progress = lessons.length > 0 ? (completedCount / lessons.length) * 100 : 0;
+      const regularLessons = getLessonsByModule(meta.id);
+      const regularCompletedCount = regularLessons.filter(l => user?.progress.completedLessons.includes(l.id)).length;
+
+      let totalItems = regularLessons.length;
+      let totalCompletedItems = regularCompletedCount;
+
+      if (MODULE_DICTATION_ENABLED) {
+        const dictationSize = getModuleDictationSize(meta.id);
+        if (dictationSize > 0) {
+          totalItems += 1;
+          const modNum = meta.id.split('_')[1] || meta.id;
+          if (user?.progress.completedLessons.includes(`dictation_module_${modNum}`)) {
+            totalCompletedItems += 1;
+          }
+        }
+      }
+
+      const progress = totalItems > 0 ? Math.min(100, Math.round((totalCompletedItems / totalItems) * 100)) : 0;
 
       return {
         ...meta,
-        lessonCount: lessons.length,
+        lessonCount: regularLessons.length,
         progress,
-        difficulty: lessons[0]?.difficulty || ('A1' as DifficultyLevel),
+        difficulty: regularLessons[0]?.difficulty || ('A1' as DifficultyLevel),
       };
     }).filter(mod => mod.lessonCount > 0);
-  }, [user?.progress.completedLessons]);
+  }, [user?.progress.completedLessons, lang]);
 
-  const totalLessons = ALL_LOCAL_LESSONS.length;
-  const totalCompleted = user?.progress.completedLessons.length || 0;
-  const globalProgress = totalLessons > 0 ? Math.round((totalCompleted / totalLessons) * 100) : 0;
+  const allLessons = useMemo(() => getAllLessonsWithSynthetic(lang), [lang]);
+  const totalLessons = allLessons.length;
+  const totalCompleted = useMemo(() => {
+    const completedSet = new Set(user?.progress.completedLessons ?? []);
+    return allLessons.filter(l => completedSet.has(l.id)).length;
+  }, [user?.progress.completedLessons, allLessons]);
+  const globalProgress = totalLessons > 0 ? Math.min(100, Math.round((totalCompleted / totalLessons) * 100)) : 0;
 
   // Filtrer uniquement les dialogues et dictées qui ont du contenu réel
   const availableDialogues = useMemo(() => {

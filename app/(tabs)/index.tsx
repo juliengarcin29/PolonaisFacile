@@ -19,7 +19,7 @@ import { useFlashcardAudio } from '@/hooks/useAudio';
 import { useContentLang } from '@/hooks/useContentLang';
 import { getLessonText, getVocabText } from '@/utils/contentText';
 import { getAudioUrl } from '@/utils/media';
-import { ALL_LOCAL_LESSONS } from '@/content/lessons';
+import { getAllLessonsWithSynthetic, getLessonsByModule, ALL_LOCAL_LESSONS } from '@/content/lessons';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { formatNumber } from '@/utils';
 import type { VocabItem } from '@/types';
@@ -85,10 +85,23 @@ export default function HomeScreen() {
     setRefreshing(false);
   }, []);
 
-  // Déterminer la prochaine leçon
+  // Déterminer la prochaine leçon (y compris dictée de chapitre si leçons ordinaires terminées)
   const nextLesson = useMemo(() => {
-    const completed = user?.progress.completedLessons ?? [];
-    const rawNext = ALL_LOCAL_LESSONS.find(l => !completed.includes(l.id)) || ALL_LOCAL_LESSONS[0];
+    const completed = new Set(user?.progress.completedLessons ?? []);
+    const allCandidateLessons = getAllLessonsWithSynthetic(lang);
+
+    const rawNext = allCandidateLessons.find(lesson => {
+      if (completed.has(lesson.id)) return false;
+
+      // Si c'est une dictée de module, ne la proposer QUE si toutes les leçons ordinaires du module sont terminées
+      if (lesson.id.startsWith('dictation_module_')) {
+        const moduleLessons = getLessonsByModule(lesson.moduleId);
+        return moduleLessons.every(l => completed.has(l.id));
+      }
+
+      return true;
+    }) || allCandidateLessons[0];
+
     return getLessonText(rawNext, lang);
   }, [user?.progress.completedLessons, lang]);
 

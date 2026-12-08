@@ -18,7 +18,7 @@ import { COLORS, SPACING, BORDER_RADIUS, GAMIFICATION } from '@/constants';
 import { MODULE_DICTATION_ENABLED } from '@/config/appConfig';
 import { useContentLang } from '@/hooks/useContentLang';
 import { getLessonText } from '@/utils/contentText';
-import { buildModuleDictation } from '@/utils/dictationBuilder';
+import { buildModuleDictation, getModuleDictationSize } from '@/utils/dictationBuilder';
 import type { Module, Lesson } from '@/types';
 
 export default function ModuleScreen() {
@@ -46,6 +46,8 @@ export default function ModuleScreen() {
   const allModuleLessons = useMemo(() => {
     const localized = lessons.map(l => getLessonText(l, lang));
     if (!MODULE_DICTATION_ENABLED || !id) return localized;
+    const dictationSize = getModuleDictationSize(id);
+    if (dictationSize === 0) return localized;
     const dictation = buildModuleDictation(id, lang);
     if (!dictation) return localized;
     return [...localized, dictation];
