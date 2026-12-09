@@ -54,6 +54,25 @@ export default function ModuleScreen() {
   }, [lessons, lang, id]);
 
   const completedIds = user?.progress.completedLessons ?? [];
+  const regularCompletedCount = useMemo(() => {
+    return lessons.filter(l => completedIds.includes(l.id)).length;
+  }, [lessons, completedIds]);
+
+  const allRegularCompleted = lessons.length > 0 && regularCompletedCount === lessons.length;
+
+  const dictationObj = useMemo(() => {
+    return allModuleLessons.find(l => l.id.startsWith('dictation_module_'));
+  }, [allModuleLessons]);
+
+  const isDictationCompleted = dictationObj ? completedIds.includes(dictationObj.id) : false;
+
+  const chapterStatus = useMemo(() => {
+    if (!MODULE_DICTATION_ENABLED) return '';
+    if (isDictationCompleted) return t('module_screen.status_chapter_completed');
+    if (dictationObj && allRegularCompleted) return t('module_screen.status_dictation_todo');
+    return '';
+  }, [isDictationCompleted, dictationObj, allRegularCompleted, t]);
+
   const completedCount = allModuleLessons.filter(l => completedIds.includes(l.id)).length;
   const progress = allModuleLessons.length > 0
     ? Math.round((completedCount / allModuleLessons.length) * 100)
@@ -71,7 +90,7 @@ export default function ModuleScreen() {
     <View style={m.safe}>
       <View style={[m.header, { paddingTop: insets.top + 8 }]}>
         <TouchableOpacity onPress={() => router.back()} style={m.backBtn}>
-          <Text style={m.backTxt}>← Retour</Text>
+          <Text style={m.backTxt}>{t('module_screen.back')}</Text>
         </TouchableOpacity>
         <Text style={m.headerTitle}>{t((`modules.${id}`) as any, { defaultValue: module?.title ?? 'Module' })}</Text>
         <View style={{ width: 60 }} />
@@ -81,11 +100,14 @@ export default function ModuleScreen() {
         {/* Info module */}
         <View style={m.moduleInfo}>
           <View style={m.progressWrap}>
-            <Text style={m.progressLabel}>Progression : {progress}%</Text>
+            <Text style={m.progressLabel}>{t('module_screen.progress_label', { progress })}</Text>
             <View style={m.progressTrack}>
               <View style={[m.progressFill, { width: `${progress}%` }]} />
             </View>
-            <Text style={m.progressSub}>{completedCount}/{allModuleLessons.length} leçons</Text>
+            <Text style={m.progressSub}>
+              {t('module_screen.regular_lessons_completed', { done: regularCompletedCount, total: lessons.length })}
+              {!!chapterStatus && ` · ${chapterStatus}`}
+            </Text>
           </View>
         </View>
 
@@ -95,21 +117,13 @@ export default function ModuleScreen() {
             const isCompleted = completedIds.includes(lesson.id);
             const isDictation = lesson.id.startsWith('dictation_module_');
 
-            // Déverrouillage :
-            // Si MODULE_DICTATION_ENABLED est false : comportement STRICTEMENT identique à aujourd'hui (isNext sur leçons ordinaires)
-            // Si MODULE_DICTATION_ENABLED est true :
-            // - Leçons ordinaires : déverrouillage séquentiel habituel (isNext calculé sur la liste ordinaire)
-            // - Dictée de module : déverrouillée SEULEMENT si TOUTES les leçons ordinaires du module sont terminées
-            const regularLessons = lessons;
-            const allRegularCompleted = regularLessons.every(l => completedIds.includes(l.id));
-
             const isLocked = isDictation
               ? !allRegularCompleted
               : (lesson.isPremium && !isPremium);
 
             const isNext = isDictation
               ? (!isCompleted && allRegularCompleted)
-              : (!isCompleted && idx === regularLessons.filter(l => completedIds.includes(l.id)).length);
+              : (!isCompleted && idx === regularCompletedCount);
 
             return (
               <TouchableOpacity
@@ -152,7 +166,7 @@ export default function ModuleScreen() {
                 {isLocked
                   ? <Text style={m.lockIcon}>🔒</Text>
                   : isNext
-                  ? <View style={m.nextBadge}><Text style={m.nextBadgeTxt}>Suivant</Text></View>
+                  ? <View style={m.nextBadge}><Text style={m.nextBadgeTxt}>{t('module_screen.next_badge')}</Text></View>
                   : <Text style={m.arrowIcon}>›</Text>
                 }
               </TouchableOpacity>

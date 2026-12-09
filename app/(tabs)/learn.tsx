@@ -13,7 +13,7 @@ import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { useUserStore } from '@/store/userStore';
 import { usePremiumGate } from '@/hooks/usePremiumGate';
-import { getLessonsByModule, getAllLessonsWithSynthetic } from '@/content/lessons';
+import { getLessonsByModule, getAllLessonsWithSynthetic, ALL_LOCAL_LESSONS } from '@/content/lessons';
 import { DIALOGUES as DIALOGUE_DATA } from '@/content/dialogues/dialogues';
 import { DICTATIONS as DICTATION_DATA } from '@/content/dictations/dictations';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
@@ -147,6 +147,31 @@ export default function LearnScreen() {
   }, [user?.progress.completedLessons, allLessons]);
   const globalProgress = totalLessons > 0 ? Math.min(100, Math.round((totalCompleted / totalLessons) * 100)) : 0;
 
+  const regularTotal = ALL_LOCAL_LESSONS.length;
+  const regularDone = useMemo(() => {
+    const completedSet = new Set(user?.progress.completedLessons ?? []);
+    return ALL_LOCAL_LESSONS.filter(l => completedSet.has(l.id)).length;
+  }, [user?.progress.completedLessons]);
+
+  const dictStats = useMemo(() => {
+    if (!MODULE_DICTATION_ENABLED) return { total: 0, done: 0 };
+    const completedSet = new Set(user?.progress.completedLessons ?? []);
+    let total = 0;
+    let done = 0;
+    for (let i = 2; i <= 20; i++) {
+      if (getModuleDictationSize(`module_${i}`) > 0) {
+        total++;
+        if (completedSet.has(`dictation_module_${i}`)) {
+          done++;
+        }
+      }
+    }
+    return { total, done };
+  }, [user?.progress.completedLessons]);
+
+  const dictTotal = dictStats.total;
+  const dictDone = dictStats.done;
+
   // Filtrer uniquement les dialogues et dictées qui ont du contenu réel
   const availableDialogues = useMemo(() => {
     return DIALOGUES.filter(d => DIALOGUE_DATA.some(data => data.id === d.id));
@@ -206,7 +231,11 @@ export default function LearnScreen() {
               <View style={s.progressTrack}>
                 <AnimatedProgressBar progress={globalProgress} style={s.progressFill} />
               </View>
-              <Text style={s.progressSub}>{t('learn.lessons_completed', { completed: totalCompleted, total: totalLessons })}</Text>
+              <Text style={s.progressSub}>
+                {MODULE_DICTATION_ENABLED
+                  ? t('learn.global_progress_sub', { done: regularDone, total: regularTotal, dictDone, dictTotal })
+                  : t('learn.lessons_completed', { completed: regularDone, total: regularTotal })}
+              </Text>
             </View>
 
             {modules.map((mod, index) => {

@@ -155,6 +155,7 @@
     },
     "global_progress": "Progression globale",
     "lessons_completed": "{{completed}} / {{total}} leçons terminées",
+    "global_progress_sub": "{{done}} / {{total}} leçons · {{dictDone}} / {{dictTotal}} dictées",
     "meta": {
       "lessons": "leçons",
       "sentences": "phrases",
@@ -162,6 +163,12 @@
     }
   },
   "module_screen": {
+    "back": "← Retour",
+    "progress_label": "Progression : {{progress}}%",
+    "regular_lessons_completed": "{{done}}/{{total}} leçons",
+    "status_dictation_todo": "Dictée finale à faire",
+    "status_chapter_completed": "Chapitre terminé 🎉",
+    "next_badge": "Suivant",
     "dictation_subtitle": "{{count}} phrases à remettre en ordre",
     "dictation_locked_title": "Dictée verrouillée",
     "dictation_locked_desc": "Termine toutes les leçons du chapitre pour débloquer la dictée."

@@ -155,6 +155,7 @@
     },
     "global_progress": "Global progress",
     "lessons_completed": "{{completed}} / {{total}} lessons completed",
+    "global_progress_sub": "{{done}} / {{total}} lessons · {{dictDone}} / {{dictTotal}} dictations",
     "meta": {
       "lessons": "lessons",
       "sentences": "sentences",
@@ -162,6 +163,12 @@
     }
   },
   "module_screen": {
+    "back": "← Back",
+    "progress_label": "Progress: {{progress}}%",
+    "regular_lessons_completed": "{{done}}/{{total}} lessons",
+    "status_dictation_todo": "Final dictation to do",
+    "status_chapter_completed": "Chapter completed 🎉",
+    "next_badge": "Next",
     "dictation_subtitle": "{{count}} sentences to put in order",
     "dictation_locked_title": "Dictation locked",
     "dictation_locked_desc": "Finish all the lessons in this chapter to unlock the dictation."
