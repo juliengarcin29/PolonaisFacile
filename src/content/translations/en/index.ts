@@ -46,10 +46,27 @@ export interface LessonTranslation {
   description?: string;
 }
 
+export interface MarcChoiceTranslation {
+  textFr?: string;
+  whyWrongFr?: string;
+}
+
+export interface ModuleDialogueLineTranslation {
+  textFr?: string;
+  choices?: Record<string, MarcChoiceTranslation>;
+}
+
+export interface ModuleDialogueTranslation {
+  titleFr?: string;
+  contextFr?: string;
+  lines?: Record<string, ModuleDialogueLineTranslation>;
+}
+
 export interface ModuleBundle {
   lessons?: Record<string, LessonTranslation>;
   vocab?: Record<string, VocabTranslation>;
   exercises?: Record<string, ExerciseTranslation>;
+  dialogues?: Record<string, ModuleDialogueTranslation>;
 }
 
 export const EN_PHONETICS: Record<string, string> = phonetics as Record<string, string>;

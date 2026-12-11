@@ -19,6 +19,7 @@ export const MONETIZATION_ENABLED = false; // Désactiver pour la phase de test 
 export const SHOW_ENDING_HIGHLIGHT = true; // Activer la mise en valeur orange des terminaisons dans Découverte
 export const MODULE_DICTATION_ENABLED = true; // Masquer la dictée de module au parcours tant qu'elle est désactivée
 export const SHOW_STANDALONE_DIALOGUES_DICTATIONS = false; // Masquer les onglets isolés de dialogues et dictées
+export const MODULE_DIALOGUE_ENABLED = false; // Masquer le dialogue de module tant qu'il est désactivé
 
 // ── Configuration Firebase ────────────────────────────────────
 export const FIREBASE_CONFIG = {

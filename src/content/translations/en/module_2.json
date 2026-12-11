@@ -651,5 +651,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Jak się masz? = How are you?"
     }
+  },
+  "dialogues": {
+    "dialogue_module_2": {
+      "titleFr": "First meeting",
+      "contextFr": "You meet Kasia in Kraków.",
+      "lines": {
+        "dlg_2_01": {
+          "textFr": "Hi! I'm Kasia. What's your name?"
+        },
+        "dlg_2_02": {
+          "choices": {
+            "dlg_2_02_a": {
+              "textFr": "Hi, I'm Julien. Nice to meet you!"
+            },
+            "dlg_2_02_b": {
+              "textFr": "Goodbye, Kasia!",
+              "whyWrongFr": "Do widzenia means goodbye: you don't say it when you arrive."
+            },
+            "dlg_2_02_c": {
+              "textFr": "Thank you very much!",
+              "whyWrongFr": "Dziękuję means thank you: Kasia has just asked for your name."
+            }
+          }
+        },
+        "dlg_2_03": {
+          "textFr": "Nice to meet you, Julien! Where are you from?"
+        },
+        "dlg_2_04": {
+          "choices": {
+            "dlg_2_04_a": {
+              "textFr": "I'm from France. And you?"
+            },
+            "dlg_2_04_b": {
+              "textFr": "I live in Kraków. And you?",
+              "whyWrongFr": "Mieszkam w… means I live in…: Kasia is asking where you are from, not where you live."
+            },
+            "dlg_2_04_c": {
+              "textFr": "My name is Julien Dupont.",
+              "whyWrongFr": "Nazywam się… means my name is…: you have already introduced yourself."
+            }
+          }
+        },
+        "dlg_2_05": {
+          "textFr": "I'm from Poland. I live in Kraków. Where do you live?"
+        },
+        "dlg_2_06": {
+          "choices": {
+            "dlg_2_06_a": {
+              "textFr": "I live in Paris."
+            },
+            "dlg_2_06_b": {
+              "textFr": "I'm French.",
+              "whyWrongFr": "Jestem Francuzem means I'm French: that is not where you live."
+            },
+            "dlg_2_06_c": {
+              "textFr": "Never mind.",
+              "whyWrongFr": "Nic nie szkodzi means never mind: it answers an apology."
+            }
+          }
+        },
+        "dlg_2_07": {
+          "textFr": "How are you?"
+        },
+        "dlg_2_08": {
+          "choices": {
+            "dlg_2_08_a": {
+              "textFr": "Fine, thank you. And you?"
+            },
+            "dlg_2_08_b": {
+              "textFr": "I'm sorry.",
+              "whyWrongFr": "Przykro mi means I'm sorry: it doesn't answer \"How are you?\""
+            },
+            "dlg_2_08_c": {
+              "textFr": "Good night, Kasia!",
+              "whyWrongFr": "Dobranoc means good night: you say it in the evening, before sleeping."
+            }
+          }
+        },
+        "dlg_2_09": {
+          "textFr": "Not bad, thanks! See you later, Julien!"
+        },
+        "dlg_2_10": {
+          "choices": {
+            "dlg_2_10_a": {
+              "textFr": "See you soon, Kasia!"
+            },
+            "dlg_2_10_b": {
+              "textFr": "Hello, Kasia!",
+              "whyWrongFr": "Dzień dobry means hello: you say it when you arrive, not when you leave."
+            },
+            "dlg_2_10_c": {
+              "textFr": "Good evening, Mr Piotr!",
+              "whyWrongFr": "You are talking to Kasia, not to Mr Piotr."
+            }
+          }
+        }
+      }
+    }
   }
 }

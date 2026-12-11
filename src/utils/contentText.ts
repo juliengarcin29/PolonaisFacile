@@ -4,6 +4,7 @@
 // ============================================================
 
 import type { VocabItem, Exercise, Lesson } from '@/types';
+import type { ModuleDialogue } from '@/content/dialogues/moduleDialogues';
 import {
   EN_MODULE_BUNDLES,
   EN_PHONETICS,
@@ -161,6 +162,58 @@ export function resolveLesson(
   };
 }
 
+/**
+ * Fonction pure : Résout le texte localisé d'un ModuleDialogue avec un bundle injecté.
+ * Repli champ par champ sur le français si la traduction anglaise est absente.
+ */
+export function resolveModuleDialogue(
+  dialogue: ModuleDialogue,
+  lang: string,
+  bundle?: ModuleBundle
+): ModuleDialogue {
+  const normLang = normalizeContentLang(lang);
+  if (normLang === 'fr') {
+    return dialogue;
+  }
+
+  const trans = bundle?.dialogues?.[dialogue.id];
+  if (!trans) return dialogue;
+
+  const titleFr = trans.titleFr ?? dialogue.titleFr;
+  const contextFr = trans.contextFr ?? dialogue.contextFr;
+
+  const lines = dialogue.lines.map(line => {
+    const lineTrans = trans.lines?.[line.id];
+    if (!lineTrans) return line;
+
+    if (line.speaker === 'kasia') {
+      return {
+        ...line,
+        textFr: lineTrans.textFr ?? line.textFr,
+      };
+    }
+
+    if (line.speaker === 'learner') {
+      const choices = line.choices?.map(choice => {
+        const choiceTrans = lineTrans.choices?.[choice.id];
+        if (!choiceTrans) return choice;
+
+        return {
+          ...choice,
+          textFr: choiceTrans.textFr ?? choice.textFr,
+          whyWrongFr: choiceTrans.whyWrongFr ?? choice.whyWrongFr,
+        };
+      });
+
+      return { ...line, choices };
+    }
+
+    return line;
+  });
+
+  return { ...dialogue, titleFr, contextFr, lines };
+}
+
 // ── Wrappers pratiques automatisés par ID ─────────────────────
 
 export function getVocabText(item: VocabItem, lang: string): VocabItem {
@@ -185,4 +238,11 @@ export function getLessonText(lesson: Lesson, lang: string): Lesson {
   const moduleId = lesson.moduleId || getModuleIdFromId(lesson.id);
   const bundle = getModuleBundle(normLang, moduleId);
   return resolveLesson(lesson, normLang, bundle);
+}
+
+export function getModuleDialogueText(dialogue: ModuleDialogue, lang: string): ModuleDialogue {
+  const normLang = normalizeContentLang(lang);
+  if (normLang === 'fr') return dialogue;
+  const bundle = getModuleBundle(normLang, dialogue.moduleId);
+  return resolveModuleDialogue(dialogue, normLang, bundle);
 }

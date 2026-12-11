@@ -37,8 +37,8 @@ describe('Test d\'intégrité des traductions anglaises (EN_MODULE_BUNDLES)', ()
     }
   });
 
-  it('chaque bundle ne contient que les clés autorisées (lessons, vocab, exercises)', () => {
-    const allowedKeys = new Set(['lessons', 'vocab', 'exercises']);
+  it('chaque bundle ne contient que les clés autorisées (lessons, vocab, exercises, dialogues)', () => {
+    const allowedKeys = new Set(['lessons', 'vocab', 'exercises', 'dialogues']);
     Object.values(EN_MODULE_BUNDLES).forEach(bundle => {
       Object.keys(bundle).forEach(k => {
         expect(allowedKeys.has(k)).toBe(true);
