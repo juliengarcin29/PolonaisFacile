@@ -4,6 +4,8 @@
 // ============================================================
 
 import { describe, it, expect } from '@jest/globals';
+import * as fs from 'fs';
+import * as path from 'path';
 import { ALL_MODULE_DIALOGUES, DIALOGUE_MODULE_2, getModuleDialogue } from '../content/dialogues/moduleDialogues';
 import { getModuleBundle, getModuleDialogueText } from '../utils/contentText';
 
@@ -119,5 +121,32 @@ describe('Validation des Dialogues de Module', () => {
 
     expect(frDlg!.titleFr).toBe('Première rencontre');
     expect(enDlg!.titleFr).toBe('First meeting');
+  });
+
+  it('toutes les clés t("module_dialogue.xxx") utilisées dans app/module-dialogue/[id].tsx existent dans fr.json et en.json', () => {
+    const screenPath = path.join(__dirname, '../../app/module-dialogue/[id].tsx');
+    const screenContent = fs.readFileSync(screenPath, 'utf8');
+
+    const frPath = path.join(__dirname, '../locales/fr.json');
+    const enPath = path.join(__dirname, '../locales/en.json');
+
+    const frJson = JSON.parse(fs.readFileSync(frPath, 'utf8'));
+    const enJson = JSON.parse(fs.readFileSync(enPath, 'utf8'));
+
+    const matches = screenContent.matchAll(/t\(['"]module_dialogue\.([^'"]+)['"](?:,\s*\{[^}]*\})?\)/g);
+    const usedKeys = new Set<string>();
+    for (const match of matches) {
+      usedKeys.add(match[1]);
+    }
+
+    expect(usedKeys.size).toBeGreaterThan(0);
+
+    const frModuleDiag = frJson.module_dialogue ?? {};
+    const enModuleDiag = enJson.module_dialogue ?? {};
+
+    usedKeys.forEach(key => {
+      expect(frModuleDiag[key]).toBeDefined();
+      expect(enModuleDiag[key]).toBeDefined();
+    });
   });
 });

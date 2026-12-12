@@ -13,6 +13,8 @@ export interface MarcChoice {
   whyWrongFr?: string;    // Explication pourquoi c'est faux (uniquement pour les fausses / Anglais dans en/*.json)
 }
 
+export type LearnerChoice = MarcChoice;
+
 export interface ModuleDialogueLine {
   id: string;             // Ex: 'dlg_2_01' pour Kasia, 'dlg_2_02' pour l'élève (L'audio d'une ligne est line.id)
   speaker: 'kasia' | 'learner';
