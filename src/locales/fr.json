@@ -173,6 +173,24 @@
     "dictation_locked_title": "Dictée verrouillée",
     "dictation_locked_desc": "Termine toutes les leçons du chapitre pour débloquer la dictée."
   },
+  "module_dialogue": {
+    "kasia": "Kasia",
+    "learner": "Julien",
+    "turn_counter": "Tour {{n}} / {{total}}",
+    "btn_trad": "Traduction",
+    "choose_response": "Choisis ta réponse :",
+    "listening_kasia": "Écoute Kasia…",
+    "not_quite": "Pas tout à fait…",
+    "completed_title": "Dialogue terminé !",
+    "chapter_completed": "Chapitre terminé 🎉",
+    "completed_score": "Score premier coup : {{score}} / {{total}}",
+    "btn_replay": "Rejouer",
+    "btn_finish": "Terminer",
+    "btn_back_chapter": "Retour au chapitre",
+    "error_title": "Dialogue introuvable",
+    "error_desc": "Désolé, ce dialogue n'est pas disponible.",
+    "back": "Retour"
+  },
   "modules": {
     "module_1": "Sons du polonais",
     "module_2": "Salutations et présentation",

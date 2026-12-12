@@ -111,6 +111,10 @@ export default function RootLayout() {
           name="quiz/[id]"
           options={{ animation: 'slide_from_bottom' }}
         />
+        <Stack.Screen
+          name="module-dialogue/[id]"
+          options={{ animation: 'slide_from_right', gestureEnabled: false }}
+        />
       </Stack>
     </>
   );

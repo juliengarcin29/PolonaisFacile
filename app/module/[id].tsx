@@ -111,6 +111,20 @@ export default function ModuleScreen() {
           </View>
         </View>
 
+        {__DEV__ && id === 'module_2' && (
+          <TouchableOpacity
+            style={{
+              backgroundColor: '#8B5CF6', padding: 12, borderRadius: 10,
+              alignItems: 'center', marginHorizontal: 16, marginBottom: 12,
+            }}
+            onPress={() => router.push('/module-dialogue/dialogue_module_2')}
+          >
+            <Text style={{ color: '#FFF', fontWeight: '800', fontSize: 13 }}>
+              🧪 Tester Dialogue Module 2
+            </Text>
+          </TouchableOpacity>
+        )}
+
         {/* Liste des leçons */}
         <View style={m.lessonsList}>
           {allModuleLessons.map((lesson, idx) => {

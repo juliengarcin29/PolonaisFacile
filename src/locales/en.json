@@ -173,6 +173,24 @@
     "dictation_locked_title": "Dictation locked",
     "dictation_locked_desc": "Finish all the lessons in this chapter to unlock the dictation."
   },
+  "module_dialogue": {
+    "kasia": "Kasia",
+    "learner": "Julien",
+    "turn_counter": "Turn {{n}} / {{total}}",
+    "btn_trad": "Translation",
+    "choose_response": "Choose your response:",
+    "listening_kasia": "Listen to Kasia…",
+    "not_quite": "Not quite…",
+    "completed_title": "Dialogue completed!",
+    "chapter_completed": "Chapter completed 🎉",
+    "completed_score": "First try score: {{score}} / {{total}}",
+    "btn_replay": "Replay",
+    "btn_finish": "Finish",
+    "btn_back_chapter": "Back to chapter",
+    "error_title": "Dialogue not found",
+    "error_desc": "Sorry, this dialogue is not available.",
+    "back": "Back"
+  },
   "modules": {
     "module_1": "Polish Sounds",
     "module_2": "Greetings & Introductions",
