@@ -17,8 +17,7 @@ import { usePremiumGate } from '@/hooks/usePremiumGate';
 import { COLORS, SPACING, BORDER_RADIUS, GAMIFICATION } from '@/constants';
 import { MODULE_DICTATION_ENABLED } from '@/config/appConfig';
 import { useContentLang } from '@/hooks/useContentLang';
-import { getLessonText } from '@/utils/contentText';
-import { buildModuleDictation, getModuleDictationSize } from '@/utils/dictationBuilder';
+import { getChapterSteps } from '@/utils/chapterSteps';
 import type { Module, Lesson } from '@/types';
 
 export default function ModuleScreen() {
@@ -43,40 +42,30 @@ export default function ModuleScreen() {
     });
   }, [id]);
 
-  const allModuleLessons = useMemo(() => {
-    const localized = lessons.map(l => getLessonText(l, lang));
-    if (!MODULE_DICTATION_ENABLED || !id) return localized;
-    const dictationSize = getModuleDictationSize(id);
-    if (dictationSize === 0) return localized;
-    const dictation = buildModuleDictation(id, lang);
-    if (!dictation) return localized;
-    return [...localized, dictation];
-  }, [lessons, lang, id]);
-
   const completedIds = user?.progress.completedLessons ?? [];
-  const regularCompletedCount = useMemo(() => {
-    return lessons.filter(l => completedIds.includes(l.id)).length;
-  }, [lessons, completedIds]);
+  const chapterStepsResult = useMemo(() => {
+    return getChapterSteps(id, completedIds, lang);
+  }, [id, completedIds, lang]);
 
-  const allRegularCompleted = lessons.length > 0 && regularCompletedCount === lessons.length;
+  const { steps, regularCount, regularCompletedCount, progressPercent, chapterStatus: rawStatus } = chapterStepsResult;
 
-  const dictationObj = useMemo(() => {
-    return allModuleLessons.find(l => l.id.startsWith('dictation_module_'));
-  }, [allModuleLessons]);
-
-  const isDictationCompleted = dictationObj ? completedIds.includes(dictationObj.id) : false;
-
-  const chapterStatus = useMemo(() => {
-    if (!MODULE_DICTATION_ENABLED) return '';
-    if (isDictationCompleted) return t('module_screen.status_chapter_completed');
-    if (dictationObj && allRegularCompleted) return t('module_screen.status_dictation_todo');
+  const chapterStatusText = useMemo(() => {
+    if (rawStatus === 'chapter_done') return t('module_screen.status_chapter_completed');
+    if (rawStatus === 'dialogue_todo') return t('module_screen.status_dialogue_todo');
+    if (rawStatus === 'dictation_todo') return t('module_screen.status_dictation_todo');
     return '';
-  }, [isDictationCompleted, dictationObj, allRegularCompleted, t]);
+  }, [rawStatus, t]);
 
-  const completedCount = allModuleLessons.filter(l => completedIds.includes(l.id)).length;
-  const progress = allModuleLessons.length > 0
-    ? Math.round((completedCount / allModuleLessons.length) * 100)
-    : 0;
+  const dictationStep = steps.find(s => s.kind === 'dictation');
+  const dialogueStep = steps.find(s => s.kind === 'dialogue');
+
+  const dictationCountText = dictationStep
+    ? ` · ${t('module_screen.dictation_completed_count', { done: dictationStep.state === 'done' ? 1 : 0 })}`
+    : '';
+
+  const dialogueCountText = dialogueStep
+    ? ` · ${t('module_screen.dialogue_completed_count', { done: dialogueStep.state === 'done' ? 1 : 0 })}`
+    : '';
 
   if (isLoading) {
     return (
@@ -100,81 +89,71 @@ export default function ModuleScreen() {
         {/* Info module */}
         <View style={m.moduleInfo}>
           <View style={m.progressWrap}>
-            <Text style={m.progressLabel}>{t('module_screen.progress_label', { progress })}</Text>
+            <Text style={m.progressLabel}>{t('module_screen.progress_label', { progress: progressPercent })}</Text>
             <View style={m.progressTrack}>
-              <View style={[m.progressFill, { width: `${progress}%` }]} />
+              <View style={[m.progressFill, { width: `${progressPercent}%` }]} />
             </View>
             <Text style={m.progressSub}>
-              {t('module_screen.regular_lessons_completed', { done: regularCompletedCount, total: lessons.length })}
-              {!!chapterStatus && ` · ${chapterStatus}`}
+              {t('module_screen.regular_lessons_completed', { done: regularCompletedCount, total: regularCount })}
+              {dictationCountText}
+              {dialogueCountText}
+              {!!chapterStatusText && ` · ${chapterStatusText}`}
             </Text>
           </View>
         </View>
 
-        {__DEV__ && id === 'module_2' && (
-          <TouchableOpacity
-            style={{
-              backgroundColor: '#8B5CF6', padding: 12, borderRadius: 10,
-              alignItems: 'center', marginHorizontal: 16, marginBottom: 12,
-            }}
-            onPress={() => router.push('/module-dialogue/dialogue_module_2')}
-          >
-            <Text style={{ color: '#FFF', fontWeight: '800', fontSize: 13 }}>
-              🧪 Tester Dialogue Module 2
-            </Text>
-          </TouchableOpacity>
-        )}
-
         {/* Liste des leçons */}
         <View style={m.lessonsList}>
-          {allModuleLessons.map((lesson, idx) => {
-            const isCompleted = completedIds.includes(lesson.id);
-            const isDictation = lesson.id.startsWith('dictation_module_');
-
-            const isLocked = isDictation
-              ? !allRegularCompleted
-              : (lesson.isPremium && !isPremium);
-
-            const isNext = isDictation
-              ? (!isCompleted && allRegularCompleted)
-              : (!isCompleted && idx === regularCompletedCount);
+          {steps.map((step, idx) => {
+            const isCompleted = step.state === 'done';
+            const isNext = step.state === 'available';
+            const isLocked = step.kind === 'lesson'
+              ? (step.isPremium && !isPremium)
+              : step.state === 'locked';
 
             return (
               <TouchableOpacity
-                key={lesson.id}
+                key={step.id}
                 style={[
                   m.lessonRow,
                   isCompleted && m.lessonRowCompleted,
                   isNext && m.lessonRowNext,
-                  isLocked && m.lessonRowLocked,
+                  isLocked && step.state === 'locked' && m.lessonRowLocked,
                 ]}
                 onPress={() => {
-                  if (isDictation && isLocked) {
+                  if (step.kind === 'lesson' && step.isPremium && !isPremium) {
+                    router.push('/paywall?reason=lesson');
+                  } else if (step.kind === 'dictation' && step.state === 'locked') {
                     Alert.alert(
                       t('module_screen.dictation_locked_title'),
                       t('module_screen.dictation_locked_desc')
                     );
-                  } else if (isLocked) {
-                    router.push('/paywall?reason=lesson');
+                  } else if (step.kind === 'dialogue' && step.state === 'locked') {
+                    Alert.alert(
+                      t('module_screen.dialogue_locked_title'),
+                      t('module_screen.dialogue_locked_desc')
+                    );
                   } else {
-                    router.push(`/lesson/${lesson.id}`);
+                    router.push(step.route as any);
                   }
                 }}
                 activeOpacity={0.8}
               >
                 <View style={[m.lessonNum, isCompleted && m.lessonNumCompleted]}>
                   <Text style={[m.lessonNumTxt, isCompleted && m.lessonNumTxtCompleted]}>
-                    {isCompleted ? '✓' : isDictation ? '🎧' : String(idx + 1)}
+                    {isCompleted ? '✓' : step.kind === 'dialogue' ? '💬' : step.kind === 'dictation' ? '🎧' : String(idx + 1)}
                   </Text>
                 </View>
                 <View style={m.lessonBody}>
                   <Text style={[m.lessonTitle, isLocked && { opacity: 0.5 }]}>
-                    {lesson.title}
+                    {step.title}
                   </Text>
                   <Text style={m.lessonMeta}>
-                    {isDictation
-                      ? t('module_screen.dictation_subtitle', { count: lesson.exercises.length })
-                      : `⏱ ${lesson.estimatedMinutes} min · ⭐ ${GAMIFICATION.XP_PER_LESSON}-${GAMIFICATION.XP_PER_LESSON + GAMIFICATION.XP_PER_PERFECT} XP · ${lesson.difficulty}`}
+                    {step.kind === 'dictation'
+                      ? t('module_screen.dictation_subtitle', { count: Number(step.subtitle) })
+                      : step.kind === 'dialogue'
+                      ? t('module_screen.dialogue_subtitle')
+                      : `⏱ ${step.estimatedMinutes} min · ⭐ ${GAMIFICATION.XP_PER_LESSON}-${GAMIFICATION.XP_PER_LESSON + GAMIFICATION.XP_PER_PERFECT} XP · ${step.difficulty}`}
                   </Text>
                 </View>
                 {isLocked

@@ -73,6 +73,7 @@
   "home": {
     "daily_goal": "Objectif : {{done}}/{{goal}} min",
     "continue_learning_label": "CONTINUER L'APPRENTISSAGE",
+    "path_completed": "Parcours terminé 🎉",
     "continue_learning_btn": "Continuer le cours →",
     "quick_review": "Révision rapide",
     "daily_quiz": "Quiz du jour",
@@ -156,6 +157,7 @@
     "global_progress": "Progression globale",
     "lessons_completed": "{{completed}} / {{total}} leçons terminées",
     "global_progress_sub": "{{done}} / {{total}} leçons · {{dictDone}} / {{dictTotal}} dictées",
+    "global_progress_sub_with_dlg": "{{done}} / {{total}} leçons · {{dictDone}} / {{dictTotal}} dictées · {{dlgDone}} / {{dlgTotal}} dialogues",
     "meta": {
       "lessons": "leçons",
       "sentences": "phrases",
@@ -166,12 +168,18 @@
     "back": "← Retour",
     "progress_label": "Progression : {{progress}}%",
     "regular_lessons_completed": "{{done}}/{{total}} leçons",
+    "dictation_completed_count": "dictée {{done}}/1",
+    "dialogue_completed_count": "dialogue {{done}}/1",
     "status_dictation_todo": "Dictée finale à faire",
+    "status_dialogue_todo": "Dialogue final à faire",
     "status_chapter_completed": "Chapitre terminé 🎉",
     "next_badge": "Suivant",
     "dictation_subtitle": "{{count}} phrases à remettre en ordre",
     "dictation_locked_title": "Dictée verrouillée",
-    "dictation_locked_desc": "Termine toutes les leçons du chapitre pour débloquer la dictée."
+    "dictation_locked_desc": "Termine toutes les leçons du chapitre pour débloquer la dictée.",
+    "dialogue_subtitle": "Dialogue récapitulatif",
+    "dialogue_locked_title": "Dialogue verrouillé",
+    "dialogue_locked_desc": "Termine la dictée finale du chapitre pour débloquer le dialogue."
   },
   "module_dialogue": {
     "kasia": "Kasia",

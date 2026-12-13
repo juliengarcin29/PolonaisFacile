@@ -17,8 +17,9 @@ import { getLessonsByModule, getAllLessonsWithSynthetic, ALL_LOCAL_LESSONS } fro
 import { DIALOGUES as DIALOGUE_DATA } from '@/content/dialogues/dialogues';
 import { DICTATIONS as DICTATION_DATA } from '@/content/dictations/dictations';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
-import { MODULE_DICTATION_ENABLED, SHOW_STANDALONE_DIALOGUES_DICTATIONS } from '@/config/appConfig';
+import { MODULE_DICTATION_ENABLED, MODULE_DIALOGUE_ENABLED, SHOW_STANDALONE_DIALOGUES_DICTATIONS } from '@/config/appConfig';
 import { getModuleDictationSize } from '@/utils/dictationBuilder';
+import { getChapterSteps, type ChapterStep } from '@/utils/chapterSteps';
 import { useContentLang } from '@/hooks/useContentLang';
 import type { DifficultyLevel } from '@/types';
 
@@ -108,69 +109,61 @@ export default function LearnScreen() {
   const { user } = useUserStore();
   const { isPremium } = usePremiumGate();
 
+  const completedIds = useMemo(() => user?.progress.completedLessons ?? [], [user?.progress.completedLessons]);
+
   // Dériver les modules avec leurs stats réelles (un module sans aucune leçon n'est PAS affiché)
   const modules = useMemo(() => {
     return MODULE_METADATA.map(meta => {
-      const regularLessons = getLessonsByModule(meta.id);
-      const regularCompletedCount = regularLessons.filter(l => user?.progress.completedLessons.includes(l.id)).length;
-
-      let totalItems = regularLessons.length;
-      let totalCompletedItems = regularCompletedCount;
-
-      if (MODULE_DICTATION_ENABLED) {
-        const dictationSize = getModuleDictationSize(meta.id);
-        if (dictationSize > 0) {
-          totalItems += 1;
-          const modNum = meta.id.split('_')[1] || meta.id;
-          if (user?.progress.completedLessons.includes(`dictation_module_${modNum}`)) {
-            totalCompletedItems += 1;
-          }
-        }
-      }
-
-      const progress = totalItems > 0 ? Math.min(100, Math.round((totalCompletedItems / totalItems) * 100)) : 0;
-
+      const chapterRes = getChapterSteps(meta.id, completedIds, lang);
       return {
         ...meta,
-        lessonCount: regularLessons.length,
-        progress,
-        difficulty: regularLessons[0]?.difficulty || ('A1' as DifficultyLevel),
+        lessonCount: chapterRes.regularCount,
+        progress: chapterRes.progressPercent,
+        difficulty: (getLessonsByModule(meta.id)[0]?.difficulty as DifficultyLevel) || 'A1',
       };
     }).filter(mod => mod.lessonCount > 0);
-  }, [user?.progress.completedLessons, lang]);
+  }, [completedIds, lang]);
 
-  const allLessons = useMemo(() => getAllLessonsWithSynthetic(lang), [lang]);
-  const totalLessons = allLessons.length;
-  const totalCompleted = useMemo(() => {
-    const completedSet = new Set(user?.progress.completedLessons ?? []);
-    return allLessons.filter(l => completedSet.has(l.id)).length;
-  }, [user?.progress.completedLessons, allLessons]);
-  const globalProgress = totalLessons > 0 ? Math.min(100, Math.round((totalCompleted / totalLessons) * 100)) : 0;
+  const chapterStepsAll = useMemo(() => {
+    let allStepsList: ChapterStep[] = [];
+    for (let i = 1; i <= 20; i++) {
+      const res = getChapterSteps(`module_${i}`, completedIds, lang);
+      allStepsList.push(...res.steps);
+    }
+    return allStepsList;
+  }, [completedIds, lang]);
+
+  const totalStepsCount = chapterStepsAll.length;
+  const totalCompletedSteps = useMemo(() => {
+    return chapterStepsAll.filter(s => s.state === 'done').length;
+  }, [chapterStepsAll]);
+
+  const globalProgress = totalStepsCount > 0 ? Math.min(100, Math.round((totalCompletedSteps / totalStepsCount) * 100)) : 0;
 
   const regularTotal = ALL_LOCAL_LESSONS.length;
   const regularDone = useMemo(() => {
-    const completedSet = new Set(user?.progress.completedLessons ?? []);
+    const completedSet = new Set(completedIds);
     return ALL_LOCAL_LESSONS.filter(l => completedSet.has(l.id)).length;
-  }, [user?.progress.completedLessons]);
+  }, [completedIds]);
 
-  const dictStats = useMemo(() => {
-    if (!MODULE_DICTATION_ENABLED) return { total: 0, done: 0 };
-    const completedSet = new Set(user?.progress.completedLessons ?? []);
-    let total = 0;
-    let done = 0;
-    for (let i = 2; i <= 20; i++) {
-      if (getModuleDictationSize(`module_${i}`) > 0) {
-        total++;
-        if (completedSet.has(`dictation_module_${i}`)) {
-          done++;
-        }
+  const synthStats = useMemo(() => {
+    let dictTotal = 0;
+    let dictDone = 0;
+    let dlgTotal = 0;
+    let dlgDone = 0;
+
+    chapterStepsAll.forEach(s => {
+      if (s.kind === 'dictation') {
+        dictTotal++;
+        if (s.state === 'done') dictDone++;
+      } else if (s.kind === 'dialogue') {
+        dlgTotal++;
+        if (s.state === 'done') dlgDone++;
       }
-    }
-    return { total, done };
-  }, [user?.progress.completedLessons]);
+    });
 
-  const dictTotal = dictStats.total;
-  const dictDone = dictStats.done;
+    return { dictTotal, dictDone, dlgTotal, dlgDone };
+  }, [chapterStepsAll]);
 
   // Filtrer uniquement les dialogues et dictées qui ont du contenu réel
   const availableDialogues = useMemo(() => {
@@ -232,8 +225,10 @@ export default function LearnScreen() {
                 <AnimatedProgressBar progress={globalProgress} style={s.progressFill} />
               </View>
               <Text style={s.progressSub}>
-                {MODULE_DICTATION_ENABLED
-                  ? t('learn.global_progress_sub', { done: regularDone, total: regularTotal, dictDone, dictTotal })
+                {MODULE_DIALOGUE_ENABLED && synthStats.dlgTotal > 0
+                  ? t('learn.global_progress_sub_with_dlg', { done: regularDone, total: regularTotal, dictDone: synthStats.dictDone, dictTotal: synthStats.dictTotal, dlgDone: synthStats.dlgDone, dlgTotal: synthStats.dlgTotal })
+                  : MODULE_DICTATION_ENABLED && synthStats.dictTotal > 0
+                  ? t('learn.global_progress_sub', { done: regularDone, total: regularTotal, dictDone: synthStats.dictDone, dictTotal: synthStats.dictTotal })
                   : t('learn.lessons_completed', { completed: regularDone, total: regularTotal })}
               </Text>
             </View>

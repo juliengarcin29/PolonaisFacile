@@ -17,9 +17,10 @@ import { useProgress } from '@/hooks/useProgress';
 import { useSync } from '@/hooks/useSync';
 import { useFlashcardAudio } from '@/hooks/useAudio';
 import { useContentLang } from '@/hooks/useContentLang';
-import { getLessonText, getVocabText } from '@/utils/contentText';
+import { getVocabText } from '@/utils/contentText';
 import { getAudioUrl } from '@/utils/media';
-import { getAllLessonsWithSynthetic, getLessonsByModule, ALL_LOCAL_LESSONS } from '@/content/lessons';
+import { ALL_LOCAL_LESSONS } from '@/content/lessons';
+import { getNextStep } from '@/utils/chapterSteps';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { formatNumber } from '@/utils';
 import type { VocabItem } from '@/types';
@@ -85,25 +86,12 @@ export default function HomeScreen() {
     setRefreshing(false);
   }, []);
 
-  // Déterminer la prochaine leçon (y compris dictée de chapitre si leçons ordinaires terminées)
-  const nextLesson = useMemo(() => {
-    const completed = new Set(user?.progress.completedLessons ?? []);
-    const allCandidateLessons = getAllLessonsWithSynthetic(lang);
+  const completedIds = useMemo(() => user?.progress.completedLessons ?? [], [user?.progress.completedLessons]);
 
-    const rawNext = allCandidateLessons.find(lesson => {
-      if (completed.has(lesson.id)) return false;
-
-      // Si c'est une dictée de module, ne la proposer QUE si toutes les leçons ordinaires du module sont terminées
-      if (lesson.id.startsWith('dictation_module_')) {
-        const moduleLessons = getLessonsByModule(lesson.moduleId);
-        return moduleLessons.every(l => completed.has(l.id));
-      }
-
-      return true;
-    }) || allCandidateLessons[0];
-
-    return getLessonText(rawNext, lang);
-  }, [user?.progress.completedLessons, lang]);
+  // Déterminer la prochaine étape du parcours via getNextStep
+  const nextStep = useMemo(() => {
+    return getNextStep(completedIds, lang);
+  }, [completedIds, lang]);
 
   return (
     <SafeAreaView style={s.safe} edges={['top']}>
@@ -136,28 +124,46 @@ export default function HomeScreen() {
         </View>
 
         {/* ── MAIN CALL-TO-ACTION CARD (Hero) ── */}
-        <TouchableOpacity
-          style={s.heroCard}
-          onPress={() => router.push(`/lesson/${nextLesson.id}`)}
-          activeOpacity={0.9}
-        >
-          <View style={s.heroTop}>
-            <View style={s.heroInfo}>
-              <Text style={s.heroLabel}>{t('home.continue_learning_label')}</Text>
-              <Text style={s.heroTitle}>{nextLesson.title}</Text>
-              <Text style={s.heroSub}>
-                Module {nextLesson.moduleId.split('_')[1]} • {t(`modules.${nextLesson.moduleId}` as any)}
-              </Text>
+        {nextStep ? (
+          <TouchableOpacity
+            style={s.heroCard}
+            onPress={() => router.push(nextStep.route as any)}
+            activeOpacity={0.9}
+          >
+            <View style={s.heroTop}>
+              <View style={s.heroInfo}>
+                <Text style={s.heroLabel}>{t('home.continue_learning_label')}</Text>
+                <Text style={s.heroTitle}>{nextStep.title}</Text>
+                <Text style={s.heroSub}>
+                  Module {nextStep.moduleId.split('_')[1]} • {t(`modules.${nextStep.moduleId}` as any)}
+                  {nextStep.kind === 'dictation'
+                    ? ` • ${t('module_screen.dictation_subtitle', { count: Number(nextStep.subtitle) })}`
+                    : nextStep.kind === 'dialogue'
+                    ? ` • ${t('module_screen.dialogue_subtitle')}`
+                    : ''}
+                </Text>
+              </View>
+              <View style={s.heroIconBox}>
+                <Text style={s.heroIcon}>
+                  {nextStep.kind === 'dialogue' ? '💬' : nextStep.kind === 'dictation' ? '🎧' : '📚'}
+                </Text>
+              </View>
             </View>
-            <View style={s.heroIconBox}>
-              <Text style={s.heroIcon}>📚</Text>
-            </View>
-          </View>
 
-          <View style={s.heroBtn}>
-            <Text style={s.heroBtnTxt}>{t('home.continue_learning_btn')}</Text>
+            <View style={s.heroBtn}>
+              <Text style={s.heroBtnTxt}>{t('home.continue_learning_btn')}</Text>
+            </View>
+          </TouchableOpacity>
+        ) : (
+          <View style={s.heroCard}>
+            <View style={s.heroTop}>
+              <View style={s.heroInfo}>
+                <Text style={s.heroLabel}>{t('home.continue_learning_label')}</Text>
+                <Text style={s.heroTitle}>{t('home.path_completed')}</Text>
+              </View>
+            </View>
           </View>
-        </TouchableOpacity>
+        )}
 
         {/* ── QUICK ACTIONS (Secondary) ── */}
         <View style={s.quickActionsRow}>
