@@ -149,4 +149,23 @@ describe('chapterSteps', () => {
     expect(next4?.id).toBe('dialogue_module_2');
     expect(next4?.route).toBe('/module-dialogue/dialogue_module_2');
   });
+
+  it('compteurs globaux sur profil vide et profil avancé (module 2 complété)', () => {
+    jest.doMock('../config/appConfig', () => ({
+      MODULE_DICTATION_ENABLED: true,
+      MODULE_DIALOGUE_ENABLED: true,
+    }));
+
+    const { getChapterSteps } = require('../utils/chapterSteps');
+
+    const stepsMod2Empty = getChapterSteps('module_2', [], 'fr');
+    expect(stepsMod2Empty.completedStepsCount).toBe(0);
+    expect(stepsMod2Empty.progressPercent).toBe(0);
+
+    const completedAdv = ['lesson_2_1', 'lesson_2_2', 'lesson_2_3', 'lesson_2_4', 'lesson_2_5', 'lesson_2_6', 'lesson_2_7', 'dictation_module_2', 'dialogue_module_2'];
+    const stepsMod2Adv = getChapterSteps('module_2', completedAdv, 'fr');
+    expect(stepsMod2Adv.completedStepsCount).toBe(9);
+    expect(stepsMod2Adv.progressPercent).toBe(100);
+    expect(stepsMod2Adv.chapterStatus).toBe('chapter_done');
+  });
 });
