@@ -29,7 +29,7 @@
     },
     "v_6_1_05": {
       "back": "three",
-      "exampleFr": "I'd like three bottles of water."
+      "exampleFr": "I'd like three beers."
     },
     "v_6_1_06": {
       "back": "four",
@@ -97,7 +97,7 @@
       "explanation": "Correct matches: jeden = one; dwa = two; cztery = four; pięć = five."
     },
     "ex_6_1_03": {
-      "question": "Complete: Poproszę ___ wody. (“I'd like three waters.”)",
+      "question": "Fill in: Poproszę ___ piwa. (“I'd like three beers.”)",
       "explanation": "trzy = three."
     },
     "ex_6_1_04": {
@@ -190,6 +190,122 @@
     "ex_6_2_07": {
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Stolik numer sześć. = Table number six."
+    }
+  },
+  "dialogues": {
+    "dialogue_module_6": {
+      "titleFr": "Pizza number eleven",
+      "contextFr": "Pizza night in Kraków with a friend who doesn't eat meat. In this pizzeria, pizzas are numbered on the menu. Kasia is the waitress. Your card: you order No. 4 (with meat), your friend orders No. 11 (meatless), and you drink two beers.",
+      "lines": {
+        "dlg_6_01": {
+          "textFr": "Good evening! Please sit here. Table number six."
+        },
+        "dlg_6_02": {
+          "choices": {
+            "dlg_6_02_a": {
+              "textFr": "Thank you. The menu, please."
+            },
+            "dlg_6_02_b": {
+              "textFr": "Thank you. The bill, please.",
+              "whyWrongFr": "You just arrived: the bill comes much later."
+            },
+            "dlg_6_02_c": {
+              "textFr": "Goodbye. The menu, please.",
+              "whyWrongFr": "“Do widzenia” = goodbye; you just arrived."
+            }
+          }
+        },
+        "dlg_6_03": {
+          "textFr": "Here you go! Number four is great!"
+        },
+        "dlg_6_04": {
+          "choices": {
+            "dlg_6_04_a": {
+              "textFr": "Great! Number four, please. Is number eleven meatless?"
+            },
+            "dlg_6_04_b": {
+              "textFr": "Great! Number two, please. Is number eleven meatless?",
+              "whyWrongFr": "Your card: you want No. 4, not No. 2."
+            },
+            "dlg_6_04_c": {
+              "textFr": "Great! Number four, please. Is number seven meatless?",
+              "whyWrongFr": "Your friend wants No. 11, not No. 7."
+            }
+          }
+        },
+        "dlg_6_05": {
+          "textFr": "Yes, number eleven is meatless. Anything else?"
+        },
+        "dlg_6_06": {
+          "choices": {
+            "dlg_6_06_a": {
+              "textFr": "Yes! Number eleven and two beers, please."
+            },
+            "dlg_6_06_b": {
+              "textFr": "Yes! Number eleven and two beers, please.",
+              "whyWrongFr": "“Piwo” is neutre: “dwa piwa”."
+            },
+            "dlg_6_06_c": {
+              "textFr": "Yes! Number eleven and three beers, please.",
+              "whyWrongFr": "Your card: two beers, not three."
+            }
+          }
+        },
+        "dlg_6_07": {
+          "textFr": "Number four, number twelve and two beers. Correct?"
+        },
+        "dlg_6_08": {
+          "choices": {
+            "dlg_6_08_a": {
+              "textFr": "No, not twelve. Eleven!"
+            },
+            "dlg_6_08_b": {
+              "textFr": "Yes, correct. Thank you!",
+              "whyWrongFr": "Kasia said “dwanaście” (12): your friend wants “jedenaście” (11), meatless."
+            },
+            "dlg_6_08_c": {
+              "textFr": "No, not four. Twelve!",
+              "whyWrongFr": "Number four was right: twelve is wrong."
+            }
+          }
+        },
+        "dlg_6_09": {
+          "textFr": "Ah, sorry! Number eleven, meatless."
+        },
+        "dlg_6_10": {
+          "choices": {
+            "dlg_6_10_a": {
+              "textFr": "Never mind. Thank you!"
+            },
+            "dlg_6_10_b": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Facing an apology: “Nic nie szkodzi”."
+            },
+            "dlg_6_10_c": {
+              "textFr": "I'm sorry!",
+              "whyWrongFr": "“Przykro mi” = I'm sorry: Kasia is the one who apologised."
+            }
+          }
+        },
+        "dlg_6_11": {
+          "textFr": "Here you go! Number four, number eleven and two beers. Enjoy your meal!"
+        },
+        "dlg_6_12": {
+          "choices": {
+            "dlg_6_12_a": {
+              "textFr": "Thank you! Enjoy your meal!"
+            },
+            "dlg_6_12_b": {
+              "textFr": "The bill, please!",
+              "whyWrongFr": "You haven't even started eating!"
+            },
+            "dlg_6_12_c": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Here, you're the one thanking."
+            }
+          }
+        }
+      }
     }
   }
 }

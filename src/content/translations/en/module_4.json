@@ -337,5 +337,121 @@
         "question": "Listen to the sentence, then put the words in order.",
         "explanation": "Kawa na wynos, proszę. = A coffee to take away, please."
       }
+    },
+  "dialogues": {
+    "dialogue_module_4": {
+      "titleFr": "A tea, not a beer!",
+      "contextFr": "You enter a cafe in Kraków. Kasia is the waitress. She is very… distracted.",
+      "lines": {
+        "dlg_4_01": {
+          "textFr": "Hello! Please sit here. The menu is here."
+        },
+        "dlg_4_02": {
+          "choices": {
+            "dlg_4_02_a": {
+              "textFr": "Thank you. What do you recommend?"
+            },
+            "dlg_4_02_b": {
+              "textFr": "Thank you. Who do you recommend?",
+              "whyWrongFr": "“Kto” = who. You'd be asking “Who do you recommend?” For a dish: “Co” (what)."
+            },
+            "dlg_4_02_c": {
+              "textFr": "Sorry. Don't mention it.",
+              "whyWrongFr": "“Nie ma za co” answers a thank you: nobody thanked you."
+            }
+          }
+        },
+        "dlg_4_03": {
+          "textFr": "The dish of the day is soup and bread. The soup is great!"
+        },
+        "dlg_4_04": {
+          "choices": {
+            "dlg_4_04_a": {
+              "textFr": "The dish of the day and a tea, please."
+            },
+            "dlg_4_04_b": {
+              "textFr": "The dish of the day and tea, please.",
+              "whyWrongFr": "After “Poproszę”, “herbata” becomes “herbatę”."
+            },
+            "dlg_4_04_c": {
+              "textFr": "The bill, please!",
+              "whyWrongFr": "The bill? You haven't eaten anything yet!"
+            }
+          }
+        },
+        "dlg_4_05": {
+          "textFr": "Tea with sugar?"
+        },
+        "dlg_4_06": {
+          "choices": {
+            "dlg_4_06_a": {
+              "textFr": "No, thank you. Without sugar, please."
+            },
+            "dlg_4_06_b": {
+              "textFr": "Yes, please. Without sugar.",
+              "whyWrongFr": "“Tak” (yes) then “bez cukru” (without sugar): you're contradicting yourself."
+            },
+            "dlg_4_06_c": {
+              "textFr": "No, thank you. With sugar.",
+              "whyWrongFr": "“Nie” (no) then “z cukrem” (with sugar): you're contradicting yourself."
+            }
+          }
+        },
+        "dlg_4_07": {
+          "textFr": "Coming right up… Here you go! Beer!"
+        },
+        "dlg_4_08": {
+          "choices": {
+            "dlg_4_08_a": {
+              "textFr": "Excuse me, this is a beer. A tea, please."
+            },
+            "dlg_4_08_b": {
+              "textFr": "Great! Another beer, please!",
+              "whyWrongFr": "You ordered a tea, not a beer!"
+            },
+            "dlg_4_08_c": {
+              "textFr": "Thank you, don't mention it!",
+              "whyWrongFr": "“Nie ma za co” = don't mention it. You don't say that when you get the wrong drink."
+            }
+          }
+        },
+        "dlg_4_09": {
+          "textFr": "Sorry! I'm so sorry! I'll bring the tea right away."
+        },
+        "dlg_4_10": {
+          "choices": {
+            "dlg_4_10_a": {
+              "textFr": "Never mind. Thank you!"
+            },
+            "dlg_4_10_b": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Facing an apology: “Nic nie szkodzi”."
+            },
+            "dlg_4_10_c": {
+              "textFr": "Thank you! Goodbye!",
+              "whyWrongFr": "You still don't have your tea, and you're leaving already?"
+            }
+          }
+        },
+        "dlg_4_11": {
+          "textFr": "Here you go! Enjoy your meal! Anything else?"
+        },
+        "dlg_4_12": {
+          "choices": {
+            "dlg_4_12_a": {
+              "textFr": "No, thank you. The bill, please. Here is the tip!"
+            },
+            "dlg_4_12_b": {
+              "textFr": "Yes, thank you. The bill, please.",
+              "whyWrongFr": "“Tak” (yes, anything else) contradicts asking for the bill."
+            },
+            "dlg_4_12_c": {
+              "textFr": "No, thank you. Enjoy your meal!",
+              "whyWrongFr": "“Smacznego” is what the waiter says. To leave: “Poproszę rachunek”."
+            }
+          }
+        }
+      }
     }
   }
+}

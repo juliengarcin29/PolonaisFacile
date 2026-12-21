@@ -188,6 +188,7 @@
     "btn_trad": "Translation",
     "choose_response": "Choose your response:",
     "listening_kasia": "Listen to Kasia…",
+    "listening_partner": "Listen to {{name}}…",
     "not_quite": "Not quite…",
     "completed_title": "Dialogue completed!",
     "chapter_completed": "Chapter completed 🎉",

@@ -342,5 +342,121 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Dzięki, do jutra! = Thanks, see you tomorrow!"
     }
+  },
+  "dialogues": {
+    "dialogue_module_17": {
+      "titleFr": "At the bank counter",
+      "contextFr": "Bank in Kraków. Your card: you have an account at this bank and you want to withdraw 500 zlotys at the counter, because you forgot your bank card. But you have your ID card. Kasia is the teller.",
+      "lines": {
+        "dlg_17_01": {
+          "textFr": "Hello!"
+        },
+        "dlg_17_02": {
+          "choices": {
+            "dlg_17_02_a": {
+              "textFr": "Hello! I want to withdraw money."
+            },
+            "dlg_17_02_b": {
+              "textFr": "Hello! I'm making a transfer.",
+              "whyWrongFr": "“Przelew” = transfer. You want to withdraw money: “wypłacić”."
+            },
+            "dlg_17_02_c": {
+              "textFr": "Hello! Where is the ATM?",
+              "whyWrongFr": "You forgot your card: the ATM won't help you."
+            }
+          }
+        },
+        "dlg_17_03": {
+          "textFr": "Do you have an account with this bank?"
+        },
+        "dlg_17_04": {
+          "choices": {
+            "dlg_17_04_a": {
+              "textFr": "Yes, I have an account with this bank."
+            },
+            "dlg_17_04_b": {
+              "textFr": "Yes, I have an account in bank.",
+              "whyWrongFr": "After “w”, “bank” becomes “banku”."
+            },
+            "dlg_17_04_c": {
+              "textFr": "Yes, I have a card.",
+              "whyWrongFr": "Your card: you forgot your bank card."
+            }
+          }
+        },
+        "dlg_17_05": {
+          "textFr": "Very well. How much do you want to withdraw?"
+        },
+        "dlg_17_06": {
+          "choices": {
+            "dlg_17_06_a": {
+              "textFr": "Five hundred zlotys, please."
+            },
+            "dlg_17_06_b": {
+              "textFr": "Two hundred zlotys, please.",
+              "whyWrongFr": "Your card: 500 zlotys (“pięćset”), not 200."
+            },
+            "dlg_17_06_c": {
+              "textFr": "Fifty zlotys, please.",
+              "whyWrongFr": "Your card: 500 zlotys (“pięćset”), not 50."
+            }
+          }
+        },
+        "dlg_17_07": {
+          "textFr": "Your ID card, please."
+        },
+        "dlg_17_08": {
+          "choices": {
+            "dlg_17_08_a": {
+              "textFr": "Here you go."
+            },
+            "dlg_17_08_b": {
+              "textFr": "Thank you very much.",
+              "whyWrongFr": "You are handing over your document: “Proszę bardzo”. You will thank her afterwards."
+            },
+            "dlg_17_08_c": {
+              "textFr": "Don't mention it.",
+              "whyWrongFr": "“Nie ma za co” answers a thank you, and nobody thanked you."
+            }
+          }
+        },
+        "dlg_17_09": {
+          "textFr": "Thank you. Please sign the form."
+        },
+        "dlg_17_10": {
+          "choices": {
+            "dlg_17_10_a": {
+              "textFr": "Where do I sign?"
+            },
+            "dlg_17_10_b": {
+              "textFr": "Where is the form?",
+              "whyWrongFr": "Kasia just gave it to you."
+            },
+            "dlg_17_10_c": {
+              "textFr": "Where do I call?",
+              "whyWrongFr": "“Zadzwonić” = to call. To sign: “podpisać”."
+            }
+          }
+        },
+        "dlg_17_11": {
+          "textFr": "Here, please. Five hundred zlotys. Here you go!"
+        },
+        "dlg_17_12": {
+          "choices": {
+            "dlg_17_12_a": {
+              "textFr": "Thank you very much! Goodbye!"
+            },
+            "dlg_17_12_b": {
+              "textFr": "Don't mention it! Goodbye!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Here, you're the one thanking."
+            },
+            "dlg_17_12_c": {
+              "textFr": "Sorry! Goodbye!",
+              "whyWrongFr": "Nothing to apologise for: say thank you."
+            }
+          }
+        }
+      }
+    }
   }
 }

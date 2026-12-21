@@ -340,5 +340,121 @@
         "question": "Listen to the sentence, then put the words in order.",
         "explanation": "Proszę mi pomóc! = Please help me!"
       }
+    },
+  "dialogues": {
+    "dialogue_module_3": {
+      "titleFr": "Help, police!",
+      "contextFr": "You're running down a street in Kraków, looking in a hurry. You spot a policewoman: it's Kasia.",
+      "lines": {
+        "dlg_3_01": {
+          "textFr": "Hello! Police."
+        },
+        "dlg_3_02": {
+          "choices": {
+            "dlg_3_02_a": {
+              "textFr": "Help! Please help me!"
+            },
+            "dlg_3_02_b": {
+              "textFr": "Good night! Please help me!",
+              "whyWrongFr": "“Dobranoc” means good night: you need help, not sleep!"
+            },
+            "dlg_3_02_c": {
+              "textFr": "Excuse me, where is the police?",
+              "whyWrongFr": "She's right in front of you: Kasia has just said “Police”!"
+            }
+          }
+        },
+        "dlg_3_03": {
+          "textFr": "Of course! What? Where? Who?"
+        },
+        "dlg_3_04": {
+          "choices": {
+            "dlg_3_04_a": {
+              "textFr": "The toilets! Where are the toilets?"
+            },
+            "dlg_3_04_b": {
+              "textFr": "Nothing new.",
+              "whyWrongFr": "“Nothing new” doesn't answer What? Where? Who?"
+            },
+            "dlg_3_04_c": {
+              "textFr": "Yes, thank you.",
+              "whyWrongFr": "Kasia asks three questions: “yes, thank you” doesn't answer them."
+            }
+          }
+        },
+        "dlg_3_05": {
+          "textFr": "The toilets? Really? This is the police!"
+        },
+        "dlg_3_06": {
+          "choices": {
+            "dlg_3_06_a": {
+              "textFr": "Sorry! I don't speak Polish well. The toilets!"
+            },
+            "dlg_3_06_b": {
+              "textFr": "No problem! The toilets!",
+              "whyWrongFr": "“No problem”: but there is a problem, it's urgent!"
+            },
+            "dlg_3_06_c": {
+              "textFr": "Good evening! The toilets!",
+              "whyWrongFr": "“Dobry wieczór” means good evening: you're not here for greetings!"
+            }
+          }
+        },
+        "dlg_3_07": {
+          "textFr": "All right, all right. The toilets are here."
+        },
+        "dlg_3_08": {
+          "choices": {
+            "dlg_3_08_a": {
+              "textFr": "Thank you very much!"
+            },
+            "dlg_3_08_b": {
+              "textFr": "Sorry!",
+              "whyWrongFr": "Kasia is helping you: you thank her, you don't apologise!"
+            },
+            "dlg_3_08_c": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. You're the one thanking!"
+            }
+          }
+        },
+        "dlg_3_09": {
+          "textFr": "Don't mention it! What's your name?"
+        },
+        "dlg_3_10": {
+          "choices": {
+            "dlg_3_10_a": {
+              "textFr": "My name is Julien. And you?"
+            },
+            "dlg_3_10_b": {
+              "textFr": "I'm France.",
+              "whyWrongFr": "“Francja” is the country of France! You'd be the whole country."
+            },
+            "dlg_3_10_c": {
+              "textFr": "Fine, thank you.",
+              "whyWrongFr": "She's asking for your name (Jak masz na imię?), not how you are (Jak się masz?)."
+            }
+          }
+        },
+        "dlg_3_11": {
+          "textFr": "I'm Kasia. Nice to meet you! Is everything okay?"
+        },
+        "dlg_3_12": {
+          "choices": {
+            "dlg_3_12_a": {
+              "textFr": "Yes, thank you! Goodbye, Kasia!"
+            },
+            "dlg_3_12_b": {
+              "textFr": "So-so… Help!",
+              "whyWrongFr": "“Tak sobie” means so-so. You're relieved, no need to call for help again!"
+            },
+            "dlg_3_12_c": {
+              "textFr": "I'm sorry, Kasia!",
+              "whyWrongFr": "“Przykro mi” means I'm sorry. Nothing to regret here!"
+            }
+          }
+        }
+      }
     }
   }
+}

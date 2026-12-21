@@ -97,11 +97,11 @@
     },
     "v_2_3_01": {
       "back": "I am",
-      "exampleFr": "I'm Marc."
+      "exampleFr": "I'm Julien."
     },
     "v_2_3_02": {
       "back": "My name is… (first name)",
-      "exampleFr": "My name is Marc."
+      "exampleFr": "My name is Julien."
     },
     "v_2_3_03": {
       "back": "What's your name?",
@@ -109,20 +109,20 @@
     },
     "v_2_3_04": {
       "back": "Nice to meet you",
-      "exampleFr": "Hi, I'm Marc. Nice to meet you!",
+      "exampleFr": "Hi, I'm Julien. Nice to meet you!",
       "endingNote": "The dative: “to me”\nja → {mi} · Miło mi = “pleasant to me”"
     },
     "v_2_3_05": {
       "back": "And you? (informal)",
-      "exampleFr": "I'm Marc. And you?"
+      "exampleFr": "I'm Julien. And you?"
     },
     "v_2_3_06": {
       "back": "And you? (formal)",
-      "exampleFr": "I'm Marc. And you?"
+      "exampleFr": "I'm Julien. And you?"
     },
     "v_2_3_07": {
       "back": "My name is… (full name)",
-      "exampleFr": "My name is Marc Dupont."
+      "exampleFr": "My name is Julien Dupont."
     },
     "v_2_4_01": {
       "back": "Where are you from?",
@@ -427,7 +427,7 @@
     },
     "ex_2_3_07": {
       "question": "Listen to the sentence, then put the words in order.",
-      "explanation": "Mam na imię Marc. = My name is Marc."
+      "explanation": "Mam na imię Julien. = My name is Julien."
     },
     "ex_2_4_01": {
       "question": "What does “Francuz / Francuzka” mean?",

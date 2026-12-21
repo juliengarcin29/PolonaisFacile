@@ -563,10 +563,10 @@ export const MODULE_20_LESSONS: Lesson[] = [
       {
         id: 'ex_20_7_01',
         type: 'multiple_choice',
-        question: 'Que veut dire « lepszy / najlepiej » ?',
+        question: 'Que veut dire « lepszy / lepiej » ?',
         correctAnswer: 'meilleur / mieux',
         options: ['moins cher', 'meilleur / mieux', 'pire / moins bien'],
-        explanation: 'lepszy / najlepiej = meilleur / mieux.',
+        explanation: 'lepszy / lepiej = meilleur / mieux.',
         xpReward: 10,
       },
       {

@@ -247,5 +247,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Gdzie jest kasa? = Where is the checkout?"
     }
+  },
+  "dialogues": {
+    "dialogue_module_10": {
+      "titleFr": "The self-service checkout",
+      "contextFr": "Supermarket in Kraków. You want to use the self-service checkout but don't know how. Kasia is a store employee. Your card: you forgot your bag (bags cost money, ask the price before deciding), you pay by contactless card, and you want the receipt.",
+      "lines": {
+        "dlg_10_01": {
+          "textFr": "Hello! The self-service checkout is here."
+        },
+        "dlg_10_02": {
+          "choices": {
+            "dlg_10_02_a": {
+              "textFr": "Thank you. Excuse me, please help me!"
+            },
+            "dlg_10_02_b": {
+              "textFr": "Thank you. Where is the self-service checkout?",
+              "whyWrongFr": "Kasia just told you: it's here."
+            },
+            "dlg_10_02_c": {
+              "textFr": "Thank you. Don't mention it.",
+              "whyWrongFr": "“Nie ma za co” answers a thank you; you're the one thanking."
+            }
+          }
+        },
+        "dlg_10_03": {
+          "textFr": "Of course! Do you need a bag?"
+        },
+        "dlg_10_04": {
+          "choices": {
+            "dlg_10_04_a": {
+              "textFr": "Yes. How much is a bag?"
+            },
+            "dlg_10_04_b": {
+              "textFr": "No, thank you. How much is a bag?",
+              "whyWrongFr": "“Nie” (no) then asking the price: you're contradicting yourself."
+            },
+            "dlg_10_04_c": {
+              "textFr": "Yes. Where is the bag?",
+              "whyWrongFr": "Your card: you want to know how much it costs first."
+            }
+          }
+        },
+        "dlg_10_05": {
+          "textFr": "A bag costs two zlotys."
+        },
+        "dlg_10_06": {
+          "choices": {
+            "dlg_10_06_a": {
+              "textFr": "That's very cheap! A bag, please."
+            },
+            "dlg_10_06_b": {
+              "textFr": "That's very expensive! A bag, please.",
+              "whyWrongFr": "Two zlotys is not expensive at all."
+            },
+            "dlg_10_06_c": {
+              "textFr": "That's free! A bag, please.",
+              "whyWrongFr": "It's not free: it costs two zlotys."
+            }
+          }
+        },
+        "dlg_10_07": {
+          "textFr": "All right. Card or cash?"
+        },
+        "dlg_10_08": {
+          "choices": {
+            "dlg_10_08_a": {
+              "textFr": "I'm paying by card, contactless."
+            },
+            "dlg_10_08_b": {
+              "textFr": "I'm paying in cash.",
+              "whyWrongFr": "Your card: you're paying by card."
+            },
+            "dlg_10_08_c": {
+              "textFr": "I'm paying card, contactless.",
+              "whyWrongFr": "After “płacę”, “karta” becomes “kartą”."
+            }
+          }
+        },
+        "dlg_10_09": {
+          "textFr": "Super! Receipt?"
+        },
+        "dlg_10_10": {
+          "choices": {
+            "dlg_10_10_a": {
+              "textFr": "Yes, receipt please. Thank you!"
+            },
+            "dlg_10_10_b": {
+              "textFr": "Yes, cash machine please. Thank you!",
+              "whyWrongFr": "“Bankomat” = ATM / cash machine. Receipt: “paragon”."
+            },
+            "dlg_10_10_c": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you; here, you're the one thanking."
+            }
+          }
+        }
+      }
+    }
   }
 }

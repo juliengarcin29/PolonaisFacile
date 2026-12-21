@@ -22,6 +22,7 @@ import {
   cancelNotification,
 } from '@/services/notifications';
 import { setAppLanguage } from '@/utils/language';
+import { ALL_MODULE_DIALOGUES } from '@/content/dialogues/moduleDialogues';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { MONETIZATION_ENABLED } from '@/config/appConfig';
 
@@ -269,6 +270,31 @@ export default function ProfileScreen() {
             {isAnonymous ? t('profile.logout.btn_anon') : t('profile.logout.btn')}
           </Text>
         </TouchableOpacity>
+
+        {/* ── Section Développement (Mode TEST) ── */}
+        {__DEV__ && (
+          <View style={{ marginTop: SPACING.md }}>
+            <Text style={s.sectionTitle}>🧪 DEV : Test des Dialogues ({ALL_MODULE_DIALOGUES.length})</Text>
+            <View style={s.menuCard}>
+              {ALL_MODULE_DIALOGUES.map((dlg, i, arr) => (
+                <TouchableOpacity
+                  key={dlg.id}
+                  style={[s.menuRow, i === arr.length - 1 && { borderBottomWidth: 0 }]}
+                  onPress={() => router.push({
+                    pathname: '/module-dialogue/[id]',
+                    params: { id: dlg.id, test: '1' },
+                  })}
+                >
+                  <Text style={s.menuEmoji}>💬</Text>
+                  <Text style={[s.menuLabel, { fontSize: 13 }]}>
+                    Module {dlg.moduleId.replace('module_', '')} : {dlg.titleFr}
+                  </Text>
+                  <Text style={s.menuArrow}>›</Text>
+                </TouchableOpacity>
+              ))}
+            </View>
+          </View>
+        )}
 
         {/* Version */}
         <Text style={s.version}>Polish with Kasia v1.0.0</Text>

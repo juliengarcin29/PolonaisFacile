@@ -769,7 +769,7 @@ export const MODULE_6_LESSONS: Lesson[] = [
       {
         id: 'ex_6_1_03',
         type: 'fill_blank',
-        question: 'Complète : Poproszę ___ wody. (« Je voudrais trois eaux. »)',
+        question: 'Complète : Poproszę ___ piwa. (« Je voudrais trois bières. »)',
         correctAnswer: 'trzy',
         options: ['zero', 'cztery', 'trzy'],
         explanation: 'trzy = trois.',

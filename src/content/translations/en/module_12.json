@@ -348,5 +348,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Jest pięć po drugiej. = It's five past two."
     }
+  },
+  "dialogues": {
+    "dialogue_module_12": {
+      "titleFr": "Lunch tomorrow",
+      "contextFr": "Kasia invites you for lunch at her place tomorrow. Your card: tomorrow morning you have your Polish lesson, you are only free from 2pm, and you love pierogi.",
+      "lines": {
+        "dlg_12_01": {
+          "textFr": "Hi, Julien! How are you?"
+        },
+        "dlg_12_02": {
+          "choices": {
+            "dlg_12_02_a": {
+              "textFr": "Good, thank you. And you?"
+            },
+            "dlg_12_02_b": {
+              "textFr": "Sorry. And you?",
+              "whyWrongFr": "Nothing to apologise for: Kasia is asking how you are."
+            },
+            "dlg_12_02_c": {
+              "textFr": "Don't mention it. And you?",
+              "whyWrongFr": "“Nie ma za co” answers a thank you."
+            }
+          }
+        },
+        "dlg_12_03": {
+          "textFr": "Not bad, thank you! Lunch tomorrow?"
+        },
+        "dlg_12_04": {
+          "choices": {
+            "dlg_12_04_a": {
+              "textFr": "Agreed! Tomorrow afternoon?"
+            },
+            "dlg_12_04_b": {
+              "textFr": "Agreed! Tomorrow morning?",
+              "whyWrongFr": "Your card: in the morning, you have your Polish lesson."
+            },
+            "dlg_12_04_c": {
+              "textFr": "Agreed! Yesterday afternoon?",
+              "whyWrongFr": "“Wczoraj” = yesterday: we are talking about tomorrow."
+            }
+          }
+        },
+        "dlg_12_05": {
+          "textFr": "In the afternoon? All right! Half past one?"
+        },
+        "dlg_12_06": {
+          "choices": {
+            "dlg_12_06_a": {
+              "textFr": "Sorry, I can't. Two o'clock?"
+            },
+            "dlg_12_06_b": {
+              "textFr": "Super! Agreed, half past one!",
+              "whyWrongFr": "“Wpół do drugiej” = 1:30pm (halfway to two). You're not free until 2pm."
+            },
+            "dlg_12_06_c": {
+              "textFr": "Sorry, I can't. One o'clock?",
+              "whyWrongFr": "“Pierwsza” = one o'clock: even earlier!"
+            }
+          }
+        },
+        "dlg_12_07": {
+          "textFr": "Two o'clock? All right! I have soup and pierogi."
+        },
+        "dlg_12_08": {
+          "choices": {
+            "dlg_12_08_a": {
+              "textFr": "Super! I love pierogi!"
+            },
+            "dlg_12_08_b": {
+              "textFr": "Super! I have pierogi!",
+              "whyWrongFr": "“Mam” = I have. Kasia has the pierogi. You love them: “Uwielbiam”."
+            },
+            "dlg_12_08_c": {
+              "textFr": "Sorry, I can't.",
+              "whyWrongFr": "You've just accepted lunch, and you love pierogi!"
+            }
+          }
+        },
+        "dlg_12_09": {
+          "textFr": "Super! Tomorrow at two. See you!"
+        },
+        "dlg_12_10": {
+          "choices": {
+            "dlg_12_10_a": {
+              "textFr": "See you tomorrow, Kasia!"
+            },
+            "dlg_12_10_b": {
+              "textFr": "See you yesterday, Kasia!",
+              "whyWrongFr": "“Wczoraj” = yesterday."
+            },
+            "dlg_12_10_c": {
+              "textFr": "Good evening, Kasia!",
+              "whyWrongFr": "You are leaving: “Do zobaczenia”. “Dobry wieczór” = good evening."
+            }
+          }
+        }
+      }
+    }
   }
 }

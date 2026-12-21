@@ -380,5 +380,121 @@
         "question": "Listen to the sentence, then put the words in order.",
         "explanation": "Wiem, gdzie jest toaleta. = I know where the toilets are."
       }
+    },
+  "dialogues": {
+    "dialogue_module_5": {
+      "titleFr": "A dinner at Kasia's",
+      "contextFr": "Kasia invites you over for dinner. You're starving, but very polite.",
+      "lines": {
+        "dlg_5_01": {
+          "textFr": "Hi, Julien! Please sit here. I have soup!"
+        },
+        "dlg_5_02": {
+          "choices": {
+            "dlg_5_02_a": {
+              "textFr": "Great! I love soup!"
+            },
+            "dlg_5_02_b": {
+              "textFr": "I don't want any, thank you.",
+              "whyWrongFr": "You're starving and Kasia cooked for you: refusing would be impolite."
+            },
+            "dlg_5_02_c": {
+              "textFr": "Never mind!",
+              "whyWrongFr": "“Nic nie szkodzi” answers an apology; Kasia didn't apologise."
+            }
+          }
+        },
+        "dlg_5_03": {
+          "textFr": "Enjoy your meal! How's the soup?"
+        },
+        "dlg_5_04": {
+          "choices": {
+            "dlg_5_04_a": {
+              "textFr": "I really like the soup!"
+            },
+            "dlg_5_04_b": {
+              "textFr": "I like the soup.",
+              "whyWrongFr": "“Podoba mi się” = I like (to look at, in general). For taste: “Smakuje mi”."
+            },
+            "dlg_5_04_c": {
+              "textFr": "I don't know. What is it?",
+              "whyWrongFr": "Not very polite: Kasia is proud of her soup!"
+            }
+          }
+        },
+        "dlg_5_05": {
+          "textFr": "Really? Great! This is my favourite soup. I have more soup."
+        },
+        "dlg_5_06": {
+          "choices": {
+            "dlg_5_06_a": {
+              "textFr": "Great! I want more soup!"
+            },
+            "dlg_5_06_b": {
+              "textFr": "Great! I have more soup!",
+              "whyWrongFr": "“Mam” = I have. Kasia has the soup, you want it: “Chcę”."
+            },
+            "dlg_5_06_c": {
+              "textFr": "Sorry, I don't want any.",
+              "whyWrongFr": "You just said you love this soup!"
+            }
+          }
+        },
+        "dlg_5_07": {
+          "textFr": "Here you go! What about beer? Do you like beer?"
+        },
+        "dlg_5_08": {
+          "choices": {
+            "dlg_5_08_a": {
+              "textFr": "I don't like beer. I like coffee."
+            },
+            "dlg_5_08_b": {
+              "textFr": "I don't like beer. I like coffee.",
+              "whyWrongFr": "After “Nie lubię”, “piwo” becomes “piwa”."
+            },
+            "dlg_5_08_c": {
+              "textFr": "I don't have beer. I like coffee.",
+              "whyWrongFr": "“Nie mam” = I don't have. Kasia asks what you like: “Lubię”."
+            }
+          }
+        },
+        "dlg_5_09": {
+          "textFr": "Pity! I love beer. I have coffee. Would you like some?"
+        },
+        "dlg_5_10": {
+          "choices": {
+            "dlg_5_10_a": {
+              "textFr": "Yes, I want coffee. With milk, please!"
+            },
+            "dlg_5_10_b": {
+              "textFr": "No, thank you. I love beer!",
+              "whyWrongFr": "You just said you don't like beer!"
+            },
+            "dlg_5_10_c": {
+              "textFr": "Yes, I want coffee. With milk, please!",
+              "whyWrongFr": "After “Chcę”, “kawa” becomes “kawę”."
+            }
+          }
+        },
+        "dlg_5_11": {
+          "textFr": "Here you go! Julien, you speak Polish very well!"
+        },
+        "dlg_5_12": {
+          "choices": {
+            "dlg_5_12_a": {
+              "textFr": "Thank you! I get by a bit in Polish."
+            },
+            "dlg_5_12_b": {
+              "textFr": "Thank you! I know a bit in Polish.",
+              "whyWrongFr": "“Wiem” = I know (a fact). For a language: “Umiem”."
+            },
+            "dlg_5_12_c": {
+              "textFr": "Don't mention it! I get by a bit in Polish.",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Facing a compliment, you thank them."
+            }
+          }
+        }
+      }
     }
   }
+}

@@ -44,7 +44,8 @@ interface ActiveBubble {
 export default function ModuleDialogueScreen() {
   const { t } = useTranslation();
   const lang = useContentLang();
-  const { id } = useLocalSearchParams<{ id: string }>();
+  const { id, test } = useLocalSearchParams<{ id: string; test?: string }>();
+  const isTestMode = __DEV__ && test === '1';
   const { completeLesson } = useGamification();
   const { playCard, stop } = useFlashcardAudio();
 
@@ -242,7 +243,7 @@ export default function ModuleDialogueScreen() {
           // Dialogue terminé !
           setIsCompleted(true);
           isBusyRef.current = false;
-          if (!completingRef.current && id) {
+          if (!isTestMode && !completingRef.current && id) {
             completingRef.current = true;
             const res = computeDialogueResult(errorsPerTurnRef.current, learnerLines.length);
             const timeSpentSeconds = Math.max(1, Math.round((Date.now() - startTimeRef.current) / 1000));
@@ -324,6 +325,11 @@ export default function ModuleDialogueScreen() {
 
   return (
     <SafeAreaView style={md.safe} edges={['top', 'bottom']}>
+      {isTestMode && (
+        <View style={md.testBanner}>
+          <Text style={md.testBannerTxt}>🧪 MODE TEST : rien n'est enregistré</Text>
+        </View>
+      )}
       {/* Header & Contexte */}
       <View style={md.header}>
         <TouchableOpacity style={md.closeBtn} onPress={() => router.back()}>
@@ -359,13 +365,16 @@ export default function ModuleDialogueScreen() {
       >
         {activeDisplayBubbles.map((b) => {
           const isKasia = b.speaker === 'kasia';
+          const partnerName = localizedDialogue.partnerNameFr || t('module_dialogue.kasia');
+          const partnerInitial = (localizedDialogue.partnerNameFr ? localizedDialogue.partnerNameFr[0] : 'K').toUpperCase();
+
           return (
             <View key={b.id} style={[md.bubbleRow, isKasia ? md.bubbleRowLeft : md.bubbleRowRight]}>
               <View style={[md.avatar, { backgroundColor: isKasia ? COLORS.primary + '20' : SUCCESS_COLOR + '20' }]}>
-                <Text style={md.avatarTxt}>{isKasia ? 'K' : 'J'}</Text>
+                <Text style={md.avatarTxt}>{isKasia ? partnerInitial : 'J'}</Text>
               </View>
               <View style={[md.bubble, isKasia ? md.bubbleLeft : md.bubbleRight]}>
-                <Text style={md.speakerName}>{isKasia ? t('module_dialogue.kasia') : t('module_dialogue.learner')}</Text>
+                <Text style={md.speakerName}>{isKasia ? partnerName : t('module_dialogue.learner')}</Text>
                 <Text style={md.bubbleTextPl}>{b.textPl}</Text>
                 {showTranslation && !!b.textFr && (
                   <Text style={md.bubbleTextFr}>{b.textFr}</Text>
@@ -418,7 +427,9 @@ export default function ModuleDialogueScreen() {
       {!isCompleted && currentLine?.speaker === 'learner' && (
         <View style={md.choicesDrawer}>
           <Text style={md.choicesTitle}>
-            {isKasiaSpeaking ? `🎧 ${t('module_dialogue.listening_kasia')}` : t('module_dialogue.choose_response')}
+            {isKasiaSpeaking
+              ? `🎧 ${t('module_dialogue.listening_partner', { name: localizedDialogue.partnerNameFr || t('module_dialogue.kasia') })}`
+              : t('module_dialogue.choose_response')}
           </Text>
           <ScrollView style={{ maxHeight: Dimensions.get('window').height * 0.45 }} nestedScrollEnabled showsVerticalScrollIndicator={false}>
             <View style={{ gap: 10 }}>
@@ -457,6 +468,10 @@ const md = StyleSheet.create({
     paddingHorizontal: SPACING.lg, paddingVertical: SPACING.md,
     backgroundColor: COLORS.white, borderBottomWidth: 1, borderBottomColor: '#E5E7EB',
   },
+  testBanner: {
+    backgroundColor: '#8B5CF6', paddingVertical: 6, paddingHorizontal: 12, alignItems: 'center',
+  },
+  testBannerTxt: { color: '#FFFFFF', fontSize: 12, fontWeight: '800' },
   closeBtn: { padding: 8 },
   closeTxt: { fontSize: 20, color: COLORS.textMuted, fontWeight: '700' },
   headerCenter: { flex: 1, alignItems: 'center', marginHorizontal: 8 },

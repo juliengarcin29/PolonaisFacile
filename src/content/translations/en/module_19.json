@@ -367,5 +367,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Niestety nie mogę, muszę pracować. = Unfortunately I can't, I have to work."
     }
+  },
+  "dialogues": {
+    "dialogue_module_19": {
+      "titleFr": "Saturday or Sunday?",
+      "contextFr": "Thursday evening. Kasia, a friend, suggests an outing. Your card: you work on Saturday, you are free on Sunday, you don't want to go hiking in the rain, and your favourite café is on the market square, next to the church, where you'd like to meet Kasia at 3pm.",
+      "lines": {
+        "dlg_19_01": {
+          "textFr": "Hi, Julien! Do you fancy going to the mountains on Saturday?"
+        },
+        "dlg_19_02": {
+          "choices": {
+            "dlg_19_02_a": {
+              "textFr": "Unfortunately I can't, I have to work. Could it be on Sunday?"
+            },
+            "dlg_19_02_b": {
+              "textFr": "Gladly! Saturday suits me.",
+              "whyWrongFr": "Your card: you work on Saturday."
+            },
+            "dlg_19_02_c": {
+              "textFr": "Unfortunately I can't, I have to work. Maybe another time.",
+              "whyWrongFr": "You're free on Sunday: suggest it instead!"
+            }
+          }
+        },
+        "dlg_19_03": {
+          "textFr": "On Sunday? Unfortunately on Sunday it rains. And on Saturday the sun is shining!"
+        },
+        "dlg_19_04": {
+          "choices": {
+            "dlg_19_04_a": {
+              "textFr": "Pity! Maybe another time."
+            },
+            "dlg_19_04_b": {
+              "textFr": "Super! On Sunday it rains!",
+              "whyWrongFr": "“Super” = great: you don't want to walk in the rain."
+            },
+            "dlg_19_04_c": {
+              "textFr": "Gladly! On Sunday I'm going to the mountains!",
+              "whyWrongFr": "Your card: you don't want to go hiking in the rain."
+            }
+          }
+        },
+        "dlg_19_05": {
+          "textFr": "Then I invite you for a coffee on Sunday. Do you fancy it?"
+        },
+        "dlg_19_06": {
+          "choices": {
+            "dlg_19_06_a": {
+              "textFr": "Gladly! Sunday suits me."
+            },
+            "dlg_19_06_b": {
+              "textFr": "Unfortunately I can't, I have to work.",
+              "whyWrongFr": "Your card: you're free on Sunday."
+            },
+            "dlg_19_06_c": {
+              "textFr": "Gladly! Saturday suits me.",
+              "whyWrongFr": "Kasia suggests Sunday. On Saturday, you work."
+            }
+          }
+        },
+        "dlg_19_07": {
+          "textFr": "Super! Where shall we meet and at what time?"
+        },
+        "dlg_19_08": {
+          "choices": {
+            "dlg_19_08_a": {
+              "textFr": "On the market square, next to the church. At three o'clock."
+            },
+            "dlg_19_08_b": {
+              "textFr": "Towards the market square, next to the church. At three o'clock.",
+              "whyWrongFr": "“Do rynku” = towards the square (direction). For a meeting point: “na rynku”."
+            },
+            "dlg_19_08_c": {
+              "textFr": "On the market square, opposite the hospital. At three o'clock.",
+              "whyWrongFr": "Your card: next to the church (“obok kościoła”), not opposite the hospital."
+            }
+          }
+        },
+        "dlg_19_09": {
+          "textFr": "All right! See you on Sunday on the market square!"
+        },
+        "dlg_19_10": {
+          "choices": {
+            "dlg_19_10_a": {
+              "textFr": "See you! On Sunday it rains, but at the café it's warm!"
+            },
+            "dlg_19_10_b": {
+              "textFr": "See you! On Sunday the sun is shining, at the café it's cold!",
+              "whyWrongFr": "Kasia said it rains on Sunday, not that the sun is shining."
+            },
+            "dlg_19_10_c": {
+              "textFr": "See you! On Sunday it snows, at the café it's hot!",
+              "whyWrongFr": "On Sunday it rains, it doesn't snow. And at the café it's mild (“ciepło”), not very hot."
+            }
+          }
+        }
+      }
+    }
   }
 }

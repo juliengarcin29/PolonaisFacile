@@ -471,5 +471,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "To kosztuje dwadzieścia jeden złotych. = It costs twenty-one zlotys."
     }
+  },
+  "dialogues": {
+    "dialogue_module_9": {
+      "titleFr": "No change!",
+      "contextFr": "Souvenir stall on Kraków market square. You want to buy a small wooden object for your mother. You only have a 100 zloty note. On the stall, you also see a small magnet for 15 zlotys. Kasia runs the stall.",
+      "lines": {
+        "dlg_9_01": {
+          "textFr": "Hello! Can I help you?"
+        },
+        "dlg_9_02": {
+          "choices": {
+            "dlg_9_02_a": {
+              "textFr": "Hello! How much does it cost?"
+            },
+            "dlg_9_02_b": {
+              "textFr": "Hello! How much do I pay?",
+              "whyWrongFr": "“Ile płacę?” = how much do I owe? (when paying). For a price: “Ile to kosztuje?”"
+            },
+            "dlg_9_02_c": {
+              "textFr": "Hello! Is it free?",
+              "whyWrongFr": "Hoping it's free? Ask for the price instead."
+            }
+          }
+        },
+        "dlg_9_03": {
+          "textFr": "Eighty-five zlotys."
+        },
+        "dlg_9_04": {
+          "choices": {
+            "dlg_9_04_a": {
+              "textFr": "All right, I'll take it. I have a hundred zlotys."
+            },
+            "dlg_9_04_b": {
+              "textFr": "All right, I'll take it. I have two hundred zlotys.",
+              "whyWrongFr": "Your card: you have a hundred zloty note, not two hundred."
+            },
+            "dlg_9_04_c": {
+              "textFr": "All right, I'll take it. I have fifty zlotys.",
+              "whyWrongFr": "Your card: a hundred zlotys, not fifty."
+            }
+          }
+        },
+        "dlg_9_05": {
+          "textFr": "A hundred zlotys? Sorry, I don't have change."
+        },
+        "dlg_9_06": {
+          "choices": {
+            "dlg_9_06_a": {
+              "textFr": "And that? How much does it cost?"
+            },
+            "dlg_9_06_b": {
+              "textFr": "I'm sorry, I don't have change!",
+              "whyWrongFr": "Kasia is the one without change, not you."
+            },
+            "dlg_9_06_c": {
+              "textFr": "Never mind. Goodbye!",
+              "whyWrongFr": "Giving up on your gift? Look for a solution instead (the magnet nearby!)."
+            }
+          }
+        },
+        "dlg_9_07": {
+          "textFr": "Fifteen zlotys."
+        },
+        "dlg_9_08": {
+          "choices": {
+            "dlg_9_08_a": {
+              "textFr": "Great! I'll take this and that. That makes a hundred zlotys!"
+            },
+            "dlg_9_08_b": {
+              "textFr": "Great! I'll take this and that. That makes eighty zlotys!",
+              "whyWrongFr": "85 + 15 = 100, not 80."
+            },
+            "dlg_9_08_c": {
+              "textFr": "Great! I'll take this and that. That makes a hundred and fifteen zlotys!",
+              "whyWrongFr": "85 + 15 = 100, not 115."
+            }
+          }
+        },
+        "dlg_9_09": {
+          "textFr": "Yes, a hundred zlotys! Super! Here you go."
+        },
+        "dlg_9_10": {
+          "choices": {
+            "dlg_9_10_a": {
+              "textFr": "Thank you very much! Goodbye!"
+            },
+            "dlg_9_10_b": {
+              "textFr": "Don't mention it! Goodbye!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you. Here, you're the one thanking."
+            },
+            "dlg_9_10_c": {
+              "textFr": "Sorry! Goodbye!",
+              "whyWrongFr": "Nothing to apologise for: say thank you."
+            }
+          }
+        }
+      }
+    }
   }
 }

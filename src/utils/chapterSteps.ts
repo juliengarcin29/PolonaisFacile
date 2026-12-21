@@ -36,14 +36,23 @@ export interface ChapterStepsResult {
   chapterStatus: ChapterStatus;
 }
 
+export interface ChapterStepsOptions {
+  dictationEnabled?: boolean;
+  dialogueEnabled?: boolean;
+}
+
 /**
  * Calcule la liste et les états des étapes d'un chapitre (leçons ordinaires + dictée + dialogue).
  */
 export function getChapterSteps(
   moduleId: string,
   completedIds: string[] = [],
-  lang: string = 'fr'
+  lang: string = 'fr',
+  options?: ChapterStepsOptions
 ): ChapterStepsResult {
+  const dictationEnabled = options?.dictationEnabled ?? MODULE_DICTATION_ENABLED;
+  const dialogueEnabled = options?.dialogueEnabled ?? MODULE_DIALOGUE_ENABLED;
+
   const completedSet = new Set(completedIds);
   const rawLessons = getLessonsByModule(moduleId);
   const steps: ChapterStep[] = [];
@@ -74,7 +83,8 @@ export function getChapterSteps(
   // 2. Dictée finale (si active et présente)
   let dictationDone = true;
   let hasDictation = false;
-  if (MODULE_DICTATION_ENABLED && moduleId !== 'module_1') {
+
+  if (dictationEnabled && moduleId !== 'module_1') {
     const dictationSize = getModuleDictationSize(moduleId);
     if (dictationSize > 0) {
       hasDictation = true;
@@ -104,7 +114,7 @@ export function getChapterSteps(
   // 3. Dialogue final (si actif et présent)
   let dialogueDone = true;
   let hasDialogue = false;
-  if (MODULE_DIALOGUE_ENABLED && moduleId !== 'module_1') {
+  if (dialogueEnabled && moduleId !== 'module_1') {
     const dialogueData = getModuleDialogue(moduleId, lang);
     if (dialogueData) {
       hasDialogue = true;
@@ -158,10 +168,14 @@ export function getChapterSteps(
 /**
  * Renvoie la prochaine étape disponible (non terminée) dans l'ordre des modules 1 à 20.
  */
-export function getNextStep(completedIds: string[] = [], lang: string = 'fr'): ChapterStep | null {
+export function getNextStep(
+  completedIds: string[] = [],
+  lang: string = 'fr',
+  options?: ChapterStepsOptions
+): ChapterStep | null {
   for (let i = 1; i <= 20; i++) {
     const modId = `module_${i}`;
-    const result = getChapterSteps(modId, completedIds, lang);
+    const result = getChapterSteps(modId, completedIds, lang, options);
     const availableStep = result.steps.find(s => s.state === 'available');
     if (availableStep) {
       return availableStep;

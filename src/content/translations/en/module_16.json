@@ -361,5 +361,104 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Idę do kina. = I'm going to the cinema."
     }
+  },
+  "dialogues": {
+    "dialogue_module_16": {
+      "titleFr": "Getting to know each other",
+      "contextFr": "Party at friends' house in Kraków. You meet Ewa, a friend of Kasia's. Your card: you work in an office in Paris, you go to the cinema almost every weekend, and you get up at 6am every day because your office is far.",
+      "partnerNameFr": "Ewa",
+      "lines": {
+        "dlg_16_01": {
+          "textFr": "Hi! I'm Ewa. I know Kasia. And you? What do you do for a living?"
+        },
+        "dlg_16_02": {
+          "choices": {
+            "dlg_16_02_a": {
+              "textFr": "Hi, Ewa! I'm Julien. I work in an office."
+            },
+            "dlg_16_02_b": {
+              "textFr": "Hi, Ewa! I'm Julien. I'm a student.",
+              "whyWrongFr": "Your card: you work in an office."
+            },
+            "dlg_16_02_c": {
+              "textFr": "Hi, Ewa! I'm Julien. I'm going to work.",
+              "whyWrongFr": "“Idę do pracy” = I'm going to work. You're at a party!"
+            }
+          }
+        },
+        "dlg_16_03": {
+          "textFr": "In an office? Super! And what do you do in the evening?"
+        },
+        "dlg_16_04": {
+          "choices": {
+            "dlg_16_04_a": {
+              "textFr": "I often go to the cinema. I like films."
+            },
+            "dlg_16_04_b": {
+              "textFr": "I often go to the cinema. I like film.",
+              "whyWrongFr": "A taste in general: plural “filmy”."
+            },
+            "dlg_16_04_c": {
+              "textFr": "I never go to the cinema. I like films.",
+              "whyWrongFr": "Your card: you go often. “Nigdy” = never."
+            }
+          }
+        },
+        "dlg_16_05": {
+          "textFr": "Cinema? Really? I rarely go to the cinema."
+        },
+        "dlg_16_06": {
+          "choices": {
+            "dlg_16_06_a": {
+              "textFr": "And I go often! I go to the cinema at the weekend."
+            },
+            "dlg_16_06_b": {
+              "textFr": "And I go rarely! I go to the cinema at the weekend.",
+              "whyWrongFr": "You just said “często” (often): you're contradicting yourself."
+            },
+            "dlg_16_06_c": {
+              "textFr": "And I go often! I go to the cinema every day.",
+              "whyWrongFr": "Your card: only at the weekend. “Codziennie” = every day."
+            }
+          }
+        },
+        "dlg_16_07": {
+          "textFr": "At the weekend? At the weekend I always sleep!"
+        },
+        "dlg_16_08": {
+          "choices": {
+            "dlg_16_08_a": {
+              "textFr": "Really? I always get up at six o'clock!"
+            },
+            "dlg_16_08_b": {
+              "textFr": "Really? I never get up at six o'clock!",
+              "whyWrongFr": "Your card: you get up at 6am every day. “Nigdy” = never."
+            },
+            "dlg_16_08_c": {
+              "textFr": "Really? I always sleep at six o'clock!",
+              "whyWrongFr": "“Spać” = to sleep. You get up: “wstawać”."
+            }
+          }
+        },
+        "dlg_16_09": {
+          "textFr": "At six o'clock?! I never get up at six o'clock!"
+        },
+        "dlg_16_10": {
+          "choices": {
+            "dlg_16_10_a": {
+              "textFr": "I have to! Work is far away."
+            },
+            "dlg_16_10_b": {
+              "textFr": "I can't! Work is far away.",
+              "whyWrongFr": "“Nie mogę” = I can't. Here it's an obligation: “Muszę”."
+            },
+            "dlg_16_10_c": {
+              "textFr": "I want to! Work is far away.",
+              "whyWrongFr": "“Chcę” = I want to. You have no choice: the office is far."
+            }
+          }
+        }
+      }
+    }
   }
 }

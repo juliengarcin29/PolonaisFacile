@@ -32,12 +32,25 @@ describe('Validation des Dialogues de Module', () => {
     });
   });
 
-  it('dialogue_module_2 contient 5 répliques de Kasia et 5 tours de l\'élève', () => {
-    const kasiaLines = DIALOGUE_MODULE_2.lines.filter(l => l.speaker === 'kasia');
-    const learnerLines = DIALOGUE_MODULE_2.lines.filter(l => l.speaker === 'learner');
+  it('structure générale de tous les dialogues : 10 à 12 lignes, alternance stricte Kasia / élève, autant de répliques Kasia que de tours élève', () => {
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      expect(dlg.lines.length).toBeGreaterThanOrEqual(10);
+      expect(dlg.lines.length).toBeLessThanOrEqual(12);
 
-    expect(kasiaLines.length).toBe(5);
-    expect(learnerLines.length).toBe(5);
+      const kasiaLines = dlg.lines.filter(l => l.speaker === 'kasia');
+      const learnerLines = dlg.lines.filter(l => l.speaker === 'learner');
+
+      expect(kasiaLines.length).toBe(learnerLines.length);
+
+      // Alternance stricte : lignes impaires (index pairs) = kasia, lignes paires (index impairs) = learner
+      dlg.lines.forEach((line, idx) => {
+        if (idx % 2 === 0) {
+          expect(line.speaker).toBe('kasia');
+        } else {
+          expect(line.speaker).toBe('learner');
+        }
+      });
+    });
   });
 
   it('cohérence des prénoms : "Julien" partout, AUCUNE occurrence de "Marc"', () => {
@@ -45,11 +58,11 @@ describe('Validation des Dialogues de Module', () => {
       const frDlg = getModuleDialogueText(dlg, 'fr');
       const enDlg = getModuleDialogueText(dlg, 'en');
 
-      // Vérifier absence de "Marc" dans toutes les données FR et EN
+      // Vérifier absence du prénom "Marc" (mot entier) dans toutes les données FR et EN
       const strFr = JSON.stringify(frDlg);
       const strEn = JSON.stringify(enDlg);
-      expect(strFr.includes('Marc')).toBe(false);
-      expect(strEn.includes('Marc')).toBe(false);
+      expect(/\bMarc\b/.test(strFr)).toBe(false);
+      expect(/\bMarc\b/.test(strEn)).toBe(false);
 
       // Si textPl contient "Julien", la version FR et EN doivent le contenir
       dlg.lines.forEach(line => {
@@ -75,37 +88,39 @@ describe('Validation des Dialogues de Module', () => {
     });
   });
 
-  it('couverture multilingue anglaise (en.json) complète pour dialogue_module_2', () => {
-    const bundleEn = getModuleBundle('en', 'module_2');
-    expect(bundleEn).toBeDefined();
-    expect(bundleEn?.dialogues).toBeDefined();
+  it('couverture multilingue anglaise (en.json) complète pour TOUS les dialogues de module', () => {
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      const bundleEn = getModuleBundle('en', dlg.moduleId);
+      expect(bundleEn).toBeDefined();
+      expect(bundleEn?.dialogues).toBeDefined();
 
-    const trans = bundleEn?.dialogues?.[DIALOGUE_MODULE_2.id];
-    expect(trans).toBeDefined();
-    expect(trans?.titleFr).toBeDefined();
-    expect(trans?.contextFr).toBeDefined();
+      const trans = bundleEn?.dialogues?.[dlg.id];
+      expect(trans).toBeDefined();
+      expect(trans?.titleFr).toBeDefined();
+      expect(trans?.contextFr).toBeDefined();
 
-    DIALOGUE_MODULE_2.lines.forEach(line => {
-      const lineTrans = trans?.lines?.[line.id];
-      expect(lineTrans).toBeDefined();
+      dlg.lines.forEach(line => {
+        const lineTrans = trans?.lines?.[line.id];
+        expect(lineTrans).toBeDefined();
 
-      if (line.speaker === 'kasia') {
-        expect(lineTrans?.textFr).toBeDefined();
-        expect(lineTrans?.textFr?.trim()).not.toBe('');
-      } else if (line.speaker === 'learner' && line.choices) {
-        expect(lineTrans?.choices).toBeDefined();
-        line.choices.forEach(choice => {
-          const choiceTrans = lineTrans?.choices?.[choice.id];
-          expect(choiceTrans).toBeDefined();
-          expect(choiceTrans?.textFr).toBeDefined();
-          expect(choiceTrans?.textFr?.trim()).not.toBe('');
+        if (line.speaker === 'kasia') {
+          expect(lineTrans?.textFr).toBeDefined();
+          expect(lineTrans?.textFr?.trim()).not.toBe('');
+        } else if (line.speaker === 'learner' && line.choices) {
+          expect(lineTrans?.choices).toBeDefined();
+          line.choices.forEach(choice => {
+            const choiceTrans = lineTrans?.choices?.[choice.id];
+            expect(choiceTrans).toBeDefined();
+            expect(choiceTrans?.textFr).toBeDefined();
+            expect(choiceTrans?.textFr?.trim()).not.toBe('');
 
-          if (!choice.isCorrect) {
-            expect(choiceTrans?.whyWrongFr).toBeDefined();
-            expect(choiceTrans?.whyWrongFr?.trim()).not.toBe('');
-          }
-        });
-      }
+            if (!choice.isCorrect) {
+              expect(choiceTrans?.whyWrongFr).toBeDefined();
+              expect(choiceTrans?.whyWrongFr?.trim()).not.toBe('');
+            }
+          });
+        }
+      });
     });
   });
 
@@ -121,6 +136,44 @@ describe('Validation des Dialogues de Module', () => {
 
     expect(frDlg!.titleFr).toBe('Première rencontre');
     expect(enDlg!.titleFr).toBe('First meeting');
+  });
+
+  it('partnerNameFr : valeur par défaut undefined sur DIALOGUE_MODULE_2 (défaut Kasia)', () => {
+    expect(DIALOGUE_MODULE_2.partnerNameFr).toBeUndefined();
+  });
+
+  it('getModuleDialogueText : conserve partnerNameFr lors de la localisation en fr et en', () => {
+    const dummyDialogue = {
+      id: 'dialogue_module_7',
+      moduleId: 'module_7',
+      titleFr: 'Tante Halina',
+      contextFr: 'Contexte',
+      partnerNameFr: 'Halina',
+      lines: [],
+    };
+
+    const frRes = getModuleDialogueText(dummyDialogue, 'fr');
+    const enRes = getModuleDialogueText(dummyDialogue, 'en');
+
+    expect(frRes.partnerNameFr).toBe('Halina');
+    expect(enRes.partnerNameFr).toBe('Halina');
+  });
+
+  it('aucun textPl ne contient de lettre accentuée française (é, è, ê, à, ç, etc.)', () => {
+    const frenchAccents = /[éèêàçùûôîïëâü]/i;
+
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      dlg.lines.forEach(line => {
+        if (line.textPl) {
+          expect(frenchAccents.test(line.textPl)).toBe(false);
+        }
+        if (line.choices) {
+          line.choices.forEach(choice => {
+            expect(frenchAccents.test(choice.textPl)).toBe(false);
+          });
+        }
+      });
+    });
   });
 
   it('toutes les clés t("module_dialogue.xxx") utilisées dans app/module-dialogue/[id].tsx existent dans fr.json et en.json', () => {
@@ -147,6 +200,25 @@ describe('Validation des Dialogues de Module', () => {
     usedKeys.forEach(key => {
       expect(frModuleDiag[key]).toBeDefined();
       expect(enModuleDiag[key]).toBeDefined();
+    });
+  });
+
+  it('toutes les leçons (FR et EN) ne contiennent plus "Marc" comme prénom de personnage', () => {
+    const { ALL_LOCAL_LESSONS } = require('../content/lessons');
+    const { getLessonText } = require('../utils/contentText');
+
+    ALL_LOCAL_LESSONS.forEach((lesson: any) => {
+      const frLesson = getLessonText(lesson, 'fr');
+      const enLesson = getLessonText(lesson, 'en');
+
+      const frStr = JSON.stringify(frLesson);
+      const enStr = JSON.stringify(enLesson);
+
+      const cleanString = (s: string) =>
+        s.replace(/marchewka|marchewk[ęa|ą]|marzec|marcu|marché|ne marche pas/gi, '');
+
+      expect(cleanString(frStr).includes('Marc')).toBe(false);
+      expect(cleanString(enStr).includes('Marc')).toBe(false);
     });
   });
 });

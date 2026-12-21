@@ -375,5 +375,122 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Mam brata i siostrę. = I have a brother and a sister."
     }
+  },
+  "dialogues": {
+    "dialogue_module_7": {
+      "titleFr": "Aunt Halina",
+      "contextFr": "You meet Halina, Kasia's very nosy aunt. Your card: you're from France, you have a brother and a sister, you're not married, and you'd rather avoid match-making…",
+      "partnerNameFr": "Halina",
+      "lines": {
+        "dlg_7_01": {
+          "textFr": "Hello! I'm Aunt Halina. Nice to meet you!"
+        },
+        "dlg_7_02": {
+          "choices": {
+            "dlg_7_02_a": {
+              "textFr": "Hello, Mrs Halina. Nice to meet you!"
+            },
+            "dlg_7_02_b": {
+              "textFr": "Hi, Halina! Nice to meet you!",
+              "whyWrongFr": "With Kasia's aunt, say “pani Halino”, not “Cześć”."
+            },
+            "dlg_7_02_c": {
+              "textFr": "Goodbye, Mrs Halina!",
+              "whyWrongFr": "“Do widzenia” means goodbye; you've just arrived."
+            }
+          }
+        },
+        "dlg_7_03": {
+          "textFr": "Are you from France? Super! Do you have a family?"
+        },
+        "dlg_7_04": {
+          "choices": {
+            "dlg_7_04_a": {
+              "textFr": "Yes, I have a family. I have a brother and a sister."
+            },
+            "dlg_7_04_b": {
+              "textFr": "Yes, I have a family. I have two children.",
+              "whyWrongFr": "Your card: you don't have children."
+            },
+            "dlg_7_04_c": {
+              "textFr": "No, I don't have any siblings.",
+              "whyWrongFr": "Your card: you have a brother and a sister."
+            }
+          }
+        },
+        "dlg_7_05": {
+          "textFr": "A brother and a sister! Super! And you? Are you married?"
+        },
+        "dlg_7_06": {
+          "choices": {
+            "dlg_7_06_a": {
+              "textFr": "No, I'm not married."
+            },
+            "dlg_7_06_b": {
+              "textFr": "No, I'm not married.",
+              "whyWrongFr": "“Mężatką” is used for a woman. For a man: “żonaty”."
+            },
+            "dlg_7_06_c": {
+              "textFr": "Yes, I am married.",
+              "whyWrongFr": "Your card: you're not married."
+            }
+          }
+        },
+        "dlg_7_07": {
+          "textFr": "Pity! I have a daughter. She lives in Kraków. She's great!"
+        },
+        "dlg_7_08": {
+          "choices": {
+            "dlg_7_08_a": {
+              "textFr": "Sorry, I don't understand. Speak slower, please!"
+            },
+            "dlg_7_08_b": {
+              "textFr": "Great! Yes, I want to!",
+              "whyWrongFr": "“Tak, chcę!” is the answer to a proposal… Your card: you want to avoid that!"
+            },
+            "dlg_7_08_c": {
+              "textFr": "Really? Where does she live?",
+              "whyWrongFr": "Showing interest is exactly what Halina is hoping for!"
+            }
+          }
+        },
+        "dlg_7_09": {
+          "textFr": "Slower? All right! My… daughter… lives… in… Kraków!"
+        },
+        "dlg_7_10": {
+          "choices": {
+            "dlg_7_10_a": {
+              "textFr": "I understand! Sorry, Mrs Halina. Where are the toilets?"
+            },
+            "dlg_7_10_b": {
+              "textFr": "I don't understand! Repeat, please!",
+              "whyWrongFr": "She will repeat even slower, and introduce her daughter!"
+            },
+            "dlg_7_10_c": {
+              "textFr": "Good night, Mrs Halina! Where are the toilets?",
+              "whyWrongFr": "“Dobranoc” = good night: the party is in full swing!"
+            }
+          }
+        },
+        "dlg_7_11": {
+          "textFr": "The toilets are here."
+        },
+        "dlg_7_12": {
+          "choices": {
+            "dlg_7_12_a": {
+              "textFr": "Thank you! See you… maybe!"
+            },
+            "dlg_7_12_b": {
+              "textFr": "Great! Where is your daughter?",
+              "whyWrongFr": "You wanted to escape!"
+            },
+            "dlg_7_12_c": {
+              "textFr": "Good night, Mrs Halina!",
+              "whyWrongFr": "“Dobranoc” = good night. It's not time yet!"
+            }
+          }
+        }
+      }
+    }
   }
 }

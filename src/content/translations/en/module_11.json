@@ -669,5 +669,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Szukam czarnych spodni. = I'm looking for black trousers."
     }
+  },
+  "dialogues": {
+    "dialogue_module_11": {
+      "titleFr": "A pair of black trousers",
+      "contextFr": "Clothes shop in Kraków. Your card: you're looking for black trousers, the first pair is too big, and you'll take them if they fit well. Kasia is the shop assistant.",
+      "lines": {
+        "dlg_11_01": {
+          "textFr": "Hello! Can I help you?"
+        },
+        "dlg_11_02": {
+          "choices": {
+            "dlg_11_02_a": {
+              "textFr": "Hello! I'm looking for black trousers."
+            },
+            "dlg_11_02_b": {
+              "textFr": "Hello! I'm looking for black trousers.",
+              "whyWrongFr": "After “Szukam”, “czarne spodnie” becomes “czarnych spodni”."
+            },
+            "dlg_11_02_c": {
+              "textFr": "Hello! I'll take it.",
+              "whyWrongFr": "You haven't seen anything yet: “Biorę to” = I'll take it."
+            }
+          }
+        },
+        "dlg_11_03": {
+          "textFr": "I have black trousers. They are nice and very comfortable!"
+        },
+        "dlg_11_04": {
+          "choices": {
+            "dlg_11_04_a": {
+              "textFr": "Can I try them on?"
+            },
+            "dlg_11_04_b": {
+              "textFr": "I'll take them, thank you!",
+              "whyWrongFr": "You haven't tried them on yet: ask “Czy mogę przymierzyć?” first."
+            },
+            "dlg_11_04_c": {
+              "textFr": "Are they in another colour?",
+              "whyWrongFr": "You're looking for black: the colour is right."
+            }
+          }
+        },
+        "dlg_11_05": {
+          "textFr": "Of course! The fitting room is here."
+        },
+        "dlg_11_06": {
+          "choices": {
+            "dlg_11_06_a": {
+              "textFr": "The trousers are too big. Is there another size?"
+            },
+            "dlg_11_06_b": {
+              "textFr": "The trousers are too small. Is there another size?",
+              "whyWrongFr": "Your card: they are too big, not too small."
+            },
+            "dlg_11_06_c": {
+              "textFr": "The trousers are too big. I'll take them!",
+              "whyWrongFr": "Too big, and you're taking them anyway?"
+            }
+          }
+        },
+        "dlg_11_07": {
+          "textFr": "I have another size. Here you go!"
+        },
+        "dlg_11_08": {
+          "choices": {
+            "dlg_11_08_a": {
+              "textFr": "They fit well! How much are they?"
+            },
+            "dlg_11_08_b": {
+              "textFr": "They are too small! How much are they?",
+              "whyWrongFr": "Your card: this size fits you well."
+            },
+            "dlg_11_08_c": {
+              "textFr": "They are ugly! How much are they?",
+              "whyWrongFr": "They fit well and you like them: not “brzydkie” (ugly)."
+            }
+          }
+        },
+        "dlg_11_09": {
+          "textFr": "One hundred and twenty zlotys. The trousers are in the sale: eighty zlotys!"
+        },
+        "dlg_11_10": {
+          "choices": {
+            "dlg_11_10_a": {
+              "textFr": "Super! I'll take them."
+            },
+            "dlg_11_10_b": {
+              "textFr": "That's very expensive! I'll take them.",
+              "whyWrongFr": "With the sale, the price went down: “drogie” contradicts “Biorę to”."
+            },
+            "dlg_11_10_c": {
+              "textFr": "No, thank you. I'm looking for black trousers.",
+              "whyWrongFr": "You just found them!"
+            }
+          }
+        }
+      }
+    }
   }
 }

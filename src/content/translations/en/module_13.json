@@ -369,5 +369,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Do zobaczenia w lipcu! = See you in July!"
     }
+  },
+  "dialogues": {
+    "dialogue_module_13": {
+      "titleFr": "A table for Friday",
+      "contextFr": "You pass by a restaurant in Kraków and want to have dinner with a friend there on Friday evening, around 7pm. If that's not possible, Saturday at 7pm suits you too. Kasia works at the restaurant reception.",
+      "lines": {
+        "dlg_13_01": {
+          "textFr": "Hello!"
+        },
+        "dlg_13_02": {
+          "choices": {
+            "dlg_13_02_a": {
+              "textFr": "Hello! Is there a table on Friday evening?"
+            },
+            "dlg_13_02_b": {
+              "textFr": "Hello! Is there a table on Friday morning?",
+              "whyWrongFr": "You want to have dinner: in the evening (“wieczorem”), not the morning."
+            },
+            "dlg_13_02_c": {
+              "textFr": "Hello! Was there a table yesterday evening?",
+              "whyWrongFr": "“Wczoraj” = yesterday: you want to book for Friday."
+            }
+          }
+        },
+        "dlg_13_03": {
+          "textFr": "Sorry, there isn't one on Friday. There's a table on Saturday evening."
+        },
+        "dlg_13_04": {
+          "choices": {
+            "dlg_13_04_a": {
+              "textFr": "Agreed! Saturday, seven o'clock."
+            },
+            "dlg_13_04_b": {
+              "textFr": "Agreed! Saturday, eight o'clock.",
+              "whyWrongFr": "Your card: you dine at 7pm, which is “siódma”."
+            },
+            "dlg_13_04_c": {
+              "textFr": "Agreed! Sunday, seven o'clock.",
+              "whyWrongFr": "Kasia is offering Saturday, not Sunday."
+            }
+          }
+        },
+        "dlg_13_05": {
+          "textFr": "Saturday, seven o'clock. Are there two of you?"
+        },
+        "dlg_13_06": {
+          "choices": {
+            "dlg_13_06_a": {
+              "textFr": "Yes, there are two of us."
+            },
+            "dlg_13_06_b": {
+              "textFr": "Yes, I am two.",
+              "whyWrongFr": "“Jestem” = I am (you alone). For “we are”: “jesteśmy”."
+            },
+            "dlg_13_06_c": {
+              "textFr": "Yes, you are two.",
+              "whyWrongFr": "“Jesteś” = you are. For “we are”: “jesteśmy”."
+            }
+          }
+        },
+        "dlg_13_07": {
+          "textFr": "All right. What's your name?"
+        },
+        "dlg_13_08": {
+          "choices": {
+            "dlg_13_08_a": {
+              "textFr": "My name is Julien."
+            },
+            "dlg_13_08_b": {
+              "textFr": "I'm French.",
+              "whyWrongFr": "Kasia is asking for your name, not your nationality."
+            },
+            "dlg_13_08_c": {
+              "textFr": "I live in Paris.",
+              "whyWrongFr": "Kasia is asking for your name, not where you live."
+            }
+          }
+        },
+        "dlg_13_09": {
+          "textFr": "Super! Saturday, seven o'clock, Julien. See you on Saturday!"
+        },
+        "dlg_13_10": {
+          "choices": {
+            "dlg_13_10_a": {
+              "textFr": "See you on Saturday! Thank you!"
+            },
+            "dlg_13_10_b": {
+              "textFr": "See you on Friday! Thank you!",
+              "whyWrongFr": "On Friday, there were no tables left."
+            },
+            "dlg_13_10_c": {
+              "textFr": "See you in March! Thank you!",
+              "whyWrongFr": "“Marzec” = March (a month): you're coming on Saturday."
+            }
+          }
+        }
+      }
+    }
   }
 }

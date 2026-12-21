@@ -746,5 +746,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Zmywam w kuchni. = I'm washing up in the kitchen."
     }
+  },
+  "dialogues": {
+    "dialogue_module_15": {
+      "titleFr": "At the hotel reception",
+      "contextFr": "You arrive at a hotel in Kraków, tired after a long journey. It is 10pm. Your card: you booked a double room for two nights under the name Julien Dupont, your suitcase is heavy and your room is on the second floor. Kasia is at reception.",
+      "lines": {
+        "dlg_15_01": {
+          "textFr": "Hello! Can I help you?"
+        },
+        "dlg_15_02": {
+          "choices": {
+            "dlg_15_02_a": {
+              "textFr": "Hello! I have a booking."
+            },
+            "dlg_15_02_b": {
+              "textFr": "Hello! Is there a free room?",
+              "whyWrongFr": "You have already booked: “Mam rezerwację”."
+            },
+            "dlg_15_02_c": {
+              "textFr": "Hello! The key, please.",
+              "whyWrongFr": "You haven't given your name yet: the key comes after."
+            }
+          }
+        },
+        "dlg_15_03": {
+          "textFr": "All right. What is your name?"
+        },
+        "dlg_15_04": {
+          "choices": {
+            "dlg_15_04_a": {
+              "textFr": "My name is Julien Dupont."
+            },
+            "dlg_15_04_b": {
+              "textFr": "My name is Dupont.",
+              "whyWrongFr": "“Mam na imię” = my first name. Dupont is your surname: “Nazywam się”."
+            },
+            "dlg_15_04_c": {
+              "textFr": "I'm from France.",
+              "whyWrongFr": "Kasia is asking for your name, not your country."
+            }
+          }
+        },
+        "dlg_15_05": {
+          "textFr": "Julien Dupont… There is a booking for two nights. Double room, correct?"
+        },
+        "dlg_15_06": {
+          "choices": {
+            "dlg_15_06_a": {
+              "textFr": "Yes, a double room for two nights."
+            },
+            "dlg_15_06_b": {
+              "textFr": "Yes, a double room for three nights.",
+              "whyWrongFr": "Your card: two nights, not three."
+            },
+            "dlg_15_06_c": {
+              "textFr": "Yes, a double room for two nights.",
+              "whyWrongFr": "“Noc” is feminine: “dwie noce”."
+            }
+          }
+        },
+        "dlg_15_07": {
+          "textFr": "Great! Room number eight, second floor. Here is the key."
+        },
+        "dlg_15_08": {
+          "choices": {
+            "dlg_15_08_a": {
+              "textFr": "Thank you! Is there a lift here?"
+            },
+            "dlg_15_08_b": {
+              "textFr": "Thank you! Where is the kitchen?",
+              "whyWrongFr": "Your card: heavy suitcase, second floor. Ask for the lift instead."
+            },
+            "dlg_15_08_c": {
+              "textFr": "Thank you! Where is the balcony?",
+              "whyWrongFr": "Your card: heavy suitcase, second floor. Ask for the lift instead."
+            }
+          }
+        },
+        "dlg_15_09": {
+          "textFr": "Yes, the lift is over there. Good night!"
+        },
+        "dlg_15_10": {
+          "choices": {
+            "dlg_15_10_a": {
+              "textFr": "Thank you very much! Good night!"
+            },
+            "dlg_15_10_b": {
+              "textFr": "Hello!",
+              "whyWrongFr": "“Dzień dobry” = hello / good day: it is 10pm."
+            },
+            "dlg_15_10_c": {
+              "textFr": "Thank you very much! Goodbye!",
+              "whyWrongFr": "You're not leaving: you're staying two nights. In the evening: “Dobranoc”."
+            }
+          }
+        }
+      }
+    }
   }
 }

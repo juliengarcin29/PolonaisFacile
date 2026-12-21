@@ -542,5 +542,121 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Poproszę dziesięć jajek. = I'd like ten eggs."
     }
+  },
+  "dialogues": {
+    "dialogue_module_8": {
+      "titleFr": "A little bit spicy!",
+      "contextFr": "Kraków market. Kasia runs a stall selling regional produce and gives you a taste of her homemade sausage… which is extremely spicy. Your list: two bread rolls, cheese, ham, then six eggs and a kilo of apples for a szarlotka (Polish apple pie).",
+      "lines": {
+        "dlg_8_01": {
+          "textFr": "Hello! The sausage is fresh! Here you go, enjoy your meal!"
+        },
+        "dlg_8_02": {
+          "choices": {
+            "dlg_8_02_a": {
+              "textFr": "Thank you! This is very spicy!"
+            },
+            "dlg_8_02_b": {
+              "textFr": "Thank you! This is very sweet!",
+              "whyWrongFr": "It burns your tongue: it's not sweet (“słodkie”)."
+            },
+            "dlg_8_02_c": {
+              "textFr": "Thank you! This is very salty!",
+              "whyWrongFr": "What burns you is the chilli, not the salt."
+            }
+          }
+        },
+        "dlg_8_03": {
+          "textFr": "Spicy? Oh no! It's a little bit spicy. Very delicious!"
+        },
+        "dlg_8_04": {
+          "choices": {
+            "dlg_8_04_a": {
+              "textFr": "A bottle of water, please!"
+            },
+            "dlg_8_04_b": {
+              "textFr": "A bottle of water, please!",
+              "whyWrongFr": "After “Poproszę”, “butelka” becomes “butelkę”."
+            },
+            "dlg_8_04_c": {
+              "textFr": "Another sausage, please!",
+              "whyWrongFr": "You just said it was too spicy!"
+            }
+          }
+        },
+        "dlg_8_05": {
+          "textFr": "Here you go! Water. I have bread rolls, cheese, ham…"
+        },
+        "dlg_8_06": {
+          "choices": {
+            "dlg_8_06_a": {
+              "textFr": "Two bread rolls, cheese and ham, please."
+            },
+            "dlg_8_06_b": {
+              "textFr": "Two bread rolls, cheese and ham, please.",
+              "whyWrongFr": "“Bułka” is feminine: “dwie bułki”."
+            },
+            "dlg_8_06_c": {
+              "textFr": "Two bread rolls, cheese and ham, please.",
+              "whyWrongFr": "After “Poproszę”, “szynka” becomes “szynkę”."
+            }
+          }
+        },
+        "dlg_8_07": {
+          "textFr": "Here you go! Anything else?"
+        },
+        "dlg_8_08": {
+          "choices": {
+            "dlg_8_08_a": {
+              "textFr": "Yes! Six eggs and a kilo of apples, please."
+            },
+            "dlg_8_08_b": {
+              "textFr": "Yes! Six eggs and a kilo of apples, please.",
+              "whyWrongFr": "After “sześć” (5 and above), “jajko” becomes “jajek”."
+            },
+            "dlg_8_08_c": {
+              "textFr": "Yes! Six eggs and a kilo of apples, please.",
+              "whyWrongFr": "After “kilo”, “jabłko” becomes “jabłek”."
+            }
+          }
+        },
+        "dlg_8_09": {
+          "textFr": "Six eggs and a kilo of apples? Is that for a cake?"
+        },
+        "dlg_8_10": {
+          "choices": {
+            "dlg_8_10_a": {
+              "textFr": "Yes, for a szarlotka (a Polish apple pie)!"
+            },
+            "dlg_8_10_b": {
+              "textFr": "Yes, for scrambled eggs!",
+              "whyWrongFr": "With apples and six eggs, you make a cake, not scrambled eggs!"
+            },
+            "dlg_8_10_c": {
+              "textFr": "Yes, for a soup!",
+              "whyWrongFr": "Apple and egg soup? A cake, more likely!"
+            }
+          }
+        },
+        "dlg_8_11": {
+          "textFr": "Super! Do you want some more sausage? It's a bit spicy!"
+        },
+        "dlg_8_12": {
+          "choices": {
+            "dlg_8_12_a": {
+              "textFr": "No, thank you! Another bottle of water, please!"
+            },
+            "dlg_8_12_b": {
+              "textFr": "Yes, please! I love spicy food!",
+              "whyWrongFr": "You just shouted that it was too spicy!"
+            },
+            "dlg_8_12_c": {
+              "textFr": "No, thank you! Another bottle of water, please!",
+              "whyWrongFr": "“Butelka” is feminine: “jedną butelkę”."
+            }
+          }
+        }
+      }
+    }
   }
 }

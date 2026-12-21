@@ -651,5 +651,121 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Proszę zadzwonić po straż pożarną. = Please call the fire brigade."
     }
+  },
+  "dialogues": {
+    "dialogue_module_18": {
+      "titleFr": "A syrup without honey",
+      "contextFr": "Doctor's surgery in Kraków. Kasia is the doctor. Your card: you have a sore throat, a cough and a fever; you are allergic to honey; you have insurance; you work in an office and you need a one-week sick note.",
+      "lines": {
+        "dlg_18_01": {
+          "textFr": "Hello! Please sit down. Where does it hurt?"
+        },
+        "dlg_18_02": {
+          "choices": {
+            "dlg_18_02_a": {
+              "textFr": "I have a sore throat and a cough."
+            },
+            "dlg_18_02_b": {
+              "textFr": "I have a headache and a cough.",
+              "whyWrongFr": "Your card: you have a sore throat, not a headache."
+            },
+            "dlg_18_02_c": {
+              "textFr": "I have a sore throat and a runny nose.",
+              "whyWrongFr": "Your card: you have a cough (“kaszel”), not a runny nose (“katar”)."
+            }
+          }
+        },
+        "dlg_18_03": {
+          "textFr": "I understand. Do you have a fever?"
+        },
+        "dlg_18_04": {
+          "choices": {
+            "dlg_18_04_a": {
+              "textFr": "Yes, I have a fever."
+            },
+            "dlg_18_04_b": {
+              "textFr": "No, I'm healthy.",
+              "whyWrongFr": "Your card: you have a fever, you're not healthy."
+            },
+            "dlg_18_04_c": {
+              "textFr": "Yes, I have fever.",
+              "whyWrongFr": "After “mam”, “gorączka” becomes “gorączkę”."
+            }
+          }
+        },
+        "dlg_18_05": {
+          "textFr": "Good. A cough syrup, with honey. And tablets for the fever."
+        },
+        "dlg_18_06": {
+          "choices": {
+            "dlg_18_06_a": {
+              "textFr": "Sorry, I'm allergic to honey."
+            },
+            "dlg_18_06_b": {
+              "textFr": "Sorry, I'm allergic to honey.",
+              "whyWrongFr": "“Uczulona” is used for a woman. For a man: “uczulony”."
+            },
+            "dlg_18_06_c": {
+              "textFr": "Super! I love honey!",
+              "whyWrongFr": "Your card: you're allergic to honey!"
+            }
+          }
+        },
+        "dlg_18_07": {
+          "textFr": "I understand! Syrup without honey. Do you have insurance?"
+        },
+        "dlg_18_08": {
+          "choices": {
+            "dlg_18_08_a": {
+              "textFr": "Yes, I have insurance."
+            },
+            "dlg_18_08_b": {
+              "textFr": "Yes, I have a passport.",
+              "whyWrongFr": "“Paszport” = passport. Insurance: “ubezpieczenie”."
+            },
+            "dlg_18_08_c": {
+              "textFr": "No, I don't.",
+              "whyWrongFr": "Your card: you have insurance."
+            }
+          }
+        },
+        "dlg_18_09": {
+          "textFr": "Good. Here is the prescription. Please go to the pharmacy."
+        },
+        "dlg_18_10": {
+          "choices": {
+            "dlg_18_10_a": {
+              "textFr": "Thank you. I need a sick note."
+            },
+            "dlg_18_10_b": {
+              "textFr": "Thank you. I need a sick note.",
+              "whyWrongFr": "After “Potrzebuję”, “zwolnienie” becomes “zwolnienia”."
+            },
+            "dlg_18_10_c": {
+              "textFr": "Thank you. I need a doctor.",
+              "whyWrongFr": "You are already at the doctor's! Your card: you need a sick note."
+            }
+          }
+        },
+        "dlg_18_11": {
+          "textFr": "Of course. A sick note for a week?"
+        },
+        "dlg_18_12": {
+          "choices": {
+            "dlg_18_12_a": {
+              "textFr": "Yes, for a week. Thank you very much!"
+            },
+            "dlg_18_12_b": {
+              "textFr": "Yes, for a month. Thank you very much!",
+              "whyWrongFr": "Your card: one week (“tydzień”), not a month."
+            },
+            "dlg_18_12_c": {
+              "textFr": "No, thank you.",
+              "whyWrongFr": "You need it: your card says a one-week note."
+            }
+          }
+        }
+      }
+    }
   }
 }

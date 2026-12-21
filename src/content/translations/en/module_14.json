@@ -793,5 +793,103 @@
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Jaki jest pana adres? = What is your address?"
     }
+  },
+  "dialogues": {
+    "dialogue_module_14": {
+      "titleFr": "A ticket to Warsaw",
+      "contextFr": "Kraków station, 7:15am. Your card: you want to take the 7:30am train to Warsaw, direct, with a return ticket, and you pay by card. Kasia is at the ticket counter.",
+      "lines": {
+        "dlg_14_01": {
+          "textFr": "Hello!"
+        },
+        "dlg_14_02": {
+          "choices": {
+            "dlg_14_02_a": {
+              "textFr": "Hello! A return ticket to Warsaw, please."
+            },
+            "dlg_14_02_b": {
+              "textFr": "Hello! A single ticket to Warsaw, please.",
+              "whyWrongFr": "Your card: you return tonight: “bilet powrotny”."
+            },
+            "dlg_14_02_c": {
+              "textFr": "Hello! Where is the platform?",
+              "whyWrongFr": "You're at the ticket counter: get the ticket first."
+            }
+          }
+        },
+        "dlg_14_03": {
+          "textFr": "Today? There is a train at half past seven. It is direct."
+        },
+        "dlg_14_04": {
+          "choices": {
+            "dlg_14_04_a": {
+              "textFr": "Yes, today! The half past seven train, please."
+            },
+            "dlg_14_04_b": {
+              "textFr": "Yes, tomorrow! The half past seven train, please.",
+              "whyWrongFr": "You leave today: “dzisiaj”."
+            },
+            "dlg_14_04_c": {
+              "textFr": "Yes, today! The half past eight train, please.",
+              "whyWrongFr": "Your card: 7:30am = “wpół do ósmej”."
+            }
+          }
+        },
+        "dlg_14_05": {
+          "textFr": "One hundred and forty zlotys. Card or cash?"
+        },
+        "dlg_14_06": {
+          "choices": {
+            "dlg_14_06_a": {
+              "textFr": "I'm paying by card."
+            },
+            "dlg_14_06_b": {
+              "textFr": "I'm paying in cash.",
+              "whyWrongFr": "Your card: you pay by card."
+            },
+            "dlg_14_06_c": {
+              "textFr": "I pay card.",
+              "whyWrongFr": "After “płacę”, “karta” becomes “kartą”."
+            }
+          }
+        },
+        "dlg_14_07": {
+          "textFr": "Here you go! Platform number three. The train is delayed."
+        },
+        "dlg_14_08": {
+          "choices": {
+            "dlg_14_08_a": {
+              "textFr": "Really? Pity! When is the train?"
+            },
+            "dlg_14_08_b": {
+              "textFr": "Really? Super! When is the train?",
+              "whyWrongFr": "“Super” = great: a delay is not good news."
+            },
+            "dlg_14_08_c": {
+              "textFr": "Really? Pity! Where is the train?",
+              "whyWrongFr": "“Gdzie” = where. You want to know when it leaves: “Kiedy”."
+            }
+          }
+        },
+        "dlg_14_09": {
+          "textFr": "In a quarter of an hour. Platform number three."
+        },
+        "dlg_14_10": {
+          "choices": {
+            "dlg_14_10_a": {
+              "textFr": "All right, thank you. Goodbye!"
+            },
+            "dlg_14_10_b": {
+              "textFr": "Don't mention it. Goodbye!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you; you're the one thanking."
+            },
+            "dlg_14_10_c": {
+              "textFr": "All right, thank you. Platform number four!",
+              "whyWrongFr": "Kasia said “trzy” (3), not “cztery” (4)."
+            }
+          }
+        }
+      }
+    }
   }
 }

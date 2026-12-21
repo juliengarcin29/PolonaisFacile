@@ -18,6 +18,7 @@ import { COLORS, SPACING, BORDER_RADIUS, GAMIFICATION } from '@/constants';
 import { MODULE_DICTATION_ENABLED } from '@/config/appConfig';
 import { useContentLang } from '@/hooks/useContentLang';
 import { getChapterSteps } from '@/utils/chapterSteps';
+import { getModuleDialogue } from '@/content/dialogues/moduleDialogues';
 import type { Module, Lesson } from '@/types';
 
 export default function ModuleScreen() {
@@ -58,6 +59,11 @@ export default function ModuleScreen() {
 
   const dictationStep = steps.find(s => s.kind === 'dictation');
   const dialogueStep = steps.find(s => s.kind === 'dialogue');
+
+  const devDialogue = useMemo(() => {
+    if (!__DEV__ || !id) return null;
+    return getModuleDialogue(id, lang);
+  }, [id, lang]);
 
   const dictationCountText = dictationStep
     ? ` · ${t('module_screen.dictation_completed_count', { done: dictationStep.state === 'done' ? 1 : 0 })}`
@@ -101,6 +107,20 @@ export default function ModuleScreen() {
             </Text>
           </View>
         </View>
+
+        {__DEV__ && !!devDialogue && (
+          <TouchableOpacity
+            style={m.devTestBtn}
+            onPress={() => router.push({
+              pathname: '/module-dialogue/[id]',
+              params: { id: devDialogue.id, test: '1' },
+            })}
+          >
+            <Text style={m.devTestBtnTxt}>
+              🧪 Tester le dialogue ({devDialogue.id})
+            </Text>
+          </TouchableOpacity>
+        )}
 
         {/* Liste des leçons */}
         <View style={m.lessonsList}>
@@ -196,6 +216,11 @@ const m = StyleSheet.create({
   },
   progressFill: { height: '100%', backgroundColor: COLORS.primary, borderRadius: BORDER_RADIUS.full },
   progressSub: { fontSize: 11, color: COLORS.textMuted },
+  devTestBtn: {
+    backgroundColor: '#8B5CF6', padding: 12, borderRadius: 10,
+    alignItems: 'center', marginHorizontal: SPACING.lg, marginBottom: 12,
+  },
+  devTestBtnTxt: { color: '#FFFFFF', fontWeight: '800', fontSize: 13 },
   lessonsList: { paddingHorizontal: SPACING.lg, gap: 10 },
   lessonRow: {
     flexDirection: 'row', alignItems: 'center', gap: 14,

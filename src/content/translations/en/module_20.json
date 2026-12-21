@@ -699,13 +699,13 @@
       "explanation": "Wiem, że jutro będzie zimno. = I know that tomorrow it will be cold."
     },
     "ex_20_7_01": {
-      "question": "What does “lepszy / najlepiej” mean?",
+      "question": "What does “lepszy / lepiej” mean?",
       "options": [
         "cheaper",
         "better / better (adverb)",
         "worse / less well"
       ],
-      "explanation": "lepszy / najlepiej = better / better (adverb)."
+      "explanation": "lepszy / lepiej = better / better (adverb)."
     },
     "ex_20_7_02": {
       "question": "Match each Polish word with its translation.",
@@ -887,6 +887,104 @@
     "ex_20_10_06": {
       "question": "Listen to the sentence, then put the words in order.",
       "explanation": "Pociąg jest odwołany. = The train is cancelled."
+    }
+  },
+  "dialogues": {
+    "dialogue_module_20": {
+      "titleFr": "A missed cinema night",
+      "contextFr": "Sunday. Yesterday at 7pm, Kasia was waiting for you at the cinema. You didn't show up: you worked until 8pm and forgot. Your card: you apologise, suggest cinema next Saturday at 7pm, take care of the tickets (which you will buy tomorrow), and want to make it up to her.",
+      "lines": {
+        "dlg_20_01": {
+          "textFr": "Hi, Julien! Yesterday at seven o'clock I was at the cinema. Where were you?"
+        },
+        "dlg_20_02": {
+          "choices": {
+            "dlg_20_02_a": {
+              "textFr": "Sorry! I worked until eight o'clock, that's why I forgot."
+            },
+            "dlg_20_02_b": {
+              "textFr": "Sorry! I worked until eight o'clock, because I forgot.",
+              "whyWrongFr": "“Bo” = because: “I worked until 8 o'clock because I forgot” doesn't make sense."
+            },
+            "dlg_20_02_c": {
+              "textFr": "Sorry! I slept until eight o'clock, that's why I forgot.",
+              "whyWrongFr": "Your card: you worked (“pracowałem”), you didn't sleep."
+            }
+          }
+        },
+        "dlg_20_03": {
+          "textFr": "No harm done. I went alone."
+        },
+        "dlg_20_04": {
+          "choices": {
+            "dlg_20_04_a": {
+              "textFr": "Really sorry! How about cinema on Saturday?"
+            },
+            "dlg_20_04_b": {
+              "textFr": "Really sorry! How about cinema yesterday?",
+              "whyWrongFr": "“Wczoraj” = yesterday: you're suggesting next Saturday."
+            },
+            "dlg_20_04_c": {
+              "textFr": "Really sorry! I went to the cinema on Saturday.",
+              "whyWrongFr": "“Poszedłem” = I went (past). Saturday hasn't happened yet."
+            }
+          }
+        },
+        "dlg_20_05": {
+          "textFr": "On Saturday? All right! At what time?"
+        },
+        "dlg_20_06": {
+          "choices": {
+            "dlg_20_06_a": {
+              "textFr": "Let's meet at seven o'clock."
+            },
+            "dlg_20_06_b": {
+              "textFr": "Let's meet at six o'clock.",
+              "whyWrongFr": "Your card: 7pm, which is “siódma”."
+            },
+            "dlg_20_06_c": {
+              "textFr": "Let's meet at seven o'clock in the morning.",
+              "whyWrongFr": "“Rano” = in the morning: cinema at 7am? Your card: 7pm."
+            }
+          }
+        },
+        "dlg_20_07": {
+          "textFr": "All right. Who is buying the tickets?"
+        },
+        "dlg_20_08": {
+          "choices": {
+            "dlg_20_08_a": {
+              "textFr": "I'll buy the tickets tomorrow."
+            },
+            "dlg_20_08_b": {
+              "textFr": "I bought the tickets yesterday.",
+              "whyWrongFr": "Yesterday you forgot the cinema. Your card: you'll buy them tomorrow (future: “kupię”)."
+            },
+            "dlg_20_08_c": {
+              "textFr": "I'll buy the tickets yesterday.",
+              "whyWrongFr": "“Kupię” (future) doesn't go with “wczoraj” (yesterday)."
+            }
+          }
+        },
+        "dlg_20_09": {
+          "textFr": "Super! I hope this time you won't forget!"
+        },
+        "dlg_20_10": {
+          "choices": {
+            "dlg_20_10_a": {
+              "textFr": "I definitely won't forget!"
+            },
+            "dlg_20_10_b": {
+              "textFr": "I'll definitely forget!",
+              "whyWrongFr": "Your card: you want to make it up to her."
+            },
+            "dlg_20_10_c": {
+              "textFr": "Don't mention it!",
+              "whyWrongFr": "“Nie ma za co” answers a thank you, and Kasia didn't thank you."
+            }
+          }
+        }
+      }
     }
   }
 }
