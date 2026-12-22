@@ -1,0 +1,753 @@
+lesson_1_1|v_1_1_01|ą|są, mąka, kąt|on
+lesson_1_1|v_1_1_02|ę|ręka, mięso, imię|ain / è
+lesson_1_1|v_1_1_03|ó / u|mój, buty, ulica|ou
+lesson_1_1|v_1_1_04|ł|łóżko, mały, ładny|w
+lesson_1_1|v_1_1_05|y|syn, ryba, my|é / e
+lesson_1_1|v_1_1_06|j|ja, jak, jajko|y
+lesson_1_2|v_1_2_01|ś / si|środa, siedem, śnieg|chi
+lesson_1_2|v_1_2_02|ć / ci|pięć, ciepło, ciasto|tchi
+lesson_1_2|v_1_2_03|ń / ni|dzień, nie, niebo|gn
+lesson_1_2|v_1_2_04|ź / zi|źle, zima, zielony|j
+lesson_1_2|v_1_2_05|ż|żona, już, żart|j
+lesson_1_2|v_1_2_06|c|noc, cena, ulica|ts
+lesson_1_3|v_1_3_01|cz|czas, czy, czarny|tch
+lesson_1_3|v_1_3_02|sz|szafa, szkoła, szef|ch
+lesson_1_3|v_1_3_03|rz|morze, rzeka, dobrze|j / ch
+lesson_1_3|v_1_3_04|ch / h|chleb, herbata, hotel|(r)h
+lesson_1_3|v_1_3_05|dź, dzi|dziadek, dzik, dźwięk|dji
+lesson_1_3|v_1_3_06|dż|dżem, dżinsy, dżdżownica|dj
+lesson_2_1|v_2_1_01|Dzień dobry|Dzień dobry, pani Anno.|djègn dob-re
+lesson_2_1|v_2_1_02|Cześć|Cześć, Kasiu!|tchèchtch
+lesson_2_1|v_2_1_03|Dobry wieczór|Dobry wieczór, panie Piotrze.|dob-re vyè-tchour
+lesson_2_1|v_2_1_04|Do widzenia|Do widzenia, pani Anno.|do vi-dzè-gna
+lesson_2_1|v_2_1_05|Na razie|Cześć, na razie!|na ra-jè
+lesson_2_1|v_2_1_06|Do zobaczenia|Do zobaczenia, Kasiu!|do zo-ba-tchè-gna
+lesson_2_1|v_2_1_07|Dobranoc|Dobranoc, Kasiu!|dob-ra-nots
+lesson_2_2|v_2_2_01|Dziękuję|Dziękuję, pani Anno.|djèn-kou-yè
+lesson_2_2|v_2_2_02|bardzo|Dziękuję bardzo!|bar-dzo
+lesson_2_2|v_2_2_03|Proszę|Proszę bardzo.|pro-chè
+lesson_2_2|v_2_2_04|Przepraszam|Przepraszam, panie Piotrze.|pchè-pra-cham
+lesson_2_2|v_2_2_05|Nie ma za co|Dziękuję! — Nie ma za co.|niè ma za tso
+lesson_2_2|v_2_2_06|Nic nie szkodzi|Przepraszam! — Nic nie szkodzi.|nits niè chko-dji
+lesson_2_2|v_2_2_07|Przykro mi|Przykro mi, panie Piotrze.|pché-kro mi
+lesson_2_3|v_2_3_01|Jestem|Jestem Julien.|yès-tèm
+lesson_2_3|v_2_3_02|Mam na imię…|Mam na imię Julien.|mam na i miè
+lesson_2_3|v_2_3_03|Jak masz na imię?|Cześć! Jak masz na imię?|yak mach na i miè
+lesson_2_3|v_2_3_04|Miło mi|Cześć, jestem Julien. Miło mi!|mi-wo mi
+lesson_2_3|v_2_3_05|A ty?|Jestem Julien. A ty?|a té
+lesson_2_3|v_2_3_06|A pan? / A pani?|Jestem Julien. A pan?|a pan / a pa-gni
+lesson_2_3|v_2_3_07|Nazywam się…|Nazywam się Julien Dupont.|na-zé-vam chiè
+lesson_2_4|v_2_4_01|Skąd jesteś?|Cześć! Skąd jesteś?|skont yès-tèch
+lesson_2_4|v_2_4_02|Jestem z…|Jestem z Paryża.|yès-tèm z
+lesson_2_4|v_2_4_03|Francja|Jestem z Francji.|frane-tsya
+lesson_2_4|v_2_4_04|Polska|Czy pan jest z Polski?|pol-ska
+lesson_2_4|v_2_4_05|Mieszkam w…|Mieszkam w Krakowie.|mièch-kam v
+lesson_2_4|v_2_4_06|Gdzie mieszkasz?|Gdzie mieszkasz? — Mieszkam w Paryżu.|gdjiè mièch-kach
+lesson_2_4|v_2_4_07|Francuz / Francuzka|Jestem Francuzem.|frane-tsouz / frane-tsouz-ka
+lesson_2_5|v_2_5_01|To jest…|To jest Kasia.|to yèst
+lesson_2_5|v_2_5_02|jestem|Jestem w Krakowie.|yès-tèm
+lesson_2_5|v_2_5_03|jesteś|Jesteś z Polski?|yès-tèch
+lesson_2_5|v_2_5_04|on jest|On jest z Francji.|on yèst
+lesson_2_5|v_2_5_05|ona jest|Ona jest z Polski.|o-na yèst
+lesson_2_5|v_2_5_06|jesteśmy|Jesteśmy w Paryżu.|yès-tèch-me
+lesson_2_5|v_2_5_07|jesteście|Jesteście z Warszawy.|yès-tèch-tchiè
+lesson_2_5|v_2_5_08|oni są|Oni są z Francji.|o-ni son
+lesson_2_6|v_2_6_01|tak|Tak, dziękuję.|tak
+lesson_2_6|v_2_6_02|nie|Nie, dziękuję.|niè
+lesson_2_6|v_2_6_03|Rozumiem|Tak, rozumiem.|ro-zou-mièm
+lesson_2_6|v_2_6_04|Nie rozumiem|Przepraszam, nie rozumiem.|niè ro-zou-mièm
+lesson_2_6|v_2_6_05|Proszę powtórzyć|Przepraszam, proszę powtórzyć.|pro-chè pof-tou-jetch
+lesson_2_6|v_2_6_06|Proszę mówić wolniej|Przepraszam, proszę mówić wolniej.|pro-chè mou-vitch vol-nièy
+lesson_2_6|v_2_6_07|Co to znaczy?|Przepraszam, co to znaczy?|tso to zna-tche
+lesson_2_6|v_2_6_08|Mówię trochę po polsku|Mówię trochę po polsku.|mou-viè tro-(r)hè po pol-skou
+lesson_2_7|v_2_7_01|Jak się masz?||yak chiè mache
+lesson_2_7|v_2_7_02|Co słychać?||tso swé-(r)hatch
+lesson_2_7|v_2_7_03|Dobrze, dziękuję||dob-jè djèn-kou-yè
+lesson_2_7|v_2_7_04|Nieźle||niè-jlè
+lesson_2_7|v_2_7_05|Tak sobie||tak so-biè
+lesson_2_7|v_2_7_06|Wszystko w porządku?||fché-stko v po-jon-dkou
+lesson_2_7|v_2_7_07|A u pana? / A u pani?||a ou pa-na / a ou pa-ni
+lesson_2_7|v_2_7_08|Nic nowego||nits no-vè-go
+lesson_3_1|v_3_1_01|woda|Czy jest woda?|vo-da
+lesson_3_1|v_3_1_02|Poproszę…|Poproszę wodę.|po-pro-chè
+lesson_3_1|v_3_1_03|toaleta|Gdzie jest toaleta?|toa-lè-ta
+lesson_3_1|v_3_1_04|Gdzie jest…?|Gdzie jest woda?|gdjiè yèst
+lesson_3_1|v_3_1_05|Czy można usiąść?||tche moj-na ou-chionchtch
+lesson_3_1|v_3_1_06|tutaj|Proszę usiąść tutaj.|tou-taye
+lesson_3_1|v_3_1_07|Czy jest…?|Czy jest tutaj toaleta?|tche yèst
+lesson_3_1|v_3_1_08|Potrzebuję…|Potrzebuję wody.|po-tchè-bou-yè
+lesson_3_2|v_3_2_01|co|Co to jest?|tso
+lesson_3_2|v_3_2_02|gdzie|Gdzie jest toaleta?|gdjiè
+lesson_3_2|v_3_2_03|Ile to kosztuje?||i-lè to koch-tou-yè
+lesson_3_2|v_3_2_04|jak|Jak masz na imię?|yak
+lesson_3_2|v_3_2_05|kto|Kto to jest?|kto
+lesson_3_2|v_3_2_06|czy|Czy jest woda?|tche
+lesson_3_2|v_3_2_07|jaki|Jaki to numer?|ya-ki
+lesson_3_3|v_3_3_01|Oczywiście|Czy można usiąść? — Oczywiście!|o-tche-vich-tchiè
+lesson_3_3|v_3_3_02|Nie ma problemu|Nie ma problemu.|niè ma pro-blè-mou
+lesson_3_3|v_3_3_03|W porządku|W porządku, dziękuję.|v po-jon-dkou
+lesson_3_3|v_3_3_04|Super|Super, dziękuję!|sou-pèr
+lesson_3_3|v_3_3_05|Naprawdę?|Mieszkam w Krakowie. — Naprawdę?|na-prav-dè
+lesson_3_3|v_3_3_06|Szkoda|Nie ma wody. — Szkoda.|chko-da
+lesson_3_3|v_3_3_07|Może|Może tak, może nie.|mo-jè
+lesson_3_3|v_3_3_08|Zgoda|Zgoda! Do zobaczenia!|zgo-da
+lesson_3_4|v_3_4_01|Pomocy!||po-mo-tse
+lesson_3_4|v_3_4_02|Proszę mi pomóc!||pro-chè mi po-mouts
+lesson_3_4|v_3_4_03|Czy może mi pan pomóc?||tche mo-jè mi pan po-mouts
+lesson_3_4|v_3_4_04|Czy mówi pan po angielsku?||tche mou-vi pane po ane-gièl-skou
+lesson_3_4|v_3_4_05|Może pan to napisać?||mo-jè pane to na-pi-satch
+lesson_3_4|v_3_4_06|Nie mówię dobrze po polsku||niè mou-viè dob-jè po pol-skou
+lesson_3_4|v_3_4_07|policja|Gdzie jest policja?|po-li-tsya
+lesson_4_1|v_4_1_01|Poproszę…|Poproszę wodę.|po-pro-chè
+lesson_4_1|v_4_1_02|kawa|Poproszę kawę.|ka-va
+lesson_4_1|v_4_1_03|herbata|Poproszę herbatę.|hèr-ba-ta
+lesson_4_1|v_4_1_04|mleko|Kawę z mlekiem, proszę.|mlè-ko
+lesson_4_1|v_4_1_05|cukier|Czy jest cukier?|tsou-kièr
+lesson_4_1|v_4_1_06|z|Poproszę herbatę z cukrem.|z
+lesson_4_1|v_4_1_07|bez|Poproszę kawę bez cukru.|bèz
+lesson_4_1|v_4_1_08|i|Poproszę kawę i herbatę.|i
+lesson_4_2|v_4_2_01|pić|Piję kawę i herbatę.|pitch
+lesson_4_2|v_4_2_02|jeść|Co jesz?|yèchtch
+lesson_4_2|v_4_2_03|śniadanie|Jem śniadanie.|chnia-da-niè
+lesson_4_2|v_4_2_04|obiad|Jem obiad.|o-biat
+lesson_4_2|v_4_2_05|kolacja|Jem kolację.|ko-la-tsya
+lesson_4_2|v_4_2_06|chleb|Poproszę chleb.|(r)hlèp
+lesson_4_2|v_4_2_07|zupa|Poproszę zupę.|zou-pa
+lesson_4_2|v_4_2_08|piwo|Jedno piwo, proszę.|pi-vo
+lesson_4_3|v_4_3_01|stolik|Poproszę stolik.|sto-lik
+lesson_4_3|v_4_3_02|menu|Poproszę menu.|mè-ni
+lesson_4_3|v_4_3_03|Co pan poleca?|Przepraszam, co pan poleca?|tso pane po-lè-tsa
+lesson_4_3|v_4_3_04|danie dnia|Poproszę danie dnia.|da-niè dnia
+lesson_4_3|v_4_3_05|rachunek|Poproszę rachunek.|ra-(r)hou-nèk
+lesson_4_3|v_4_3_06|Smacznego!|Smacznego! — Dziękuję!|sma-tchnè-go
+lesson_4_3|v_4_3_07|Czy to jest bez mięsa?||tché to yèst bès myain-sa
+lesson_4_3|v_4_3_08|jeszcze jedno|Jeszcze jedno piwo, proszę.|yèch-tchè yè-dno
+lesson_4_4|v_4_4_01|kelner / kelnerka|Kelner jest tutaj.|kèl-nèr / kèl-nèr-ka
+lesson_4_4|v_4_4_02|Coś jeszcze?|Coś jeszcze? — Nie, dziękuję.|tsoch yèch-tchè
+lesson_4_4|v_4_4_03|Już podaję||youch po-da-yè
+lesson_4_4|v_4_4_04|na wynos|Kawa na wynos, proszę.|na vé-nos
+lesson_4_4|v_4_4_05|woda gazowana|Poproszę wodę gazowaną.|vo-da ga-zo-va-na
+lesson_4_4|v_4_4_06|Na zdrowie!||na zdro-viè
+lesson_4_4|v_4_4_07|napiwek|Proszę, napiwek.|na-pi-vèk
+lesson_5_1|v_5_1_01|Chcę…|Chcę kawę.|(r)htsè
+lesson_5_1|v_5_1_02|Nie chcę…|Nie chcę cukru.|niè (r)htsè
+lesson_5_1|v_5_1_03|Mogę…|Mogę pić wodę.|mo-guè
+lesson_5_1|v_5_1_04|Nie mogę…|Przepraszam, nie mogę.|niè mo-guè
+lesson_5_1|v_5_1_05|Czy mogę…?|Czy mogę usiąść?|tche mo-guè
+lesson_5_1|v_5_1_06|Muszę…|Muszę jeść zupę.|mou-chè
+lesson_5_1|v_5_1_07|Umiem…|Umiem trochę po polsku.|ou-mièm
+lesson_5_2|v_5_2_01|Mam…|Mam wodę.|mam
+lesson_5_2|v_5_2_02|Nie mam…|Nie mam cukru.|niè mam
+lesson_5_2|v_5_2_03|Masz…?|Masz herbatę?|mach
+lesson_5_2|v_5_2_04|Czy ma pan…?|Czy ma pan wodę?|tche ma pane
+lesson_5_2|v_5_2_05|Ma…|Ona ma kawę.|ma
+lesson_5_2|v_5_2_06|Mamy…|Mamy wodę.|ma-me
+lesson_5_2|v_5_2_07|Mają…|Oni mają kawę.|ma-yon
+lesson_5_3|v_5_3_01|Lubię…|Lubię kawę.|lou-biè
+lesson_5_3|v_5_3_02|Nie lubię…|Nie lubię piwa.|niè lou-biè
+lesson_5_3|v_5_3_03|Uwielbiam…|Uwielbiam Kraków.|ou-vièl-biam
+lesson_5_3|v_5_3_04|Podoba mi się…|Podoba mi się ta herbata.|po-do-ba mi chiè
+lesson_5_3|v_5_3_05|Smakuje mi|Zupa bardzo mi smakuje.|sma-kou-yè mi
+lesson_5_3|v_5_3_06|ulubiony|To jest moja ulubiona kawa.|ou-lou-bio-ne
+lesson_5_3|v_5_3_07|kochać|Kocham Polskę.|ko-(r)hatch
+lesson_5_4|v_5_4_01|wiedzieć|Wiem, gdzie jest toaleta.|viè-djiètch
+lesson_5_4|v_5_4_02|nie wiem|Przepraszam, nie wiem.|niè vièm
+lesson_5_4|v_5_4_03|znać|Znam Kraków.|znatch
+lesson_5_4|v_5_4_04|uczyć się|Uczę się polskiego.|ou-tchetch chiè
+lesson_5_4|v_5_4_05|Jak to jest po polsku?||yak to yèst po pol-skou
+lesson_5_4|v_5_4_06|Jak to się pisze?||yak to chiè pi-chè
+lesson_5_4|v_5_4_07|język|To jest język polski.|yain-zek
+lesson_6_1|v_6_1_01|numer|Jaki to numer?|nou-mèr
+lesson_6_1|v_6_1_02|zero|Numer zero, proszę.|zè-ro
+lesson_6_1|v_6_1_03|jeden|Poproszę jedną kawę.|yè-dèn
+lesson_6_1|v_6_1_04|dwa|Poproszę dwie herbaty.|dva
+lesson_6_1|v_6_1_05|trzy|Poproszę trzy piwa.|tche
+lesson_6_1|v_6_1_06|cztery|Poproszę cztery kawy.|tchtè-re
+lesson_6_1|v_6_1_07|pięć|Poproszę pięć herbat.|piaintch
+lesson_6_2|v_6_2_01|sześć|Stolik numer sześć.|chèchtch
+lesson_6_2|v_6_2_02|siedem|Numer siedem, proszę.|chiè-dèm
+lesson_6_2|v_6_2_03|osiem|Stolik numer osiem.|o-chièm
+lesson_6_2|v_6_2_04|dziewięć|Stolik numer dziewięć.|djiè-viaintch
+lesson_6_2|v_6_2_05|dziesięć|Stolik numer dziesięć.|djiè-chiaintch
+lesson_6_2|v_6_2_06|jedenaście|Stolik numer jedenaście.|yè-dè-nach-tchiè
+lesson_6_2|v_6_2_07|dwanaście|Numer dwanaście, proszę.|dva-nach-tchiè
+lesson_7_1|v_7_1_01|rodzina|To jest moja rodzina.|ro-dji-na
+lesson_7_1|v_7_1_02|mama|To jest moja mama.|ma-ma
+lesson_7_1|v_7_1_03|tata|To jest mój tata.|ta-ta
+lesson_7_1|v_7_1_04|rodzice|To są moi rodzice.|ro-dji-tsè
+lesson_7_1|v_7_1_05|brat|Mam brata.|brat
+lesson_7_1|v_7_1_06|siostra|Mam siostrę.|chio-stra
+lesson_7_1|v_7_1_07|dziecko|Mam jedno dziecko.|djiè-tsko
+lesson_7_2|v_7_2_01|mąż|Mój mąż mieszka w Paryżu.|monch
+lesson_7_2|v_7_2_02|żona|Moja żona jest z Polski.|jo-na
+lesson_7_2|v_7_2_03|syn|Mam syna.|sén
+lesson_7_2|v_7_2_04|córka|Mam córkę.|tsour-ka
+lesson_7_2|v_7_2_05|chłopak|To jest mój chłopak.|(r)hwo-pak
+lesson_7_2|v_7_2_06|dziewczyna|To jest moja dziewczyna.|djièf-tché-na
+lesson_7_2|v_7_2_07|narzeczony / narzeczona|To jest mój narzeczony.|na-jè-tcho-ne / na-jè-tcho-na
+lesson_7_3|v_7_3_01|dziadek|Mój dziadek mieszka w Polsce.|djia-dèk
+lesson_7_3|v_7_3_02|babcia|Moja babcia mieszka w Krakowie.|bab-tchia
+lesson_7_3|v_7_3_03|wujek|Mój wujek mieszka w Paryżu.|vou-yèk
+lesson_7_3|v_7_3_04|ciocia|To jest moja ciocia.|tchio-tchia
+lesson_7_3|v_7_3_05|kuzyn / kuzynka|To jest mój kuzyn.|kou-zen / kou-zén-ka
+lesson_7_3|v_7_3_06|przyjaciel / przyjaciółka|To jest mój przyjaciel.|pché-ya-tchièl / pché-ya-tchiouw-ka
+lesson_7_3|v_7_3_07|sąsiad / sąsiadka|To jest mój sąsiad.|son-chiat / son-chia-dka
+lesson_7_4|v_7_4_01|Mam brata i siostrę.||mam bra-ta i chio-strè
+lesson_7_4|v_7_4_02|Mam dwoje dzieci.||mam dvo-yè djiè-tchi
+lesson_7_4|v_7_4_03|Nie mam rodzeństwa.||niè mam ro-dzègn-stfa
+lesson_7_4|v_7_4_04|Moja rodzina mieszka we Francji.||mo-ya ro-dji-na mièch-ka v frane-tsyi
+lesson_7_4|v_7_4_05|Jestem żonaty. / Jestem mężatką.||yès-tèm jo-na-te / yès-tèm main-ja-tkon
+lesson_7_4|v_7_4_06|To jest moja rodzina.||to yèst mo-ya ro-dji-na
+lesson_7_4|v_7_4_07|Mieszkam z rodziną.||mièch-kam z ro-dji-non
+lesson_8_1|v_8_1_01|masło|Poproszę masło.|ma-swo
+lesson_8_1|v_8_1_02|jogurt|Poproszę jogurt.|yo-gourt
+lesson_8_1|v_8_1_03|miód|Herbata z miodem.|miout
+lesson_8_1|v_8_1_04|cytryna|Herbata z cytryną, proszę.|tse-tré-na
+lesson_8_1|v_8_1_05|kanapka|Poproszę kanapkę.|ka-na-pka
+lesson_8_1|v_8_1_06|jajecznica|Poproszę jajecznicę.|ya-yè-tchni-tsa
+lesson_8_1|v_8_1_07|ciasto|Poproszę kawę i ciasto.|tchia-sto
+lesson_8_1|v_8_1_08|sernik|Poproszę kawę i sernik.|sèr-nik
+lesson_8_2|v_8_2_01|pierogi|Poproszę pierogi.|piè-ro-gui
+lesson_8_2|v_8_2_02|bigos|Czy jest bigos?|bi-gosse
+lesson_8_2|v_8_2_03|żurek|Poproszę żurek.|jou-rèk
+lesson_8_2|v_8_2_04|barszcz|Poproszę barszcz.|barchtch
+lesson_8_2|v_8_2_05|kotlet schabowy|Poproszę kotlet schabowy.|ko-tlèt s(r)ha-bo-ve
+lesson_8_2|v_8_2_06|ziemniaki|Jem ziemniaki.|jièm-nia-ki
+lesson_8_2|v_8_2_07|kiełbasa|Poproszę kiełbasę.|kièw-ba-sa
+lesson_8_2|v_8_2_08|ryba|Jem rybę i ziemniaki.|ré-ba
+lesson_8_3|v_8_3_01|mięso|Czy jest mięso?|miain-so
+lesson_8_3|v_8_3_02|kurczak|Poproszę kurczaka.|kour-tchak
+lesson_8_3|v_8_3_03|ryż|Jem ryż.|réch
+lesson_8_3|v_8_3_04|makaron|Czy jest makaron?|ma-ka-rone
+lesson_8_3|v_8_3_05|sól|Poproszę sól.|soul
+lesson_8_3|v_8_3_06|pieprz|Poproszę pieprz.|pièpch
+lesson_8_3|v_8_3_07|wegetarianin / wegetarianka|Jestem wegetarianką.|vè-guè-ta-ria-nine / vè-guè-ta-riane-ka
+lesson_8_4|v_8_4_01|owoce|Jem owoce.|o-vo-tsè
+lesson_8_4|v_8_4_02|warzywa|Jem warzywa.|va-jé-va
+lesson_8_4|v_8_4_03|truskawka|Czy są truskawki?|trousse-kaf-ka
+lesson_8_4|v_8_4_04|banan|Czy jest banan?|ba-nane
+lesson_8_4|v_8_4_05|pomidor|Poproszę pomidor.|po-mi-dor
+lesson_8_4|v_8_4_06|ogórek|Poproszę ogórek.|o-gou-rèk
+lesson_8_4|v_8_4_07|marchewka|Poproszę marchewkę.|ma-rhèf-ka
+lesson_8_4|v_8_4_08|cebula|Poproszę cebulę.|tsè-bou-la
+lesson_8_5|v_8_5_01|słodki|To jest bardzo słodkie.|swo-dki
+lesson_8_5|v_8_5_02|słony|To jest słone.|swo-ne
+lesson_8_5|v_8_5_03|kwaśny|To jest kwaśne.|kfa-chne
+lesson_8_5|v_8_5_04|ostry|To jest ostre.|o-stre
+lesson_8_5|v_8_5_05|pyszny|To jest pyszne!|péch-ne
+lesson_8_5|v_8_5_06|świeży|To jest świeże.|chfiè-je
+lesson_8_5|v_8_5_07|gorzki|Kawa jest gorzka.|goj-ki
+lesson_8_6|v_8_6_01|bułka|Poproszę dwie bułki.|bouw-ka
+lesson_8_6|v_8_6_02|ser|Poproszę ser.|sèr
+lesson_8_6|v_8_6_03|szynka|Poproszę szynkę.|chén-ka
+lesson_8_6|v_8_6_04|jajko|Poproszę dziesięć jajek.|yay-ko
+lesson_8_6|v_8_6_05|kilo|Poproszę jedno kilo.|ki-lo
+lesson_8_6|v_8_6_06|jabłko|Poproszę kilo jabłek.|yabw-ko
+lesson_8_6|v_8_6_07|butelka|Poproszę butelkę wody.|bou-tèl-ka
+lesson_9_1|v_9_1_01|Ile płacę?||i-lè pwa-tsè
+lesson_9_1|v_9_1_02|złoty|To kosztuje pięć złotych.|zwo-te
+lesson_9_1|v_9_1_03|grosz|To kosztuje dziesięć groszy.|groch
+lesson_9_1|v_9_1_04|za darmo|To jest za darmo.|za dar-mo
+lesson_9_1|v_9_1_05|drobne|Nie mam drobnych.|drob-nè
+lesson_9_1|v_9_1_06|dużo|To kosztuje dużo.|dou-jo
+lesson_9_1|v_9_1_07|mało|To kosztuje mało.|ma-wo
+lesson_9_2|v_9_2_01|trzynaście|Stolik numer trzynaście.|tche-nach-tchiè
+lesson_9_2|v_9_2_02|czternaście|To kosztuje czternaście złotych.|tchtèr-nach-tchiè
+lesson_9_2|v_9_2_03|piętnaście|To kosztuje piętnaście złotych.|piaint-nach-tchiè
+lesson_9_2|v_9_2_04|szesnaście|Stolik numer szesnaście.|chès-nach-tchiè
+lesson_9_2|v_9_2_05|siedemnaście|To kosztuje siedemnaście złotych.|chiè-dèm-nach-tchiè
+lesson_9_2|v_9_2_06|osiemnaście|To kosztuje osiemnaście złotych.|o-chièm-nach-tchiè
+lesson_9_2|v_9_2_07|dziewiętnaście|To kosztuje dziewiętnaście złotych.|djiè-viaint-nach-tchiè
+lesson_9_3|v_9_3_01|dwadzieścia|To kosztuje dwadzieścia złotych.|dva-djièch-tchia
+lesson_9_3|v_9_3_02|trzydzieści|Ile to kosztuje? — Trzydzieści złotych.|tche-djièch-tchi
+lesson_9_3|v_9_3_03|czterdzieści|To kosztuje czterdzieści złotych.|tchtèr-djièch-tchi
+lesson_9_3|v_9_3_04|pięćdziesiąt|Ile to kosztuje? — Pięćdziesiąt złotych.|piaintch-djiè-chiont
+lesson_9_3|v_9_3_05|sześćdziesiąt|To kosztuje sześćdziesiąt złotych.|chèchtch-djiè-chiont
+lesson_9_3|v_9_3_06|siedemdziesiąt|Ile to kosztuje? — Siedemdziesiąt złotych.|chiè-dèm-djiè-chiont
+lesson_9_3|v_9_3_07|osiemdziesiąt|To kosztuje osiemdziesiąt złotych.|o-chièm-djiè-chiont
+lesson_9_4|v_9_4_01|dziewięćdziesiąt|To kosztuje dziewięćdziesiąt złotych.|djiè-viaintch-djiè-chiont
+lesson_9_4|v_9_4_02|sto|To kosztuje sto złotych.|sto
+lesson_9_4|v_9_4_03|dwieście|Ile to kosztuje? — Dwieście złotych.|dvièch-tchiè
+lesson_9_4|v_9_4_04|trzysta|To kosztuje trzysta złotych.|tché-sta
+lesson_9_4|v_9_4_05|czterysta|To kosztuje czterysta złotych.|tchtè-ré-sta
+lesson_9_4|v_9_4_06|pięćset|Ile to kosztuje? — Pięćset złotych.|piaintch-sèt
+lesson_9_4|v_9_4_07|tysiąc|To kosztuje tysiąc złotych.|té-chionts
+lesson_9_5|v_9_5_01|dwadzieścia jeden|To kosztuje dwadzieścia jeden złotych.|dva-djièch-tchia yè-dèn
+lesson_9_5|v_9_5_02|trzydzieści pięć|To kosztuje trzydzieści pięć złotych.|tche-djièch-tchi piaintch
+lesson_9_5|v_9_5_03|czterdzieści dwa|To kosztuje czterdzieści dwa złote.|tchtèr-djièch-tchi dva
+lesson_9_5|v_9_5_04|pięćdziesiąt osiem|To kosztuje pięćdziesiąt osiem złotych.|piaintch-djiè-chiont o-chièm
+lesson_9_5|v_9_5_05|siedemdziesiąt trzy|To kosztuje siedemdziesiąt trzy złote.|chiè-dèm-djiè-chiont tche
+lesson_9_5|v_9_5_06|dziewięćdziesiąt dziewięć|To kosztuje dziewięćdziesiąt dziewięć złotych.|djiè-viaintch-djiè-chiont djiè-viaintch
+lesson_9_5|v_9_5_07|sto dwadzieścia|To kosztuje sto dwadzieścia złotych.|sto dva-djièch-tchia
+lesson_10_1|v_10_1_01|to|Poproszę to.|to
+lesson_10_1|v_10_1_02|kosztować|Przepraszam, ile to kosztuje?|koch-to-vatch
+lesson_10_1|v_10_1_03|drogi|To jest drogie.|dro-gui
+lesson_10_1|v_10_1_04|tani|To jest bardzo tanie.|ta-ni
+lesson_10_1|v_10_1_05|tylko|Tylko patrzę, dziękuję.|tél-ko
+lesson_10_1|v_10_1_06|razem|Ile razem?|ra-zèm
+lesson_10_1|v_10_1_07|sklep|Gdzie jest sklep?|sklèp
+lesson_10_1|v_10_1_08|otwarty / zamknięty|Czy sklep jest otwarty?|ot-var-te / zam-knièn-te
+lesson_10_2|v_10_2_01|płacić|Płacę, dziękuję.|pwa-tchitch
+lesson_10_2|v_10_2_02|karta|Czy można płacić kartą?|kar-ta
+lesson_10_2|v_10_2_03|gotówka|Płacę gotówką.|go-touf-ka
+lesson_10_2|v_10_2_04|Karta czy gotówka?||kar-ta tche go-touf-ka
+lesson_10_2|v_10_2_05|paragon|Poproszę paragon.|pa-ra-gone
+lesson_10_2|v_10_2_06|bankomat|Gdzie jest bankomat?|bane-ko-mate
+lesson_10_2|v_10_2_07|BLIK|Płacę BLIK-iem.|blik
+lesson_10_2|v_10_2_08|zbliżeniowo|Płacę zbliżeniowo.|zbli-jè-nio-vo
+lesson_10_3|v_10_3_01|kupować|Kupuję chleb.|kou-po-vatch
+lesson_10_3|v_10_3_02|koszyk|Gdzie jest koszyk?|ko-chek
+lesson_10_3|v_10_3_03|kasa|Gdzie jest kasa?|ka-sa
+lesson_10_3|v_10_3_04|torba|Czy potrzebuje pan torby?|tor-ba
+lesson_10_3|v_10_3_05|cena|Jaka jest cena?|tsè-na
+lesson_10_3|v_10_3_06|promocja|To jest w promocji.|pro-mo-tsya
+lesson_10_3|v_10_3_07|kolejka|Gdzie jest kolejka?|ko-lèy-ka
+lesson_10_3|v_10_3_08|kasa samoobsługowa|Gdzie jest kasa samoobsługowa?|ka-sa sa-mo-ob-swou-go-va
+lesson_11_1|v_11_1_01|kolor|Jaki to kolor?|ko-lor
+lesson_11_1|v_11_1_02|czerwony|Pomidor jest czerwony.|tchèr-vo-ne
+lesson_11_1|v_11_1_03|niebieski|Woda jest niebieska.|niè-biès-ki
+lesson_11_1|v_11_1_04|czarny|Kawa jest czarna.|tchar-ne
+lesson_11_1|v_11_1_05|biały|Mleko jest białe.|bia-we
+lesson_11_1|v_11_1_06|zielony|Ogórek jest zielony.|jiè-lo-ne
+lesson_11_1|v_11_1_07|żółty|Cytryna jest żółta.|jouw-te
+lesson_11_2|v_11_2_01|koszula|To jest biała koszula.|ko-chou-la
+lesson_11_2|v_11_2_02|spodnie|Poproszę czarne spodnie.|spod-niè
+lesson_11_2|v_11_2_03|buty|Kupuję niebieskie buty.|bou-te
+lesson_11_2|v_11_2_04|sweter|To jest zielony sweter.|sfè-tèr
+lesson_11_2|v_11_2_05|kurtka|To jest czerwona kurtka.|kour-tka
+lesson_11_2|v_11_2_06|płaszcz|To jest czarny płaszcz.|pwachtch
+lesson_11_2|v_11_2_07|garnitur|To jest czarny garnitur.|gar-ni-tour
+lesson_11_3|v_11_3_01|sukienka|To jest czerwona sukienka.|sou-kièn-ka
+lesson_11_3|v_11_3_02|spódnica|To jest zielona spódnica.|spou-dni-tsa
+lesson_11_3|v_11_3_03|skarpetki|To są żółte skarpetki.|skar-pè-tki
+lesson_11_3|v_11_3_04|koszulka|To jest niebieska koszulka.|ko-choul-ka
+lesson_11_3|v_11_3_05|czapka|To jest czarna czapka.|tcha-pka
+lesson_11_3|v_11_3_06|rozmiar|Jaki to rozmiar?|roz-miar
+lesson_11_3|v_11_3_07|szalik|To jest czerwony szalik.|cha-lik
+lesson_11_4|v_11_4_01|szary|Ten płaszcz jest szary.|cha-re
+lesson_11_4|v_11_4_02|brązowy|Chleb jest brązowy.|bron-zo-ve
+lesson_11_4|v_11_4_03|różowy|Sukienka jest różowa.|rou-jo-ve
+lesson_11_4|v_11_4_04|pomarańczowy|Marchewka jest pomarańczowa.|po-ma-ragn-tcho-ve
+lesson_11_4|v_11_4_05|jasny|Piwo jest jasne.|ya-sne
+lesson_11_4|v_11_4_06|ciemny|Piwo jest ciemne.|tchièm-ne
+lesson_11_4|v_11_4_07|fioletowy|Szalik jest fioletowy.|fio-lè-to-ve
+lesson_11_5|v_11_5_01|duży|Kurtka jest duża.|dou-je
+lesson_11_5|v_11_5_02|mały|Poproszę małą kawę.|ma-we
+lesson_11_5|v_11_5_03|ładny|Sweter jest ładny.|wa-dne
+lesson_11_5|v_11_5_04|brzydki|Płaszcz jest brzydki.|bjéd-ki
+lesson_11_5|v_11_5_05|za mały|Spodnie są za małe.|za ma-we
+lesson_11_5|v_11_5_06|za duży|Koszula jest za duża.|za dou-je
+lesson_11_5|v_11_5_07|wygodny|Sweter jest wygodny.|ve-go-dne
+lesson_11_6|v_11_6_01|dobry|Zupa jest dobra.|do-bre
+lesson_11_6|v_11_6_02|zły|Ta kawa jest zła.|zwé
+lesson_11_6|v_11_6_03|nowy|Płaszcz jest nowy.|no-ve
+lesson_11_6|v_11_6_04|stary|Sweter jest stary.|sta-re
+lesson_11_6|v_11_6_05|młody|Mój syn jest młody.|mwo-de
+lesson_11_6|v_11_6_06|długi|Spódnica jest długa.|dwou-gui
+lesson_11_6|v_11_6_07|krótki|Kurtka jest krótka.|krou-tki
+lesson_11_7|v_11_7_01|Szukam…|Szukam czarnych spodni.|chou-kam
+lesson_11_7|v_11_7_02|Czy mogę przymierzyć?|Czy mogę przymierzyć sweter?|tche mo-guè pche-miè-jetch
+lesson_11_7|v_11_7_03|przymierzalnia|Gdzie jest przymierzalnia?|pche-miè-jal-nia
+lesson_11_7|v_11_7_04|Czy jest inny rozmiar?||tche yèst ine-ne roz-miar
+lesson_11_7|v_11_7_05|Biorę to|Biorę to, dziękuję.|bio-rè to
+lesson_11_7|v_11_7_06|Czy jest w innym kolorze?||tche yèst v ine-nem ko-lo-jè
+lesson_11_7|v_11_7_07|wyprzedaż|Sweter jest na wyprzedaży.|ve-pchè-dach
+lesson_12_1|v_12_1_01|Która jest godzina?||ktou-ra yèst go-dji-na
+lesson_12_1|v_12_1_02|teraz|Teraz nie, dziękuję.|tè-raz
+lesson_12_1|v_12_1_03|kiedy|Kiedy do zobaczenia?|kiè-de
+lesson_12_1|v_12_1_04|dzisiaj|Dzisiaj nie, dziękuję.|dji-chiaye
+lesson_12_1|v_12_1_05|jutro|Do zobaczenia jutro!|you-tro
+lesson_12_1|v_12_1_06|wczoraj|Wczoraj, dzisiaj, jutro.|ftcho-raye
+lesson_12_1|v_12_1_07|rano|Do zobaczenia rano!|ra-no
+lesson_12_1|v_12_1_08|wieczorem|Do zobaczenia wieczorem!|viè-tcho-rèm
+lesson_12_2|v_12_2_01|pierwsza|Teraz jest pierwsza.|pièr-fcha
+lesson_12_2|v_12_2_02|druga|Teraz jest druga.|drou-ga
+lesson_12_2|v_12_2_03|trzecia|Teraz jest trzecia.|tchè-tchia
+lesson_12_2|v_12_2_04|czwarta|Teraz jest czwarta.|tchfar-ta
+lesson_12_2|v_12_2_05|piąta|Teraz jest piąta.|pion-ta
+lesson_12_2|v_12_2_06|szósta|Teraz jest szósta.|chou-sta
+lesson_12_2|v_12_2_07|siódma|Teraz jest siódma.|chiou-dma
+lesson_12_3|v_12_3_01|ósma|Teraz jest ósma.|ou-sma
+lesson_12_3|v_12_3_02|dziewiąta|Teraz jest dziewiąta.|djiè-vion-ta
+lesson_12_3|v_12_3_03|dziesiąta|Teraz jest dziesiąta.|djiè-chion-ta
+lesson_12_3|v_12_3_04|jedenasta|Teraz jest jedenasta.|yè-dè-nas-ta
+lesson_12_3|v_12_3_05|dwunasta|Teraz jest dwunasta.|dvou-nas-ta
+lesson_12_3|v_12_3_06|godzina|To jest jedna godzina.|go-dji-na
+lesson_12_3|v_12_3_07|już|Już jest ósma.|youch
+lesson_12_4|v_12_4_01|wpół do|Jest wpół do czwartej.|fpouw do
+lesson_12_4|v_12_4_02|kwadrans|Za kwadrans piąta.|kfa-drans
+lesson_12_4|v_12_4_03|po|Jest pięć po drugiej.|po
+lesson_12_4|v_12_4_04|za|Jest za dziesięć szósta.|za
+lesson_12_4|v_12_4_05|południe|Jest południe.|po-wou-dniè
+lesson_12_4|v_12_4_06|północ|Jest północ.|pouw-nots
+lesson_12_4|v_12_4_07|minuta|Za dwie minuty.|mi-nou-ta
+lesson_12_4|v_12_4_08|po południu|Do zobaczenia po południu!|po po-wou-dniou
+lesson_13_1|v_13_1_01|dzień|Jaki to dzień?|djiègn
+lesson_13_1|v_13_1_02|noc|Noc jest ciemna.|nots
+lesson_13_1|v_13_1_03|tydzień|Tydzień ma siedem dni.|té-djiègn
+lesson_13_1|v_13_1_04|miesiąc|Jaki to miesiąc?|miè-chionts
+lesson_13_1|v_13_1_05|rok|Rok ma dwanaście miesięcy.|rok
+lesson_13_1|v_13_1_06|weekend|W weekend jestem w Krakowie.|wi-kènd
+lesson_13_1|v_13_1_07|O której?|O której godzinie?|o ktou-rèye
+lesson_13_2|v_13_2_01|poniedziałek|Dzisiaj jest poniedziałek.|po-niè-djia-wèk
+lesson_13_2|v_13_2_02|wtorek|Jutro jest wtorek.|fto-rèk
+lesson_13_2|v_13_2_03|środa|Do zobaczenia w środę!|chro-da
+lesson_13_2|v_13_2_04|czwartek|Do zobaczenia w czwartek!|tchfar-tèk
+lesson_13_2|v_13_2_05|piątek|W piątek wieczorem, do zobaczenia!|pione-tèk
+lesson_13_2|v_13_2_06|sobota|Do zobaczenia w sobotę rano!|so-bo-ta
+lesson_13_2|v_13_2_07|niedziela|Dzisiaj jest niedziela.|niè-djiè-la
+lesson_13_3|v_13_3_01|data|Jaka jest data?|da-ta
+lesson_13_3|v_13_3_02|styczeń|Do zobaczenia w styczniu!|sté-tchègn
+lesson_13_3|v_13_3_03|luty|Teraz mamy luty.|lou-te
+lesson_13_3|v_13_3_04|marzec|Do zobaczenia w marcu!|ma-jèts
+lesson_13_3|v_13_3_05|kwiecień|Teraz mamy kwiecień.|kfiè-tchiègn
+lesson_13_3|v_13_3_06|maj|Do zobaczenia w maju!|may
+lesson_13_3|v_13_3_07|czerwiec|Teraz mamy czerwiec.|tchèr-vièts
+lesson_13_4|v_13_4_01|lipiec|Do zobaczenia w lipcu!|li-pièts
+lesson_13_4|v_13_4_02|sierpień|Teraz mamy sierpień.|chièr-piègn
+lesson_13_4|v_13_4_03|wrzesień|Teraz mamy wrzesień.|vjè-chiègn
+lesson_13_4|v_13_4_04|październik|Do zobaczenia w październiku!|paj-djièr-nik
+lesson_13_4|v_13_4_05|listopad|Teraz mamy listopad.|lis-to-pad
+lesson_13_4|v_13_4_06|grudzień|Do zobaczenia w grudniu!|grou-djiègn
+lesson_13_4|v_13_4_07|Boże Narodzenie|Boże Narodzenie jest w grudniu.|bo-jè na-ro-dzè-niè
+lesson_13_4|v_13_4_08|Nowy Rok|Nowy Rok jest w styczniu.|no-ve rok
+lesson_14_1|v_14_1_01|autobus|Kiedy jest autobus?|a-ou-to-bous
+lesson_14_1|v_14_1_02|tramwaj|Czy to jest tramwaj numer cztery?|tram-vaye
+lesson_14_1|v_14_1_03|przystanek|Gdzie jest przystanek?|pche-sta-nèk
+lesson_14_1|v_14_1_04|bilet|Jeden bilet, proszę.|bi-lèt
+lesson_14_1|v_14_1_05|skasować|Jak skasować bilet?|ska-so-vatch
+lesson_14_1|v_14_1_06|Czy to jedzie do centrum?||tche to yè-djiè do tsèn-troum
+lesson_14_1|v_14_1_07|Gdzie mam wysiąść?||gdjiè mam vé-chionchtch
+lesson_14_1|v_14_1_08|rozkład jazdy|Gdzie jest rozkład jazdy?|roz-kwat yaz-de
+lesson_14_2|v_14_2_01|pociąg|Kiedy jest pociąg?|po-tchiong
+lesson_14_2|v_14_2_02|dworzec|Gdzie jest dworzec?|dvo-jèts
+lesson_14_2|v_14_2_03|peron|Który to peron?|pè-rone
+lesson_14_2|v_14_2_04|w jedną stronę|Poproszę bilet w jedną stronę.|v yè-dnon stro-nè
+lesson_14_2|v_14_2_05|bilet powrotny|Poproszę bilet powrotny.|bi-lèt pov-rot-ne
+lesson_14_2|v_14_2_06|miejsce|Gdzie jest moje miejsce?|mièy-stsè
+lesson_14_2|v_14_2_07|opóźniony|Pociąg jest opóźniony.|o-pouj-nio-ne
+lesson_14_2|v_14_2_08|przesiadka|Gdzie jest przesiadka?|pchè-chiad-ka
+lesson_14_3|v_14_3_01|taksówka|Gdzie jest taksówka?|tak-souf-ka
+lesson_14_3|v_14_3_02|Proszę do…|Proszę do dworca.|pro-chè do
+lesson_14_3|v_14_3_03|lotnisko|Proszę na lotnisko.|lot-nis-ko
+lesson_14_3|v_14_3_04|daleko|Czy to daleko?|da-lè-ko
+lesson_14_3|v_14_3_05|blisko|To jest blisko.|bli-sko
+lesson_14_3|v_14_3_06|zatrzymać się|Proszę się tutaj zatrzymać.|za-tché-match chiè
+lesson_14_3|v_14_3_07|samochód|Jadę samochodem.|sa-mo-(r)hout
+lesson_14_4|v_14_4_01|Jak dojść do…?|Jak dojść do dworca?|yak doychtch do
+lesson_14_4|v_14_4_02|ulica|To jest ulica Floriańska.|ou-li-tsa
+lesson_14_4|v_14_4_03|rynek|Gdzie jest rynek?|ré-nèk
+lesson_14_4|v_14_4_04|stąd|Czy to daleko stąd?|stont
+lesson_14_4|v_14_4_05|Zgubiłem się / Zgubiłam się|Przepraszam, zgubiłem się.|zgou-bi-wèm chiè / zgou-bi-wam chiè
+lesson_14_4|v_14_4_06|pieszo|To jest pięć minut pieszo.|piè-cho
+lesson_14_4|v_14_4_07|skrzyżowanie|To jest skrzyżowanie.|skche-jo-va-niè
+lesson_14_5|v_14_5_01|iść|Idę do centrum.|ichtch
+lesson_14_5|v_14_5_02|prosto|Proszę iść prosto.|pros-to
+lesson_14_5|v_14_5_03|skręcić|Skręć tutaj.|skraine-tchitch
+lesson_14_5|v_14_5_04|w lewo|Proszę skręcić w lewo.|v lè-vo
+lesson_14_5|v_14_5_05|w prawo|Proszę skręcić w prawo.|v pra-vo
+lesson_14_5|v_14_5_06|obok|Dworzec jest obok rynku.|o-bok
+lesson_14_5|v_14_5_07|naprzeciwko|Sklep jest naprzeciwko dworca.|na-pchè-tchif-ko
+lesson_14_5|v_14_5_08|na rogu|Przystanek jest na rogu.|na ro-gou
+lesson_14_6|v_14_6_01|restauracja|Gdzie jest restauracja?|rès-ta-ou-ra-tsya
+lesson_14_6|v_14_6_02|kawiarnia|Jestem w kawiarni.|ka-viar-nia
+lesson_14_6|v_14_6_03|szkoła|Idę do szkoły.|chko-wa
+lesson_14_6|v_14_6_04|park|Idę do parku.|park
+lesson_14_6|v_14_6_05|kościół|Idę do kościoła.|koch-tchiouw
+lesson_14_6|v_14_6_06|muzeum|Idę do muzeum.|mou-zè-oum
+lesson_14_6|v_14_6_07|apteka|Gdzie jest apteka?|a-ptè-ka
+lesson_14_6|v_14_6_08|szpital|Gdzie jest szpital?|chpi-tal
+lesson_14_7|v_14_7_01|Idę…|Idę do parku.|i-dè
+lesson_14_7|v_14_7_02|Jadę…|Jadę pociągiem.|ya-dè
+lesson_14_7|v_14_7_03|chodzić|Chodzę do szkoły.|(r)ho-djitch
+lesson_14_7|v_14_7_04|jeździć|Jeżdżę tramwajem.|yèj-djitch
+lesson_14_7|v_14_7_05|pójść|Jutro pójdę do parku.|pouychtch
+lesson_14_7|v_14_7_06|pojechać|Jutro pojadę pociągiem.|po-yè-(r)hatch
+lesson_14_7|v_14_7_07|wracać|Wracam do Paryża.|vra-tsatch
+lesson_14_8|v_14_8_01|samolot|To jest samolot.|sa-mo-lote
+lesson_14_8|v_14_8_02|odloty|Gdzie są odloty?|od-lo-te
+lesson_14_8|v_14_8_03|przyloty|Gdzie są przyloty?|pche-lo-te
+lesson_14_8|v_14_8_04|bagaż|Gdzie jest mój bagaż?|ba-gach
+lesson_14_8|v_14_8_05|odprawa|Gdzie jest odprawa?|od-pra-va
+lesson_14_8|v_14_8_06|bramka|Bramka numer piętnaście.|bram-ka
+lesson_14_8|v_14_8_07|lot|Lot jest opóźniony.|lot
+lesson_14_9|v_14_9_01|adres|Jaki jest pana adres?|a-drès
+lesson_14_9|v_14_9_02|numer|Numer dwadzieścia, proszę.|nou-mèr
+lesson_14_9|v_14_9_03|mieszkanie|Mieszkanie numer osiem.|mièch-ka-niè
+lesson_14_9|v_14_9_04|piętro|Pierwsze piętro, mieszkanie numer cztery.|piaine-tro
+lesson_14_9|v_14_9_05|kod pocztowy|Jaki jest kod pocztowy?|kot potch-to-ve
+lesson_14_9|v_14_9_06|miasto|Mieszkam w mieście.|mia-sto
+lesson_14_9|v_14_9_07|wejście|Gdzie jest wejście?|vèy-chtchiè
+lesson_15_1|v_15_1_01|hotel|Czy ten hotel jest blisko?|ho-tèl
+lesson_15_1|v_15_1_02|wolny|Czy to miejsce jest wolne?|vol-ne
+lesson_15_1|v_15_1_03|pokój|Czy jest wolny pokój?|po-kouy
+lesson_15_1|v_15_1_04|rezerwacja|Mam rezerwację.|rè-zèr-va-tsya
+lesson_15_1|v_15_1_05|noc|Na dwie noce, proszę.|nots
+lesson_15_1|v_15_1_06|klucz|Poproszę klucz.|kloutch
+lesson_15_1|v_15_1_07|pokój dwuosobowy|Poproszę pokój dwuosobowy.|po-kouy dvou-o-so-bo-ve
+lesson_15_2|v_15_2_01|dom|Mieszkam w domu.|dom
+lesson_15_2|v_15_2_02|kuchnia|Gdzie jest kuchnia?|kou(r)h-nia
+lesson_15_2|v_15_2_03|łazienka|Gdzie jest łazienka?|wa-jièn-ka
+lesson_15_2|v_15_2_04|sypialnia|To jest sypialnia.|se-pial-nia
+lesson_15_2|v_15_2_05|salon|Gdzie jest salon?|sa-lone
+lesson_15_2|v_15_2_06|drzwi|Drzwi są zamknięte.|djvi
+lesson_15_2|v_15_2_07|okno|Okno jest duże.|ok-no
+lesson_15_2|v_15_2_08|balkon|Balkon jest mały.|bal-kone
+lesson_15_3|v_15_3_01|wynajmować|Wynajmuję mieszkanie w Krakowie.|ve-nay-mo-vatch
+lesson_15_3|v_15_3_02|czynsz|Czynsz jest drogi.|tchénch
+lesson_15_3|v_15_3_03|rachunki|Rachunki są drogie.|ra-(r)houn-ki
+lesson_15_3|v_15_3_04|umowa najmu|Gdzie jest umowa najmu?|ou-mo-va nay-mou
+lesson_15_3|v_15_3_05|właściciel / właścicielka|To jest właściciel mieszkania.|vwach-tchi-tchièl / vwa-chtchi-tchièl-ka
+lesson_15_3|v_15_3_06|kaucja|Czy jest kaucja?|kaou-tsya
+lesson_15_3|v_15_3_07|winda|Czy jest tutaj winda?|vine-da
+lesson_15_4|v_15_4_01|stół|Kawa jest na stole.|stouw
+lesson_15_4|v_15_4_02|krzesło|Czy jest krzesło?|kchè-swo
+lesson_15_4|v_15_4_03|kanapa|Kanapa jest czerwona.|ka-na-pa
+lesson_15_4|v_15_4_04|biurko|Kawa jest na biurku.|biour-ko
+lesson_15_4|v_15_4_05|fotel|Fotel jest szary.|fo-tèl
+lesson_15_4|v_15_4_06|półka|Chleb jest na półce.|pouw-ka
+lesson_15_4|v_15_4_07|łóżko|Łóżko jest duże.|wouj-ko
+lesson_15_5|v_15_5_01|lodówka|Mleko jest w lodówce.|lo-douf-ka
+lesson_15_5|v_15_5_02|szafa|Koszula jest w szafie.|cha-fa
+lesson_15_5|v_15_5_03|pralka|Pralka jest tam.|pral-ka
+lesson_15_5|v_15_5_04|czajnik|Czajnik jest czarny.|tchay-nik
+lesson_15_5|v_15_5_05|telewizor|Telewizor jest duży.|tè-lè-vi-zor
+lesson_15_5|v_15_5_06|lampa|Lampa jest czarna.|lam-pa
+lesson_15_5|v_15_5_07|kubek|To jest mój kubek.|kou-bèk
+lesson_15_6|v_15_6_01|okulary|Gdzie są moje okulary?|o-kou-la-re
+lesson_15_6|v_15_6_02|komputer|Komputer jest tutaj.|kom-pou-tèr
+lesson_15_6|v_15_6_03|długopis|Poproszę długopis.|dwou-go-pis
+lesson_15_6|v_15_6_04|parasol|To jest czarny parasol.|pa-ra-sol
+lesson_15_6|v_15_6_05|plecak|To jest zielony plecak.|plè-tsak
+lesson_15_6|v_15_6_06|słuchawki|Gdzie są moje słuchawki?|swou-(r)haf-ki
+lesson_15_6|v_15_6_07|szczoteczka|Gdzie jest szczoteczka?|chtcho-tètch-ka
+lesson_15_7|v_15_7_01|na|Klucz jest na stole.|na
+lesson_15_7|v_15_7_02|pod|Klucz jest pod krzesłem.|pod
+lesson_15_7|v_15_7_03|za|Klucz jest za lodówką.|za
+lesson_15_7|v_15_7_04|między|Lampa jest między kanapą a fotelem.|miaine-dze
+lesson_15_7|v_15_7_05|nad|Lampa jest nad kanapą.|nad
+lesson_15_7|v_15_7_06|tam|Lodówka jest tam.|tam
+lesson_15_7|v_15_7_07|przed|Klucz jest przed lodówką.|pchèd
+lesson_15_8|v_15_8_01|sprzątać|Sprzątam salon.|spchon-tatch
+lesson_15_8|v_15_8_02|zmywać|Zmywam w kuchni.|zmé-vatch
+lesson_15_8|v_15_8_03|prać|Piorę koszulę.|pratch
+lesson_15_8|v_15_8_04|prasować|Prasuję koszulę.|pra-so-vatch
+lesson_15_8|v_15_8_05|odkurzać|Odkurzam salon.|od-kou-jatch
+lesson_15_8|v_15_8_06|wyrzucać śmieci|Wyrzucam śmieci.|ve-jou-tsatch chmiè-tchi
+lesson_15_8|v_15_8_07|zakupy|Idę na zakupy.|za-kou-pe
+lesson_16_1|v_16_1_01|praca|Idę do pracy.|pra-tsa
+lesson_16_1|v_16_1_02|pracować|Pracuję w Paryżu.|pra-tso-vatch
+lesson_16_1|v_16_1_03|firma|Pracuję w firmie.|fir-ma
+lesson_16_1|v_16_1_04|biuro|Jestem w biurze.|biou-ro
+lesson_16_1|v_16_1_05|szef|Mój szef jest z Francji.|chèf
+lesson_16_1|v_16_1_06|spotkanie|Mam spotkanie.|spot-ka-gnè
+lesson_16_1|v_16_1_07|student / studentka|Jestem studentem.|stou-dènte / stou-dèn-tka
+lesson_16_1|v_16_1_08|Czym się zajmujesz?|Czym się zajmujesz? — Pracuję w biurze.|tchem chiè zay-mou-yèch
+lesson_16_2|v_16_2_01|wstawać|Wstaję o siódmej.|fsta-vatch
+lesson_16_2|v_16_2_02|myć się|Myję się rano.|metch chiè
+lesson_16_2|v_16_2_03|ubierać się|Ubieram się rano.|ou-biè-ratch chiè
+lesson_16_2|v_16_2_04|gotować|Wieczorem gotuję.|go-to-vatch
+lesson_16_2|v_16_2_05|spać|Śpię osiem godzin.|spatch
+lesson_16_2|v_16_2_06|robić|Co robisz rano?|ro-bitch
+lesson_16_2|v_16_2_07|odpoczywać|Odpoczywam w łóżku.|od-po-tché-vatch
+lesson_16_3|v_16_3_01|zawsze|Rano zawsze piję kawę.|zaf-chè
+lesson_16_3|v_16_3_02|często|Często jem zupę.|tchain-sto
+lesson_16_3|v_16_3_03|nigdy|Nigdy nie piję piwa.|ni-gde
+lesson_16_3|v_16_3_04|czasami|Czasami jem zupę.|tcha-sa-mi
+lesson_16_3|v_16_3_05|rzadko|Rzadko piję piwo.|jad-ko
+lesson_16_3|v_16_3_06|codziennie|Codziennie piję kawę.|tso-djièn-niè
+lesson_16_3|v_16_3_07|zwykle|Zwykle jem śniadanie.|zvé-klè
+lesson_16_4|v_16_4_01|spacer|Idę na spacer.|spa-tsèr
+lesson_16_4|v_16_4_02|kino|Idę do kina.|ki-no
+lesson_16_4|v_16_4_03|film|Lubię filmy.|film
+lesson_16_4|v_16_4_04|czytać|Lubię czytać.|tché-tatch
+lesson_16_4|v_16_4_05|książka|Czytam książkę.|kchionj-ka
+lesson_16_4|v_16_4_06|muzyka|Słucham muzyki.|mou-zé-ka
+lesson_16_4|v_16_4_07|sport|Lubię sport.|sport
+lesson_16_4|v_16_4_08|wycieczka|Jadę na wycieczkę.|ve-tchiètch-ka
+lesson_17_1|v_17_1_01|telefon|Gdzie jest mój telefon?|tè-lè-fone
+lesson_17_1|v_17_1_02|numer telefonu|Jaki jest pana numer telefonu?|nou-mèr tè-lè-fo-nou
+lesson_17_1|v_17_1_03|Wi-Fi|Czy jest tutaj Wi-Fi?|vi-fi
+lesson_17_1|v_17_1_04|hasło|Jakie jest hasło do Wi-Fi?|ha-swo
+lesson_17_1|v_17_1_05|zadzwonić|Zadzwonię jutro.|za-dzvo-nitch
+lesson_17_1|v_17_1_06|ładowarka|Czy ma pan ładowarkę?|wa-do-var-ka
+lesson_17_1|v_17_1_07|internet|Nie ma internetu.|ine-tèr-nèt
+lesson_17_1|v_17_1_08|e-mail|Jaki jest twój adres e-mail?|i-mèl
+lesson_17_2|v_17_2_01|bank|Gdzie jest bank?|bank
+lesson_17_2|v_17_2_02|konto|Mam konto w banku.|kone-to
+lesson_17_2|v_17_2_03|pieniądze|Nie mam pieniędzy.|piè-nion-dzè
+lesson_17_2|v_17_2_04|wypłacić|Chcę wypłacić pieniądze.|ve-pwa-tchitch
+lesson_17_2|v_17_2_05|przelew|Robię przelew.|pchè-lèf
+lesson_17_2|v_17_2_06|poczta|Gdzie jest poczta?|potch-ta
+lesson_17_2|v_17_2_07|paczka|Mam paczkę.|patch-ka
+lesson_17_2|v_17_2_08|paczkomat|Paczka jest w paczkomacie.|patch-ko-mate
+lesson_17_3|v_17_3_01|urząd|Gdzie jest urząd?|ou-jont
+lesson_17_3|v_17_3_02|dokument|Potrzebuję dokumentu.|do-kou-mènt
+lesson_17_3|v_17_3_03|dowód osobisty|Poproszę dowód osobisty.|do-vout o-so-bi-ste
+lesson_17_3|v_17_3_04|formularz|Gdzie jest formularz?|for-mou-lach
+lesson_17_3|v_17_3_05|podpisać|Gdzie mam podpisać?|pod-pi-satch
+lesson_17_3|v_17_3_06|umowa|Podpisuję umowę.|ou-mo-va
+lesson_17_3|v_17_3_07|PESEL|Nie mam jeszcze numeru PESEL.|pè-sèl
+lesson_17_4|v_17_4_01|wiadomość|Mam wiadomość od Anny.|via-do-mochtch
+lesson_17_4|v_17_4_02|Dzięki!|Dzięki, do jutra!|djiaine-ki
+lesson_17_4|v_17_4_03|Już jestem|Już jestem tutaj.|youch yès-tèm
+lesson_17_4|v_17_4_04|spóźniony / spóźniona|Jestem spóźniony.|spouj-nio-ne / spouj-nio-na
+lesson_17_4|v_17_4_05|w drodze|Jestem w drodze.|v dro-dzè
+lesson_17_4|v_17_4_06|Pozdrawiam|Pozdrawiam i do zobaczenia!|poz-dra-viam
+lesson_17_4|v_17_4_07|Daj znać|Daj znać!|daye znatch
+lesson_17_4|v_17_4_08|okej|Okej, dzięki!|o-kèy
+lesson_18_1|v_18_1_01|wizyta|Mam wizytę jutro.|vi-zé-ta
+lesson_18_1|v_18_1_02|Chciałbym się umówić|Chciałbym się umówić na wizytę.|(r)htchiaw-bem chiè ou-mou-vitch
+lesson_18_1|v_18_1_03|termin|Czy jest wolny termin?|tèr-mine
+lesson_18_1|v_18_1_04|Czy może być…?|Czy może być jutro rano?|tche mo-jè betch
+lesson_18_1|v_18_1_05|Pasuje mi|W poniedziałek mi pasuje.|pa-sou-yè mi
+lesson_18_1|v_18_1_06|przełożyć|Muszę przełożyć wizytę.|pchè-wo-jetch
+lesson_18_1|v_18_1_07|odwołać|Muszę odwołać spotkanie.|od-vo-watch
+lesson_18_2|v_18_2_01|Boli mnie głowa.||bo-li mniè gwo-va
+lesson_18_2|v_18_2_02|ręka|Boli mnie ręka.|raine-ka
+lesson_18_2|v_18_2_03|noga|Boli mnie noga.|no-ga
+lesson_18_2|v_18_2_04|ząb|Boli mnie ząb.|zomb
+lesson_18_2|v_18_2_05|brzuch|Boli mnie brzuch.|bjou(r)h
+lesson_18_2|v_18_2_06|plecy|Bolą mnie plecy.|plè-tse
+lesson_18_2|v_18_2_07|gardło|Boli mnie gardło.|gar-dwo
+lesson_18_2|v_18_2_08|serce|Boli mnie serce.|sèr-tsè
+lesson_18_3|v_18_3_01|lekarstwo|Potrzebuję lekarstwa.|lè-kar-stfo
+lesson_18_3|v_18_3_02|recepta|Czy to jest na receptę?|rè-tsè-pta
+lesson_18_3|v_18_3_03|ból|Mam ból głowy.|boul
+lesson_18_3|v_18_3_04|tabletki|Poproszę tabletki na ból głowy.|ta-blèt-ki
+lesson_18_3|v_18_3_05|przeziębienie|Mam przeziębienie.|pchè-jiaim-biè-niè
+lesson_18_3|v_18_3_06|gorączka|Mam gorączkę.|go-ron-tchka
+lesson_18_3|v_18_3_07|witaminy|Poproszę witaminy.|vi-ta-mi-ne
+lesson_18_4|v_18_4_01|zdrowy|Dzisiaj jestem zdrowy.|zdro-ve
+lesson_18_4|v_18_4_02|kaszel|Mam kaszel.|ka-chèl
+lesson_18_4|v_18_4_03|katar|Mam katar.|ka-tar
+lesson_18_4|v_18_4_04|grypa|Mam grypę.|gré-pa
+lesson_18_4|v_18_4_05|zmęczony|Jestem bardzo zmęczony.|zmaine-tcho-ne
+lesson_18_4|v_18_4_06|syrop|Poproszę syrop.|sé-rope
+lesson_18_4|v_18_4_07|zwolnienie|Potrzebuję zwolnienia.|zvol-niè-niè
+lesson_18_5|v_18_5_01|lekarz|Potrzebuję lekarza.|lè-kach
+lesson_18_5|v_18_5_02|pogotowie|Proszę zadzwonić po pogotowie.|po-go-to-viè
+lesson_18_5|v_18_5_03|Źle się czuję||jlè chiè tchou-yè
+lesson_18_5|v_18_5_04|chory / chora|Jestem chory.|(r)ho-re / (r)ho-ra
+lesson_18_5|v_18_5_05|ubezpieczenie|Mam ubezpieczenie.|ou-bèz-piè-tchè-niè
+lesson_18_5|v_18_5_06|Jestem uczulony / uczulona na…||yès-tèm ou-tchou-lo-ne / ou-tchou-lo-na na
+lesson_18_5|v_18_5_07|Gdzie boli?|Gdzie pana boli?|gdjiè bo-li
+lesson_18_6|v_18_6_01|problem|Mam problem.|pro-blèm
+lesson_18_6|v_18_6_02|nie działa|Wi-Fi nie działa.|niè djia-wa
+lesson_18_6|v_18_6_03|zepsuty|Telefon jest zepsuty.|zèp-sou-te
+lesson_18_6|v_18_6_04|portfel|Gdzie jest mój portfel?|por-tfèl
+lesson_18_6|v_18_6_05|zgubić|Zgubiłem portfel.|zgou-bitch
+lesson_18_6|v_18_6_06|paszport|Nie mam paszportu.|pach-porte
+lesson_18_6|v_18_6_07|Co się stało?|Co się stało?|tso chiè sta-wo
+lesson_18_7|v_18_7_01|wypadek|Jest wypadek.|ve-pa-dèk
+lesson_18_7|v_18_7_02|straż pożarna|Proszę zadzwonić po straż pożarną.|strach po-jar-na
+lesson_18_7|v_18_7_03|numer alarmowy|Sto dwanaście to numer alarmowy.|nou-mèr a-lar-mo-ve
+lesson_18_7|v_18_7_04|ukraść|Ukradli mi portfel.|ou-krachtch
+lesson_18_7|v_18_7_05|Uwaga!|Uwaga!|ou-va-ga
+lesson_18_7|v_18_7_06|wezwać|Proszę wezwać policję.|vèz-vatch
+lesson_18_7|v_18_7_07|pożar|Jest pożar.|po-jar
+lesson_19_1|v_19_1_01|pogoda|Jaka jest dzisiaj pogoda?|po-go-da
+lesson_19_1|v_19_1_02|zimno|Dzisiaj jest zimno.|jim-no
+lesson_19_1|v_19_1_03|ciepło|Jest ciepło.|tchiè-pwo
+lesson_19_1|v_19_1_04|gorąco|Jest bardzo gorąco.|go-ron-tso
+lesson_19_1|v_19_1_05|pada deszcz|Dzisiaj pada deszcz.|pa-da dèchtch
+lesson_19_1|v_19_1_06|pada śnieg|Rano pada śnieg.|pa-da chnièg
+lesson_19_1|v_19_1_07|świeci słońce|Świeci słońce.|chfiè-tchi swogn-tsè
+lesson_19_1|v_19_1_08|stopnie|Jest dziesięć stopni.|stop-niè
+lesson_19_2|v_19_2_01|wiosna|Wiosną jest ciepło.|vios-na
+lesson_19_2|v_19_2_02|lato|Latem jest gorąco.|la-to
+lesson_19_2|v_19_2_03|jesień|Jesienią pada deszcz.|yè-chiègn
+lesson_19_2|v_19_2_04|zima|Zimą jest zimno.|ji-ma
+lesson_19_2|v_19_2_05|pora roku|Jaka to pora roku?|po-ra ro-kou
+lesson_19_2|v_19_2_06|Wesołych Świąt!||vè-so-we(r)h chfionte
+lesson_19_2|v_19_2_07|Wielkanoc|Wielkanoc jest wiosną.|vièl-ka-nots
+lesson_19_3|v_19_3_01|wakacje|Jadę na wakacje.|va-ka-tsyè
+lesson_19_3|v_19_3_02|urlop|Mam urlop w lipcu.|our-lop
+lesson_19_3|v_19_3_03|plaża|Jadę na plażę.|pla-ja
+lesson_19_3|v_19_3_04|góry|Jadę w góry.|gou-re
+lesson_19_3|v_19_3_05|Wieje wiatr.||viè-yè viatr
+lesson_19_3|v_19_3_06|podróż|Dobrej podróży!|po-drouch
+lesson_19_3|v_19_3_07|mapa|Gdzie jest mapa?|ma-pa
+lesson_19_4|v_19_4_01|zaprosić|Zapraszam cię na kawę.|za-pro-chitch
+lesson_19_4|v_19_4_02|Masz ochotę…?|Masz ochotę na kawę?|mach o-(r)ho-tè
+lesson_19_4|v_19_4_03|Chętnie!|Chętnie!|(r)haine-tniè
+lesson_19_4|v_19_4_04|Niestety nie mogę|Niestety nie mogę, muszę pracować.|niès-tè-te niè mo-guè
+lesson_19_4|v_19_4_05|Może innym razem|Może innym razem.|mo-jè ine-nem ra-zèm
+lesson_19_4|v_19_4_06|spotkać się|Gdzie się spotkamy?|spot-katch chiè
+lesson_19_4|v_19_4_07|O której?|O której się spotkamy?|o ktou-rèy
+lesson_20_1|v_20_1_01|byłem / byłam|Byłem w pracy.|bé-wèm / bé-wam
+lesson_20_1|v_20_1_02|wczoraj|Wczoraj byłem w Krakowie.|ftcho-raye
+lesson_20_1|v_20_1_03|zrobiłem / zrobiłam|Zrobiłem rezerwację.|zro-bi-wèm / zro-bi-wam
+lesson_20_1|v_20_1_04|poszedłem / poszłam|Poszedłem do kina.|po-chèd-wèm / poch-wam
+lesson_20_1|v_20_1_05|kupiłem / kupiłam|Kupiłem bilet.|kou-pi-wèm / kou-pi-wam
+lesson_20_1|v_20_1_06|widziałem / widziałam|Widziałem Annę wczoraj.|vi-djia-wèm / vi-djia-wam
+lesson_20_1|v_20_1_07|już|Już byłem w Krakowie.|youch
+lesson_20_1|v_20_1_08|jeszcze nie|Jeszcze nie byłem w Warszawie.|yèch-tchè niè
+lesson_20_2|v_20_2_01|najpierw|Najpierw poszedłem do pracy.|nay-pièrf
+lesson_20_2|v_20_2_02|potem|Potem byłem na spotkaniu.|po-tèm
+lesson_20_2|v_20_2_03|pracowałem / pracowałam|Pracowałem do szóstej.|pra-tso-va-wèm / pra-tso-va-wam
+lesson_20_2|v_20_2_04|spotkałem / spotkałam|Spotkałem kolegę.|spote-ka-wèm / spote-ka-wam
+lesson_20_2|v_20_2_05|wróciłem / wróciłam|Wróciłem do domu o siódmej.|vrou-tchi-wèm / vrou-tchi-wam
+lesson_20_2|v_20_2_06|oglądałem / oglądałam|Wieczorem oglądałem film.|o-glon-da-wèm / o-glon-da-wam
+lesson_20_2|v_20_2_07|spałem / spałam|Spałem osiem godzin.|spa-wèm / spa-wam
+lesson_20_3|v_20_3_01|miałem / miałam|Wczoraj miałem spotkanie.|mia-wèm / mia-wam
+lesson_20_3|v_20_3_02|chciałem / chciałam|Chciałem kawę.|(r)htchia-wèm / (r)htchia-wam
+lesson_20_3|v_20_3_03|mogłem / mogłam|Nie mogłem spać.|mog-wèm / mog-wam
+lesson_20_3|v_20_3_04|musiałem / musiałam|Musiałem iść do pracy.|mou-chia-wèm / mou-chia-wam
+lesson_20_3|v_20_3_05|jadłem / jadłam|Jadłem obiad.|yad-wèm / yad-wam
+lesson_20_3|v_20_3_06|piłem / piłam|Piłem kawę.|pi-wèm / pi-wam
+lesson_20_3|v_20_3_07|jechałem / jechałam|Jechałem pociągiem.|yè-(r)ha-wèm / yè-(r)ha-wam
+lesson_20_4|v_20_4_01|będę|Jutro będę w pracy.|baine-dè
+lesson_20_4|v_20_4_02|będziesz|Będziesz jutro w domu?|baine-djièch
+lesson_20_4|v_20_4_03|będzie|Jutro będzie zimno.|baine-djiè
+lesson_20_4|v_20_4_04|będziemy|Będziemy w Krakowie.|baine-djiè-me
+lesson_20_4|v_20_4_05|będziecie|Wy będziecie bogaci.|baine-djiè-tchiè
+lesson_20_4|v_20_4_06|będą|Oni będą w Paryżu.|baine-don
+lesson_20_4|v_20_4_07|za|Będę za dziesięć minut.|za
+lesson_20_4|v_20_4_08|w przyszłym tygodniu|W przyszłym tygodniu będę w Krakowie.|v pchéch-wem te-god-niou
+lesson_20_5|v_20_5_01|zrobię|Zrobię rezerwację.|zro-biè
+lesson_20_5|v_20_5_02|kupię|Kupię bilet jutro.|kou-piè
+lesson_20_5|v_20_5_03|pójdę|Pójdę do lekarza.|pouy-dè
+lesson_20_5|v_20_5_04|pojadę|Pojadę pociągiem.|po-ya-dè
+lesson_20_5|v_20_5_05|zadzwonię|Zadzwonię jutro.|za-dzvo-niè
+lesson_20_5|v_20_5_06|zapłacę|Zapłacę kartą.|za-pwa-tsè
+lesson_20_5|v_20_5_07|spotkam się|Spotkam się z kolegą.|spot-kam chiè
+lesson_20_6|v_20_6_01|planować|Planuję być w Krakowie w weekend.|pla-no-vatch
+lesson_20_6|v_20_6_02|mam zamiar|Mam zamiar jechać pociągiem.|mam za-miar
+lesson_20_6|v_20_6_03|mam nadzieję|Mam nadzieję, że będzie ciepło.|mam na-djiè-yè
+lesson_20_6|v_20_6_04|że|Wiem, że jutro będzie zimno.|jè
+lesson_20_6|v_20_6_05|myśleć|Myślę, że to jest drogie.|méch-lètch
+lesson_20_6|v_20_6_06|na pewno|Na pewno będę jutro.|na pèv-no
+lesson_20_6|v_20_6_07|chyba|Chyba pójdę do kina.|(r)hé-ba
+lesson_20_6|v_20_6_08|zobaczymy|Zobaczymy w poniedziałek.|zo-ba-tché-me
+lesson_20_7|v_20_7_01|wolę|Wolę herbatę.|vo-lè
+lesson_20_7|v_20_7_02|niż|Wolę herbatę niż kawę.|nich
+lesson_20_7|v_20_7_03|lepszy / najlepiej|Lepiej jechać pociągiem.|lèp-che / lèp-yèy
+lesson_20_7|v_20_7_04|gorszy / gorzej|Pogoda jest dzisiaj gorsza.|gor-che / go-jèy
+lesson_20_7|v_20_7_05|większy / mniejszy|Ten pokój jest większy.|viaine-kche / mnyèy-che
+lesson_20_7|v_20_7_06|tańszy|Ten hotel jest tańszy.|tagn-che
+lesson_20_7|v_20_7_07|który|Który wolisz?|ktou-re
+lesson_20_7|v_20_7_08|ten / ta / to|Wolę ten hotel.|tèn / ta / to
+lesson_20_8|v_20_8_01|dlaczego|Dlaczego nie?|dla-tchè-go
+lesson_20_8|v_20_8_02|bo|Nie mogę, bo mam spotkanie.|bo
+lesson_20_8|v_20_8_03|dlatego|Mam spotkanie, dlatego nie mogę.|dla-tè-go
+lesson_20_8|v_20_8_04|czas|Nie mam czasu.|tchas
+lesson_20_8|v_20_8_05|ale|Chcę iść, ale nie mam czasu.|a-lè
+lesson_20_8|v_20_8_06|albo|Kawa albo herbata?|al-bo
+lesson_20_8|v_20_8_07|więc|Jest zimno, więc idę do domu.|viaints
+lesson_20_8|v_20_8_08|żeby|Idę do apteki, żeby kupić lekarstwo.|jè-be
+lesson_20_9|v_20_9_01|Co robisz w weekend?|Cześć! Co robisz w weekend?|tso ro-bich v wi-kènd
+lesson_20_9|v_20_9_02|Co powiesz na…?|Co powiesz na kino?|tso po-vièch na
+lesson_20_9|v_20_9_03|Może pójdziemy…?|Może pójdziemy do kina?|mo-jè pouy-djiè-me
+lesson_20_9|v_20_9_04|na kolację|Poproszę stolik na kolację.|na ko-lats-yè
+lesson_20_9|v_20_9_05|zarezerwować|Mogę zarezerwować stolik.|za-rè-zèr-vo-vatch
+lesson_20_9|v_20_9_06|Spotkajmy się|Spotkajmy się o siódmej.|spot-kay-me chiè
+lesson_20_9|v_20_9_07|bilety|Kupię bilety do kina.|bi-lè-te
+lesson_20_10|v_20_10_01|odwołany|Pociąg jest odwołany.|od-vo-wa-ne
+lesson_20_10|v_20_10_02|zmienić|Chcę zmienić rezerwację.|zmiè-nitch
+lesson_20_10|v_20_10_03|zmiana|Jest zmiana peronu.|zmia-na
+lesson_20_10|v_20_10_04|spóźnienie|Przepraszam za spóźnienie.|spouj-niè-niè
+lesson_20_10|v_20_10_05|Co mam zrobić?|Pociąg jest odwołany. Co mam zrobić?|tso mam zro-bitch
+lesson_20_10|v_20_10_06|zapomnieć|Zapomniałem hasła.|za-pom-niètch
+lesson_20_10|v_20_10_07|Nic się nie stało|Przepraszam za spóźnienie. — Nic się nie stało.|nits chiè niè sta-wo
+lesson_20_10|v_20_10_08|Poradzę sobie|Dziękuję, poradzę sobie.|po-ra-dzè so-biè

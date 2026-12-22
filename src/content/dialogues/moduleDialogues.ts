@@ -1024,7 +1024,7 @@ export const DIALOGUE_MODULE_7: ModuleDialogue = {
       id: 'dlg_7_01',
       speaker: 'kasia',
       textPl: 'Dzień dobry! Jestem ciocia Halina. Miło mi!',
-      textFr: 'Bonjour ! Je suis tata Halina. Enchantée !',
+      textFr: 'Bonjour ! Je suis tante Halina. Enchantée !',
     },
     {
       id: 'dlg_7_02',

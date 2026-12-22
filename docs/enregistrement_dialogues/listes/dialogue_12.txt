@@ -1,0 +1,10 @@
+dlg_12_01.mp3
+dlg_12_02.mp3
+dlg_12_03.mp3
+dlg_12_04.mp3
+dlg_12_05.mp3
+dlg_12_06.mp3
+dlg_12_07.mp3
+dlg_12_08.mp3
+dlg_12_09.mp3
+dlg_12_10.mp3
