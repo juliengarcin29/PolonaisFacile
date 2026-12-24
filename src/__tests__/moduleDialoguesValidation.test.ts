@@ -221,4 +221,57 @@ describe('Validation des Dialogues de Module', () => {
       expect(cleanString(enStr).includes('Marc')).toBe(false);
     });
   });
+
+  it('partnerNameFr est strictly réservé au module_7 ("Halina") et module_16 ("Ewa")', () => {
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      if (dlg.moduleId === 'module_7') {
+        expect(dlg.partnerNameFr).toBe('Halina');
+      } else if (dlg.moduleId === 'module_16') {
+        expect(dlg.partnerNameFr).toBe('Ewa');
+      } else {
+        expect(dlg.partnerNameFr).toBeUndefined();
+      }
+    });
+  });
+
+  it('aucun titleFr, contextFr ni textFr (FR et EN) ne contient "tata Halina"', () => {
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      const frDlg = getModuleDialogueText(dlg, 'fr');
+      const enDlg = getModuleDialogueText(dlg, 'en');
+
+      const strFr = JSON.stringify(frDlg);
+      const strEn = JSON.stringify(enDlg);
+
+      expect(strFr.includes('tata Halina')).toBe(false);
+      expect(strEn.includes('tata Halina')).toBe(false);
+    });
+  });
+
+  it('garde-fou règle 5 : tout mauvais choix ayant le même textFr que la bonne réponse doit être répertorié dans KNOWN_GRAMMAR_TRAPS', () => {
+    // pièges de grammaire : même sens, forme fautive
+    const KNOWN_GRAMMAR_TRAPS = new Set([
+      'dlg_5_08_b', 'dlg_5_10_c', 'dlg_6_06_b', 'dlg_7_06_b',
+      'dlg_8_04_b', 'dlg_8_06_b', 'dlg_8_06_c', 'dlg_8_08_b',
+      'dlg_8_08_c', 'dlg_8_12_c', 'dlg_11_02_b', 'dlg_15_06_c',
+      'dlg_18_06_b', 'dlg_18_10_b',
+    ]);
+
+    ALL_MODULE_DIALOGUES.forEach(dlg => {
+      ['fr', 'en'].forEach(lang => {
+        const localized = getModuleDialogueText(dlg, lang);
+        localized.lines.forEach(line => {
+          if (line.speaker === 'learner' && line.choices) {
+            const correctChoice = line.choices.find(c => c.isCorrect);
+            if (correctChoice) {
+              line.choices.filter(c => !c.isCorrect).forEach(wrong => {
+                if (wrong.textFr && wrong.textFr.trim().toLowerCase() === correctChoice.textFr.trim().toLowerCase()) {
+                  expect(KNOWN_GRAMMAR_TRAPS.has(wrong.id)).toBe(true);
+                }
+              });
+            }
+          }
+        });
+      });
+    });
+  });
 });
