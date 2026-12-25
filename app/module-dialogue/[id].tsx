@@ -62,6 +62,7 @@ export default function ModuleDialogueScreen() {
   const [disabledChoiceIds, setDisabledChoiceIds] = useState<Set<string>>(new Set());
   const [wrongExplanationChoiceId, setWrongExplanationChoiceId] = useState<string | null>(null);
   const [showTranslation, setShowTranslation] = useState(false);
+  const [contextOpen, setContextOpen] = useState(true);
   const [isCompleted, setIsCompleted] = useState(false);
   const [isKasiaSpeaking, setIsKasiaSpeaking] = useState(false);
   const [isLearnerSpeaking, setIsLearnerSpeaking] = useState(false);
@@ -195,6 +196,9 @@ export default function ModuleDialogueScreen() {
     if (!currentLine || currentLine.speaker !== 'learner' || isKasiaSpeaking || isLearnerSpeaking || isBusyRef.current) return;
 
     if (choice.isCorrect) {
+      if (learnerTurnIndex === 0) {
+        setContextOpen(false);
+      }
       isBusyRef.current = true;
       setIsLearnerSpeaking(true);
       setWrongExplanationChoiceId(null);
@@ -285,6 +289,7 @@ export default function ModuleDialogueScreen() {
     errorsPerTurnRef.current = [];
     setDisabledChoiceIds(new Set());
     setWrongExplanationChoiceId(null);
+    setContextOpen(true);
     setIsCompleted(false);
 
     if (localizedDialogue) {
@@ -353,9 +358,17 @@ export default function ModuleDialogueScreen() {
         </TouchableOpacity>
       </View>
 
-      <View style={md.contextBanner}>
-        <Text style={md.contextTxt}>💬 {localizedDialogue.contextFr}</Text>
-      </View>
+      <TouchableOpacity
+        style={md.contextBanner}
+        onPress={() => setContextOpen(prev => !prev)}
+        activeOpacity={0.7}
+        accessibilityRole="button"
+        accessibilityLabel={localizedDialogue.contextFr}
+      >
+        <Text style={md.contextTxt} numberOfLines={contextOpen ? undefined : 2} ellipsizeMode="tail">
+          💬 {localizedDialogue.contextFr} {contextOpen ? '▴' : '▾'}
+        </Text>
+      </TouchableOpacity>
 
       {/* Flux conversationnel */}
       <ScrollView
