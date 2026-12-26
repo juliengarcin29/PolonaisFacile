@@ -5,9 +5,10 @@
 
 import { useUserStore } from '@/store/userStore';
 import { useGamification } from '@/hooks/useGamification';
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { AppState } from 'react-native';
 import { toDateKey, computeStreak } from '@/utils/activityUtils';
+import { countDiscoveredWords, getTotalDiscoverableWords } from '@/utils/discoveredWords';
 
 export function useProgress() {
   const { user } = useUserStore();
@@ -40,6 +41,10 @@ export function useProgress() {
 
   const streakDays = computeStreak(user?.activityLog, todayKey).currentStreak;
 
+  const discoveredWordsCount = useMemo(() => {
+    return countDiscoveredWords(user?.progress.completedLessons ?? []);
+  }, [user?.progress.completedLessons]);
+
   return {
     streakDays,
     todayKey,
@@ -47,6 +52,8 @@ export function useProgress() {
     level: user?.level ?? 1,
     completedLessonsCount: user?.progress.totalLessonsCompleted ?? 0,
     masteredWordsCount: user?.progress.masteredFlashcards.length ?? 0,
+    discoveredWordsCount,
+    totalDiscoverableWords: getTotalDiscoverableWords(),
     dailyMinutes,
     targetMinutes,
     dailyPercentage: percentage,

@@ -3,7 +3,7 @@
 // Profil complet — auth, sync, paramètres, notifications
 // ============================================================
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import {
   ScrollView, View, Text, TouchableOpacity, StyleSheet,
   Switch, Alert, ActivityIndicator,
@@ -34,7 +34,7 @@ export default function ProfileScreen() {
   const { syncStatus, lastSyncAt, forceSync } = useSync();
   const { allAchievements } = useGamification();
   const {
-    streakDays, totalXp, completedLessonsCount, masteredWordsCount,
+    streakDays, totalXp, completedLessonsCount, discoveredWordsCount,
     refreshDailyStats
   } = useProgress();
 
@@ -111,11 +111,15 @@ export default function ProfileScreen() {
   const unlockedAchievements = allAchievements.filter(a => unlockedIds.includes(a.id));
   const lockedAchievements = allAchievements.filter(a => !unlockedIds.includes(a.id)).slice(0, 4);
 
+  const regularLessonsCompletedCount = useMemo(() => {
+    return (user?.progress.completedLessons ?? []).filter(id => id.startsWith('lesson_')).length;
+  }, [user?.progress.completedLessons]);
+
   const STATS = [
     { label: t('profile.stats.streak'), value: streakDays, emoji: '🔥' },
     { label: t('profile.stats.xp'), value: totalXp, emoji: '⭐' },
-    { label: t('profile.stats.lessons'), value: completedLessonsCount, emoji: '📚' },
-    { label: t('profile.stats.words'), value: masteredWordsCount, emoji: '🧠' },
+    { label: t('profile.stats.lessons'), value: regularLessonsCompletedCount, emoji: '📚' },
+    { label: t('profile.stats.words'), value: discoveredWordsCount, emoji: '🧠' },
   ];
 
   const syncLabel = {
