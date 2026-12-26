@@ -128,6 +128,10 @@ export function mergeActivityLogs(
   allKeys.forEach((key) => {
     const a = logA[key];
     const b = logB[key];
+
+    const hasCardsReviewed = a?.cardsReviewed !== undefined || b?.cardsReviewed !== undefined;
+    const hasMissionDone = a?.missionDone !== undefined || b?.missionDone !== undefined;
+
     merged[key] = {
       ...(a || {}),
       ...(b || {}),
@@ -135,6 +139,8 @@ export function mergeActivityLogs(
       lessonsCompleted: Math.max(a?.lessonsCompleted ?? 0, b?.lessonsCompleted ?? 0),
       xp: Math.max(a?.xp ?? 0, b?.xp ?? 0),
       exercisesDone: Math.max(a?.exercisesDone ?? 0, b?.exercisesDone ?? 0),
+      ...(hasCardsReviewed ? { cardsReviewed: Math.max(a?.cardsReviewed ?? 0, b?.cardsReviewed ?? 0) } : {}),
+      ...(hasMissionDone ? { missionDone: (a?.missionDone ?? false) || (b?.missionDone ?? false) } : {}),
     };
   });
 

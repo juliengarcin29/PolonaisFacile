@@ -5,6 +5,7 @@
 
 import { GAMIFICATION } from '@/constants';
 import { mergeActivityLogs } from './activityUtils';
+import { mergeCardMaps } from './srsEngine';
 import type { User } from '@/types';
 
 /**
@@ -65,6 +66,9 @@ export function mergeUsers(current: User, incoming: User): User {
         ...(current.progress?.masteredFlashcards || []),
         ...(incoming.progress?.masteredFlashcards || []),
       ])),
+      ...(current.progress?.srsCards !== undefined || incoming.progress?.srsCards !== undefined
+        ? { srsCards: mergeCardMaps(current.progress?.srsCards, incoming.progress?.srsCards) }
+        : {}),
       totalLessonsCompleted: Math.max(
         current.progress?.totalLessonsCompleted || 0,
         incoming.progress?.totalLessonsCompleted || 0

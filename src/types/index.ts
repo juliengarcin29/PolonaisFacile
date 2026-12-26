@@ -3,6 +3,8 @@
 // Tous les types TypeScript de l'application
 // ============================================================
 
+import type { CardState } from '@/utils/srsEngine';
+
 // ── UTILISATEUR ──────────────────────────────────────────────
 export interface ActivityLogDay {
   seconds: number;
@@ -48,6 +50,7 @@ export interface UserProgress {
   totalXpEarned: number;
   totalLessonsCompleted: number;
   totalTimeSpent: number; // secondes
+  srsCards?: Record<string, CardState>;
 }
 
 // ── LEÇONS ───────────────────────────────────────────────────
