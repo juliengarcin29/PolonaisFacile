@@ -1,0 +1,356 @@
+// ============================================================
+// src/__tests__/reviewCardGenerator.test.ts
+// Tests unitaires complets pour le générateur de cartes de révision
+// ============================================================
+
+import { describe, it, expect } from '@jest/globals';
+import {
+  getAllReviewItems,
+  getReviewItem,
+  chooseFormat,
+  buildReviewCard,
+  buildBonusRound,
+  ReviewItem,
+} from '../utils/reviewCardGenerator';
+
+describe('reviewCardGenerator — getAllReviewItems & getReviewItem', () => {
+  it('getAllReviewItems(\'fr\') renvoie 735 éléments avec des IDs uniques, sans champ vide', () => {
+    const items = getAllReviewItems('fr');
+    expect(items.length).toBe(735);
+
+    const ids = new Set<string>();
+    items.forEach(item => {
+      expect(ids.has(item.id)).toBe(false);
+      ids.add(item.id);
+
+      expect(item.front.trim().length).toBeGreaterThan(0);
+      expect(item.back.trim().length).toBeGreaterThan(0);
+      expect(item.emoji.trim().length).toBeGreaterThan(0);
+    });
+
+    // getReviewItem
+    const first = items[0];
+    const retrieved = getReviewItem(first.id, 'fr');
+    expect(retrieved).toEqual(first);
+    expect(getReviewItem('unknown_id', 'fr')).toBeUndefined();
+  });
+
+  it('getAllReviewItems(\'en\') renvoie 735 éléments et au moins un back différent du français', () => {
+    const frItems = getAllReviewItems('fr');
+    const enItems = getAllReviewItems('en');
+
+    expect(enItems.length).toBe(735);
+
+    let hasDifferentBack = false;
+    for (let i = 0; i < frItems.length; i++) {
+      if (frItems[i].back !== enItems[i].back) {
+        hasDifferentBack = true;
+        break;
+      }
+    }
+    expect(hasDifferentBack).toBe(true);
+  });
+});
+
+describe('reviewCardGenerator — Validation exhaustive des 735 cartes (emoji_choice, listen_choice, true_false)', () => {
+  const pool = getAllReviewItems('fr');
+  const seeds = [100, 200, 300];
+
+  it('vérifie la conformité stricte pour emoji_choice et listen_choice sur 735 cartes', () => {
+    seeds.forEach(seed => {
+      pool.forEach(card => {
+        ['emoji_choice', 'listen_choice'].forEach(format => {
+          const res = buildReviewCard(card, format as any, pool, seed);
+
+          if (res.format === 'flip') {
+            // Repli autorisé si pool trop petit
+            return;
+          }
+
+          expect(res.options).toBeDefined();
+          expect(res.options!.length).toBe(3);
+          expect(res.correctIndex).toBeGreaterThanOrEqual(0);
+          expect(res.correctIndex).toBeLessThan(3);
+
+          const correctOption = res.options![res.correctIndex!];
+          expect(correctOption.text).toBe(card.back);
+
+          // Pas de doublons dans les options
+          const texts = res.options!.map(o => o.text.trim().toLowerCase());
+          expect(new Set(texts).size).toBe(3);
+
+          // Aucun distracteur ne partage emoji, front ou back avec la carte
+          res.options!.forEach((opt, idx) => {
+            if (idx !== res.correctIndex) {
+              const distractor = pool.find(item => item.id === opt.id);
+              expect(distractor).toBeDefined();
+              expect(distractor!.emoji.trim()).not.toBe(card.emoji.trim());
+              expect(distractor!.front.trim().toLowerCase()).not.toBe(card.front.trim().toLowerCase());
+              expect(distractor!.back.trim().toLowerCase()).not.toBe(card.back.trim().toLowerCase());
+            }
+          });
+        });
+      });
+    });
+  });
+
+  it('vérifie la conformité stricte pour true_false sur 735 cartes', () => {
+    seeds.forEach(seed => {
+      pool.forEach(card => {
+        const res = buildReviewCard(card, 'true_false', pool, seed);
+        if (res.format === 'flip') return;
+
+        expect(res.shownBack).toBeDefined();
+        expect(res.isTrue).toBeDefined();
+
+        if (res.isTrue) {
+          expect(res.shownBack).toBe(card.back);
+        } else {
+          expect(res.shownBack!.trim().toLowerCase()).not.toBe(card.back.trim().toLowerCase());
+          const matchingItem = pool.find(i => i.back.trim().toLowerCase() === res.shownBack!.trim().toLowerCase());
+          expect(matchingItem).toBeDefined();
+        }
+      });
+    });
+  });
+});
+
+describe('reviewCardGenerator — Déterminisme et indépendance de l\'ordre du pool', () => {
+  const pool = getAllReviewItems('fr');
+  const firstCard = pool[0];
+
+  it('deux appels identiques donnent un résultat égal (toEqual)', () => {
+    const res1 = buildReviewCard(firstCard, 'emoji_choice', pool, 42);
+    const res2 = buildReviewCard(firstCard, 'emoji_choice', pool, 42);
+    expect(res1).toEqual(res2);
+  });
+
+  it('changer la graine change au moins un résultat sur l\'ensemble des 735 cartes', () => {
+    let differenceFound = false;
+    for (const card of pool) {
+      const res1 = buildReviewCard(card, 'emoji_choice', pool, 42);
+      const res2 = buildReviewCard(card, 'emoji_choice', pool, 999);
+      if (JSON.stringify(res1) !== JSON.stringify(res2)) {
+        differenceFound = true;
+        break;
+      }
+    }
+    expect(differenceFound).toBe(true);
+  });
+
+  it('changer l\'ordre du pool ne change pas le résultat', () => {
+    const reversedPool = [...pool].reverse();
+    const res1 = buildReviewCard(firstCard, 'emoji_choice', pool, 42);
+    const res2 = buildReviewCard(firstCard, 'emoji_choice', reversedPool, 42);
+    expect(res1).toEqual(res2);
+  });
+});
+
+describe('reviewCardGenerator — Distribution de la bonne réponse et Proximité', () => {
+  const pool = getAllReviewItems('fr');
+
+  it('répartition de correctIndex sur 735 cartes : 0, 1, 2 au moins 15% du temps chacun', () => {
+    const counts = [0, 0, 0];
+    pool.forEach(card => {
+      const res = buildReviewCard(card, 'emoji_choice', pool, 12345);
+      if (res.correctIndex !== undefined) {
+        counts[res.correctIndex]++;
+      }
+    });
+
+    const total = counts[0] + counts[1] + counts[2];
+    expect(counts[0] / total).toBeGreaterThan(0.15);
+    expect(counts[1] / total).toBeGreaterThan(0.15);
+    expect(counts[2] / total).toBeGreaterThan(0.15);
+  });
+
+  it('proximité : pour au moins 90% des cartes avec assez d\'items dans la leçon, distracteurs de la même leçon', () => {
+    let eligibleCount = 0;
+    let sameLessonDistractorsCount = 0;
+
+    pool.forEach(card => {
+      const sameLessonItems = pool.filter(i => i.lessonId === card.lessonId && i.id !== card.id);
+      if (sameLessonItems.length >= 3) {
+        eligibleCount++;
+        const res = buildReviewCard(card, 'emoji_choice', pool, 777);
+        if (res.options) {
+          const distractors = res.options
+            .filter((_, idx) => idx !== res.correctIndex)
+            .map(opt => pool.find(item => item.id === opt.id));
+
+          const allSameLesson = distractors.every(d => d && d.lessonId === card.lessonId);
+          if (allSameLesson) {
+            sameLessonDistractorsCount++;
+          }
+        }
+      }
+    });
+
+    const ratio = sameLessonDistractorsCount / eligibleCount;
+    expect(ratio).toBeGreaterThanOrEqual(0.90);
+  });
+});
+
+describe('reviewCardGenerator — Gestion du Repli (Fallback)', () => {
+  const pool = getAllReviewItems('fr');
+  const card = pool[0];
+
+  it('pool vide → emoji_choice, listen_choice et true_false renvoient format \'flip\'', () => {
+    expect(buildReviewCard(card, 'emoji_choice', [], 10).format).toBe('flip');
+    expect(buildReviewCard(card, 'listen_choice', [], 10).format).toBe('flip');
+    expect(buildReviewCard(card, 'true_false', [], 10).format).toBe('flip');
+  });
+
+  it('pool de 1 seul élément (la carte elle-même) → renvoie format \'flip\'', () => {
+    expect(buildReviewCard(card, 'emoji_choice', [card], 10).format).toBe('flip');
+  });
+
+  it('pool avec distracteurs valides insuffisants (1 seul valide pour choice) → renvoie \'flip\'', () => {
+    const invalidTwin = { ...card, id: 'twin_id' };
+    const validOne = pool.find(i => i.id !== card.id)!;
+    expect(buildReviewCard(card, 'emoji_choice', [card, invalidTwin, validOne], 10).format).toBe('flip');
+  });
+
+  it('format \'flip\' fonctionne même avec un pool vide', () => {
+    const res = buildReviewCard(card, 'flip', [], 10);
+    expect(res.format).toBe('flip');
+    expect(res.cardId).toBe(card.id);
+    expect(res.front).toBe(card.front);
+  });
+
+  it('match_round passé à buildReviewCard lance une erreur explicite', () => {
+    expect(() => buildReviewCard(card, 'match_round' as any, pool, 10)).toThrow(
+      /Format 'match_round' is not supported/
+    );
+  });
+});
+
+describe('reviewCardGenerator — Cas réels de doublons (noc & emojis répétés)', () => {
+  const pool = getAllReviewItems('fr');
+
+  it('carte "noc" (v_13_1_02) : v_15_1_05 n\'est jamais choisie comme distracteur', () => {
+    const noc13 = pool.find(i => i.id === 'v_13_1_02')!;
+    expect(noc13).toBeDefined();
+
+    for (let seed = 1; seed <= 20; seed++) {
+      const res = buildReviewCard(noc13, 'emoji_choice', pool, seed);
+      if (res.options) {
+        const ids = res.options.map(o => o.id);
+        expect(ids.includes('v_15_1_05')).toBe(false);
+      }
+    }
+  });
+
+  it('leçons avec emojis doublés : aucun choix ne partage l\'emoji de la bonne réponse', () => {
+    const duplicateLessonIds = ['lesson_9_1', 'lesson_9_2', 'lesson_12_4', 'lesson_13_4', 'lesson_14_1', 'lesson_14_8', 'lesson_17_2', 'lesson_18_7'];
+
+    duplicateLessonIds.forEach(lessonId => {
+      const lessonCards = pool.filter(i => i.lessonId === lessonId);
+      lessonCards.forEach(card => {
+        const res = buildReviewCard(card, 'emoji_choice', pool, 123);
+        if (res.options) {
+          res.options.forEach((opt, idx) => {
+            if (idx !== res.correctIndex) {
+              const distractor = pool.find(i => i.id === opt.id)!;
+              expect(distractor.emoji.trim()).not.toBe(card.emoji.trim());
+            }
+          });
+        }
+      });
+    });
+  });
+});
+
+describe('reviewCardGenerator — chooseFormat', () => {
+  it('les 6 combinaisons attendues et alternance', () => {
+    expect(chooseFormat('fragile', 0)).toBe('emoji_choice');
+    expect(chooseFormat('fragile', 1)).toBe('emoji_choice');
+
+    expect(chooseFormat('medium', 0)).toBe('true_false');
+    expect(chooseFormat('medium', 1)).toBe('flip');
+
+    expect(chooseFormat('advanced', 0)).toBe('flip');
+    expect(chooseFormat('advanced', 1)).toBe('listen_choice');
+  });
+});
+
+describe('reviewCardGenerator — buildBonusRound', () => {
+  const pool = getAllReviewItems('fr');
+
+  it('construit 4 paires distinctes sur un pool normal', () => {
+    const bonus = buildBonusRound(pool, 42);
+    expect(bonus).not.toBeNull();
+    expect(bonus!.pairs.length).toBe(4);
+
+    const emojis = new Set(bonus!.pairs.map(p => pool.find(i => i.id === p.id)?.emoji.trim()));
+    expect(emojis.size).toBe(4);
+  });
+
+  it('renvoie null avec 3 cartes', () => {
+    expect(buildBonusRound(pool.slice(0, 3), 42)).toBeNull();
+  });
+
+  it('renvoie null avec 6 cartes mais seulement 3 distinctes', () => {
+    const c1 = pool[0];
+    const c2 = pool[1];
+    const c3 = pool[2];
+    const restricted = [c1, c1, c2, c2, c3, c3];
+
+    expect(buildBonusRound(restricted, 42)).toBeNull();
+  });
+
+  it('ne mute pas l\'entrée (Object.freeze)', () => {
+    const frozenPool = Object.freeze([...pool]);
+    const bonus = buildBonusRound(frozenPool, 42);
+    expect(bonus).not.toBeNull();
+  });
+});
+
+describe('reviewCardGenerator — Non-mutation', () => {
+  const pool = getAllReviewItems('fr');
+  const card = pool[0];
+
+  it('pool et carte passés gelés (Object.freeze) ne provoquent aucune erreur', () => {
+    const frozenPool = Object.freeze([...pool]);
+    const frozenCard = Object.freeze({ ...card });
+
+    expect(() => buildReviewCard(frozenCard, 'emoji_choice', frozenPool, 123)).not.toThrow();
+  });
+});
+
+const isSampleRun = process.env.REVIEW_SAMPLE === '1';
+const testSampleFn = isSampleRun ? it : it.skip;
+
+describe('reviewCardGenerator — Échantillon visuel (REVIEW_SAMPLE)', () => {
+  testSampleFn('affiche 9 exemples en français et 2 en anglais', () => {
+    const frPool = getAllReviewItems('fr');
+    const enPool = getAllReviewItems('en');
+
+    console.log('\n================ EXEMPLES FR (9) ================');
+    const frSampleIds = ['v_2_1_01', 'v_5_1_02', 'v_14_1_03'];
+    const stages: ('fragile' | 'medium' | 'advanced')[] = ['fragile', 'medium', 'advanced'];
+
+    frSampleIds.forEach((id, idx) => {
+      const card = frPool.find(i => i.id === id)!;
+      const stage = stages[idx];
+      const format1 = chooseFormat(stage, 0);
+      const format2 = chooseFormat(stage, 1);
+      const cardData1 = buildReviewCard(card, format1, frPool, 50);
+      const cardData2 = buildReviewCard(card, format2, frPool, 50);
+
+      console.log(`\n--- [FR] Carte ${id} | Stage: ${stage} | Format 1: ${format1} ---`);
+      console.log(JSON.stringify(cardData1, null, 2));
+      console.log(`--- [FR] Carte ${id} | Stage: ${stage} | Format 2: ${format2} ---`);
+      console.log(JSON.stringify(cardData2, null, 2));
+    });
+
+    console.log('\n================ EXEMPLES EN (2) ================');
+    const enSampleIds = ['v_2_1_01', 'v_14_1_03'];
+    enSampleIds.forEach((id) => {
+      const card = enPool.find(i => i.id === id)!;
+      const cardData = buildReviewCard(card, 'emoji_choice', enPool, 50);
+      console.log(`\n--- [EN] Carte ${id} | Format: emoji_choice ---`);
+      console.log(JSON.stringify(cardData, null, 2));
+    });
+  });
+});
