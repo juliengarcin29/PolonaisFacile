@@ -3,7 +3,7 @@
 // Fonctions pures de gestion des cartes SRS et d'application des sessions
 // ============================================================
 
-import type { User, ActivityLogDay } from '@/types';
+import type { User, UserProgress, ActivityLogDay } from '@/types';
 import { ALL_LOCAL_LESSONS } from '@/content/lessons';
 import { CardState, createCard } from '@/utils/srsEngine';
 import { pruneActivityLog } from '@/utils/activityUtils';
@@ -123,5 +123,31 @@ export function applyReviewSessionToUser(
       srsCards: newSrs,
     },
     updatedAt: new Date(),
+  };
+}
+
+/**
+ * Garantit que toutes les leçons terminées dans progress.completedLessons ont leurs cartes SRS créées.
+ * Si le nombre de cartes n'a pas changé, renvoie EXACTEMENT la même référence progress.
+ * Tolère progress ou completedLessons absents (renvoie progress tel quel).
+ */
+export function ensureCardsForProgress(
+  progress: UserProgress,
+  todayKey: string
+): UserProgress {
+  if (!progress || !Array.isArray(progress.completedLessons) || progress.completedLessons.length === 0) {
+    return progress;
+  }
+
+  const currentSrsCards = progress.srsCards ?? {};
+  const newSrsCards = addMissingCards(currentSrsCards, progress.completedLessons, todayKey);
+
+  if (Object.keys(newSrsCards).length === Object.keys(currentSrsCards).length) {
+    return progress;
+  }
+
+  return {
+    ...progress,
+    srsCards: newSrsCards,
   };
 }

@@ -8,6 +8,8 @@ import { useAuth } from '@/hooks/useAuth';
 import { syncService } from '@/services/firebase/syncService';
 import { setupNotifications } from '@/services/notifications';
 import { useUserStore } from '@/store/userStore';
+import { toDateKey } from '@/utils/activityUtils';
+import { ensureCardsForProgress } from '@/utils/srsData';
 import i18n from '@/config/i18n';
 import '@/config/i18n';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -88,6 +90,22 @@ export default function RootLayout() {
       SplashScreen.hideAsync().catch(console.warn);
     }
   }, [appReady, langReady]);
+
+  const hasHydrated = useUserStore((s) => s._hasHydrated);
+  const userId = useUserStore((s) => s.user?.id);
+
+  useEffect(() => {
+    if (hasHydrated && userId) {
+      const currentUser = useUserStore.getState().user;
+      if (currentUser?.progress) {
+        const todayKey = toDateKey();
+        const updatedProgress = ensureCardsForProgress(currentUser.progress, todayKey);
+        if (updatedProgress !== currentUser.progress) {
+          useUserStore.getState().updateUser({ progress: updatedProgress });
+        }
+      }
+    }
+  }, [hasHydrated, userId]);
 
   if (!appReady || !langReady) return null;
 

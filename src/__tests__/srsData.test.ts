@@ -4,10 +4,10 @@
 // ============================================================
 
 import { describe, it, expect } from '@jest/globals';
-import type { User, ActivityLogDay } from '../types';
+import type { User, UserProgress, ActivityLogDay } from '../types';
 import { ALL_LOCAL_LESSONS } from '../content/lessons';
 import { CardState, createCard, reviewCard, SU } from '../utils/srsEngine';
-import { getLessonCardIds, addMissingCards, applyReviewSessionToUser } from '../utils/srsData';
+import { getLessonCardIds, addMissingCards, applyReviewSessionToUser, ensureCardsForProgress } from '../utils/srsData';
 import { mergeActivityLogs, computeStreak } from '../utils/activityUtils';
 import { mergeUsers } from '../utils/userMerge';
 
@@ -312,5 +312,111 @@ describe('srsData — computeStreak avec cardsReviewed', () => {
 
     const streak = computeStreak(log, '2026-06-02');
     expect(streak.currentStreak).toBe(2);
+  });
+});
+
+describe('srsData — ensureCardsForProgress', () => {
+  it('renvoie la même référence (toBe) quand rien ne manque', () => {
+    const baseProgress: UserProgress = {
+      completedLessons: ['lesson_2_1'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 1,
+      totalTimeSpent: 120,
+    };
+
+    const withCards = ensureCardsForProgress(baseProgress, '2026-06-01');
+    expect(withCards).not.toBe(baseProgress);
+
+    // Deuxième appel : toutes les cartes sont déjà présentes -> référence identique (toBe)
+    const secondCall = ensureCardsForProgress(withCards, '2026-06-01');
+    expect(secondCall).toBe(withCards);
+  });
+
+  it('ajout partiel : 2 leçons terminées dont une déjà carte-ifiée', () => {
+    const p1: UserProgress = {
+      completedLessons: ['lesson_2_1'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 1,
+      totalTimeSpent: 120,
+    };
+
+    const withL1 = ensureCardsForProgress(p1, '2026-06-01');
+    const countL1 = Object.keys(withL1.srsCards ?? {}).length;
+
+    const p2: UserProgress = {
+      ...withL1,
+      completedLessons: ['lesson_2_1', 'lesson_2_2'],
+    };
+
+    const withL2 = ensureCardsForProgress(p2, '2026-06-01');
+    const countL2 = Object.keys(withL2.srsCards ?? {}).length;
+
+    expect(countL2).toBeGreaterThan(countL1);
+  });
+
+  it('progress sans srsCards', () => {
+    const p0: UserProgress = {
+      completedLessons: ['lesson_2_1'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 1,
+      totalTimeSpent: 120,
+    };
+
+    const res = ensureCardsForProgress(p0, '2026-06-01');
+    expect(res.srsCards).toBeDefined();
+    expect(Object.keys(res.srsCards!).length).toBeGreaterThan(0);
+  });
+
+  it('ignore dictation_module_N, dialogue_module_N et lesson_1_x', () => {
+    const p0: UserProgress = {
+      completedLessons: ['lesson_1_1', 'dictation_module_2', 'dialogue_module_2'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 3,
+      totalTimeSpent: 120,
+    };
+
+    const res = ensureCardsForProgress(p0, '2026-06-01');
+    expect(res).toBe(p0); // Aucune carte à ajouter -> référence identique
+  });
+
+  it('ne mute pas l\'entrée (Object.freeze)', () => {
+    const frozenProgress: UserProgress = Object.freeze({
+      completedLessons: ['lesson_2_1'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 1,
+      totalTimeSpent: 120,
+    });
+
+    const res = ensureCardsForProgress(frozenProgress, '2026-06-01');
+    expect(res).not.toBe(frozenProgress);
+  });
+
+  it('completedLessons vide renvoie la même référence', () => {
+    const emptyProgress: UserProgress = {
+      completedLessons: [],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 0,
+      totalLessonsCompleted: 0,
+      totalTimeSpent: 0,
+    };
+
+    expect(ensureCardsForProgress(emptyProgress, '2026-06-01')).toBe(emptyProgress);
   });
 });

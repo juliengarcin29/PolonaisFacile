@@ -8,6 +8,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useUserStore } from '@/store/userStore';
 import { GAMIFICATION } from '@/constants';
 import { capSessionSeconds, toDateKey, computeStreak } from '@/utils/activityUtils';
+import { ensureCardsForProgress } from '@/utils/srsData';
 import type { Achievement } from '@/types';
 
 const STORAGE_KEYS = {
@@ -293,7 +294,7 @@ export function useGamification() {
       totalTimeSpent: freshUser.progress.totalTimeSpent + timeSpentSeconds,
     };
 
-    updateUser({ progress: updatedProgress });
+    updateUser({ progress: ensureCardsForProgress(updatedProgress, toDateKey()) });
     await awardXP(totalXP, isPerfect ? '🏆 Leçon parfaite !' : '📚 Leçon terminée !');
     await recordDailyActivity(Math.round(timeSpentSeconds / 60), timeSpentSeconds);
     await applyStreakProgress(streakBefore);

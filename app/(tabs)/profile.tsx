@@ -23,6 +23,8 @@ import {
 } from '@/services/notifications';
 import { setAppLanguage } from '@/utils/language';
 import { ALL_MODULE_DIALOGUES } from '@/content/dialogues/moduleDialogues';
+import { toDateKey } from '@/utils/activityUtils';
+import { isNew, isDue, isSolid } from '@/utils/srsEngine';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { MONETIZATION_ENABLED } from '@/config/appConfig';
 
@@ -278,6 +280,20 @@ export default function ProfileScreen() {
         {/* ── Section Développement (Mode TEST) ── */}
         {__DEV__ && (
           <View style={{ marginTop: SPACING.md }}>
+            {(() => {
+              const cards = Object.values(user?.progress.srsCards ?? {});
+              const todayKey = toDateKey();
+              const totalCards = cards.length;
+              const newCards = cards.filter(c => isNew(c)).length;
+              const dueCards = cards.filter(c => isDue(c, todayKey)).length;
+              const solidCards = cards.filter(c => isSolid(c)).length;
+
+              return (
+                <Text style={[s.sectionTitle, { fontSize: 13, marginBottom: SPACING.sm }]}>
+                  🧠 SRS : {totalCards} cartes · nouvelles : {newCards} · dues : {dueCards} · solides : {solidCards}
+                </Text>
+              );
+            })()}
             <Text style={s.sectionTitle}>🧪 DEV : Test des Dialogues ({ALL_MODULE_DIALOGUES.length})</Text>
             <View style={s.menuCard}>
               {ALL_MODULE_DIALOGUES.map((dlg, i, arr) => (
