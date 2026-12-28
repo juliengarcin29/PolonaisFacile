@@ -16,6 +16,7 @@ import {
 export interface ReviewOverview {
   dueCount: number;
   newAvailable: number;
+  newWaiting: number;
   solidCount: number;
   totalCards: number;
   sessionCards: number;
@@ -40,6 +41,7 @@ export function getReviewOverview(
     return {
       dueCount: 0,
       newAvailable: 0,
+      newWaiting: 0,
       solidCount: 0,
       totalCards: 0,
       sessionCards: 0,
@@ -69,6 +71,7 @@ export function getReviewOverview(
 
   const remainingNewCap = Math.max(0, REVIEW_NEW_PER_DAY - safeIntroduced);
   const newAvailable = Math.max(0, Math.min(newTotal, remainingNewCap));
+  const newWaiting = Math.max(0, newTotal - newAvailable);
 
   const sessionLimit = dueCount < REVIEW_SMALL_THRESHOLD
     ? REVIEW_SESSION_SIZE_SMALL
@@ -82,6 +85,7 @@ export function getReviewOverview(
   return {
     dueCount,
     newAvailable,
+    newWaiting,
     solidCount,
     totalCards,
     sessionCards,

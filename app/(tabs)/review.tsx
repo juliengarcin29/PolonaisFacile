@@ -10,8 +10,10 @@ import { useTranslation } from 'react-i18next';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { useFlashcards } from '@/hooks/useFlashcards';
 import { FLASHCARDS } from '@/content/flashcards/flashcards';
+import { REVIEW_V2_ENABLED } from '@/config/appConfig';
+import { ReviewHome } from '@/components/review/ReviewHome';
 
-export default function ReviewScreen() {
+function LegacyReviewScreen() {
   const { t } = useTranslation();
   const { getSessionStats, isLoading, reviews, refreshReviews } = useFlashcards(FLASHCARDS);
   const [stats, setStats] = useState({ dueCount: 0, newCount: 0, reviewCount: 0 });
@@ -200,3 +202,7 @@ const s = StyleSheet.create({
     fontWeight: '600',
   },
 });
+
+export default function ReviewScreen() {
+  return REVIEW_V2_ENABLED ? <ReviewHome /> : <LegacyReviewScreen />;
+}

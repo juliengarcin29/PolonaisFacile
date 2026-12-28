@@ -15,6 +15,7 @@ describe('srsOverview — getReviewOverview', () => {
     expect(res1).toEqual({
       dueCount: 0,
       newAvailable: 0,
+      newWaiting: 0,
       solidCount: 0,
       totalCards: 0,
       sessionCards: 0,
@@ -25,6 +26,7 @@ describe('srsOverview — getReviewOverview', () => {
     expect(res2).toEqual({
       dueCount: 0,
       newAvailable: 0,
+      newWaiting: 0,
       solidCount: 0,
       totalCards: 0,
       sessionCards: 0,
@@ -52,6 +54,36 @@ describe('srsOverview — getReviewOverview', () => {
     const res = getReviewOverview(cards, todayKey, 20); // 20 déjà introduites > 8 max par jour
     expect(res.newAvailable).toBe(0);
     expect(res.isUpToDate).toBe(true);
+  });
+
+  it('14 nouvelles, 0 introduite aujourd\'hui -> newAvailable 8, newWaiting 6', () => {
+    const cards: Record<string, CardState> = {};
+    for (let i = 1; i <= 14; i++) {
+      cards[`c_${i}`] = createCard(`c_${i}`, todayKey, false);
+    }
+    const res = getReviewOverview(cards, todayKey, 0);
+    expect(res.newAvailable).toBe(8);
+    expect(res.newWaiting).toBe(6);
+  });
+
+  it('14 nouvelles, 5 introduites -> newAvailable 3, newWaiting 11', () => {
+    const cards: Record<string, CardState> = {};
+    for (let i = 1; i <= 14; i++) {
+      cards[`c_${i}`] = createCard(`c_${i}`, todayKey, false);
+    }
+    const res = getReviewOverview(cards, todayKey, 5);
+    expect(res.newAvailable).toBe(3);
+    expect(res.newWaiting).toBe(11);
+  });
+
+  it('4 nouvelles -> newAvailable 4, newWaiting 0', () => {
+    const cards: Record<string, CardState> = {};
+    for (let i = 1; i <= 4; i++) {
+      cards[`c_${i}`] = createCard(`c_${i}`, todayKey, false);
+    }
+    const res = getReviewOverview(cards, todayKey, 0);
+    expect(res.newAvailable).toBe(4);
+    expect(res.newWaiting).toBe(0);
   });
 
   it('25 dues + 5 nouvelles -> session de 12 (toutes dues)', () => {

@@ -338,6 +338,18 @@
     "cancel": "Annuler",
     "reset": "Réinitialiser"
   },
+  "review_v2": {
+    "title": "Réviser",
+    "due_count": "À revoir",
+    "new_count": "Nouvelles",
+    "new_waiting": "{{count}} en attente pour demain",
+    "learned_count": "Apprises",
+    "no_cards_msg": "Les cartes de révision arrivent avec les leçons de vocabulaire, à partir du module 2. Les leçons de sons n'en créent pas.",
+    "btn_go_lessons": "Aller aux leçons",
+    "up_to_date": "Tout est à jour ✓",
+    "next_session_info": "Prochaine session : {{count}} cartes · environ 2 min",
+    "next_session_label": "cartes pour ta prochaine session · environ 2 min"
+  },
   "profile": {
     "level": "Niveau {{count}}",
     "unlimited_access": "⭐ Accès Illimité",

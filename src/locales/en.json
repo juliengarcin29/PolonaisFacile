@@ -338,6 +338,18 @@
     "cancel": "Cancel",
     "reset": "Reset"
   },
+  "review_v2": {
+    "title": "Reviews",
+    "due_count": "To review",
+    "new_count": "New",
+    "new_waiting": "{{count}} waiting for tomorrow",
+    "learned_count": "Learned",
+    "no_cards_msg": "Review cards come with the vocabulary lessons, starting from module 2. Sound lessons don't create any.",
+    "btn_go_lessons": "Go to lessons",
+    "up_to_date": "All caught up ✓",
+    "next_session_info": "Next session: {{count}} cards · approx. 2 min",
+    "next_session_label": "cards for your next session · approx. 2 min"
+  },
   "profile": {
     "level": "Level {{count}}",
     "unlimited_access": "⭐ Unlimited Access",
