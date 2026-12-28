@@ -21,6 +21,14 @@ export const MODULE_DICTATION_ENABLED = true; // Masquer la dictée de module au
 export const SHOW_STANDALONE_DIALOGUES_DICTATIONS = false; // Masquer les onglets isolés de dialogues et dictées
 export const MODULE_DIALOGUE_ENABLED = true; // Masquer le dialogue de module tant qu'il est désactivé
 
+// ── Configuration Réviser v2 (SRS) ────────────────────────────
+export const REVIEW_V2_ENABLED = false;
+export const REVIEW_SESSION_SIZE = 12;
+export const REVIEW_SESSION_SIZE_SMALL = 10;
+export const REVIEW_SMALL_THRESHOLD = 20;
+export const REVIEW_NEW_PER_DAY = 8;
+export const REVIEW_MAX_DUE_PER_SESSION = 12;
+
 // ── Configuration Firebase ────────────────────────────────────
 export const FIREBASE_CONFIG = {
   apiKey: Constants.expoConfig?.extra?.FIREBASE_API_KEY ?? 'VOTRE_API_KEY',
