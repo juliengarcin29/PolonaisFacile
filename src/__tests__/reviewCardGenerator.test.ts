@@ -62,10 +62,7 @@ describe('reviewCardGenerator — Validation exhaustive des 735 cartes (emoji_ch
         ['emoji_choice', 'listen_choice'].forEach(format => {
           const res = buildReviewCard(card, format as any, pool, seed);
 
-          if (res.format === 'flip') {
-            // Repli autorisé si pool trop petit
-            return;
-          }
+          expect(res.format).not.toBe('flip');
 
           expect(res.options).toBeDefined();
           expect(res.options!.length).toBe(3);
@@ -98,7 +95,7 @@ describe('reviewCardGenerator — Validation exhaustive des 735 cartes (emoji_ch
     seeds.forEach(seed => {
       pool.forEach(card => {
         const res = buildReviewCard(card, 'true_false', pool, seed);
-        if (res.format === 'flip') return;
+        expect(res.format).not.toBe('flip');
 
         expect(res.shownBack).toBeDefined();
         expect(res.isTrue).toBeDefined();
@@ -112,6 +109,17 @@ describe('reviewCardGenerator — Validation exhaustive des 735 cartes (emoji_ch
         }
       });
     });
+  });
+
+  it('sur 735 cartes en true_false (graine 100), la part de isTrue === true est comprise entre 40% et 60%', () => {
+    let trueCount = 0;
+    pool.forEach(card => {
+      const res = buildReviewCard(card, 'true_false', pool, 100);
+      if (res.isTrue) trueCount++;
+    });
+    const ratio = trueCount / pool.length;
+    expect(ratio).toBeGreaterThanOrEqual(0.40);
+    expect(ratio).toBeLessThanOrEqual(0.60);
   });
 });
 
@@ -301,7 +309,7 @@ describe('reviewCardGenerator — buildBonusRound', () => {
 
   it('ne mute pas l\'entrée (Object.freeze)', () => {
     const frozenPool = Object.freeze([...pool]);
-    const bonus = buildBonusRound(frozenPool, 42);
+    const bonus = buildBonusRound(frozenPool as ReviewItem[], 42);
     expect(bonus).not.toBeNull();
   });
 });
@@ -314,7 +322,7 @@ describe('reviewCardGenerator — Non-mutation', () => {
     const frozenPool = Object.freeze([...pool]);
     const frozenCard = Object.freeze({ ...card });
 
-    expect(() => buildReviewCard(frozenCard, 'emoji_choice', frozenPool, 123)).not.toThrow();
+    expect(() => buildReviewCard(frozenCard, 'emoji_choice', frozenPool as ReviewItem[], 123)).not.toThrow();
   });
 });
 
@@ -352,5 +360,169 @@ describe('reviewCardGenerator — Échantillon visuel (REVIEW_SAMPLE)', () => {
       console.log(`\n--- [EN] Carte ${id} | Format: emoji_choice ---`);
       console.log(JSON.stringify(cardData, null, 2));
     });
+  });
+});
+
+const auditEnv = process.env.REVIEW_AUDIT || '';
+const isAuditRun = auditEnv.length > 0;
+const testAuditFn = isAuditRun ? it : it.skip;
+
+describe('reviewCardGenerator — Audit approfondi (REVIEW_AUDIT)', () => {
+  testAuditFn('audit', () => {
+    const frPool = getAllReviewItems('fr');
+
+    // A) Proximité réelle
+    if (auditEnv.includes('A')) {
+      ['emoji_choice', 'listen_choice'].forEach(format => {
+        let eligible = 0;
+        let sameLessonCount = 0;
+
+        frPool.forEach(card => {
+          const otherLessonItems = frPool.filter(i => i.lessonId === card.lessonId && i.id !== card.id);
+          if (otherLessonItems.length >= 3) {
+            eligible++;
+            const res = buildReviewCard(card, format as any, frPool, 777);
+            if (res.options) {
+              const distractors = res.options
+                .filter((_, idx) => idx !== res.correctIndex)
+                .map(opt => frPool.find(i => i.id === opt.id));
+              if (distractors.every(d => d && d.lessonId === card.lessonId)) {
+                sameLessonCount++;
+              }
+            }
+          }
+        });
+
+        const pct = Math.round((sameLessonCount / eligible) * 100);
+        console.log(`\n--- [AUDIT A] Proximité (${format}) ---`);
+        console.log(`Cartes éligibles : ${eligible}`);
+        console.log(`2 distracteurs même leçon : ${sameLessonCount} (${pct}%)`);
+      });
+    }
+
+    // B) Repli en 'flip' avec pool complet
+    if (auditEnv.includes('B')) {
+      let flipCount = 0;
+      ['emoji_choice', 'listen_choice', 'true_false'].forEach(fmt => {
+        frPool.forEach(card => {
+          const res = buildReviewCard(card, fmt as any, frPool, 100);
+          if (res.format === 'flip') flipCount++;
+        });
+      });
+      console.log(`\n--- [AUDIT B] Cartes repliées en 'flip' avec pool complet ---`);
+      console.log(`Nombre de replis : ${flipCount} (attendu : 0)`);
+    }
+
+    // C) Paires d'items (A,B) de traductions proches
+    const normalizeFr = (s: string): string => {
+      return (s || '')
+        .toLowerCase()
+        .normalize('NFD').replace(/[\u0300-\u036f]/g, '') // sans accents
+        .replace(/\([^)]*\)/g, '')                       // sans parenthèses et leur contenu
+        .replace(/[.,!?«»“”()—:…\-]/g, ' ')               // sans ponctuation/points de suspension
+        .replace(/\s+/g, ' ')
+        .trim();
+    };
+
+    const isCloseTranslation = (backA: string, backB: string): boolean => {
+      const normA = normalizeFr(backA);
+      const normB = normalizeFr(backB);
+      if (!normA || !normB) return false;
+      if (normA === normB) return true;
+
+      const wordsA = new Set(normA.split(' ').filter(w => w.length > 0));
+      const wordsB = new Set(normB.split(' ').filter(w => w.length > 0));
+
+      // Ensemble de mots de l'une contenu dans l'autre
+      const isAInB = Array.from(wordsA).every(w => wordsB.has(w));
+      const isBInA = Array.from(wordsB).every(w => wordsA.has(w));
+      if (isAInB || isBInA) return true;
+
+      // Un des deux est "merci" / "salut" / "bonjour" et l'autre commence par le même mot
+      const prefixes = ['merci', 'salut', 'bonjour'];
+      for (const p of prefixes) {
+        if ((normA === p && normB.startsWith(p)) || (normB === p && normA.startsWith(p))) {
+          return true;
+        }
+      }
+
+      return false;
+    };
+
+    const closePairs: { itemA: ReviewItem; itemB: ReviewItem; sameLesson: boolean }[] = [];
+
+    for (let i = 0; i < frPool.length; i++) {
+      for (let j = i + 1; j < frPool.length; j++) {
+        const a = frPool[i];
+        const b = frPool[j];
+        if (isCloseTranslation(a.back, b.back)) {
+          closePairs.push({
+            itemA: a,
+            itemB: b,
+            sameLesson: a.lessonId === b.lessonId,
+          });
+        }
+      }
+    }
+
+    if (auditEnv.includes('C')) {
+      console.log(`\n--- [AUDIT C] Paires de traductions proches ---`);
+      console.log(`Nombre total de paires : ${closePairs.length}`);
+      console.log(`80 premières paires :`);
+      closePairs.slice(0, 80).forEach((pair, idx) => {
+        const sameLesStr = pair.sameLesson ? 'oui' : 'non';
+        console.log(`${idx + 1}. ${pair.itemA.id} | ${pair.itemA.front} | ${pair.itemA.back} <-> ${pair.itemB.id} | ${pair.itemB.front} | ${pair.itemB.back} | même leçon ? ${sameLesStr}`);
+      });
+    }
+
+    // D) Paires d'ids différents ayant le MÊME front
+    if (auditEnv.includes('D')) {
+      const sameFrontPairs: { itemA: ReviewItem; itemB: ReviewItem }[] = [];
+      for (let i = 0; i < frPool.length; i++) {
+        for (let j = i + 1; j < frPool.length; j++) {
+          const a = frPool[i];
+          const b = frPool[j];
+          if (a.front.trim().toLowerCase() === b.front.trim().toLowerCase()) {
+            sameFrontPairs.push({ itemA: a, itemB: b });
+          }
+        }
+      }
+
+      console.log(`\n--- [AUDIT D] Paires ayant le MÊME front ---`);
+      console.log(`Nombre de paires : ${sameFrontPairs.length}`);
+      sameFrontPairs.forEach((pair, idx) => {
+        console.log(`${idx + 1}. ${pair.itemA.id} (${pair.itemA.lessonId}) | ${pair.itemA.front} | ${pair.itemA.back} <-> ${pair.itemB.id} (${pair.itemB.lessonId}) | ${pair.itemB.front} | ${pair.itemB.back}`);
+      });
+    }
+
+    // E) Paires C) hors même leçon tirées comme distracteurs
+    if (auditEnv.includes('E')) {
+      const diffLessonClosePairs = closePairs.filter(p => !p.sameLesson);
+      let drawnCount = 0;
+
+      diffLessonClosePairs.forEach(pair => {
+        let drawn = false;
+        for (let seed = 1; seed <= 20; seed++) {
+          // Tester si itemB est tiré comme distracteur de itemA
+          const resA = buildReviewCard(pair.itemA, 'emoji_choice', frPool, seed);
+          if (resA.options && resA.options.some(o => o.id === pair.itemB.id)) {
+            drawn = true;
+            break;
+          }
+          // Tester si itemA est tiré comme distracteur de itemB
+          const resB = buildReviewCard(pair.itemB, 'emoji_choice', frPool, seed);
+          if (resB.options && resB.options.some(o => o.id === pair.itemA.id)) {
+            drawn = true;
+            break;
+          }
+        }
+        if (drawn) {
+          drawnCount++;
+        }
+      });
+
+      console.log(`\n--- [AUDIT E] Paires proches (différentes leçons) tirées comme distracteurs ---`);
+      console.log(`Paires concernées : ${drawnCount} sur ${diffLessonClosePairs.length}`);
+    }
   });
 });
