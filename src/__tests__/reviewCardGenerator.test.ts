@@ -524,5 +524,79 @@ describe('reviewCardGenerator — Audit approfondi (REVIEW_AUDIT)', () => {
       console.log(`\n--- [AUDIT E] Paires proches (différentes leçons) tirées comme distracteurs ---`);
       console.log(`Paires concernées : ${drawnCount} sur ${diffLessonClosePairs.length}`);
     }
+
+    // F) Même leçon proches & options fautives proches (graines 1 à 20)
+    if (auditEnv.includes('F')) {
+      const sameLessonClosePairs = closePairs.filter(p => p.sameLesson);
+
+      console.log(`\n--- [AUDIT F] Paires de traductions proches de la MÊME leçon (${sameLessonClosePairs.length}) ---`);
+      sameLessonClosePairs.forEach((pair, idx) => {
+        console.log(`${idx + 1}. ${pair.itemA.id} | ${pair.itemA.front} | ${pair.itemA.back} <-> ${pair.itemB.id} | ${pair.itemB.front} | ${pair.itemB.back}`);
+      });
+
+      console.log(`\n--- [AUDIT F] Options fautives proches de la MÊME leçon (graines 1 à 20) ---`);
+
+      const formats: ('emoji_choice' | 'listen_choice' | 'true_false')[] = ['emoji_choice', 'listen_choice', 'true_false'];
+
+      formats.forEach(fmt => {
+        let totalCollisions = 0;
+        const examples: { cardId: string; seed: number; wrongOptId: string; wrongText: string; correctText: string }[] = [];
+
+        frPool.forEach(card => {
+          for (let seed = 1; seed <= 20; seed++) {
+            const res = buildReviewCard(card, fmt, frPool, seed);
+
+            if (fmt === 'emoji_choice' || fmt === 'listen_choice') {
+              if (res.options && res.correctIndex !== undefined) {
+                res.options.forEach((opt, idx) => {
+                  if (idx !== res.correctIndex) {
+                    const distractorItem = frPool.find(i => i.id === opt.id);
+                    if (distractorItem && distractorItem.lessonId === card.lessonId) {
+                      if (isCloseTranslation(card.back, opt.text)) {
+                        totalCollisions++;
+                        if (examples.length < 15) {
+                          examples.push({
+                            cardId: card.id,
+                            seed,
+                            wrongOptId: opt.id,
+                            wrongText: opt.text,
+                            correctText: card.back,
+                          });
+                        }
+                      }
+                    }
+                  }
+                });
+              }
+            } else if (fmt === 'true_false') {
+              if (res.isTrue === false && res.shownBack) {
+                const distractorItem = frPool.find(i => i.back.trim().toLowerCase() === res.shownBack!.trim().toLowerCase());
+                if (distractorItem && distractorItem.lessonId === card.lessonId) {
+                  if (isCloseTranslation(card.back, res.shownBack)) {
+                    totalCollisions++;
+                    if (examples.length < 15) {
+                      examples.push({
+                        cardId: card.id,
+                        seed,
+                        wrongOptId: distractorItem.id,
+                        wrongText: res.shownBack,
+                        correctText: card.back,
+                      });
+                    }
+                  }
+                }
+              }
+            }
+          }
+        });
+
+        console.log(`\nFormat: ${fmt}`);
+        console.log(`Total collisions (même leçon & traduction proche): ${totalCollisions}`);
+        console.log(`15 premiers exemples:`);
+        examples.slice(0, 15).forEach((ex, idx) => {
+          console.log(`${idx + 1}. Carte: ${ex.cardId} | graine: ${ex.seed} | bon: "${ex.correctText}" <-> option fautive: ${ex.wrongOptId} ("${ex.wrongText}")`);
+        });
+      });
+    }
   });
 });
