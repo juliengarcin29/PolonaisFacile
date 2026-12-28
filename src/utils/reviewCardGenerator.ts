@@ -130,6 +130,19 @@ export function chooseFormat(
   return rank % 2 === 0 ? 'flip' : 'listen_choice';
 }
 
+export const CONFUSABLE_PAIRS: [string, string][] = [
+  ['v_15_1_03', 'v_15_1_07'],
+  ['v_10_3_03', 'v_10_3_08'],
+  ['v_20_8_01', 'v_20_8_03'],
+];
+
+export function areConfusable(idA: string, idB: string): boolean {
+  if (!idA || !idB || idA === idB) return false;
+  return CONFUSABLE_PAIRS.some(
+    ([a, b]) => (a === idA && b === idB) || (a === idB && b === idA)
+  );
+}
+
 function cleanStr(s: string): string {
   return (s || '').trim().toLowerCase();
 }
@@ -143,6 +156,7 @@ function isValidDistractor(
   chosen: ReviewItem[]
 ): boolean {
   if (candidate.id === card.id) return false;
+  if (areConfusable(candidate.id, card.id)) return false;
 
   const cardFront = cleanStr(card.front);
   const cardBack = cleanStr(card.back);
@@ -157,6 +171,7 @@ function isValidDistractor(
   }
 
   for (const c of chosen) {
+    if (areConfusable(candidate.id, c.id)) return false;
     if (
       cleanStr(c.front) === candFront ||
       cleanStr(c.back) === candBack ||

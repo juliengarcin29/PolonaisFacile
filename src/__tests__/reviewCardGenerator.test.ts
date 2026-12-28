@@ -10,6 +10,8 @@ import {
   chooseFormat,
   buildReviewCard,
   buildBonusRound,
+  areConfusable,
+  CONFUSABLE_PAIRS,
   ReviewItem,
 } from '../utils/reviewCardGenerator';
 
@@ -265,6 +267,50 @@ describe('reviewCardGenerator — Cas réels de doublons (noc & emojis répété
           });
         }
       });
+    });
+  });
+});
+
+describe('reviewCardGenerator — CONFUSABLE_PAIRS & areConfusable', () => {
+  it('areConfusable est symétrique et renvoie false pour deux IDs non listés', () => {
+    expect(areConfusable('v_15_1_03', 'v_15_1_07')).toBe(true);
+    expect(areConfusable('v_15_1_07', 'v_15_1_03')).toBe(true);
+    expect(areConfusable('v_10_3_03', 'v_10_3_08')).toBe(true);
+    expect(areConfusable('v_20_8_01', 'v_20_8_03')).toBe(true);
+
+    expect(areConfusable('v_2_1_01', 'v_2_1_02')).toBe(false);
+    expect(areConfusable('v_15_1_03', 'v_15_1_03')).toBe(false);
+  });
+
+  it('pour chaque paire confusable (dans les deux sens, graines 1-20, formats emoji_choice, listen_choice, true_false), l\'autre item n\'apparaît jamais', () => {
+    const pool = getAllReviewItems('fr');
+    const formats: ('emoji_choice' | 'listen_choice' | 'true_false')[] = ['emoji_choice', 'listen_choice', 'true_false'];
+
+    CONFUSABLE_PAIRS.forEach(([idA, idB]) => {
+      const itemA = pool.find(i => i.id === idA);
+      const itemB = pool.find(i => i.id === idB);
+
+      if (itemA && itemB) {
+        const directions = [
+          { target: itemA, other: itemB },
+          { target: itemB, other: itemA },
+        ];
+
+        directions.forEach(({ target, other }) => {
+          formats.forEach(fmt => {
+            for (let seed = 1; seed <= 20; seed++) {
+              const res = buildReviewCard(target, fmt, pool, seed);
+              if (res.options) {
+                const optionIds = res.options.map(o => o.id);
+                expect(optionIds.includes(other.id)).toBe(false);
+              }
+              if (res.shownBack && res.isTrue === false) {
+                expect(res.shownBack.trim().toLowerCase()).not.toBe(other.back.trim().toLowerCase());
+              }
+            }
+          });
+        });
+      }
     });
   });
 });
