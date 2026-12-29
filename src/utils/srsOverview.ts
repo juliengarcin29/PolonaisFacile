@@ -4,7 +4,7 @@
 // ============================================================
 
 import type { CardState } from '@/utils/srsEngine';
-import { isNew, isDue, isSolid } from '@/utils/srsEngine';
+import { isNew, isDue, isLearned } from '@/utils/srsEngine';
 import {
   REVIEW_SESSION_SIZE,
   REVIEW_SESSION_SIZE_SMALL,
@@ -15,11 +15,15 @@ import {
 
 export interface ReviewOverview {
   dueCount: number;
+  newTotal: number;
   newAvailable: number;
   newWaiting: number;
-  solidCount: number;
+  inProgressCount: number;
+  learnedCount: number;
   totalCards: number;
   sessionCards: number;
+  sessionDue: number;
+  sessionNew: number;
   isUpToDate: boolean;
 }
 
@@ -40,11 +44,15 @@ export function getReviewOverview(
   if (!srsCards || Object.keys(srsCards).length === 0) {
     return {
       dueCount: 0,
+      newTotal: 0,
       newAvailable: 0,
       newWaiting: 0,
-      solidCount: 0,
+      inProgressCount: 0,
+      learnedCount: 0,
       totalCards: 0,
       sessionCards: 0,
+      sessionDue: 0,
+      sessionNew: 0,
       isUpToDate: true,
     };
   }
@@ -54,7 +62,7 @@ export function getReviewOverview(
 
   let dueCount = 0;
   let newTotal = 0;
-  let solidCount = 0;
+  let learnedCount = 0;
 
   cards.forEach(card => {
     if (!card) return;
@@ -64,10 +72,12 @@ export function getReviewOverview(
       dueCount++;
     }
 
-    if (isSolid(card)) {
-      solidCount++;
+    if (isLearned(card)) {
+      learnedCount++;
     }
   });
+
+  const inProgressCount = Math.max(0, totalCards - newTotal - learnedCount);
 
   const remainingNewCap = Math.max(0, REVIEW_NEW_PER_DAY - safeIntroduced);
   const newAvailable = Math.max(0, Math.min(newTotal, remainingNewCap));
@@ -78,17 +88,23 @@ export function getReviewOverview(
     : REVIEW_SESSION_SIZE;
 
   const dueInSession = Math.min(dueCount, REVIEW_MAX_DUE_PER_SESSION);
+  const sessionDue = Math.min(dueInSession, sessionLimit);
   const sessionCards = Math.min(dueInSession + newAvailable, sessionLimit);
+  const sessionNew = sessionCards - sessionDue;
 
   const isUpToDate = dueCount === 0 && newAvailable === 0;
 
   return {
     dueCount,
+    newTotal,
     newAvailable,
     newWaiting,
-    solidCount,
+    inProgressCount,
+    learnedCount,
     totalCards,
     sessionCards,
+    sessionDue,
+    sessionNew,
     isUpToDate,
   };
 }

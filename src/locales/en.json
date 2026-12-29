@@ -340,15 +340,17 @@
   },
   "review_v2": {
     "title": "Reviews",
-    "due_count": "To review",
     "new_count": "New",
-    "new_waiting": "{{count}} waiting for tomorrow",
+    "in_progress_count": "Learning",
     "learned_count": "Learned",
-    "no_cards_msg": "Review cards come with the vocabulary lessons, starting from module 2. Sound lessons don't create any.",
+    "next_session_label": "cards for your next session · approx. 2 min",
+    "session_detail": "{{due}} to review · {{new}} new",
+    "new_waiting": "{{count}} more new cards will come in the next days",
+    "progress_label": "{{learned}} of {{total}} cards learned",
+    "learned_hint": "A card becomes “learned” after 3 correct answers in a row.",
+    "no_cards_msg": "Review cards come with the vocabulary lessons, starting from module 2.",
     "btn_go_lessons": "Go to lessons",
-    "up_to_date": "All caught up ✓",
-    "next_session_info": "Next session: {{count}} cards · approx. 2 min",
-    "next_session_label": "cards for your next session · approx. 2 min"
+    "up_to_date": "All caught up ✓"
   },
   "profile": {
     "level": "Level {{count}}",

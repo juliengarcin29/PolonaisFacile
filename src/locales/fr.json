@@ -340,15 +340,17 @@
   },
   "review_v2": {
     "title": "Réviser",
-    "due_count": "À revoir",
     "new_count": "Nouvelles",
-    "new_waiting": "{{count}} en attente pour demain",
+    "in_progress_count": "En cours",
     "learned_count": "Apprises",
-    "no_cards_msg": "Les cartes de révision arrivent avec les leçons de vocabulaire, à partir du module 2. Les leçons de sons n'en créent pas.",
+    "next_session_label": "cartes pour ta prochaine session · environ 2 min",
+    "session_detail": "dont {{due}} à revoir · {{new}} nouvelles",
+    "new_waiting": "{{count}} nouvelles cartes arriveront les prochains jours",
+    "progress_label": "{{learned}} cartes apprises sur {{total}}",
+    "learned_hint": "Une carte devient « apprise » après 3 réussites d'affilée.",
+    "no_cards_msg": "Les cartes de révision arrivent avec les leçons de vocabulaire, à partir du module 2.",
     "btn_go_lessons": "Aller aux leçons",
-    "up_to_date": "Tout est à jour ✓",
-    "next_session_info": "Prochaine session : {{count}} cartes · environ 2 min",
-    "next_session_label": "cartes pour ta prochaine session · environ 2 min"
+    "up_to_date": "Tout est à jour ✓"
   },
   "profile": {
     "level": "Niveau {{count}}",

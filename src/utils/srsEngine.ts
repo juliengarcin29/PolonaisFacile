@@ -154,6 +154,15 @@ export function isSolid(state: CardState): boolean {
   return state.interval >= ADVANCED_MIN_INTERVAL && !!state.lastReviewedDate;
 }
 
+export const LEARNED_MIN_REPETITIONS = 3;
+
+/**
+ * Indique si une carte est "apprise" (non nouvelle et repetitions >= 3).
+ */
+export function isLearned(state: CardState): boolean {
+  return !isNew(state) && state.repetitions >= LEARNED_MIN_REPETITIONS;
+}
+
 /**
  * Renvoie une copie triée des cartes par ordre de priorité de révision au jour todayKey.
  */

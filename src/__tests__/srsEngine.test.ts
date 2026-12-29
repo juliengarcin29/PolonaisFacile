@@ -23,6 +23,8 @@ import {
   isDue,
   getStage,
   isSolid,
+  isLearned,
+  LEARNED_MIN_REPETITIONS,
   sortByPriority,
   computeSessionStats,
   mergeCardStates,
@@ -204,6 +206,48 @@ describe('srsEngine — getStage & isSolid', () => {
     card = reviewCard(card, SU, '2026-06-01');
     expect(getStage(card)).toBe('advanced');
     expect(isSolid(card)).toBe(true);
+  });
+});
+
+describe('srsEngine — isLearned', () => {
+  it('carte neuve -> false', () => {
+    const card = createCard('c_new', '2026-06-01', false);
+    expect(isLearned(card)).toBe(false);
+  });
+
+  it('repetitions 1 et 2 -> false', () => {
+    const c1: CardState = { id: 'c1', ease: 2.5, interval: 1, repetitions: 1, lapses: 0, dueDate: '2026-06-02', lastReviewedDate: '2026-06-01' };
+    const c2: CardState = { id: 'c2', ease: 2.5, interval: 6, repetitions: 2, lapses: 0, dueDate: '2026-06-08', lastReviewedDate: '2026-06-02' };
+
+    expect(isLearned(c1)).toBe(false);
+    expect(isLearned(c2)).toBe(false);
+  });
+
+  it('repetitions 3 -> true', () => {
+    const c3: CardState = { id: 'c3', ease: 2.5, interval: 15, repetitions: 3, lapses: 0, dueDate: '2026-06-23', lastReviewedDate: '2026-06-08' };
+    expect(isLearned(c3)).toBe(true);
+  });
+
+  it('createCard puis 3 reviewCard avec SU successifs -> true', () => {
+    let card = createCard('c_seq', '2026-06-01', false);
+    card = reviewCard(card, SU, '2026-06-01'); // rep 1
+    expect(isLearned(card)).toBe(false);
+    card = reviewCard(card, SU, '2026-06-02'); // rep 2
+    expect(isLearned(card)).toBe(false);
+    card = reviewCard(card, SU, '2026-06-08'); // rep 3
+    expect(isLearned(card)).toBe(true);
+  });
+
+  it('une carte apprise ratée (PAS_SU) -> false (repetitions réinitialisées à 0)', () => {
+    let card: CardState = { id: 'c3', ease: 2.5, interval: 15, repetitions: 3, lapses: 0, dueDate: '2026-06-23', lastReviewedDate: '2026-06-08' };
+    expect(isLearned(card)).toBe(true);
+    card = reviewCard(card, PAS_SU, '2026-06-23');
+    expect(isLearned(card)).toBe(false);
+  });
+
+  it('ne mute pas l\'entrée', () => {
+    const frozenCard: CardState = Object.freeze({ id: 'c3', ease: 2.5, interval: 15, repetitions: 3, lapses: 0, dueDate: '2026-06-23', lastReviewedDate: '2026-06-08' });
+    expect(isLearned(frozenCard)).toBe(true);
   });
 });
 

@@ -42,6 +42,9 @@ export function ReviewHome() {
   }, [refreshTodayKey]);
 
   const overview = getReviewOverview(user?.progress?.srsCards, todayKey, 0);
+  const learnedPercentage = overview.totalCards > 0
+    ? Math.round((overview.learnedCount / overview.totalCards) * 100)
+    : 0;
 
   return (
     <SafeAreaView style={s.safe} edges={['top', 'bottom']}>
@@ -55,7 +58,7 @@ export function ReviewHome() {
         <View style={s.mainCard}>
           {overview.totalCards === 0 ? (
             <View style={s.mainCardContent}>
-              <Text style={s.mainEmoji}>📚</Text>
+              <Text style={s.mainEmoji}>📖</Text>
               <Text style={s.mainMsgTxt}>{t('review_v2.no_cards_msg')}</Text>
             </View>
           ) : overview.isUpToDate ? (
@@ -65,49 +68,69 @@ export function ReviewHome() {
             </View>
           ) : (
             <View style={s.mainCardContent}>
-              <Text style={s.mainEmoji}>🧠</Text>
+              <Text style={s.mainEmoji}>📖</Text>
               <Text style={s.mainBigNum}>{overview.sessionCards}</Text>
               <Text style={s.mainLabelTxt}>{t('review_v2.next_session_label')}</Text>
+              {overview.sessionCards > 0 && (
+                <Text style={s.mainDetailTxt}>
+                  {t('review_v2.session_detail', { due: overview.sessionDue, new: overview.sessionNew })}
+                </Text>
+              )}
             </View>
           )}
         </View>
+
+        {/* Ligne d'attente sous la carte rouge si nouvelles cartes en attente */}
+        {overview.newWaiting > 0 && (
+          <Text style={s.waitingTxt}>
+            {t('review_v2.new_waiting', { count: overview.newWaiting })}
+          </Text>
+        )}
 
         {/* Bouton "Aller aux leçons" uniquement si aucune carte */}
         {overview.totalCards === 0 && (
           <TouchableOpacity
             style={s.learnBtn}
-            onPress={() => router.replace('/(tabs)/learn')}
+            onPress={() => router.push('/(tabs)/learn')}
             activeOpacity={0.8}
           >
             <Text style={s.learnBtnTxt}>{t('review_v2.btn_go_lessons')}</Text>
           </TouchableOpacity>
         )}
 
-        {/* Trois tuiles blanches avec bordure supérieure colorée (inspirées de statBox) */}
+        {/* Trois tuiles blanches avec bordure supérieure colorée */}
         <View style={s.statsRow}>
-          <View style={[s.statBox, { borderTopColor: COLORS.error }]}>
-            <Text style={s.statEmoji}>⚠️</Text>
-            <Text style={[s.statValue, { color: COLORS.error }]}>{overview.dueCount}</Text>
-            <Text style={s.statLabel}>{t('review_v2.due_count')}</Text>
+          <View style={[s.statBox, { borderTopColor: COLORS.info }]}>
+            <Text style={s.statEmoji}>🆕</Text>
+            <Text style={[s.statValue, { color: COLORS.info }]}>{overview.newTotal}</Text>
+            <Text style={s.statLabel}>{t('review_v2.new_count')}</Text>
           </View>
 
           <View style={[s.statBox, { borderTopColor: COLORS.warning }]}>
             <Text style={s.statEmoji}>🔄</Text>
-            <Text style={[s.statValue, { color: COLORS.warning }]}>{overview.newAvailable}</Text>
-            <Text style={s.statLabel}>{t('review_v2.new_count')}</Text>
-            {overview.newWaiting > 0 && (
-              <Text style={s.waitingTxt}>
-                {t('review_v2.new_waiting', { count: overview.newWaiting })}
-              </Text>
-            )}
+            <Text style={[s.statValue, { color: COLORS.warning }]}>{overview.inProgressCount}</Text>
+            <Text style={s.statLabel}>{t('review_v2.in_progress_count')}</Text>
           </View>
 
           <View style={[s.statBox, { borderTopColor: COLORS.success }]}>
             <Text style={s.statEmoji}>✅</Text>
-            <Text style={[s.statValue, { color: COLORS.success }]}>{overview.solidCount}</Text>
+            <Text style={[s.statValue, { color: COLORS.success }]}>{overview.learnedCount}</Text>
             <Text style={s.statLabel}>{t('review_v2.learned_count')}</Text>
           </View>
         </View>
+
+        {/* Barre de progression si totalCards > 0 */}
+        {overview.totalCards > 0 && (
+          <View style={s.progressCard}>
+            <Text style={s.progressLabelTxt}>
+              {t('review_v2.progress_label', { learned: overview.learnedCount, total: overview.totalCards })}
+            </Text>
+            <View style={s.progressTrack}>
+              <View style={[s.progressFill, { width: `${learnedPercentage}%` }]} />
+            </View>
+            <Text style={s.hintTxt}>{t('review_v2.learned_hint')}</Text>
+          </View>
+        )}
       </ScrollView>
     </SafeAreaView>
   );
@@ -163,12 +186,24 @@ const s = StyleSheet.create({
     color: 'rgba(255,255,255,0.85)',
     textAlign: 'center',
   },
+  mainDetailTxt: {
+    fontSize: 13,
+    fontWeight: '500',
+    color: 'rgba(255,255,255,0.85)',
+    textAlign: 'center',
+  },
   mainMsgTxt: {
     fontSize: 15,
     fontWeight: '600',
     color: COLORS.white,
     textAlign: 'center',
     lineHeight: 22,
+  },
+  waitingTxt: {
+    fontSize: 12,
+    color: COLORS.textMuted,
+    fontWeight: '500',
+    textAlign: 'center',
   },
   learnBtn: {
     backgroundColor: COLORS.primary,
@@ -211,11 +246,33 @@ const s = StyleSheet.create({
     fontWeight: '600',
     textAlign: 'center',
   },
-  waitingTxt: {
-    fontSize: 11,
+  progressCard: {
+    backgroundColor: COLORS.surface,
+    borderRadius: BORDER_RADIUS.lg,
+    padding: SPACING.lg,
+    gap: 8,
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+  },
+  progressLabelTxt: {
+    fontSize: 13,
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+  },
+  progressTrack: {
+    height: 10,
+    backgroundColor: COLORS.surfaceAlt,
+    borderRadius: BORDER_RADIUS.full,
+    overflow: 'hidden',
+  },
+  progressFill: {
+    height: '100%',
+    backgroundColor: COLORS.success,
+    borderRadius: BORDER_RADIUS.full,
+  },
+  hintTxt: {
+    fontSize: 12,
     color: COLORS.textMuted,
     fontWeight: '500',
-    textAlign: 'center',
-    marginTop: 2,
   },
 });
