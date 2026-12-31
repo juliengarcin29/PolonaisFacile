@@ -6,7 +6,7 @@ import React, { useState, useRef, useEffect, useCallback } from 'react';
 import {
   ScrollView, View, Text, TouchableOpacity, StyleSheet, Alert, BackHandler
 } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
@@ -154,12 +154,16 @@ export default function ReviewSessionScreen() {
     );
   }
 
+  const insets = useSafeAreaInsets();
+
   const cardData = currentItem.cardData;
   const format = cardData.format;
 
   const dotsCount = getProgressDots(
     currentFirstAttempt?.after.repetitions ?? (sessionState.startStates[currentItem.cardId]?.repetitions ?? 0)
   );
+
+  const hasRetryScheduled = (pendingStateRef.current?.items.length ?? 0) > sessionState.items.length;
 
   return (
     <SafeAreaView style={s.safe} edges={['top', 'bottom']}>
@@ -170,7 +174,7 @@ export default function ReviewSessionScreen() {
         onClose={handleQuitConfirmation}
       />
 
-      <ScrollView contentContainerStyle={s.container} showsVerticalScrollIndicator={false}>
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={s.container} showsVerticalScrollIndicator={false}>
         {/* Format interactif */}
         {(format === 'emoji_choice' || format === 'listen_choice') && cardData.options ? (
           <EmojiQcmCard
@@ -205,9 +209,13 @@ export default function ReviewSessionScreen() {
         )}
       </ScrollView>
 
-      {/* Bandeau de feedback en bas de l'écran */}
+      {/* Bandeau de feedback placé dans le flux sous le ScrollView */}
       {phase === 'feedback' && (
-        <View style={[s.feedbackBar, isCorrect ? s.feedbackSuccess : s.feedbackError]}>
+        <View style={[
+          s.feedbackBar,
+          isCorrect ? s.feedbackSuccess : s.feedbackError,
+          { paddingBottom: Math.max(insets.bottom, SPACING.md) + SPACING.sm }
+        ]}>
           <View style={s.feedbackContent}>
             {isCorrect ? (
               <View style={s.feedbackHeaderRow}>
@@ -237,9 +245,11 @@ export default function ReviewSessionScreen() {
                 <Text style={s.feedbackTitleTxt}>
                   {t('review_v2.session.feedback_correct_answer', { text: cardData.back })}
                 </Text>
-                {!currentItem.isRetry && (
-                  <Text style={s.feedbackSubTxt}>{t('review_v2.session.feedback_wrong')}</Text>
-                )}
+                <Text style={s.feedbackSubTxt}>
+                  {hasRetryScheduled
+                    ? t('review_v2.session.feedback_wrong')
+                    : t('review_v2.session.feedback_wrong_final')}
+                </Text>
               </View>
             )}
 
@@ -264,7 +274,7 @@ const s = StyleSheet.create({
   },
   container: {
     padding: SPACING.lg,
-    paddingBottom: 140,
+    paddingBottom: SPACING.xl,
   },
   emptyContainer: {
     flex: 1,
@@ -291,10 +301,6 @@ const s = StyleSheet.create({
     fontWeight: '800',
   },
   feedbackBar: {
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
     padding: SPACING.lg,
     borderTopLeftRadius: BORDER_RADIUS.xl,
     borderTopRightRadius: BORDER_RADIUS.xl,

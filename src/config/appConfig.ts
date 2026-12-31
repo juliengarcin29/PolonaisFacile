@@ -26,7 +26,7 @@ export const REVIEW_V2_ENABLED = false;
 export const REVIEW_SESSION_SIZE = 12;
 export const REVIEW_SESSION_SIZE_SMALL = 10;
 export const REVIEW_SMALL_THRESHOLD = 20;
-export const REVIEW_NEW_PER_DAY = 8;
+export const REVIEW_NEW_PER_DAY = 24;
 export const REVIEW_MAX_DUE_PER_SESSION = 12;
 
 // ── Configuration Firebase ────────────────────────────────────

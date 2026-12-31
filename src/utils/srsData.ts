@@ -5,7 +5,7 @@
 
 import type { User, UserProgress, ActivityLogDay } from '@/types';
 import { ALL_LOCAL_LESSONS } from '@/content/lessons';
-import { CardState, createCard } from '@/utils/srsEngine';
+import { CardState, createCard, isNew } from '@/utils/srsEngine';
 import { pruneActivityLog } from '@/utils/activityUtils';
 
 /**
@@ -202,4 +202,27 @@ export function applyCardReviewToUser(
     },
     updatedAt: new Date(),
   };
+}
+
+/**
+ * Outil de test (DEV) : Renvoie un nouvel objet srsCards où toute carte NON nouvelle a dueDate = todayKey.
+ * Les cartes nouvelles (jamais révisées) restent inchangées. Ne mute pas l'entrée.
+ */
+export function makeCardsDue(
+  srsCards: Record<string, CardState> | undefined,
+  todayKey: string
+): Record<string, CardState> {
+  if (!srsCards) return {};
+  const updated: Record<string, CardState> = {};
+  Object.keys(srsCards).forEach(id => {
+    const card = srsCards[id];
+    if (card) {
+      if (!isNew(card)) {
+        updated[id] = { ...card, dueDate: todayKey };
+      } else {
+        updated[id] = card;
+      }
+    }
+  });
+  return updated;
 }

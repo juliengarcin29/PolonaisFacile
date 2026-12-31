@@ -7,7 +7,7 @@ import { describe, it, expect } from '@jest/globals';
 import type { User, UserProgress, ActivityLogDay } from '../types';
 import { ALL_LOCAL_LESSONS } from '../content/lessons';
 import { CardState, createCard, reviewCard, SU } from '../utils/srsEngine';
-import { getLessonCardIds, addMissingCards, applyReviewSessionToUser, ensureCardsForProgress, applyCardReviewToUser } from '../utils/srsData';
+import { getLessonCardIds, addMissingCards, applyReviewSessionToUser, ensureCardsForProgress, applyCardReviewToUser, makeCardsDue } from '../utils/srsData';
 import { mergeActivityLogs, computeStreak } from '../utils/activityUtils';
 import { mergeUsers } from '../utils/userMerge';
 
@@ -494,5 +494,31 @@ describe('srsData — applyCardReviewToUser', () => {
 
     const res = applyCardReviewToUser(frozenUser, c1, true, '2026-06-01');
     expect(res).not.toBe(frozenUser);
+  });
+});
+
+describe('srsData — makeCardsDue', () => {
+  it('met dueDate à todayKey pour toutes les cartes non nouvelles et conserve les nouvelles intactes', () => {
+    const todayKey = '2026-06-01';
+    const cNew = createCard('c_new', todayKey, false); // new
+    const cReviewed: CardState = { id: 'c_rev', ease: 2.5, interval: 10, repetitions: 2, lapses: 0, dueDate: '2026-06-11', lastReviewedDate: '2026-06-01' };
+
+    const srsCards = { c_new: cNew, c_rev: cReviewed };
+    const res = makeCardsDue(srsCards, todayKey);
+
+    expect(res['c_new'].dueDate).toBe(todayKey); // Nouvelle inchangée (dueDate déjà 2026-06-01)
+    expect(res['c_rev'].dueDate).toBe(todayKey); // Rendue due aujourd'hui !
+    expect(res['c_rev'].interval).toBe(10); // Intervalle conservé
+  });
+
+  it('ne mute pas l\'entrée (Object.freeze)', () => {
+    const todayKey = '2026-06-01';
+    const frozenCards = Object.freeze({
+      c1: Object.freeze({ id: 'c1', ease: 2.5, interval: 10, repetitions: 2, lapses: 0, dueDate: '2026-06-11', lastReviewedDate: '2026-06-01' })
+    });
+
+    const res = makeCardsDue(frozenCards as any, todayKey);
+    expect(res).not.toBe(frozenCards);
+    expect(res['c1'].dueDate).toBe(todayKey);
   });
 });

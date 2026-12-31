@@ -208,7 +208,7 @@ describe('reviewSession — buildReviewSession (Dues, Nouvelles, Ordre et Plafon
 describe('reviewSession — submitAnswer, Rattrapage et anti double-appui', () => {
   const todayKey = '2026-06-01';
 
-  it('d) double appui & rattrapage : une seule carte ratée -> items [A, A (rattrapage)], index 1, submitAnswer(s1, 0, SU) renvoie s1 (ignoré)', () => {
+  it('a) 1 carte, PAS_SU à chaque fois : items passe à 2 puis 3 ; session terminée après 3e échec', () => {
     const cards: Record<string, CardState> = {
       v_2_1_01: createCard('v_2_1_01', todayKey, false),
     };
@@ -216,20 +216,76 @@ describe('reviewSession — submitAnswer, Rattrapage et anti double-appui', () =
     const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
     expect(session.items.length).toBe(1);
 
-    // 1) 1er passage : échec (PAS_SU) avec expectedIndex 0
-    const { state: s1, firstAttempt } = submitAnswer(session, 0, PAS_SU);
-    expect(firstAttempt).toBeDefined();
-    expect(s1.items.length).toBe(2); // [A, A (rattrapage)]
-    expect(s1.index).toBe(1);
+    // 1er échec
+    const { state: s1, firstAttempt: fa1 } = submitAnswer(session, 0, PAS_SU);
+    expect(fa1).toBeDefined();
+    expect(s1.items.length).toBe(2);
+    expect(s1.firstAttempts['v_2_1_01'].after.lapses).toBe(1);
 
-    // 2) Double appui : ré-appel avec expectedIndex 0 alors que index est 1 -> renvoie EXACTEMENT s1
-    const { state: s1RetryAgain, firstAttempt: faIgnored } = submitAnswer(s1, 0, SU);
-    expect(s1RetryAgain).toBe(s1);
-    expect(faIgnored).toBeUndefined();
+    // 2e échec (1er rattrapage)
+    const { state: s2, firstAttempt: fa2 } = submitAnswer(s1, 1, PAS_SU);
+    expect(fa2).toBeUndefined(); // pas de second SM-2
+    expect(s2.items.length).toBe(3);
+    expect(s2.firstAttempts['v_2_1_01'].after.lapses).toBe(1);
 
-    // 3) Passage au rattrapage avec expectedIndex 1 -> termine la session
-    const { state: sEnd } = submitAnswer(s1, 1, SU);
-    expect(sEnd.isCompleted).toBe(true);
+    // 3e échec (2e rattrapage, max atteint) -> pas de 3e rattrapage, session terminée
+    const { state: s3, firstAttempt: fa3 } = submitAnswer(s2, 2, PAS_SU);
+    expect(fa3).toBeUndefined();
+    expect(s3.items.length).toBe(3);
+    expect(s3.isCompleted).toBe(true);
+  });
+
+  it('b) 1 carte, PAS_SU puis SU sur le rattrapage : session terminée, firstAttempt undefined au rattrapage, firstAttempts[cardId] inchangé', () => {
+    const cards: Record<string, CardState> = {
+      v_2_1_01: createCard('v_2_1_01', todayKey, false),
+    };
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    const { state: s1, firstAttempt: fa1 } = submitAnswer(session, 0, PAS_SU);
+    expect(fa1).toBeDefined();
+    const originalAttemptObj = s1.firstAttempts['v_2_1_01'];
+
+    const { state: s2, firstAttempt: fa2 } = submitAnswer(s1, 1, SU);
+    expect(fa2).toBeUndefined();
+    expect(s2.firstAttempts['v_2_1_01']).toBe(originalAttemptObj);
+    expect(s2.isCompleted).toBe(true);
+  });
+
+  it('c) 6 cartes, échec de la carte d\'index 0 : le rattrapage est inséré à l\'index 4 avec 3 cartes entre les deux', () => {
+    const allFrItems = getAllReviewItems('fr');
+    const cards: Record<string, CardState> = {};
+    for (let i = 0; i < 6; i++) {
+      cards[allFrItems[i].id] = createCard(allFrItems[i].id, todayKey, false);
+    }
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    expect(session.items.length).toBe(6);
+
+    const targetId = session.items[0].cardId;
+    const { state: s1 } = submitAnswer(session, 0, PAS_SU);
+
+    expect(s1.items.length).toBe(7);
+    expect(s1.items[4].cardId).toBe(targetId);
+    expect(s1.items[4].isRetry).toBe(true);
+    expect(s1.items[4].attempt).toBe(1);
+  });
+
+  it('d) variantes de rattrapage : chaque variante a le même format et correctIndex valide', () => {
+    const cards: Record<string, CardState> = {
+      v_2_1_01: createCard('v_2_1_01', todayKey, false),
+    };
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    const item0 = session.items[0];
+    expect(item0.retryVariants.length).toBe(2);
+
+    item0.retryVariants.forEach(variant => {
+      expect(variant.format).toBe(item0.cardData.format);
+      if (variant.options) {
+        expect(variant.correctIndex).toBeDefined();
+        expect(variant.options[variant.correctIndex!].id).toBe('v_2_1_01');
+      }
+    });
   });
 
   it('e) mauvais expectedIndex ignoré ; après la fin ignoré', () => {
@@ -250,6 +306,18 @@ describe('reviewSession — submitAnswer, Rattrapage et anti double-appui', () =
     // Appui après fin
     const { state: sAfterEnd } = submitAnswer(sGood, 1, SU);
     expect(sAfterEnd).toBe(sGood);
+  });
+
+  it('e_bis) getCurrentItem renvoie l\'item courant puis undefined à la fin', () => {
+    const cards: Record<string, CardState> = {
+      v_2_1_01: createCard('v_2_1_01', todayKey, false),
+    };
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    expect(getCurrentItem(session)?.cardId).toBe('v_2_1_01');
+
+    const { state: sEnd } = submitAnswer(session, 0, SU);
+    expect(getCurrentItem(sEnd)).toBeUndefined();
   });
 
   it('h) firstAttempt.before égale l\'état de départ conservé dans startStates', () => {
@@ -293,7 +361,7 @@ describe('reviewSession — submitAnswer, Rattrapage et anti double-appui', () =
 describe('reviewSession — computeSessionSummary & Déterminisme', () => {
   const todayKey = '2026-06-01';
 
-  it('calcule correctement le résumé de fin de session', () => {
+  it('f) reviewedCount du résumé ne compte que les premières réponses (et newlyLearnedCount)', () => {
     const cards: Record<string, CardState> = {
       v_2_1_01: createCard('v_2_1_01', todayKey, false),
       v_2_1_02: { id: 'v_2_1_02', ease: 2.5, interval: 6, repetitions: 2, lapses: 0, dueDate: todayKey, lastReviewedDate: '2026-05-26' },
@@ -303,11 +371,13 @@ describe('reviewSession — computeSessionSummary & Déterminisme', () => {
 
     // v_2_1_02 (index 0, due) -> SU -> rep 3 (devient apprise !)
     const { state: s1 } = submitAnswer(session, 0, SU);
-    // v_2_1_01 (index 1, new) -> PAS_SU -> échec
+    // v_2_1_01 (index 1, new) -> PAS_SU -> échec (insère rattrapage)
     const { state: s2 } = submitAnswer(s1, 1, PAS_SU);
+    // rattrapage v_2_1_01 -> SU -> rejouée
+    const { state: s3 } = submitAnswer(s2, 2, SU);
 
-    const summary = computeSessionSummary(s2);
-    expect(summary.reviewedCount).toBe(2);
+    const summary = computeSessionSummary(s3);
+    expect(summary.reviewedCount).toBe(2); // Seulement 2 cartes uniques !
     expect(summary.newIntroducedCount).toBe(1);
     expect(summary.correctCount).toBe(1);
     expect(summary.missedCount).toBe(1);
@@ -323,23 +393,6 @@ describe('reviewSession — computeSessionSummary & Déterminisme', () => {
     const s1 = buildReviewSession(cards, todayKey, 'fr', 123, 0);
     const s2 = buildReviewSession(cards, todayKey, 'fr', 123, 0);
     expect(s1).toEqual(s2);
-  });
-
-  it('rattrapage répondu PAS_SU : aucun second rattrapage, items.length reste 2, la session se termine', () => {
-    const cards: Record<string, CardState> = {
-      v_2_1_01: createCard('v_2_1_01', todayKey, false),
-    };
-
-    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
-    // 1er passage : PAS_SU -> ajoute 1 retry (items.length 2)
-    const { state: s1 } = submitAnswer(session, 0, PAS_SU);
-    expect(s1.items.length).toBe(2);
-
-    // 2e passage (rattrapage) : PAS_SU -> aucun nouveau rattrapage, items.length reste 2
-    const { state: s2, firstAttempt } = submitAnswer(s1, 1, PAS_SU);
-    expect(firstAttempt).toBeUndefined();
-    expect(s2.items.length).toBe(2);
-    expect(s2.isCompleted).toBe(true);
   });
 
   it('fonctions pures d\'évaluation (evaluateChoice, evaluateTrueFalse, getProgressDots)', () => {

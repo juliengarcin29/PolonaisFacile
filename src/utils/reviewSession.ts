@@ -23,12 +23,16 @@ import {
 } from '@/utils/reviewCardGenerator';
 import { getReviewOverview } from '@/utils/srsOverview';
 
+export const MAX_RETRIES_PER_CARD = 2;
+
 export interface SessionItem {
   cardId: string;
   wasNew: boolean;
   stage: 'fragile' | 'medium' | 'advanced';
   cardData: ReviewCardData;
   isRetry: boolean;
+  attempt: number;
+  retryVariants: ReviewCardData[];
 }
 
 export interface FirstAttempt {
@@ -133,7 +137,7 @@ export function buildReviewSession(
     startStates[cardState.id] = { ...cardState };
   });
 
-  // 8. Construction des SessionItem avec le format approprié
+  // 8. Construction des SessionItem avec le format approprié et ses 2 variantes de rattrapage
   const items: SessionItem[] = combinedStates.map((cardState, rank) => {
     const item = itemsMap.get(cardState.id)!;
     const cardIsNew = isNew(cardState);
@@ -141,12 +145,17 @@ export function buildReviewSession(
     const format = chooseFormat(stage, rank);
     const cardData = buildReviewCard(item, format, pool, seed + rank);
 
+    const variant1 = format === 'flip' ? cardData : buildReviewCard(item, format, pool, seed + rank + 1000);
+    const variant2 = format === 'flip' ? cardData : buildReviewCard(item, format, pool, seed + rank + 2000);
+
     return {
       cardId: cardState.id,
       wasNew: cardIsNew,
       stage,
       cardData,
       isRetry: false,
+      attempt: 0,
+      retryVariants: [variant1, variant2],
     };
   });
 
@@ -163,10 +172,9 @@ export function buildReviewSession(
 /**
  * Traite la réponse apportée à une carte pendant la session.
  * - Anti double appui : renvoie EXACTEMENT le même objet state si state.isCompleted ou expectedIndex !== state.index.
- * - Première réponse (non rattrapage et non dans firstAttempts) :
+ * - Première réponse (attempt === 0 et non dans firstAttempts) :
  *   calcule SM-2 à partir de state.startStates[item.cardId] et l'enregistre dans firstAttempts.
- *   Si quality < 3, réinsère la carte une seule fois à la fin de la file (isRetry: true).
- * - Rattrapage : aucun calcul SM-2, aucun nouveau rattrapage.
+ * - Rattrapage : si quality < 3 ET attempt < MAX_RETRIES_PER_CARD, insère un item de rattrapage à min(index + 4, newItems.length).
  * - Ne mute pas l'entrée.
  */
 export function submitAnswer(
@@ -190,7 +198,7 @@ export function submitAnswer(
   const newFirstAttempts = { ...state.firstAttempts };
   let firstAttempt: FirstAttempt | undefined = undefined;
 
-  const isFirstPass = !currentItem.isRetry && !newFirstAttempts[cardId];
+  const isFirstPass = currentItem.attempt === 0 && !newFirstAttempts[cardId];
 
   if (isFirstPass) {
     // Premier passage : calcul SM-2 depuis l'état initial conservé dans startStates
@@ -206,14 +214,25 @@ export function submitAnswer(
     };
 
     newFirstAttempts[cardId] = firstAttempt;
+  }
 
-    // Si échec (quality < 3), réinsérer une seule fois en fin de file
-    if (quality < 3) {
-      newItems.push({
-        ...currentItem,
-        isRetry: true,
-      });
-    }
+  // En cas d'échec (quality < 3) et s'il reste des tentatives de rattrapage (< MAX_RETRIES_PER_CARD)
+  if (quality < 3 && currentItem.attempt < MAX_RETRIES_PER_CARD) {
+    const nextAttemptNum = currentItem.attempt + 1;
+    const nextCardData = currentItem.retryVariants[nextAttemptNum - 1] ?? currentItem.cardData;
+
+    const retryItem: SessionItem = {
+      cardId: currentItem.cardId,
+      wasNew: currentItem.wasNew,
+      stage: currentItem.stage,
+      cardData: nextCardData,
+      isRetry: true,
+      attempt: nextAttemptNum,
+      retryVariants: currentItem.retryVariants,
+    };
+
+    const insertPos = Math.min(state.index + 4, newItems.length);
+    newItems.splice(insertPos, 0, retryItem);
   }
 
   const nextIndex = state.index + 1;

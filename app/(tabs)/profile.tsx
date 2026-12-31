@@ -25,6 +25,7 @@ import { setAppLanguage } from '@/utils/language';
 import { ALL_MODULE_DIALOGUES } from '@/content/dialogues/moduleDialogues';
 import { toDateKey } from '@/utils/activityUtils';
 import { isNew, isDue, isSolid } from '@/utils/srsEngine';
+import { makeCardsDue } from '@/utils/srsData';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { MONETIZATION_ENABLED } from '@/config/appConfig';
 
@@ -289,9 +290,37 @@ export default function ProfileScreen() {
               const solidCards = cards.filter(c => isSolid(c)).length;
 
               return (
-                <Text style={[s.sectionTitle, { fontSize: 13, marginBottom: SPACING.sm }]}>
-                  🧠 SRS : {totalCards} cartes · nouvelles : {newCards} · dues : {dueCards} · solides : {solidCards}
-                </Text>
+                <View style={{ gap: 8, marginBottom: SPACING.sm }}>
+                  <Text style={[s.sectionTitle, { fontSize: 13, marginBottom: 0 }]}>
+                    🧠 SRS : {totalCards} cartes · nouvelles : {newCards} · dues : {dueCards} · solides : {solidCards}
+                  </Text>
+                  <TouchableOpacity
+                    style={{
+                      backgroundColor: COLORS.surfaceAlt,
+                      paddingVertical: 8,
+                      paddingHorizontal: 12,
+                      borderRadius: BORDER_RADIUS.md,
+                      borderWidth: 1,
+                      borderColor: '#E5E7EB',
+                      alignSelf: 'flex-start',
+                    }}
+                    onPress={() => {
+                      if (user?.progress) {
+                        const updatedCards = makeCardsDue(user.progress.srsCards ?? {}, toDateKey());
+                        useUserStore.getState().updateUser({
+                          progress: {
+                            ...user.progress,
+                            srsCards: updatedCards,
+                          },
+                        });
+                      }
+                    }}
+                  >
+                    <Text style={{ fontSize: 12, fontWeight: '700', color: COLORS.primary }}>
+                      ⚡ DEV : Rendre les cartes dues
+                    </Text>
+                  </TouchableOpacity>
+                </View>
               );
             })()}
             <Text style={s.sectionTitle}>🧪 DEV : Test des Dialogues ({ALL_MODULE_DIALOGUES.length})</Text>

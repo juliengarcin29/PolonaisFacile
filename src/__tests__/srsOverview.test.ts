@@ -6,6 +6,7 @@
 import { describe, it, expect } from '@jest/globals';
 import { CardState, createCard, reviewCard, PAS_SU, SU } from '../utils/srsEngine';
 import { getReviewOverview } from '../utils/srsOverview';
+import { REVIEW_NEW_PER_DAY } from '../config/appConfig';
 
 describe('srsOverview — getReviewOverview', () => {
   const todayKey = '2026-06-01';
@@ -46,29 +47,31 @@ describe('srsOverview — getReviewOverview', () => {
       c1: createCard('c1', todayKey, false),
     };
 
-    const res = getReviewOverview(cards, todayKey, 20); // 20 déjà introduites > 8 max par jour
+    const res = getReviewOverview(cards, todayKey, REVIEW_NEW_PER_DAY + 5); // déjà introduites > max par jour
     expect(res.newAvailable).toBe(0);
     expect(res.isUpToDate).toBe(true);
   });
 
-  it('14 nouvelles, 0 introduite aujourd\'hui -> newAvailable 8, newWaiting 6', () => {
+  it('14 nouvelles, 0 introduite aujourd\'hui -> newAvailable min(14, REVIEW_NEW_PER_DAY), newWaiting 0 si cap >= 14', () => {
     const cards: Record<string, CardState> = {};
     for (let i = 1; i <= 14; i++) {
       cards[`c_${i}`] = createCard(`c_${i}`, todayKey, false);
     }
     const res = getReviewOverview(cards, todayKey, 0);
-    expect(res.newAvailable).toBe(8);
-    expect(res.newWaiting).toBe(6);
+    const expectedAvail = Math.min(14, REVIEW_NEW_PER_DAY);
+    expect(res.newAvailable).toBe(expectedAvail);
+    expect(res.newWaiting).toBe(14 - expectedAvail);
   });
 
-  it('14 nouvelles, 5 introduites -> newAvailable 3, newWaiting 11', () => {
+  it('14 nouvelles, 5 introduites -> newAvailable min(14, REVIEW_NEW_PER_DAY - 5)', () => {
     const cards: Record<string, CardState> = {};
     for (let i = 1; i <= 14; i++) {
       cards[`c_${i}`] = createCard(`c_${i}`, todayKey, false);
     }
     const res = getReviewOverview(cards, todayKey, 5);
-    expect(res.newAvailable).toBe(3);
-    expect(res.newWaiting).toBe(11);
+    const expectedAvail = Math.max(0, Math.min(14, REVIEW_NEW_PER_DAY - 5));
+    expect(res.newAvailable).toBe(expectedAvail);
+    expect(res.newWaiting).toBe(14 - expectedAvail);
   });
 
   it('4 nouvelles -> newAvailable 4, newWaiting 0', () => {
@@ -121,13 +124,13 @@ describe('srsOverview — getReviewOverview', () => {
     expect(res4.sessionDue).toBe(3);
     expect(res4.sessionNew).toBe(7);
 
-    // 5) 0 due + 14 nouvelles -> 8 / 0 / 8
+    // 5) 0 due + 14 nouvelles -> 10 / 0 / 10 (session max 10 car 0 due < 20)
     const cards5: Record<string, CardState> = {};
     for (let i = 1; i <= 14; i++) cards5[`n_${i}`] = createCard(`n_${i}`, todayKey, false);
     const res5 = getReviewOverview(cards5, todayKey, 0);
-    expect(res5.sessionCards).toBe(8);
+    expect(res5.sessionCards).toBe(10);
     expect(res5.sessionDue).toBe(0);
-    expect(res5.sessionNew).toBe(8);
+    expect(res5.sessionNew).toBe(10);
   });
 
   it('vérifie l\'égalité newTotal + inProgressCount + learnedCount === totalCards sur un jeu mixte', () => {
