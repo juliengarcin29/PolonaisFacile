@@ -274,3 +274,25 @@ export function computeSessionSummary(state: ReviewSessionState): SessionSummary
     newlyLearnedCount,
   };
 }
+
+/**
+ * Évalue si le choix de l'utilisateur correspond au bon index dans les options.
+ */
+export function evaluateChoice(cardData: ReviewCardData, selectedIndex: number): boolean {
+  return cardData?.correctIndex !== undefined && selectedIndex === cardData.correctIndex;
+}
+
+/**
+ * Évalue si la réponse Vrai/Faux de l'utilisateur est correcte.
+ */
+export function evaluateTrueFalse(cardData: ReviewCardData, userSaysTrue: boolean): boolean {
+  return cardData?.isTrue !== undefined && userSaysTrue === cardData.isTrue;
+}
+
+/**
+ * Calcule le nombre de points de progression à afficher (0 à 3).
+ */
+export function getProgressDots(repetitions: number): number {
+  if (isNaN(repetitions) || repetitions <= 0) return 0;
+  return Math.min(3, Math.max(0, Math.floor(repetitions)));
+}

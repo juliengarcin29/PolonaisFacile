@@ -133,6 +133,10 @@ export default function RootLayout() {
           name="module-dialogue/[id]"
           options={{ animation: 'slide_from_right', gestureEnabled: false }}
         />
+        <Stack.Screen
+          name="review/session"
+          options={{ animation: 'slide_from_bottom', gestureEnabled: false }}
+        />
       </Stack>
     </>
   );

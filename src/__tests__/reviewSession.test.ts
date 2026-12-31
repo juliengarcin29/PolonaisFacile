@@ -12,6 +12,9 @@ import {
   submitAnswer,
   getCurrentItem,
   computeSessionSummary,
+  evaluateChoice,
+  evaluateTrueFalse,
+  getProgressDots,
   ReviewSessionState,
 } from '../utils/reviewSession';
 import { getLessonCardIds } from '../utils/srsData';
@@ -320,5 +323,59 @@ describe('reviewSession — computeSessionSummary & Déterminisme', () => {
     const s1 = buildReviewSession(cards, todayKey, 'fr', 123, 0);
     const s2 = buildReviewSession(cards, todayKey, 'fr', 123, 0);
     expect(s1).toEqual(s2);
+  });
+
+  it('rattrapage répondu PAS_SU : aucun second rattrapage, items.length reste 2, la session se termine', () => {
+    const cards: Record<string, CardState> = {
+      v_2_1_01: createCard('v_2_1_01', todayKey, false),
+    };
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    // 1er passage : PAS_SU -> ajoute 1 retry (items.length 2)
+    const { state: s1 } = submitAnswer(session, 0, PAS_SU);
+    expect(s1.items.length).toBe(2);
+
+    // 2e passage (rattrapage) : PAS_SU -> aucun nouveau rattrapage, items.length reste 2
+    const { state: s2, firstAttempt } = submitAnswer(s1, 1, PAS_SU);
+    expect(firstAttempt).toBeUndefined();
+    expect(s2.items.length).toBe(2);
+    expect(s2.isCompleted).toBe(true);
+  });
+
+  it('fonctions pures d\'évaluation (evaluateChoice, evaluateTrueFalse, getProgressDots)', () => {
+    // 1) getProgressDots
+    expect(getProgressDots(0)).toBe(0);
+    expect(getProgressDots(1)).toBe(1);
+    expect(getProgressDots(2)).toBe(2);
+    expect(getProgressDots(3)).toBe(3);
+    expect(getProgressDots(5)).toBe(3); // plafonné à 3
+
+    // 2) Garde-fou sur 7 leçons
+    const lessonIds = ['lesson_2_1', 'lesson_2_2', 'lesson_3_1', 'lesson_4_1', 'lesson_5_1', 'lesson_6_1', 'lesson_7_1'];
+    const cards: Record<string, CardState> = {};
+    lessonIds.forEach(lId => {
+      getLessonCardIds(lId).forEach(cId => {
+        cards[cId] = createCard(cId, todayKey, false);
+      });
+    });
+
+    const session = buildReviewSession(cards, todayKey, 'fr', 42, 0);
+    session.items.forEach(item => {
+      const data = item.cardData;
+      if (data.format === 'emoji_choice' || data.format === 'listen_choice') {
+        if (data.options && data.correctIndex !== undefined) {
+          expect(evaluateChoice(data, data.correctIndex)).toBe(true);
+          data.options.forEach((_, idx) => {
+            if (idx !== data.correctIndex) {
+              expect(evaluateChoice(data, idx)).toBe(false);
+            }
+          });
+        }
+      } else if (data.format === 'true_false') {
+        expect(data.isTrue).toBeDefined();
+        expect(evaluateTrueFalse(data, data.isTrue!)).toBe(true);
+        expect(evaluateTrueFalse(data, !data.isTrue!)).toBe(false);
+      }
+    });
   });
 });

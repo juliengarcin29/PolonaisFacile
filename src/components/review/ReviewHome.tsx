@@ -14,6 +14,7 @@ import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { useUserStore } from '@/store/userStore';
 import { toDateKey } from '@/utils/activityUtils';
 import { getReviewOverview } from '@/utils/srsOverview';
+import { getNewIntroducedToday } from '@/utils/reviewSession';
 
 export function ReviewHome() {
   const { t } = useTranslation();
@@ -41,7 +42,8 @@ export function ReviewHome() {
     return () => sub.remove();
   }, [refreshTodayKey]);
 
-  const overview = getReviewOverview(user?.progress?.srsCards, todayKey, 0);
+  const newIntroducedToday = getNewIntroducedToday(user?.activityLog, todayKey);
+  const overview = getReviewOverview(user?.progress?.srsCards, todayKey, newIntroducedToday);
   const learnedPercentage = overview.totalCards > 0
     ? Math.round((overview.learnedCount / overview.totalCards) * 100)
     : 0;
@@ -79,6 +81,17 @@ export function ReviewHome() {
             </View>
           )}
         </View>
+
+        {/* Bouton "Commencer la révision" visible si la session a des cartes et n'est pas à jour */}
+        {!overview.isUpToDate && overview.sessionCards > 0 && (
+          <TouchableOpacity
+            style={s.startBtn}
+            onPress={() => router.push('/review/session')}
+            activeOpacity={0.8}
+          >
+            <Text style={s.startBtnTxt}>{t('review_v2.session.start_btn')}</Text>
+          </TouchableOpacity>
+        )}
 
         {/* Ligne d'attente sous la carte rouge si nouvelles cartes en attente */}
         {overview.newWaiting > 0 && (
@@ -216,6 +229,19 @@ const s = StyleSheet.create({
   learnBtnTxt: {
     color: COLORS.white,
     fontSize: 15,
+    fontWeight: '800',
+  },
+  startBtn: {
+    backgroundColor: COLORS.primary,
+    borderRadius: BORDER_RADIUS.lg,
+    paddingVertical: 14,
+    paddingHorizontal: SPACING.xl,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  startBtnTxt: {
+    color: COLORS.white,
+    fontSize: 16,
     fontWeight: '800',
   },
   statsRow: {
