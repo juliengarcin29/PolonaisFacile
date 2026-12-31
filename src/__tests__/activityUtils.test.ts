@@ -172,11 +172,19 @@ describe('mergeActivityLogs', () => {
   });
   it('conserve les champs optionnels', () => {
     const merged = mergeActivityLogs(
-      { '2026-05-15': { ...DAY, missionDone: true } },
-      { '2026-05-15': { ...DAY, cardsReviewed: 12 } },
+      { '2026-05-15': { ...DAY, missionDone: true, newCardsIntroduced: 4 } },
+      { '2026-05-15': { ...DAY, cardsReviewed: 12, newCardsIntroduced: 8 } },
     );
     expect(merged['2026-05-15'].missionDone).toBe(true);
     expect(merged['2026-05-15'].cardsReviewed).toBe(12);
+    expect(merged['2026-05-15'].newCardsIntroduced).toBe(8);
+  });
+  it('newCardsIntroduced absent de la clé quand aucun des deux côtés ne le définit', () => {
+    const merged = mergeActivityLogs(
+      { '2026-05-15': { ...DAY } },
+      { '2026-05-15': { ...DAY } },
+    );
+    expect(Object.prototype.hasOwnProperty.call(merged['2026-05-15'], 'newCardsIntroduced')).toBe(false);
   });
   it('est idempotente : fusionner deux fois donne le même résultat', () => {
     const a = logOf('2026-05-01', '2026-05-02');

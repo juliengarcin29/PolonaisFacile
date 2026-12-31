@@ -7,7 +7,7 @@ import { describe, it, expect } from '@jest/globals';
 import type { User, UserProgress, ActivityLogDay } from '../types';
 import { ALL_LOCAL_LESSONS } from '../content/lessons';
 import { CardState, createCard, reviewCard, SU } from '../utils/srsEngine';
-import { getLessonCardIds, addMissingCards, applyReviewSessionToUser, ensureCardsForProgress } from '../utils/srsData';
+import { getLessonCardIds, addMissingCards, applyReviewSessionToUser, ensureCardsForProgress, applyCardReviewToUser } from '../utils/srsData';
 import { mergeActivityLogs, computeStreak } from '../utils/activityUtils';
 import { mergeUsers } from '../utils/userMerge';
 
@@ -418,5 +418,81 @@ describe('srsData — ensureCardsForProgress', () => {
     };
 
     expect(ensureCardsForProgress(emptyProgress, '2026-06-01')).toBe(emptyProgress);
+  });
+});
+
+describe('srsData — applyCardReviewToUser', () => {
+  const makeUser = (overrides = {}): User => ({
+    id: 'u1',
+    email: 'test@example.com',
+    displayName: 'Test',
+    photoURL: null,
+    level: 1,
+    xp: 100,
+    xpToNextLevel: 100,
+    streak: 1,
+    longestStreak: 1,
+    hearts: 5,
+    maxHearts: 5,
+    premium: false,
+    premiumExpiresAt: null,
+    language: 'fr',
+    targetLanguage: 'pl',
+    progress: {
+      completedLessons: ['lesson_2_1'],
+      completedModules: [],
+      completedQuizzes: [],
+      masteredFlashcards: [],
+      totalXpEarned: 100,
+      totalLessonsCompleted: 1,
+      totalTimeSpent: 300,
+    },
+    achievements: [],
+    dailyGoal: 10,
+    createdAt: new Date('2026-01-01'),
+    updatedAt: new Date('2026-01-01'),
+    lastLoginAt: new Date('2026-01-01'),
+    ...overrides,
+  });
+
+  it('remplace la carte dans srsCards, +1 cardsReviewed, +1 newCardsIntroduced seulement si isNewCard true', () => {
+    const user0 = makeUser();
+    const c1 = createCard('v_2_1_01', '2026-06-01');
+
+    // Révision d'une carte nouvelle
+    const u1 = applyCardReviewToUser(user0, c1, true, '2026-06-01');
+    expect(u1.progress.srsCards?.['v_2_1_01']).toEqual(c1);
+    expect(u1.activityLog?.['2026-06-01']?.cardsReviewed).toBe(1);
+    expect(u1.activityLog?.['2026-06-01']?.newCardsIntroduced).toBe(1);
+
+    // Révision d'une carte non nouvelle
+    const c1Reviewed = reviewCard(c1, SU, '2026-06-01');
+    const u2 = applyCardReviewToUser(u1, c1Reviewed, false, '2026-06-01');
+    expect(u2.progress.srsCards?.['v_2_1_01']).toEqual(c1Reviewed);
+    expect(u2.activityLog?.['2026-06-01']?.cardsReviewed).toBe(2);
+    expect(u2.activityLog?.['2026-06-01']?.newCardsIntroduced).toBe(1);
+  });
+
+  it('crée le jour s\'il est absent avec seconds/lessonsCompleted/xp/exercisesDone à 0', () => {
+    const userBare = makeUser({ activityLog: undefined });
+    const c1 = createCard('v_2_1_01', '2026-06-01');
+
+    const u1 = applyCardReviewToUser(userBare, c1, true, '2026-06-01');
+    expect(u1.activityLog?.['2026-06-01']).toEqual({
+      seconds: 0,
+      lessonsCompleted: 0,
+      xp: 0,
+      exercisesDone: 0,
+      cardsReviewed: 1,
+      newCardsIntroduced: 1,
+    });
+  });
+
+  it('ne mute pas l\'entrée (Object.freeze)', () => {
+    const frozenUser = Object.freeze(makeUser());
+    const c1 = createCard('v_2_1_01', '2026-06-01');
+
+    const res = applyCardReviewToUser(frozenUser, c1, true, '2026-06-01');
+    expect(res).not.toBe(frozenUser);
   });
 });

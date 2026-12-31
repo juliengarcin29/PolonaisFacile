@@ -13,6 +13,7 @@ export interface ActivityLogDay {
   exercisesDone: number;
   missionDone?: boolean;
   cardsReviewed?: number;
+  newCardsIntroduced?: number;
 }
 
 export type ActivityLog = Record<string, ActivityLogDay>;

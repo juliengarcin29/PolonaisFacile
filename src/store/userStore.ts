@@ -10,7 +10,7 @@ import type { User, Subscription, ActivityLogDay } from '@/types';
 import type { CardState } from '@/utils/srsEngine';
 import { toDateKey, pruneActivityLog, mergeActivityLogs } from '@/utils/activityUtils';
 import { calculateLevel, mergeUsers } from '@/utils/userMerge';
-import { applyReviewSessionToUser } from '@/utils/srsData';
+import { applyReviewSessionToUser, applyCardReviewToUser } from '@/utils/srsData';
 
 interface UserStore {
   user: User | null;
@@ -24,6 +24,7 @@ interface UserStore {
   updateUser: (updates: Partial<User>) => void;
   setSubscription: (subscription: Subscription | null) => void;
   applyReviewSession: (updatedCards: CardState[], cardsReviewedCount: number, todayKey: string) => void;
+  applyCardReview: (cardState: CardState, isNewCard: boolean, todayKey: string) => void;
   addXP: (amount: number) => void;
   recordActivity: (delta: {
     seconds?: number;
@@ -212,6 +213,13 @@ export const useUserStore = create<UserStore>()(
         set((state) =>
           state.user
             ? { user: applyReviewSessionToUser(state.user, updatedCards, cardsReviewedCount, todayKey) }
+            : {}
+        ),
+
+      applyCardReview: (cardState, isNewCard, todayKey) =>
+        set((state) =>
+          state.user
+            ? { user: applyCardReviewToUser(state.user, cardState, isNewCard, todayKey) }
             : {}
         ),
 

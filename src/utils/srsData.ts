@@ -151,3 +151,55 @@ export function ensureCardsForProgress(
     srsCards: newSrsCards,
   };
 }
+
+/**
+ * Applique l'évaluation d'une seule carte pendant la session (écriture par carte au 1er passage).
+ * Remplace la carte dans progress.srsCards, cardsReviewed +1, newCardsIntroduced +1 (si isNewCard),
+ * applique pruneActivityLog(..., 400) et updatedAt. Ne mute pas l'entrée.
+ */
+export function applyCardReviewToUser(
+  user: User,
+  cardState: CardState,
+  isNewCard: boolean,
+  todayKey: string
+): User {
+  if (!user || !cardState || !cardState.id) {
+    return user;
+  }
+
+  const currentSrs = user.progress?.srsCards ?? {};
+  const newSrs = { ...currentSrs, [cardState.id]: cardState };
+
+  const currentLog = user.activityLog ?? {};
+  const currentDay: ActivityLogDay = currentLog[todayKey] ?? {
+    seconds: 0,
+    lessonsCompleted: 0,
+    xp: 0,
+    exercisesDone: 0,
+  };
+
+  const newDay: ActivityLogDay = {
+    ...currentDay,
+    cardsReviewed: (currentDay.cardsReviewed ?? 0) + 1,
+    ...(isNewCard
+      ? { newCardsIntroduced: (currentDay.newCardsIntroduced ?? 0) + 1 }
+      : (currentDay.newCardsIntroduced !== undefined
+        ? { newCardsIntroduced: currentDay.newCardsIntroduced }
+        : {})),
+  };
+
+  const newLog = pruneActivityLog({
+    ...currentLog,
+    [todayKey]: newDay,
+  }, 400);
+
+  return {
+    ...user,
+    activityLog: newLog,
+    progress: {
+      ...user.progress,
+      srsCards: newSrs,
+    },
+    updatedAt: new Date(),
+  };
+}
