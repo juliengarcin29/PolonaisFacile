@@ -22,7 +22,7 @@ export const SHOW_STANDALONE_DIALOGUES_DICTATIONS = false; // Masquer les onglet
 export const MODULE_DIALOGUE_ENABLED = true; // Masquer le dialogue de module tant qu'il est désactivé
 
 // ── Configuration Réviser v2 (SRS) ────────────────────────────
-export const REVIEW_V2_ENABLED = false;
+export const REVIEW_V2_ENABLED = true;
 export const REVIEW_SESSION_SIZE = 12;
 export const REVIEW_SESSION_SIZE_SMALL = 10;
 export const REVIEW_SMALL_THRESHOLD = 20;

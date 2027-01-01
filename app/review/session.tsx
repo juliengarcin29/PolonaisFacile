@@ -12,6 +12,8 @@ import { useTranslation } from 'react-i18next';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { useUserStore } from '@/store/userStore';
 import { useContentLang } from '@/hooks/useContentLang';
+import { useFlashcardAudio } from '@/hooks/useAudio';
+import { getAudioUrl } from '@/utils/media';
 import { toDateKey } from '@/utils/activityUtils';
 import {
   buildReviewSession,
@@ -38,6 +40,7 @@ export default function ReviewSessionScreen() {
   const { t } = useTranslation();
   const { user, applyCardReview } = useUserStore();
   const contentLang = useContentLang();
+  const { playCard, stop, isPlaying } = useFlashcardAudio();
 
   // Construction de la session UNE SEULE FOIS à l'ouverture
   const [sessionState, setSessionState] = useState<ReviewSessionState>(() => {
@@ -55,9 +58,24 @@ export default function ReviewSessionScreen() {
 
   const pendingStateRef = useRef<ReviewSessionState | null>(null);
   const isBusyRef = useRef<boolean>(false);
+  const cardSeqRef = useRef<number>(0);
+
+  // Couper l'audio au démontage de l'écran
+  useEffect(() => {
+    return () => {
+      stop();
+    };
+  }, [stop]);
+
+  // Incrémenter la séquence à chaque changement d'index et couper l'audio
+  useEffect(() => {
+    cardSeqRef.current += 1;
+    stop();
+  }, [sessionState.index, stop]);
 
   // Demande de confirmation de sortie
   const handleQuitConfirmation = useCallback(() => {
+    stop();
     Alert.alert(
       t('review_v2.session.quit_title'),
       t('review_v2.session.quit_body'),
@@ -66,23 +84,46 @@ export default function ReviewSessionScreen() {
         {
           text: t('review_v2.session.quit_btn'),
           style: 'destructive',
-          onPress: () => router.replace('/(tabs)/review'),
+          onPress: () => {
+            stop();
+            router.replace('/(tabs)/review');
+          },
         },
       ]
     );
-  }, [t]);
+  }, [t, stop]);
 
   // Intercepter le bouton retour Android
   useEffect(() => {
     const onBackPress = () => {
+      stop();
       handleQuitConfirmation();
       return true;
     };
     const subscription = BackHandler.addEventListener('hardwareBackPress', onBackPress);
     return () => subscription.remove();
-  }, [handleQuitConfirmation]);
+  }, [handleQuitConfirmation, stop]);
 
   const currentItem = getCurrentItem(sessionState);
+
+  // Lecture audio déterministe et sécurisée contre les courses
+  const handlePlayCurrentAudio = useCallback(() => {
+    if (!currentItem) return;
+    const localSeq = cardSeqRef.current;
+    const targetAudioUrl = getAudioUrl(currentItem.cardData.audioId);
+    const textToSpeak = currentItem.cardData.ttsText ?? currentItem.cardData.front;
+
+    if (localSeq === cardSeqRef.current) {
+      playCard(targetAudioUrl, textToSpeak, 'pl-PL');
+    }
+  }, [currentItem, playCard]);
+
+  // Lecture automatique pour listen_choice (une fois par index en phase question)
+  useEffect(() => {
+    if (phase === 'question' && currentItem && currentItem.cardData.format === 'listen_choice') {
+      handlePlayCurrentAudio();
+    }
+  }, [sessionState.index, phase, currentItem, handlePlayCurrentAudio]);
 
   // Évaluation et soumission d'une réponse
   const handleAnswerSubmit = (quality: number, optIndex?: number, saysTrue?: boolean) => {
@@ -112,6 +153,7 @@ export default function ReviewSessionScreen() {
 
   // Traitement du bouton Continuer
   const handleContinue = () => {
+    stop();
     if (pendingStateRef.current) {
       setSessionState(pendingStateRef.current);
       pendingStateRef.current = null;
@@ -131,7 +173,10 @@ export default function ReviewSessionScreen() {
       <SafeAreaView style={s.safe} edges={['top', 'bottom']}>
         <ReviewSummaryView
           summary={summary}
-          onFinish={() => router.replace('/(tabs)/review')}
+          onFinish={() => {
+            stop();
+            router.replace('/(tabs)/review');
+          }}
         />
       </SafeAreaView>
     );
@@ -145,7 +190,10 @@ export default function ReviewSessionScreen() {
           <Text style={s.emptyTitle}>{t('review_v2.session.empty_title')}</Text>
           <TouchableOpacity
             style={s.backBtn}
-            onPress={() => router.replace('/(tabs)/review')}
+            onPress={() => {
+              stop();
+              router.replace('/(tabs)/review');
+            }}
           >
             <Text style={s.backBtnTxt}>{t('review_v2.session.summary_finish')}</Text>
           </TouchableOpacity>
@@ -155,7 +203,6 @@ export default function ReviewSessionScreen() {
   }
 
   const insets = useSafeAreaInsets();
-
   const cardData = currentItem.cardData;
   const format = cardData.format;
 
@@ -186,6 +233,8 @@ export default function ReviewSessionScreen() {
               const correct = evaluateChoice(cardData, idx);
               handleAnswerSubmit(correct ? CORRECT_AUTO : FAUX_AUTO, idx, undefined);
             }}
+            onPlayAudio={handlePlayCurrentAudio}
+            isPlayingAudio={isPlaying}
           />
         ) : format === 'true_false' && cardData.isTrue !== undefined ? (
           <TrueFalseCard
@@ -197,6 +246,8 @@ export default function ReviewSessionScreen() {
               const correct = evaluateTrueFalse(cardData, saysTrue);
               handleAnswerSubmit(correct ? CORRECT_AUTO : FAUX_AUTO, undefined, saysTrue);
             }}
+            onPlayAudio={handlePlayCurrentAudio}
+            isPlayingAudio={isPlaying}
           />
         ) : (
           <FlipCardSelfEval
@@ -205,6 +256,8 @@ export default function ReviewSessionScreen() {
             onEval={(quality) => {
               handleAnswerSubmit(quality, undefined, undefined);
             }}
+            onPlayAudio={handlePlayCurrentAudio}
+            isPlayingAudio={isPlaying}
           />
         )}
       </ScrollView>

@@ -358,6 +358,7 @@
       "quit_btn": "Quitter",
       "cancel": "Annuler",
       "continue_btn": "Continuer",
+      "listen_prompt": "Écouter le mot",
       "show_answer": "Voir la réponse",
       "eval_failed": "Pas su",
       "eval_almost": "Presque",

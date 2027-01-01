@@ -14,12 +14,16 @@ interface FlipCardSelfEvalProps {
   cardData: ReviewCardData;
   disabled: boolean;
   onEval: (quality: number) => void;
+  onPlayAudio?: () => void;
+  isPlayingAudio?: boolean;
 }
 
 export function FlipCardSelfEval({
   cardData,
   disabled,
   onEval,
+  onPlayAudio,
+  isPlayingAudio,
 }: FlipCardSelfEvalProps) {
   const { t } = useTranslation();
   const [isFlipped, setIsFlipped] = useState(false);
@@ -29,7 +33,20 @@ export function FlipCardSelfEval({
       {/* Recto / Verso */}
       <View style={s.promptBox}>
         <Text style={s.emojiTxt}>{cardData.emoji || '📖'}</Text>
-        <Text style={s.frontTxt}>{cardData.front}</Text>
+
+        <View style={s.frontRow}>
+          <Text style={s.frontTxt}>{cardData.front}</Text>
+          {onPlayAudio && (
+            <TouchableOpacity
+              style={[s.audioBtn, isPlayingAudio && s.audioActiveBtn]}
+              onPress={onPlayAudio}
+              activeOpacity={0.7}
+            >
+              <Text style={{ fontSize: 18 }}>🔊</Text>
+            </TouchableOpacity>
+          )}
+        </View>
+
         {cardData.phonetic ? (
           <Text style={s.phoneticTxt}>[{cardData.phonetic}]</Text>
         ) : null}
@@ -109,11 +126,32 @@ const s = StyleSheet.create({
   emojiTxt: {
     fontSize: 48,
   },
+  frontRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    gap: 10,
+    flexWrap: 'wrap',
+  },
   frontTxt: {
     fontSize: 28,
     fontWeight: '800',
     color: COLORS.textPrimary,
     textAlign: 'center',
+  },
+  audioBtn: {
+    width: 38,
+    height: 38,
+    borderRadius: 19,
+    backgroundColor: COLORS.surfaceAlt,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: '#E5E7EB',
+  },
+  audioActiveBtn: {
+    borderColor: COLORS.primary,
+    backgroundColor: COLORS.primaryLight + '22',
   },
   phoneticTxt: {
     fontSize: 14,
