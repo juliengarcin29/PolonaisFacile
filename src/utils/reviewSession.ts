@@ -22,6 +22,7 @@ import {
   ReviewCardData,
 } from '@/utils/reviewCardGenerator';
 import { getReviewOverview } from '@/utils/srsOverview';
+import { GAMIFICATION } from '@/constants';
 
 export const MAX_RETRIES_PER_CARD = 2;
 
@@ -292,6 +293,14 @@ export function computeSessionSummary(state: ReviewSessionState): SessionSummary
     missedCount,
     newlyLearnedCount,
   };
+}
+
+/**
+ * Calcule l'XP gagné lors d'une session de révision (0 si pas de bonne réponse, sinon ceil(correct/2) plafonné à GAMIFICATION.XP_PER_LESSON).
+ */
+export function computeSessionXp(summary: SessionSummary): number {
+  if (!summary || summary.correctCount <= 0) return 0;
+  return Math.min(GAMIFICATION.XP_PER_LESSON, Math.ceil(summary.correctCount / 2));
 }
 
 /**

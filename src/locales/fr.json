@@ -376,6 +376,7 @@
       "summary_reviewed": "{{count}} cartes révisées",
       "summary_new": "{{count}} nouvelles découvertes",
       "summary_learned": "🎉 {{count}} devenues apprises",
+      "summary_xp": "+{{count}} XP",
       "summary_finish": "Terminer",
       "empty_title": "Aucune carte à réviser"
     }

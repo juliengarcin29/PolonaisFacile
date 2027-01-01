@@ -376,6 +376,7 @@
       "summary_reviewed": "{{count}} cards reviewed",
       "summary_new": "{{count}} new cards discovered",
       "summary_learned": "🎉 {{count}} now learned",
+      "summary_xp": "+{{count}} XP",
       "summary_finish": "Finish",
       "empty_title": "No cards to review"
     }

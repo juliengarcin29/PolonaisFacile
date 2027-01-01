@@ -13,13 +13,15 @@ import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
 import { useUserStore } from '@/store/userStore';
 import { useContentLang } from '@/hooks/useContentLang';
 import { useFlashcardAudio } from '@/hooks/useAudio';
+import { useGamification } from '@/hooks/useGamification';
 import { getAudioUrl } from '@/utils/media';
-import { toDateKey } from '@/utils/activityUtils';
+import { toDateKey, computeStreak } from '@/utils/activityUtils';
 import {
   buildReviewSession,
   submitAnswer,
   getCurrentItem,
   computeSessionSummary,
+  computeSessionXp,
   evaluateChoice,
   evaluateTrueFalse,
   getProgressDots,
@@ -37,10 +39,18 @@ import { FlipCardSelfEval } from '@/components/review/FlipCardSelfEval';
 import { ReviewSummaryView } from '@/components/review/ReviewSummaryView';
 
 export default function ReviewSessionScreen() {
+  const insets = useSafeAreaInsets();
   const { t } = useTranslation();
   const { user, applyCardReview } = useUserStore();
   const contentLang = useContentLang();
   const { playCard, stop, isPlaying } = useFlashcardAudio();
+  const { awardXP, applyStreakProgress } = useGamification();
+
+  // Capture de la série avant le démarrage de la session
+  const streakBeforeRef = useRef<number>(
+    computeStreak(user?.activityLog, toDateKey()).currentStreak
+  );
+  const hasCreditedXpRef = useRef<boolean>(false);
 
   // Construction de la session UNE SEULE FOIS à l'ouverture
   const [sessionState, setSessionState] = useState<ReviewSessionState>(() => {
@@ -59,6 +69,19 @@ export default function ReviewSessionScreen() {
   const pendingStateRef = useRef<ReviewSessionState | null>(null);
   const isBusyRef = useRef<boolean>(false);
   const cardSeqRef = useRef<number>(0);
+
+  // Crédit d'XP UNIQUE et mise à jour de la série à la fin de la session
+  useEffect(() => {
+    if (sessionState.isCompleted && !hasCreditedXpRef.current) {
+      hasCreditedXpRef.current = true;
+      const summary = computeSessionSummary(sessionState);
+      const xpEarned = computeSessionXp(summary);
+      if (xpEarned > 0) {
+        awardXP(xpEarned, '🎴 Session de révision terminée !');
+      }
+      applyStreakProgress(streakBeforeRef.current);
+    }
+  }, [sessionState.isCompleted, awardXP, applyStreakProgress, sessionState]);
 
   // Couper l'audio au démontage de l'écran
   useEffect(() => {
@@ -169,10 +192,12 @@ export default function ReviewSessionScreen() {
   // 1. Écran terminé (Résumé final)
   if (sessionState.isCompleted) {
     const summary = computeSessionSummary(sessionState);
+    const xpEarned = computeSessionXp(summary);
     return (
       <SafeAreaView style={s.safe} edges={['top', 'bottom']}>
         <ReviewSummaryView
           summary={summary}
+          xpEarned={xpEarned}
           onFinish={() => {
             stop();
             router.replace('/(tabs)/review');
@@ -202,7 +227,6 @@ export default function ReviewSessionScreen() {
     );
   }
 
-  const insets = useSafeAreaInsets();
   const cardData = currentItem.cardData;
   const format = cardData.format;
 

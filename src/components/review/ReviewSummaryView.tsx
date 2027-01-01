@@ -12,9 +12,10 @@ import type { SessionSummary } from '@/utils/reviewSession';
 interface ReviewSummaryViewProps {
   summary: SessionSummary;
   onFinish: () => void;
+  xpEarned?: number;
 }
 
-export function ReviewSummaryView({ summary, onFinish }: ReviewSummaryViewProps) {
+export function ReviewSummaryView({ summary, onFinish, xpEarned }: ReviewSummaryViewProps) {
   const { t } = useTranslation();
 
   return (
@@ -28,6 +29,15 @@ export function ReviewSummaryView({ summary, onFinish }: ReviewSummaryViewProps)
 
       {/* Cartes de statistiques */}
       <View style={s.statsCard}>
+        {xpEarned !== undefined && xpEarned > 0 && (
+          <View style={s.statRow}>
+            <Text style={s.statIcon}>⭐</Text>
+            <Text style={[s.statTxt, { color: COLORS.xpGold, fontWeight: '800' }]}>
+              {t('review_v2.session.summary_xp', { count: xpEarned })}
+            </Text>
+          </View>
+        )}
+
         <View style={s.statRow}>
           <Text style={s.statIcon}>📋</Text>
           <Text style={s.statTxt}>

@@ -12,6 +12,7 @@ import {
   submitAnswer,
   getCurrentItem,
   computeSessionSummary,
+  computeSessionXp,
   evaluateChoice,
   evaluateTrueFalse,
   getProgressDots,
@@ -395,8 +396,24 @@ describe('reviewSession — computeSessionSummary & Déterminisme', () => {
     expect(s1).toEqual(s2);
   });
 
+  it('computeSessionXp : calcule l\'XP plafonné (0, 1, 2, 3, 12, et 40 -> 10)', () => {
+    const makeSummary = (correctCount: number) => ({
+      reviewedCount: 10,
+      newIntroducedCount: 0,
+      correctCount,
+      missedCount: 0,
+      newlyLearnedCount: 0,
+    });
+
+    expect(computeSessionXp(makeSummary(0))).toBe(0);
+    expect(computeSessionXp(makeSummary(1))).toBe(1); // ceil(1/2) = 1
+    expect(computeSessionXp(makeSummary(2))).toBe(1); // ceil(2/2) = 1
+    expect(computeSessionXp(makeSummary(3))).toBe(2); // ceil(3/2) = 2
+    expect(computeSessionXp(makeSummary(12))).toBe(6); // ceil(12/2) = 6
+    expect(computeSessionXp(makeSummary(40))).toBe(10); // min(10, 20) = 10 (plafond de 10)
+  });
+
   it('fonctions pures d\'évaluation (evaluateChoice, evaluateTrueFalse, getProgressDots)', () => {
-    // 1) getProgressDots
     expect(getProgressDots(0)).toBe(0);
     expect(getProgressDots(1)).toBe(1);
     expect(getProgressDots(2)).toBe(2);

@@ -364,6 +364,7 @@ export function useGamification() {
     checkAchievements,
     getDailyProgress,
     awardExerciseXP,
+    applyStreakProgress,
     allAchievements: ALL_ACHIEVEMENTS,
   };
 }
