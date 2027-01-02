@@ -108,3 +108,13 @@ export function getReviewOverview(
     isUpToDate,
   };
 }
+
+/**
+ * Renvoie le nombre de cartes dont isLearned(card) est vrai dans le dictionnaire srsCards (0 si srsCards est undefined).
+ */
+export function countLearnedCards(
+  srsCards: Record<string, CardState> | undefined
+): number {
+  if (!srsCards) return 0;
+  return Object.values(srsCards).filter(c => c && isLearned(c)).length;
+}

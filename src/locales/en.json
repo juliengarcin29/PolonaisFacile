@@ -440,7 +440,7 @@
     "xp_1000": { "title": "Master", "desc": "Earn 1,000 XP" },
     "lessons_5": { "title": "Studious", "desc": "Finish 5 lessons" },
     "lessons_25": { "title": "Dedicated", "desc": "Finish 25 lessons" },
-    "flashcards_50": { "title": "Vocabulary", "desc": "Master 50 flashcards" },
+    "flashcards_50": { "title": "Vocabulary", "desc": "Learn 50 review cards" },
     "quiz_perfect": { "title": "Perfect!", "desc": "Get 100% on a quiz" }
   }
 }

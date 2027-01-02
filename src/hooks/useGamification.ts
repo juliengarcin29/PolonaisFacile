@@ -9,6 +9,7 @@ import { useUserStore } from '@/store/userStore';
 import { GAMIFICATION } from '@/constants';
 import { capSessionSeconds, toDateKey, computeStreak } from '@/utils/activityUtils';
 import { ensureCardsForProgress } from '@/utils/srsData';
+import { countLearnedCards } from '@/utils/srsOverview';
 import type { Achievement } from '@/types';
 
 const STORAGE_KEYS = {
@@ -159,7 +160,7 @@ export function useGamification() {
           unlocked = freshUser.progress.totalLessonsCompleted >= achievement.condition.value;
           break;
         case 'flashcards':
-          unlocked = freshUser.progress.masteredFlashcards.length >= achievement.condition.value;
+          unlocked = countLearnedCards(freshUser.progress?.srsCards) >= achievement.condition.value;
           break;
         case 'quiz_score':
           unlocked = (params?.quizScore ?? 0) >= achievement.condition.value;

@@ -440,7 +440,7 @@
     "xp_1000": { "title": "Maître", "desc": "Gagnez 1 000 XP" },
     "lessons_5": { "title": "Studieux", "desc": "Terminez 5 leçons" },
     "lessons_25": { "title": "Dévoué", "desc": "Terminez 25 leçons" },
-    "flashcards_50": { "title": "Vocabulaire", "desc": "Maîtrisez 50 flashcards" },
+    "flashcards_50": { "title": "Vocabulaire", "desc": "Apprenez 50 cartes de révision" },
     "quiz_perfect": { "title": "Parfait !", "desc": "Obtenez 100% à un quiz" }
   }
 }

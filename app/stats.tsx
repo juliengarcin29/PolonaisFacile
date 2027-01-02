@@ -4,7 +4,7 @@
 // Fonctionnalité Premium
 // ============================================================
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef, useMemo } from 'react';
 import {
   View, Text, StyleSheet, ScrollView, SafeAreaView,
   TouchableOpacity, Dimensions, Animated,
@@ -13,6 +13,9 @@ import { router } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useUserStore } from '@/store/userStore';
 import { COLORS, SPACING, BORDER_RADIUS } from '@/constants';
+import { countLearnedCards } from '@/utils/srsOverview';
+import { getAllReviewItems } from '@/utils/reviewCardGenerator';
+import { useContentLang } from '@/hooks/useContentLang';
 
 const { width: SCREEN_W } = Dimensions.get('window');
 const CHART_W = SCREEN_W - SPACING.lg * 2 - 32;
@@ -204,9 +207,10 @@ export default function StatsScreen() {
     (user?.progress.totalLessonsCompleted ?? 0) / 50 * 100
   );
 
-  const masteredWords = user?.progress.masteredFlashcards.length ?? 0;
-  const totalWords = 500;
-  const vocabRate = Math.round((masteredWords / totalWords) * 100);
+  const contentLang = useContentLang();
+  const masteredWords = countLearnedCards(user?.progress?.srsCards);
+  const totalWords = useMemo(() => getAllReviewItems(contentLang).length, [contentLang]);
+  const vocabRate = totalWords > 0 ? Math.round((masteredWords / totalWords) * 100) : 0;
 
   return (
     <SafeAreaView style={s.safe}>
@@ -337,7 +341,7 @@ export default function StatsScreen() {
                 width: `${vocabRate}%`, backgroundColor: COLORS.success,
               }]} />
             </View>
-            <Text style={s.progressSub}>{masteredWords} / {totalWords} mots maîtrisés</Text>
+            <Text style={s.progressSub}>{masteredWords} / {totalWords} cartes apprises</Text>
           </View>
 
           <View style={s.progressItem}>
@@ -368,7 +372,7 @@ export default function StatsScreen() {
               { label: 'Niveau', value: user?.level ?? 1, emoji: '🎯', color: COLORS.primary },
               { label: 'Leçons', value: user?.progress.totalLessonsCompleted ?? 0, emoji: '📚', color: COLORS.success },
               { label: 'Badges', value: user?.achievements.length ?? 0, emoji: '🏅', color: COLORS.info },
-              { label: 'Mots appris', value: masteredWords, emoji: '🧠', color: COLORS.green ?? '#2d7a4f' },
+              { label: 'Mots appris', value: masteredWords, emoji: '🧠', color: COLORS.success },
               { label: 'Plus long streak', value: user?.longestStreak ?? 0, emoji: '🔥', color: '#FF6B35' },
             ].map((stat) => (
               <View key={stat.label} style={s.globalStat}>

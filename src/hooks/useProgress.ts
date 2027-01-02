@@ -9,6 +9,7 @@ import { useState, useEffect, useCallback, useMemo } from 'react';
 import { AppState } from 'react-native';
 import { toDateKey, computeStreak } from '@/utils/activityUtils';
 import { countDiscoveredWords, getTotalDiscoverableWords } from '@/utils/discoveredWords';
+import { countLearnedCards } from '@/utils/srsOverview';
 
 export function useProgress() {
   const { user } = useUserStore();
@@ -51,7 +52,7 @@ export function useProgress() {
     totalXp: user?.xp ?? 0,
     level: user?.level ?? 1,
     completedLessonsCount: user?.progress.totalLessonsCompleted ?? 0,
-    masteredWordsCount: user?.progress.masteredFlashcards.length ?? 0,
+    masteredWordsCount: countLearnedCards(user?.progress?.srsCards),
     discoveredWordsCount,
     totalDiscoverableWords: getTotalDiscoverableWords(),
     dailyMinutes,

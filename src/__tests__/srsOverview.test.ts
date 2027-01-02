@@ -5,7 +5,7 @@
 
 import { describe, it, expect } from '@jest/globals';
 import { CardState, createCard, reviewCard, PAS_SU, SU } from '../utils/srsEngine';
-import { getReviewOverview } from '../utils/srsOverview';
+import { getReviewOverview, countLearnedCards } from '../utils/srsOverview';
 import { REVIEW_NEW_PER_DAY } from '../config/appConfig';
 
 describe('srsOverview — getReviewOverview', () => {
@@ -206,5 +206,27 @@ describe('srsOverview — getReviewOverview', () => {
     });
 
     expect(() => getReviewOverview(frozenCards, todayKey, 0)).not.toThrow();
+  });
+});
+
+describe('srsOverview — countLearnedCards', () => {
+  it('renvoie 0 pour undefined, journal vide ou uniquement des cartes nouvelles / en cours', () => {
+    expect(countLearnedCards(undefined)).toBe(0);
+    expect(countLearnedCards({})).toBe(0);
+
+    const cards: Record<string, CardState> = {
+      c_new: createCard('c_new', '2026-06-01', false),
+      c_prog: { id: 'c_prog', ease: 2.5, interval: 6, repetitions: 2, lapses: 0, dueDate: '2026-06-08', lastReviewedDate: '2026-06-02' }
+    };
+    expect(countLearnedCards(cards)).toBe(0);
+  });
+
+  it('compte correctement les cartes dont repetitions >= 3', () => {
+    const cards: Record<string, CardState> = {
+      c1: { id: 'c1', ease: 2.5, interval: 15, repetitions: 3, lapses: 0, dueDate: '2026-06-23', lastReviewedDate: '2026-06-08' },
+      c2: { id: 'c2', ease: 2.5, interval: 30, repetitions: 4, lapses: 0, dueDate: '2026-07-08', lastReviewedDate: '2026-06-08' },
+      c3: { id: 'c3', ease: 2.5, interval: 6, repetitions: 2, lapses: 0, dueDate: '2026-06-08', lastReviewedDate: '2026-06-02' },
+    };
+    expect(countLearnedCards(cards)).toBe(2);
   });
 });
